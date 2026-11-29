@@ -14,9 +14,21 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Wir haben im Winter die Heizung um zwei Grad gesenkt und tragen zu Hause dickere Pullover. Dadurch sparen wir etwa zehn Prozent. Am Anfang war uns kalt, aber jetzt haben wir uns daran gewöhnt. Im Wohnzimmer haben wir ein Thermometer aufgestellt, damit wir immer wissen, wie warm es ist. Die Kinder finden das sehr spannend.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -25,16 +37,34 @@
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Wir haben vor einem Jahr eine Solaranlage auf das Dach gebaut. Sie war teuer, aber wir erzeugen jetzt fast den ganzen Strom selbst. Die Kosten haben wir nach etwa zehn Jahren wieder drin. Der Installateur war sehr nett und hat uns alles gut erklärt. Unsere Nachbarn wollen jetzt auch eine Anlage kaufen.",
    "p": 16,
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KillianNeural",
    "t": "Ich habe alle Lampen gegen LED getauscht und die alte Waschmaschine gegen eine sparsame ersetzt. Das hat nicht viel gebracht, meine Stromrechnung ist nur ein wenig gesunken. Trotzdem fühle ich mich besser. Meine Schwester sagt, ich verschwende Geld, aber mir ist das egal. Wenigstens habe ich weniger Lampen, die kaputtgehen.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-AmalaNeural",
@@ -146,6 +176,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie läuft eine Energieberatung ab?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zuerst komme ich zu Ihnen nach Hause und sehe mir das Gebäude in Ruhe an. Ich messe die Temperatur an den Wänden und prüfe die Fenster. Danach bekommen Sie einen Bericht, in dem steht, welche Maßnahmen sich lohnen und in welcher Reihenfolge man sie machen sollte.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie lange dauert so ein Umbau?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das hängt von der Größe des Hauses ab. Ein Dach zu dämmen, schaffen gute Handwerker in ein bis zwei Wochen. Bei einer kompletten Sanierung muss man mit mehreren Monaten rechnen, und oft bleiben die Bewohner in dieser Zeit trotzdem im Haus.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche kleinen Dinge helfen noch?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Hilfreich ist ein Thermometer im Zimmer, damit man die Temperatur im Blick behält. Schon ein Grad weniger spart spürbar Energie. Außerdem sollten Möbel nicht direkt vor der Heizung stehen, weil sonst die Wärme im Raum schlechter verteilt wird.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Welchen Rat geben Sie zum Schluss?",
    "p": 0.6,
    "r": "-8%"
@@ -248,6 +314,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie läuft eine Energieberatung ab?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zuerst komme ich zu Ihnen nach Hause und sehe mir das Gebäude in Ruhe an. Ich messe die Temperatur an den Wänden und prüfe die Fenster. Danach bekommen Sie einen Bericht, in dem steht, welche Maßnahmen sich lohnen und in welcher Reihenfolge man sie machen sollte.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie lange dauert so ein Umbau?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das hängt von der Größe des Hauses ab. Ein Dach zu dämmen, schaffen gute Handwerker in ein bis zwei Wochen. Bei einer kompletten Sanierung muss man mit mehreren Monaten rechnen, und oft bleiben die Bewohner in dieser Zeit trotzdem im Haus.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche kleinen Dinge helfen noch?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Hilfreich ist ein Thermometer im Zimmer, damit man die Temperatur im Blick behält. Schon ein Grad weniger spart spürbar Energie. Außerdem sollten Möbel nicht direkt vor der Heizung stehen, weil sonst die Wärme im Raum schlechter verteilt wird.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Welchen Rat geben Sie zum Schluss?",
    "p": 0.6,
    "r": "-8%"
@@ -277,6 +379,12 @@
    "r": "+0%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Hier ist die Hausverwaltung Maier. Wegen Wartungsarbeiten wird am Dienstag zwischen neun und elf Uhr der Aufzug nicht funktionieren. Bitte planen Sie mehr Zeit ein. Wir entschuldigen uns für die Unannehmlichkeiten. Die Treppe ist während dieser Zeit natürlich frei. Wer Hilfe beim Tragen braucht, kann sich bei unserem Hausmeister melden, er ist im Erdgeschoss in Zimmer drei.",
    "p": 5,
@@ -293,6 +401,12 @@
    "t": "Hier ist die Hausverwaltung Maier. Wegen Wartungsarbeiten wird am Dienstag zwischen neun und elf Uhr der Aufzug nicht funktionieren. Bitte planen Sie mehr Zeit ein. Wir entschuldigen uns für die Unannehmlichkeiten. Die Treppe ist während dieser Zeit natürlich frei. Wer Hilfe beim Tragen braucht, kann sich bei unserem Hausmeister melden, er ist im Erdgeschoss in Zimmer drei.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -314,6 +428,12 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Das Möbelhaus Wohnwelt lädt ein zur Küchenwoche. Alle Küchen sind bis zu vierzig Prozent reduziert, die Planung ist kostenlos. Am Samstag gibt es außerdem eine Vorführung moderner Kochgeräte. Alle Kunden erhalten bei einem Kauf unseren Küchenplaner kostenlos dazu. Die Veranstaltung beginnt um elf Uhr, und für Kinder gibt es eine Spielecke.",
    "p": 5,
    "r": "-8%"
@@ -329,6 +449,12 @@
    "t": "Das Möbelhaus Wohnwelt lädt ein zur Küchenwoche. Alle Küchen sind bis zu vierzig Prozent reduziert, die Planung ist kostenlos. Am Samstag gibt es außerdem eine Vorführung moderner Kochgeräte. Alle Kunden erhalten bei einem Kauf unseren Küchenplaner kostenlos dazu. Die Veranstaltung beginnt um elf Uhr, und für Kinder gibt es eine Spielecke.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KillianNeural",
@@ -347,6 +473,12 @@
    "t": "Willkommen am Flughafen Köln. Wegen Bauarbeiten ist der Parkplatz P2 bis Ende des Monats gesperrt. Bitte nutzen Sie die Parkhäuser P1 und P3. Von dort fahren Busse im Fünf-Minuten-Takt zum Terminal. Das Gepäck können Sie in dieser Zeit auch in der Halle ablegen. Zusätzliche Informationen erhalten Sie am Informationsschalter im Terminal eins.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KatjaNeural",

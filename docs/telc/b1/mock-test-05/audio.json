@@ -14,9 +14,21 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Ich gehe selten ins Restaurant, weil ich gern selbst koche. Am Wochenende lade ich Freunde ein und probiere neue Rezepte aus. Restaurantessen ist mir außerdem zu teuer, und die Portionen sind oft zu groß. Im Restaurant weiß man nie, wie viel Salz oder Fett im Essen ist. Zu Hause kann ich selbst entscheiden und auf die Qualität achten.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -25,16 +37,34 @@
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Ich kaufe am liebsten auf dem Wochenmarkt ein. Das Gemüse ist frisch, und ich kenne die Verkäufer. Im Supermarkt gehe ich nur noch für Dinge wie Mehl oder Waschmittel. Am Samstagmorgen gehe ich mit einem Korb hin und bleibe meistens eine Stunde. Danach trinke ich noch einen Kaffee mit einer Freundin.",
    "p": 16,
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KillianNeural",
    "t": "Mein Problem ist die Zeit. Ich arbeite bis spät und bestelle fast jeden Abend etwas beim Lieferdienst. Das ist nicht billig, aber ich habe keine Energie mehr zum Kochen. Am Wochenende versuche ich, etwas Gesundes vorzubereiten. Früher habe ich viel Fertigessen gekauft, heute probiere ich verschiedene Lieferdienste aus. Das Essen kommt meistens in einer halben Stunde.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-AmalaNeural",
@@ -170,6 +200,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht die Speisekarte aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Wir haben ungefähr zwanzig Hauptgerichte und jede Woche eine kleine Karte mit saisonalen Spezialitäten. Natürlich gibt es auch Pasta und Pizza, das erwarten die Gäste. Für Vegetarier haben wir fünf verschiedene Gerichte, und auch Kinder finden bei uns etwas.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wer kommt zu Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Am Mittag kommen viele Berufstätige aus den Büros in der Nähe. Abends sind es eher Paare und Familien, und am Wochenende feiern oft größere Gruppen bei uns Geburtstage. Manche Gäste kommen schon seit zwanzig Jahren regelmäßig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Haben Sie selbst Zeit für Urlaub?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ehrlich gesagt nur wenig. Wir schließen aber zwei Wochen im August, dann fahren wir alle gemeinsam nach Italien zu meiner Mutter. Dort schaue ich mir auch an, wie man in anderen Restaurants arbeitet, und bringe neue Ideen mit.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Gibt es etwas, das Sie besonders stolz macht?",
    "p": 0.6,
    "r": "-8%"
@@ -296,6 +362,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht die Speisekarte aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Wir haben ungefähr zwanzig Hauptgerichte und jede Woche eine kleine Karte mit saisonalen Spezialitäten. Natürlich gibt es auch Pasta und Pizza, das erwarten die Gäste. Für Vegetarier haben wir fünf verschiedene Gerichte, und auch Kinder finden bei uns etwas.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wer kommt zu Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Am Mittag kommen viele Berufstätige aus den Büros in der Nähe. Abends sind es eher Paare und Familien, und am Wochenende feiern oft größere Gruppen bei uns Geburtstage. Manche Gäste kommen schon seit zwanzig Jahren regelmäßig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Haben Sie selbst Zeit für Urlaub?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ehrlich gesagt nur wenig. Wir schließen aber zwei Wochen im August, dann fahren wir alle gemeinsam nach Italien zu meiner Mutter. Dort schaue ich mir auch an, wie man in anderen Restaurants arbeitet, und bringe neue Ideen mit.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Gibt es etwas, das Sie besonders stolz macht?",
    "p": 0.6,
    "r": "-8%"
@@ -325,6 +427,12 @@
    "r": "+0%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Willkommen im Supermarkt Frischkauf. Heute gibt es Erdbeeren aus der Region für einen Euro neunundneunzig pro Schale und frisches Brot zum halben Preis. Bitte beachten Sie: Unser Markt schließt heute schon um achtzehn Uhr. Auch Joghurt und Käse aus der Region sind diese Woche im Angebot. Bitte nehmen Sie sich einen Einkaufskorb am Eingang, die Wagen stehen draußen auf dem Parkplatz.",
    "p": 5,
@@ -341,6 +449,12 @@
    "t": "Willkommen im Supermarkt Frischkauf. Heute gibt es Erdbeeren aus der Region für einen Euro neunundneunzig pro Schale und frisches Brot zum halben Preis. Bitte beachten Sie: Unser Markt schließt heute schon um achtzehn Uhr. Auch Joghurt und Käse aus der Region sind diese Woche im Angebot. Bitte nehmen Sie sich einen Einkaufskorb am Eingang, die Wagen stehen draußen auf dem Parkplatz.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -362,6 +476,12 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Die Bäckerei Hoffmann informiert: Ab dem ersten Juli sind wir auch sonntags von sieben bis elf Uhr für Sie da. Frische Brötchen gibt es dann auch mit Aufstrich und Kaffee zum Mitnehmen. Alle Backwaren werden jeden Morgen frisch gebacken, auch glutenfreies Brot ist erhältlich. Bestellungen für größere Feiern nehmen wir gern bis Freitag entgegen.",
    "p": 5,
    "r": "-8%"
@@ -377,6 +497,12 @@
    "t": "Die Bäckerei Hoffmann informiert: Ab dem ersten Juli sind wir auch sonntags von sieben bis elf Uhr für Sie da. Frische Brötchen gibt es dann auch mit Aufstrich und Kaffee zum Mitnehmen. Alle Backwaren werden jeden Morgen frisch gebacken, auch glutenfreies Brot ist erhältlich. Bestellungen für größere Feiern nehmen wir gern bis Freitag entgegen.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KillianNeural",
@@ -395,6 +521,12 @@
    "t": "Hier ist die Mailbox von Frau Lange. Ich bin bis Mittwoch auf einer Dienstreise und lese meine E-Mails nur abends. Bitte rufen Sie mich nur in dringenden Fällen auf dem Handy an. Meine Kollegin Frau Brandt vertritt mich in der Zeit und ist unter der Nummer null drei vier fünf erreichbar. Nach meiner Rückkehr melde ich mich bei Ihnen.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KatjaNeural",

@@ -14,9 +14,21 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Ich lese nur noch Nachrichten am Handy. Eine Zeitung habe ich seit Jahren nicht mehr gekauft. Ich finde es praktisch, dass ich unterwegs in der Bahn alles lesen kann. Aber ich weiß, dass ich dadurch oft nur die Überschriften sehe. Abends lese ich meistens noch einmal in einer App, was am Tag passiert ist. Zeitungsabos finde ich teuer.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -25,16 +37,34 @@
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Ich höre den ganzen Tag Podcasts, beim Joggen, beim Kochen und im Auto. Dabei lerne ich viel über Geschichte und Wirtschaft. Nur bei sehr langen Folgen schlafe ich manchmal ein. Meine Lieblingsfolge ist eine über Geschichte, die dauert zwei Stunden. Eine neue Folge kommt jede Woche am Montag.",
    "p": 16,
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KillianNeural",
    "t": "Ich bin viel in sozialen Netzwerken unterwegs, aber nur beruflich. Privat habe ich keine Profile, weil mir das zu viel Zeit nimmt. Ich telefoniere lieber mit Freunden. Dafür habe ich ein Profil mit meinem Lebenslauf, und Kunden schreiben mir dort manchmal. Abends schalte ich die Benachrichtigungen aus.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-AmalaNeural",
@@ -158,6 +188,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Was machen Sie stattdessen in Ihrer Freizeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich lese wieder mehr Bücher und höre am Abend Radio. Außerdem habe ich angefangen, jeden Tag einen kurzen Spaziergang zu machen. Das klingt altmodisch, aber es tut mir gut.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie halten Sie Kontakt zu Ihrer Familie?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich rufe meine Eltern jede Woche von meinem Festnetztelefon an, und meine Schwester bekommt von mir ab und zu eine Postkarte. Sie lacht darüber, aber sie freut sich auch. Viele Gespräche werden dadurch persönlicher.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie unterrichten Sie jetzt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Im Unterricht hat sich nicht viel geändert. Ich bereite meine Stunden am Computer vor und drucke die Blätter in der Schule aus. Im Klassenzimmer lasse ich allerdings die Handys der Schüler während des Unterrichts in einer Kiste liegen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Was möchten Sie anderen mit auf den Weg geben?",
    "p": 0.6,
    "r": "-8%"
@@ -272,6 +338,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Was machen Sie stattdessen in Ihrer Freizeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich lese wieder mehr Bücher und höre am Abend Radio. Außerdem habe ich angefangen, jeden Tag einen kurzen Spaziergang zu machen. Das klingt altmodisch, aber es tut mir gut.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie halten Sie Kontakt zu Ihrer Familie?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich rufe meine Eltern jede Woche von meinem Festnetztelefon an, und meine Schwester bekommt von mir ab und zu eine Postkarte. Sie lacht darüber, aber sie freut sich auch. Viele Gespräche werden dadurch persönlicher.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie unterrichten Sie jetzt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Im Unterricht hat sich nicht viel geändert. Ich bereite meine Stunden am Computer vor und drucke die Blätter in der Schule aus. Im Klassenzimmer lasse ich allerdings die Handys der Schüler während des Unterrichts in einer Kiste liegen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Was möchten Sie anderen mit auf den Weg geben?",
    "p": 0.6,
    "r": "-8%"
@@ -301,6 +403,12 @@
    "r": "+0%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Willkommen beim Kundenservice von Telefon-Plus. Wegen einer Störung sind unsere Mitarbeiter heute nur bis zwölf Uhr erreichbar. Sie können aber jederzeit eine Nachricht in der App hinterlassen. Wir antworten innerhalb von vierundzwanzig Stunden. Bitte halten Sie Ihre Kundennummer bereit, wenn Sie uns anrufen. Die Nummer finden Sie oben rechts auf Ihrer Rechnung.",
    "p": 5,
@@ -317,6 +425,12 @@
    "t": "Willkommen beim Kundenservice von Telefon-Plus. Wegen einer Störung sind unsere Mitarbeiter heute nur bis zwölf Uhr erreichbar. Sie können aber jederzeit eine Nachricht in der App hinterlassen. Wir antworten innerhalb von vierundzwanzig Stunden. Bitte halten Sie Ihre Kundennummer bereit, wenn Sie uns anrufen. Die Nummer finden Sie oben rechts auf Ihrer Rechnung.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -338,6 +452,12 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Und nun die Verkehrsmeldungen. Auf der A fünf zwischen Karlsruhe und Heidelberg staut es sich in beiden Richtungen auf zehn Kilometern, Grund ist ein Unfall. Autofahrer sollten mit einer halben Stunde Verzögerung rechnen. Alternativ können Sie über die Bundesstraße fahren, dort ist der Verkehr dichter als sonst. Der Stau löst sich voraussichtlich gegen zwanzig Uhr auf.",
    "p": 5,
    "r": "-8%"
@@ -353,6 +473,12 @@
    "t": "Und nun die Verkehrsmeldungen. Auf der A fünf zwischen Karlsruhe und Heidelberg staut es sich in beiden Richtungen auf zehn Kilometern, Grund ist ein Unfall. Autofahrer sollten mit einer halben Stunde Verzögerung rechnen. Alternativ können Sie über die Bundesstraße fahren, dort ist der Verkehr dichter als sonst. Der Stau löst sich voraussichtlich gegen zwanzig Uhr auf.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KillianNeural",
@@ -371,6 +497,12 @@
    "t": "Hier ist die Notrufzentrale der Apotheken. Heute Nacht hat die Löwen-Apotheke in der Bahnhofstraße geöffnet. Sie ist bis sieben Uhr morgens besetzt. Die Telefonnummer lautet vier fünf sechs, zwei eins drei. Am Wochenende hat die Apotheke am Marktplatz Notdienst. Bitte bringen Sie bei Rezepten Ihre Versichertenkarte mit.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KatjaNeural",

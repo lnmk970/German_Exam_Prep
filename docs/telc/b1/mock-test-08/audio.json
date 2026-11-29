@@ -14,9 +14,21 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Ich fahre immer mit dem Zug, auch wenn es manchmal länger dauert. Ich kann lesen oder arbeiten, und ich muss mich nicht über Staus ärgern. Nur wenn der Zug Verspätung hat, bin ich genervt. Im Zug trinke ich meinen Kaffee in Ruhe und lese meine Nachrichten. Für Geschäftsreisen ist das für mich einfach die beste Lösung.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -25,16 +37,34 @@
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Ich fliege gern, auch wenn ich weiß, dass es schlecht für die Umwelt ist. Für Reisen nach Südamerika gibt es keine Alternative. Ich versuche, bei anderen Reisen auf das Flugzeug zu verzichten. Mein Bruder wohnt in Chile, und ich möchte ihn mindestens einmal im Jahr besuchen. Dafür bleibe ich dann gleich drei Wochen dort.",
    "p": 16,
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KillianNeural",
    "t": "Seit fünf Jahren fahre ich nur mit dem Fahrrad in den Urlaub. Letztes Jahr bin ich in drei Wochen bis nach Dänemark gekommen. Nur bei Regen ist es unangenehm, aber ich habe gute Kleidung. Abends schlafe ich meistens im Zelt, manchmal aber auch bei netten Leuten, die ich unterwegs kennenlerne. Mein Rad ist mit dem ganzen Gepäck ungefähr zwanzig Kilo schwer.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-AmalaNeural",
@@ -158,6 +188,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht Ihr Alltag unterwegs aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist sehr unterschiedlich. Morgens schreibe ich meistens am Laptop, dann gehe ich mit der Kamera los und suche Motive. Abends bearbeite ich meine Fotos und beantworte Nachrichten von meinen Lesern. Das klingt entspannter, als es ist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sprechen Sie viele Sprachen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Leider nicht. Ich spreche Englisch und ein bisschen Spanisch. In vielen Ländern reicht das, und sonst hilft ein Lächeln. Mit Händen und Füßen kommt man erstaunlich weit, und die Menschen freuen sich, wenn man versucht, ein paar Worte in ihrer Sprache zu sagen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was vermissen Sie unterwegs am meisten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Meine Familie und meinen Hund. Wir telefonieren fast jeden Sonntag, und meine Schwester schickt mir Fotos aus dem Garten. Manchmal vermisse ich auch einfach mein eigenes Bett, ehrlich gesagt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Haben Sie ein Lieblingsland?",
    "p": 0.6,
    "r": "-8%"
@@ -272,6 +338,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht Ihr Alltag unterwegs aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist sehr unterschiedlich. Morgens schreibe ich meistens am Laptop, dann gehe ich mit der Kamera los und suche Motive. Abends bearbeite ich meine Fotos und beantworte Nachrichten von meinen Lesern. Das klingt entspannter, als es ist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sprechen Sie viele Sprachen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Leider nicht. Ich spreche Englisch und ein bisschen Spanisch. In vielen Ländern reicht das, und sonst hilft ein Lächeln. Mit Händen und Füßen kommt man erstaunlich weit, und die Menschen freuen sich, wenn man versucht, ein paar Worte in ihrer Sprache zu sagen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was vermissen Sie unterwegs am meisten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Meine Familie und meinen Hund. Wir telefonieren fast jeden Sonntag, und meine Schwester schickt mir Fotos aus dem Garten. Manchmal vermisse ich auch einfach mein eigenes Bett, ehrlich gesagt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Haben Sie ein Lieblingsland?",
    "p": 0.6,
    "r": "-8%"
@@ -301,6 +403,12 @@
    "r": "+0%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Achtung, eine Durchsage der Stadtwerke: Am Donnerstag wird der Strom in der Altstadt von dreizehn bis fünfzehn Uhr abgeschaltet. Betroffen sind die Straßen rund um den Marktplatz. Bitte schalten Sie in dieser Zeit empfindliche Geräte aus. Die Stadtwerke bitten um Verständnis und informieren Sie unter der Nummer null null acht acht über Änderungen.",
    "p": 5,
@@ -317,6 +425,12 @@
    "t": "Achtung, eine Durchsage der Stadtwerke: Am Donnerstag wird der Strom in der Altstadt von dreizehn bis fünfzehn Uhr abgeschaltet. Betroffen sind die Straßen rund um den Marktplatz. Bitte schalten Sie in dieser Zeit empfindliche Geräte aus. Die Stadtwerke bitten um Verständnis und informieren Sie unter der Nummer null null acht acht über Änderungen.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -338,6 +452,12 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Hier ist Taxi Meier. Ihre Bestellung für morgen früh um fünf Uhr ist bestätigt. Das Taxi wartet vor dem Haus. Bitte seien Sie pünktlich, die Wartezeit ist auf fünf Minuten begrenzt. Sie können unsere Fahrer jederzeit unter der Nummer drei drei drei erreichen. Bei Verspätungen bitte sofort anrufen.",
    "p": 5,
    "r": "-8%"
@@ -353,6 +473,12 @@
    "t": "Hier ist Taxi Meier. Ihre Bestellung für morgen früh um fünf Uhr ist bestätigt. Das Taxi wartet vor dem Haus. Bitte seien Sie pünktlich, die Wartezeit ist auf fünf Minuten begrenzt. Sie können unsere Fahrer jederzeit unter der Nummer drei drei drei erreichen. Bei Verspätungen bitte sofort anrufen.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KillianNeural",
@@ -371,6 +497,12 @@
    "t": "Liebe Gäste, das Hotel Seeblick heißt Sie herzlich willkommen. Das Frühstück gibt es von sieben bis zehn Uhr im Wintergarten. Am Abend sind Sie zu einem Glas Wein auf der Terrasse eingeladen. Außerdem bieten wir jeden Dienstag ein Konzert im Garten an. Der Eintritt ist frei, und Sie können Ihre Gäste gern mitbringen.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KatjaNeural",

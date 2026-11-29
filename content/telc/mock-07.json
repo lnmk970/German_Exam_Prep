@@ -612,7 +612,7 @@
   },
   {
    "title": "Hören Teil 2 · Interview: Bewerbung und Vorstellungsgespräch. Herr Weber, Personalleiter eines Handwerksbetriebs",
-   "html": "<div class=\"text\"><p>Herr Weber, Sie lesen jede Woche viele Bewerbungen. Was ist Ihnen am wichtigsten?</p><p>Ehrlichkeit und Ordnung. Wenn ich einen Lebenslauf mit Lücke sehe, frage ich nach, aber ich erwarte eine ehrliche Antwort. Fehler im Anschreiben sind dagegen ein schlechtes Zeichen. Eine Bewerbung mit Humor kann übrigens sympathisch sein, aber nur in der richtigen Dosis.</p><p>Wie lang sollte eine Bewerbung sein?</p><p>Ein Anschreiben, eine Seite, dazu ein Lebenslauf mit zwei Seiten. Mehr liest niemand. Wichtig sind Zeugnisse und Nachweise, aber bitte nur die relevanten.</p><p>Und das Vorstellungsgespräch?</p><p>Pünktlich sein, ordentlich gekleidet, und sich vorher über die Firma informieren. Wer nichts über uns weiß, macht keinen guten Eindruck. Das gilt auch für Online-Gespräche, bei denen man die Kamera gut einrichten sollte.</p><p>Welche Fragen stellen Sie?</p><p>Warum diese Stelle, warum unsere Firma, wo sehen Sie sich in fünf Jahren? Und ich frage nach Schwächen: Was können Sie nicht so gut? Da hört man, ob jemand ehrlich ist.</p><p>Was war Ihre seltsamste Bewerbung?</p><p>Ein Bewerber hat uns einen Kuchen geschickt. Er war gut, aber den Job hat er nicht bekommen, weil die Zeugnisse nicht gepasst haben. Er hat sich dann bei uns für den Kuchen bedankt, und wir haben darüber gelacht.</p><p>Wie lange dauert der Prozess?</p><p>Von der Anzeige bis zur Zusage im Durchschnitt sechs Wochen. Wir antworten aber immer, auch bei Absagen. Das ist uns wichtig.</p><p>Was raten Sie Berufsanfängern?</p><p>Ein Praktikum, am besten mehrere. Und keine Angst vor dem Gehalt: Nach der Probezeit kann man verhandeln.</p><p>Gibt es etwas, das Bewerber gar nicht tun sollten?</p><p>Zu spät kommen, ohne Bescheid zu sagen. Oder schlecht über den früheren Chef sprechen. Das wirkt unfreundlich.</p><p>Was wünschen Sie sich von Bewerbern?</p><p>Mut und Neugier. Wer ehrlich über seine Ziele spricht, macht einen sehr guten Eindruck.</p></div>"
+   "html": "<div class=\"text\"><p>Herr Weber, Sie lesen jede Woche viele Bewerbungen. Was ist Ihnen am wichtigsten?</p><p>Ehrlichkeit und Ordnung. Wenn ich einen Lebenslauf mit Lücke sehe, frage ich nach, aber ich erwarte eine ehrliche Antwort. Fehler im Anschreiben sind dagegen ein schlechtes Zeichen. Eine Bewerbung mit Humor kann übrigens sympathisch sein, aber nur in der richtigen Dosis.</p><p>Wie lang sollte eine Bewerbung sein?</p><p>Ein Anschreiben, eine Seite, dazu ein Lebenslauf mit zwei Seiten. Mehr liest niemand. Wichtig sind Zeugnisse und Nachweise, aber bitte nur die relevanten.</p><p>Und das Vorstellungsgespräch?</p><p>Pünktlich sein, ordentlich gekleidet, und sich vorher über die Firma informieren. Wer nichts über uns weiß, macht keinen guten Eindruck. Das gilt auch für Online-Gespräche, bei denen man die Kamera gut einrichten sollte.</p><p>Welche Fragen stellen Sie?</p><p>Warum diese Stelle, warum unsere Firma, wo sehen Sie sich in fünf Jahren? Und ich frage nach Schwächen: Was können Sie nicht so gut? Da hört man, ob jemand ehrlich ist.</p><p>Was war Ihre seltsamste Bewerbung?</p><p>Ein Bewerber hat uns einen Kuchen geschickt. Er war gut, aber den Job hat er nicht bekommen, weil die Zeugnisse nicht gepasst haben. Er hat sich dann bei uns für den Kuchen bedankt, und wir haben darüber gelacht.</p><p>Wie lange dauert der Prozess?</p><p>Von der Anzeige bis zur Zusage im Durchschnitt sechs Wochen. Wir antworten aber immer, auch bei Absagen. Das ist uns wichtig.</p><p>Was raten Sie Berufsanfängern?</p><p>Ein Praktikum, am besten mehrere. Und keine Angst vor dem Gehalt: Nach der Probezeit kann man verhandeln.</p><p>Gibt es etwas, das Bewerber gar nicht tun sollten?</p><p>Zu spät kommen, ohne Bescheid zu sagen. Oder schlecht über den früheren Chef sprechen. Das wirkt unfreundlich.</p><p>Wie viele Mitarbeiter hat Ihr Betrieb?</p><p>Zurzeit arbeiten bei uns etwa sechzig Menschen, die meisten als Maurer, Zimmerleute und Dachdecker. Dazu kommen zwölf Auszubildende in verschiedenen Jahren. Wir stellen jedes Jahr zwei bis drei neue Lehrlinge ein.</p><p>Wie hat sich die Bewerbung in den letzten Jahren verändert?</p><p>Früher haben fast alle ihre Unterlagen mit der Post geschickt. Heute kommen die meisten Bewerbungen per E-Mail, manche sogar über eine Internetseite. Das ist für uns viel bequemer, aber die Qualität ist nicht immer besser geworden.</p><p>Was gefällt Ihnen an Ihrer Arbeit?</p><p>Ich lerne jeden Tag neue Menschen kennen und sehe, wie sie sich entwickeln. Wenn ein junger Mensch nach drei Jahren seine Prüfung besteht und stolz sein Zeugnis zeigt, ist das für mich der schönste Moment.</p><p>Was wünschen Sie sich von Bewerbern?</p><p>Mut und Neugier. Wer ehrlich über seine Ziele spricht, macht einen sehr guten Eindruck.</p></div>"
   },
   {
    "title": "Hören Teil 3",
@@ -655,9 +655,21 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Ich arbeite seit drei Jahren im Homeoffice und möchte nie wieder ins Büro. Ich spare die Zeit für den Weg und kann mir meine Arbeit einteilen. Nur manchmal vermisse ich die Kollegen. Dafür gehe ich mittags immer eine halbe Stunde spazieren, das tut mir gut. Eine feste Zeit zum Aufhören habe ich leider noch nicht gefunden.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -666,16 +678,34 @@
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Ich wechsle gerade den Job. In meiner alten Firma gab es keine Perspektive, mein Chef hat mich nie gelobt. Die neue Stelle bringt weniger Gehalt, aber dafür mehr Verantwortung. Meine Frau findet den Wechsel mutig, aber sie unterstützt mich. Nächste Woche beginne ich schon, ich bin gespannt auf die neuen Kollegen.",
    "p": 16,
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KillianNeural",
    "t": "Ich bin selbstständig als Grafiker. Ich verdiene nicht schlecht, aber die Aufträge schwanken. In manchen Monaten habe ich kaum Zeit, in anderen fast nichts zu tun. Eine feste Stelle wäre sicherer, aber ich bin lieber mein eigener Chef. Meine Frau arbeitet in einem Büro mit festem Gehalt, das beruhigt mich. Im Moment arbeite ich an einer Reihe von Plakaten für ein Theater.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-AmalaNeural",
@@ -799,6 +829,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie viele Mitarbeiter hat Ihr Betrieb?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Zurzeit arbeiten bei uns etwa sechzig Menschen, die meisten als Maurer, Zimmerleute und Dachdecker. Dazu kommen zwölf Auszubildende in verschiedenen Jahren. Wir stellen jedes Jahr zwei bis drei neue Lehrlinge ein.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie hat sich die Bewerbung in den letzten Jahren verändert?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Früher haben fast alle ihre Unterlagen mit der Post geschickt. Heute kommen die meisten Bewerbungen per E-Mail, manche sogar über eine Internetseite. Das ist für uns viel bequemer, aber die Qualität ist nicht immer besser geworden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was gefällt Ihnen an Ihrer Arbeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ich lerne jeden Tag neue Menschen kennen und sehe, wie sie sich entwickeln. Wenn ein junger Mensch nach drei Jahren seine Prüfung besteht und stolz sein Zeugnis zeigt, ist das für mich der schönste Moment.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Was wünschen Sie sich von Bewerbern?",
    "p": 0.6,
    "r": "-8%"
@@ -913,6 +979,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie viele Mitarbeiter hat Ihr Betrieb?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Zurzeit arbeiten bei uns etwa sechzig Menschen, die meisten als Maurer, Zimmerleute und Dachdecker. Dazu kommen zwölf Auszubildende in verschiedenen Jahren. Wir stellen jedes Jahr zwei bis drei neue Lehrlinge ein.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie hat sich die Bewerbung in den letzten Jahren verändert?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Früher haben fast alle ihre Unterlagen mit der Post geschickt. Heute kommen die meisten Bewerbungen per E-Mail, manche sogar über eine Internetseite. Das ist für uns viel bequemer, aber die Qualität ist nicht immer besser geworden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was gefällt Ihnen an Ihrer Arbeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ich lerne jeden Tag neue Menschen kennen und sehe, wie sie sich entwickeln. Wenn ein junger Mensch nach drei Jahren seine Prüfung besteht und stolz sein Zeugnis zeigt, ist das für mich der schönste Moment.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Was wünschen Sie sich von Bewerbern?",
    "p": 0.6,
    "r": "-8%"
@@ -942,6 +1044,12 @@
    "r": "+0%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Hier ist die Agentur für Arbeit. Ihr Termin am Montag um acht Uhr dreißig findet nicht in Zimmer zwölf, sondern in Zimmer einundzwanzig statt. Bringen Sie bitte Ihren Ausweis und Ihre Bewerbungsunterlagen mit. Sollten Sie verhindert sein, rufen Sie uns bitte bis Freitag an. Die Nummer finden Sie auf Ihrer Einladung. Wir wünschen Ihnen viel Erfolg.",
    "p": 5,
@@ -958,6 +1066,12 @@
    "t": "Hier ist die Agentur für Arbeit. Ihr Termin am Montag um acht Uhr dreißig findet nicht in Zimmer zwölf, sondern in Zimmer einundzwanzig statt. Bringen Sie bitte Ihren Ausweis und Ihre Bewerbungsunterlagen mit. Sollten Sie verhindert sein, rufen Sie uns bitte bis Freitag an. Die Nummer finden Sie auf Ihrer Einladung. Wir wünschen Ihnen viel Erfolg.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -979,6 +1093,12 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Das Bürocenter Nord bietet ab sofort Arbeitsplätze für Selbstständige an. Sie zahlen nur für die Zeit, die Sie wirklich nutzen. Internet, Drucker und Kaffee sind im Preis enthalten. Eine Besichtigung ist jeden Tag möglich. Die Büros sind rund um die Uhr zugänglich. Wer möchte, kann auch einen Besprechungsraum mieten. Die Preise finden Sie auf unserer Internetseite.",
    "p": 5,
    "r": "-8%"
@@ -994,6 +1114,12 @@
    "t": "Das Bürocenter Nord bietet ab sofort Arbeitsplätze für Selbstständige an. Sie zahlen nur für die Zeit, die Sie wirklich nutzen. Internet, Drucker und Kaffee sind im Preis enthalten. Eine Besichtigung ist jeden Tag möglich. Die Büros sind rund um die Uhr zugänglich. Wer möchte, kann auch einen Besprechungsraum mieten. Die Preise finden Sie auf unserer Internetseite.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KillianNeural",
@@ -1012,6 +1138,12 @@
    "t": "Achtung, eine Durchsage im Einkaufszentrum: Auf dem Parkplatz steht ein silberner Kleinwagen mit dem Kennzeichen K-AB zwei drei vier im Weg. Bitte fahren Sie das Fahrzeug sofort weg. Andernfalls lassen wir das Auto in einer Stunde abschleppen. Die Kosten dafür trägt der Besitzer. Wir bitten um Verständnis.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KatjaNeural",

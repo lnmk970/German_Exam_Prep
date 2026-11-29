@@ -14,9 +14,21 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Ich wohne in einer kleinen Wohnung im Zentrum. Alles ist in der Nähe: Supermarkt, Arzt, Café. Dafür ist es laut, und die Miete ist hoch. Einen Balkon habe ich nicht, aber das stört mich nicht, weil ich ohnehin viel unterwegs bin. Im Haus kennt man sich, und im Sommer sitzen wir abends manchmal gemeinsam im Hof. Eine größere Wohnung könnte ich mir aber nicht leisten.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -25,16 +37,34 @@
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Ich lebe in einer Wohngemeinschaft mit drei anderen Studenten. Wir teilen uns Küche und Bad, das spart Geld. Meistens verstehen wir uns gut, nur beim Putzen gibt es manchmal Streit. Später möchte ich trotzdem allein wohnen. Zum Glück haben wir einen großen Küchentisch, an dem wir abends alle zusammen essen. Putzpläne haben wir schon mehrmals neu geschrieben.",
    "p": 16,
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KillianNeural",
    "t": "Ich wohne bei meinen Eltern, obwohl ich schon 28 bin. Das ist bequem, meine Mutter kocht, und ich zahle kaum Miete. Aber ich möchte unabhängiger sein und suche seit Monaten eine kleine Wohnung, bisher ohne Erfolg. Meine Eltern sind sehr nett und stellen keine Fragen, wenn ich spät nach Hause komme. Trotzdem fehlt mir mein eigener Raum.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-AmalaNeural",
@@ -146,6 +176,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Studieren Sie schon lange in München?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nein, ich bin erst im Herbst aus Bulgarien gekommen. Zuerst habe ich einen Sprachkurs gemacht, danach habe ich mit dem Studium begonnen. Es gefällt mir sehr gut, auch wenn die Vorlesungen am Anfang schwer zu verstehen waren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie kommen Sie zur Universität?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Mit der U-Bahn, das dauert ungefähr zwanzig Minuten. Ich habe eine Semesterkarte, mit der ich auch am Wochenende durch die ganze Stadt fahren kann. Manche Kommilitonen fahren lieber mit dem Fahrrad, aber mir ist es im Winter zu kalt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was machen Sie in Ihrer Freizeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich treffe mich oft mit Freundinnen aus dem Kurs, und wir kochen zusammen. Am Wochenende gehe ich gern im Englischen Garten spazieren. Außerdem habe ich angefangen, im Chor der Universität zu singen, weil ich dort viele Leute kennenlerne.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Gibt es auch Nachteile?",
    "p": 0.6,
    "r": "-8%"
@@ -248,6 +314,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Studieren Sie schon lange in München?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nein, ich bin erst im Herbst aus Bulgarien gekommen. Zuerst habe ich einen Sprachkurs gemacht, danach habe ich mit dem Studium begonnen. Es gefällt mir sehr gut, auch wenn die Vorlesungen am Anfang schwer zu verstehen waren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie kommen Sie zur Universität?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Mit der U-Bahn, das dauert ungefähr zwanzig Minuten. Ich habe eine Semesterkarte, mit der ich auch am Wochenende durch die ganze Stadt fahren kann. Manche Kommilitonen fahren lieber mit dem Fahrrad, aber mir ist es im Winter zu kalt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was machen Sie in Ihrer Freizeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich treffe mich oft mit Freundinnen aus dem Kurs, und wir kochen zusammen. Am Wochenende gehe ich gern im Englischen Garten spazieren. Außerdem habe ich angefangen, im Chor der Universität zu singen, weil ich dort viele Leute kennenlerne.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Gibt es auch Nachteile?",
    "p": 0.6,
    "r": "-8%"
@@ -277,6 +379,12 @@
    "r": "+0%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Liebe Mieter, im Namen der Hausverwaltung teilen wir Ihnen mit, dass am Mittwoch zwischen acht und zwölf Uhr das Wasser abgestellt wird. Grund sind Arbeiten an den Rohren im Keller. Bitte füllen Sie rechtzeitig Wasser ab. Bitte schalten Sie in dieser Zeit auch die Waschmaschine und die Spülmaschine nicht ein. Ab dreizehn Uhr steht Ihnen das Wasser wieder wie gewohnt zur Verfügung.",
    "p": 5,
@@ -293,6 +401,12 @@
    "t": "Liebe Mieter, im Namen der Hausverwaltung teilen wir Ihnen mit, dass am Mittwoch zwischen acht und zwölf Uhr das Wasser abgestellt wird. Grund sind Arbeiten an den Rohren im Keller. Bitte füllen Sie rechtzeitig Wasser ab. Bitte schalten Sie in dieser Zeit auch die Waschmaschine und die Spülmaschine nicht ein. Ab dreizehn Uhr steht Ihnen das Wasser wieder wie gewohnt zur Verfügung.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -314,6 +428,12 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Guten Tag, Sie sind verbunden mit der Praxis Doktor Lenz. Wegen einer Fortbildung bleibt die Praxis bis Freitag geschlossen. In dringenden Fällen wenden Sie sich bitte an den ärztlichen Bereitschaftsdienst unter der Nummer eins eins sechs, eins eins sieben. Das Praxisteam ist ab Montag um acht Uhr wieder für Sie da. Rezepte für Dauermedikamente können Sie in dieser Zeit online bestellen.",
    "p": 5,
    "r": "-8%"
@@ -329,6 +449,12 @@
    "t": "Guten Tag, Sie sind verbunden mit der Praxis Doktor Lenz. Wegen einer Fortbildung bleibt die Praxis bis Freitag geschlossen. In dringenden Fällen wenden Sie sich bitte an den ärztlichen Bereitschaftsdienst unter der Nummer eins eins sechs, eins eins sieben. Das Praxisteam ist ab Montag um acht Uhr wieder für Sie da. Rezepte für Dauermedikamente können Sie in dieser Zeit online bestellen.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KillianNeural",
@@ -347,6 +473,12 @@
    "t": "Guten Tag, hier spricht das Elektrogeschäft Meier. Ihre Waschmaschine ist leider noch nicht eingetroffen. Die Lieferung verzögert sich um eine Woche. Wir rufen Sie an, sobald das Gerät da ist. Falls Sie die Waschmaschine dringend brauchen, können wir Ihnen ein Leihgerät anbieten. Das kostet zehn Euro pro Woche.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KatjaNeural",

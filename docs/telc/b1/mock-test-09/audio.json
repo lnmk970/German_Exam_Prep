@@ -14,9 +14,21 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Weihnachten ist für mich das wichtigste Fest. Die ganze Familie kommt zusammen, wir kochen stundenlang und singen Lieder. Das Schönste ist, dass alle Zeit füreinander haben. Am Heiligabend gehen wir erst in die Kirche, danach gibt es Kartoffelsalat mit Würstchen. Meine Mutter backt schon im November mehrere Sorten Kekse.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -25,16 +37,34 @@
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Bei uns in Köln ist Karneval das schönste Fest. Man verkleidet sich, tanzt auf der Straße und spricht mit Fremden, als würde man sie schon ewig kennen. Nur die Preise für Getränke sind in dieser Zeit unglaublich hoch. Ich bin schon als Pirat, als Clown und einmal als Pinguin gegangen. Am Rosenmontag habe ich frei, deshalb kann ich bis in die Nacht feiern.",
    "p": 16,
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KillianNeural",
    "t": "Hochzeiten finde ich anstrengend. Man muss im Anzug stundenlang sitzen, Reden hören und Leute treffen, die man kaum kennt. Aber für meine Schwester war ich natürlich da, und es war am Ende doch ein schöner Tag. Besonders die Tischreden fand ich lang, aber die Musik war gut. Die Kinder meiner Schwester haben die ganze Zeit getanzt.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-AmalaNeural",
@@ -158,6 +188,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie alt sind Ihre Kinder?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Der Älteste ist fünfzehn, die Jüngste ist vier. Dazwischen gibt es noch drei Geschwister im Schulalter. Manchmal streiten sie sich, aber meistens halten sie zusammen. Besonders die beiden Größten kümmern sich liebevoll um die Kleine.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was machen Sie am Wochenende?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Samstags gehen wir oft alle gemeinsam in den Park oder ins Schwimmbad. Sonntags besuchen wir manchmal meine Eltern, die in der Nähe wohnen. Zu Hause spielen wir Karten oder Brettspiele, das macht allen Spaß.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie reagieren Fremde auf Ihre große Familie?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Meistens freundlich. Im Bus oder im Supermarkt werde ich oft gefragt, ob alle Kinder wirklich meine sind. Manche Leute finden es erstaunlich, andere helfen mir sogar mit dem Kinderwagen. Das freut mich.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Wünschen Sie sich etwas für die Zukunft?",
    "p": 0.6,
    "r": "-8%"
@@ -272,6 +338,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie alt sind Ihre Kinder?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Der Älteste ist fünfzehn, die Jüngste ist vier. Dazwischen gibt es noch drei Geschwister im Schulalter. Manchmal streiten sie sich, aber meistens halten sie zusammen. Besonders die beiden Größten kümmern sich liebevoll um die Kleine.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was machen Sie am Wochenende?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Samstags gehen wir oft alle gemeinsam in den Park oder ins Schwimmbad. Sonntags besuchen wir manchmal meine Eltern, die in der Nähe wohnen. Zu Hause spielen wir Karten oder Brettspiele, das macht allen Spaß.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie reagieren Fremde auf Ihre große Familie?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Meistens freundlich. Im Bus oder im Supermarkt werde ich oft gefragt, ob alle Kinder wirklich meine sind. Manche Leute finden es erstaunlich, andere helfen mir sogar mit dem Kinderwagen. Das freut mich.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Wünschen Sie sich etwas für die Zukunft?",
    "p": 0.6,
    "r": "-8%"
@@ -301,6 +403,12 @@
    "r": "+0%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Liebe Gäste, das Kino am Hafen zeigt heute den Film „Sommer“ nicht im großen Saal, sondern im kleinen Saal neben dem Eingang. Die Vorstellung beginnt wie geplant um zwanzig Uhr fünfzehn. Karten gibt es an der Kasse, Getränke dürfen Sie mitnehmen. Die Kasse öffnet eine Stunde vor Beginn. Für Kinder unter zwölf Jahren gibt es einen ermäßigten Preis, und Popcorn bekommen Sie an der Theke im Foyer.",
    "p": 5,
@@ -317,6 +425,12 @@
    "t": "Liebe Gäste, das Kino am Hafen zeigt heute den Film „Sommer“ nicht im großen Saal, sondern im kleinen Saal neben dem Eingang. Die Vorstellung beginnt wie geplant um zwanzig Uhr fünfzehn. Karten gibt es an der Kasse, Getränke dürfen Sie mitnehmen. Die Kasse öffnet eine Stunde vor Beginn. Für Kinder unter zwölf Jahren gibt es einen ermäßigten Preis, und Popcorn bekommen Sie an der Theke im Foyer.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -338,6 +452,12 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Hallo Oma, hier ist Lena. Ich komme am Samstag nicht mit dem Zug, sondern mit dem Bus, weil der Zug streikt. Ich bin um sechzehn Uhr da. Papa holt mich an der Haltestelle ab, du musst also nicht zum Bahnhof. Wenn der Bus Verspätung hat, rufe ich dich kurz an. Ich bringe auch einen Kuchen mit, den hat Mama gebacken. Bis Samstag, ich freue mich!",
    "p": 5,
    "r": "-8%"
@@ -353,6 +473,12 @@
    "t": "Hallo Oma, hier ist Lena. Ich komme am Samstag nicht mit dem Zug, sondern mit dem Bus, weil der Zug streikt. Ich bin um sechzehn Uhr da. Papa holt mich an der Haltestelle ab, du musst also nicht zum Bahnhof. Wenn der Bus Verspätung hat, rufe ich dich kurz an. Ich bringe auch einen Kuchen mit, den hat Mama gebacken. Bis Samstag, ich freue mich!",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KillianNeural",
@@ -371,6 +497,12 @@
    "t": "Das Familienmuseum lädt am ersten Sonntag im Monat zum Familientag ein. Der Eintritt ist für alle kostenlos, und um elf und um fünfzehn Uhr gibt es eine Führung für Kinder. Das Café im Erdgeschoss hat an diesem Tag verlängerte Öffnungszeiten. Kinderwagen können Sie an der Garderobe abstellen, und einen Wickelraum finden Sie im ersten Stock.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KatjaNeural",

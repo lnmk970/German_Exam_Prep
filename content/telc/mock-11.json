@@ -612,7 +612,7 @@
   },
   {
    "title": "Hören Teil 2 · Interview: Bürgermeisterin Frau Hoffmann über ihre Stadt",
-   "html": "<div class=\"text\"><p>Frau Hoffmann, Sie sind seit fünf Jahren Bürgermeisterin von Neustadt. Was war Ihr größter Erfolg?</p><p>Wir haben das Zentrum autofrei gemacht. Zuerst gab es viel Kritik, vor allem von den Geschäften. Aber nach einem Jahr sind mehr Kunden gekommen als vorher. Inzwischen planen drei weitere Städte unser Konzept.</p><p>Wie finanzieren Sie solche Projekte?</p><p>Zum Teil mit Geld vom Land, zum Teil durch Einsparungen an anderer Stelle. Wir haben zum Beispiel weniger Straßen gebaut und mehr in Radwege investiert. Neue Schulden wollen wir nicht.</p><p>Wie sieht es mit den Wohnungen aus?</p><p>Das ist unser größtes Problem. Die Mieten steigen schneller als die Gehälter. Wir bauen deshalb 300 neue Wohnungen, ein Drittel davon sozial gefördert. Die Wohnungen sollen in zwei Jahren fertig sein, und wir haben schon viele Anfragen.</p><p>Was kritisieren die Bürger am häufigsten?</p><p>Parkplätze und Baustellen. Das ist überall gleich. Die meisten verstehen aber, dass man für Fortschritt etwas aushalten muss.</p><p>Wie viele Menschen leben in Neustadt?</p><p>Etwa 65.000, Tendenz steigend. Besonders junge Familien ziehen zu uns, weil die Mieten niedriger sind als in der Großstadt nebenan. Dazu kommen Betriebe, die neue Standorte suchen, und das bringt zusätzliche Arbeitsplätze.</p><p>Was wünschen Sie sich für die Zukunft?</p><p>Mehr Beteiligung. Wir bieten Bürgerabende an, aber es kommen oft nur zwanzig Leute. Ich möchte, dass sich auch die Jüngeren einmischen.</p><p>Wie gehen Sie mit Kritik um?</p><p>Ich höre zu und erkläre, was wir planen. Manchmal ändern wir auch etwas, wenn der Vorschlag gut ist.</p><p>Möchten Sie zum Schluss noch etwas sagen?</p><p>Ja, wir laden alle ein, bei den nächsten Bürgerabenden zu kommen. Jede Meinung zählt.</p></div>"
+   "html": "<div class=\"text\"><p>Frau Hoffmann, Sie sind seit fünf Jahren Bürgermeisterin von Neustadt. Was war Ihr größter Erfolg?</p><p>Wir haben das Zentrum autofrei gemacht. Zuerst gab es viel Kritik, vor allem von den Geschäften. Aber nach einem Jahr sind mehr Kunden gekommen als vorher. Inzwischen planen drei weitere Städte unser Konzept.</p><p>Wie finanzieren Sie solche Projekte?</p><p>Zum Teil mit Geld vom Land, zum Teil durch Einsparungen an anderer Stelle. Wir haben zum Beispiel weniger Straßen gebaut und mehr in Radwege investiert. Neue Schulden wollen wir nicht.</p><p>Wie sieht es mit den Wohnungen aus?</p><p>Das ist unser größtes Problem. Die Mieten steigen schneller als die Gehälter. Wir bauen deshalb 300 neue Wohnungen, ein Drittel davon sozial gefördert. Die Wohnungen sollen in zwei Jahren fertig sein, und wir haben schon viele Anfragen.</p><p>Was kritisieren die Bürger am häufigsten?</p><p>Parkplätze und Baustellen. Das ist überall gleich. Die meisten verstehen aber, dass man für Fortschritt etwas aushalten muss.</p><p>Wie viele Menschen leben in Neustadt?</p><p>Etwa 65.000, Tendenz steigend. Besonders junge Familien ziehen zu uns, weil die Mieten niedriger sind als in der Großstadt nebenan. Dazu kommen Betriebe, die neue Standorte suchen, und das bringt zusätzliche Arbeitsplätze.</p><p>Was wünschen Sie sich für die Zukunft?</p><p>Mehr Beteiligung. Wir bieten Bürgerabende an, aber es kommen oft nur zwanzig Leute. Ich möchte, dass sich auch die Jüngeren einmischen.</p><p>Wie gehen Sie mit Kritik um?</p><p>Ich höre zu und erkläre, was wir planen. Manchmal ändern wir auch etwas, wenn der Vorschlag gut ist.</p><p>Wie sieht Ihr Arbeitstag aus?</p><p>Er beginnt meistens um acht Uhr mit Terminen im Rathaus. Nachmittags besuche ich Schulen, Vereine oder Baustellen in der Stadt. Abends gibt es oft noch Sitzungen, sodass ich selten vor neun Uhr zu Hause bin.</p><p>Was machen Sie, wenn Sie nicht arbeiten?</p><p>Dann bin ich am liebsten im Garten oder fahre mit dem Fahrrad an den Fluss. Ich lese gern Krimis und treffe mich mit alten Freundinnen. Ohne diesen Ausgleich würde ich den Beruf nicht schaffen.</p><p>Was gefällt Ihnen an Ihrer Stadt?</p><p>Neustadt ist grün und hat eine lebendige Kulturszene. Im Sommer gibt es Konzerte auf dem Marktplatz, und im Herbst ein großes Stadtfest. Die Menschen sind offen und freundlich, und viele engagieren sich in Vereinen.</p><p>Möchten Sie zum Schluss noch etwas sagen?</p><p>Ja, wir laden alle ein, bei den nächsten Bürgerabenden zu kommen. Jede Meinung zählt.</p></div>"
   },
   {
    "title": "Hören Teil 3",
@@ -655,9 +655,21 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Ich wohne in einer kleinen Stadt, in der jeder jeden kennt. Das ist schön, wenn man Hilfe braucht, aber manchmal auch anstrengend, weil alle über einen reden. Ich möchte hier nicht weg. Mein Nachbar bringt mir die Post, wenn ich im Urlaub bin. Im Sommer gibt es manchmal ein kleines Fest auf dem Marktplatz.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -666,16 +678,34 @@
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Bei uns gibt es viele Parks und Radwege. Ich fahre jeden Tag mit dem Rad zur Arbeit und treffe nach Feierabend Freunde am Fluss. Nur im Winter ist die Stadt grau. Im Frühling gehe ich oft joggen im Stadtpark, und am Wochenende gibt es dort ein kleines Konzert. Das Kino am Fluss finde ich auch toll.",
    "p": 16,
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KillianNeural",
    "t": "Ich finde die Stadt zu laut und zu hektisch. Überall sind Baustellen, und die Straßenbahn ist immer voll. Wenn ich könnte, würde ich in ein Dorf ziehen. Aber meine Arbeit hält mich hier. Nachts hört man immer noch Autos und manchmal laute Musik von der Straße. Ein Dorf mit einem See wäre mein Traum.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-AmalaNeural",
@@ -787,6 +817,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht Ihr Arbeitstag aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Er beginnt meistens um acht Uhr mit Terminen im Rathaus. Nachmittags besuche ich Schulen, Vereine oder Baustellen in der Stadt. Abends gibt es oft noch Sitzungen, sodass ich selten vor neun Uhr zu Hause bin.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was machen Sie, wenn Sie nicht arbeiten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Dann bin ich am liebsten im Garten oder fahre mit dem Fahrrad an den Fluss. Ich lese gern Krimis und treffe mich mit alten Freundinnen. Ohne diesen Ausgleich würde ich den Beruf nicht schaffen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was gefällt Ihnen an Ihrer Stadt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Neustadt ist grün und hat eine lebendige Kulturszene. Im Sommer gibt es Konzerte auf dem Marktplatz, und im Herbst ein großes Stadtfest. Die Menschen sind offen und freundlich, und viele engagieren sich in Vereinen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Möchten Sie zum Schluss noch etwas sagen?",
    "p": 0.6,
    "r": "-8%"
@@ -889,6 +955,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht Ihr Arbeitstag aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Er beginnt meistens um acht Uhr mit Terminen im Rathaus. Nachmittags besuche ich Schulen, Vereine oder Baustellen in der Stadt. Abends gibt es oft noch Sitzungen, sodass ich selten vor neun Uhr zu Hause bin.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was machen Sie, wenn Sie nicht arbeiten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Dann bin ich am liebsten im Garten oder fahre mit dem Fahrrad an den Fluss. Ich lese gern Krimis und treffe mich mit alten Freundinnen. Ohne diesen Ausgleich würde ich den Beruf nicht schaffen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was gefällt Ihnen an Ihrer Stadt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Neustadt ist grün und hat eine lebendige Kulturszene. Im Sommer gibt es Konzerte auf dem Marktplatz, und im Herbst ein großes Stadtfest. Die Menschen sind offen und freundlich, und viele engagieren sich in Vereinen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Möchten Sie zum Schluss noch etwas sagen?",
    "p": 0.6,
    "r": "-8%"
@@ -918,6 +1020,12 @@
    "r": "+0%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Willkommen im Bürgeramt Mitte. Wenn Sie einen Reisepass beantragen möchten, brauchen Sie ein biometrisches Foto und Ihren alten Pass. Die Bearbeitung dauert vier Wochen. Gegen Aufpreis ist auch ein Express-Pass möglich. Termine können Sie online oder telefonisch vereinbaren. Ohne Termin ist eine Bearbeitung nur in dringenden Fällen möglich. Das Amt ist von Montag bis Freitag von acht bis zwölf Uhr geöffnet.",
    "p": 5,
@@ -934,6 +1042,12 @@
    "t": "Willkommen im Bürgeramt Mitte. Wenn Sie einen Reisepass beantragen möchten, brauchen Sie ein biometrisches Foto und Ihren alten Pass. Die Bearbeitung dauert vier Wochen. Gegen Aufpreis ist auch ein Express-Pass möglich. Termine können Sie online oder telefonisch vereinbaren. Ohne Termin ist eine Bearbeitung nur in dringenden Fällen möglich. Das Amt ist von Montag bis Freitag von acht bis zwölf Uhr geöffnet.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -955,6 +1069,12 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Hier spricht der Anrufbeantworter der Stadtverwaltung. Unser Büro ist wegen eines Betriebsausflugs am Freitag geschlossen. Ab Montag sind wir wieder zu den üblichen Zeiten erreichbar. In dringenden Fällen erreichen Sie den Bereitschaftsdienst unter der Nummer null zwei vier acht, fünf fünf fünf. Wir bitten um Verständnis.",
    "p": 5,
    "r": "-8%"
@@ -970,6 +1090,12 @@
    "t": "Hier spricht der Anrufbeantworter der Stadtverwaltung. Unser Büro ist wegen eines Betriebsausflugs am Freitag geschlossen. Ab Montag sind wir wieder zu den üblichen Zeiten erreichbar. In dringenden Fällen erreichen Sie den Bereitschaftsdienst unter der Nummer null zwei vier acht, fünf fünf fünf. Wir bitten um Verständnis.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KillianNeural",
@@ -988,6 +1114,12 @@
    "t": "Achtung, eine Durchsage im Schwimmbad Nordbad: Das Sportbecken ist heute wegen einer Reparatur bis vierzehn Uhr geschlossen. Das Nichtschwimmerbecken und die Sauna sind wie gewohnt geöffnet. Wir bitten um Verständnis. Die Kasse im Eingangsbereich ist wie gewohnt besetzt. Bitte nutzen Sie die Umkleiden im Erdgeschoss und achten Sie auf die Hinweisschilder am Beckenrand.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KatjaNeural",

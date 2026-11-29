@@ -14,9 +14,21 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Ich arbeite als Krankenschwester im Schichtdienst. Das ist anstrengend, vor allem die Nachtschichten. Dafür habe ich oft unter der Woche frei und kann in Ruhe einkaufen oder zum Arzt gehen, wenn die anderen arbeiten. Mit meinen Kollegen verstehe ich mich sehr gut, wir helfen uns gegenseitig. Manchmal arbeite ich auch an Feiertagen, dafür bekomme ich später freie Tage und einen Zuschlag. Meine Familie hat sich daran gewöhnt.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -25,16 +37,34 @@
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Ich arbeite seit zehn Jahren in einem Büro. Der Job ist sicher, und die Kollegen sind nett. Aber ehrlich gesagt sind die Aufgaben immer die gleichen, und ich fühle mich nicht mehr gefordert. Ich überlege, ob ich noch einmal etwas ganz Neues ausprobieren sollte. Mein Chef weiß davon nichts, ich habe bisher mit niemandem darüber gesprochen. Vielleicht rede ich bald mit meiner Frau darüber.",
    "p": 16,
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KillianNeural",
    "t": "Ich bin Busfahrer und liebe meinen Beruf. Ich sehe jeden Tag viele Menschen und bin immer in Bewegung, das wäre im Büro nichts für mich. Nur die Dienste am Wochenende sind für meine Familie nicht einfach, weil meine Kinder dann gern etwas mit mir unternehmen würden. Meine Frau arbeitet halbtags, deshalb schaffen wir die Woche meistens gut. Einmal im Monat habe ich am Wochenende frei, dann machen wir einen Ausflug.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-AmalaNeural",
@@ -158,6 +188,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Welches Werkstück haben Sie zuletzt gebaut?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zuletzt haben wir für ein Ehepaar eine große Eckbank aus Eiche gebaut. Die beiden wollten sie genau an die Größe ihrer Küche anpassen, und wir haben mehrere Wochen daran gearbeitet. Als wir die Bank geliefert haben, haben beide fast geweint vor Freude. Solche Momente vergesse ich nie.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht Ihr normaler Arbeitstag aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Um sieben Uhr beginnt die Arbeit in der Werkstatt, vorher trinke ich in Ruhe einen Kaffee. Am Vormittag plane ich die Aufträge und spreche mit Kunden, am Nachmittag stehe ich meistens selbst an der Maschine. Gegen vier Uhr räumen wir gemeinsam auf, und danach mache ich noch die Rechnungen im Büro.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Arbeiten Sie auch mit modernen Maschinen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, natürlich. Wir haben eine Maschine, die Holz nach dem Computerplan zuschneidet, das spart viel Zeit. Aber das Feine, zum Beispiel Verbindungen und die Oberfläche, machen wir nach wie vor von Hand. Gerade die Kunden schätzen das, weil jedes Stück am Ende ein Einzelstück ist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Möchten Sie noch etwas sagen?",
    "p": 0.6,
    "r": "-8%"
@@ -272,6 +338,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Welches Werkstück haben Sie zuletzt gebaut?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zuletzt haben wir für ein Ehepaar eine große Eckbank aus Eiche gebaut. Die beiden wollten sie genau an die Größe ihrer Küche anpassen, und wir haben mehrere Wochen daran gearbeitet. Als wir die Bank geliefert haben, haben beide fast geweint vor Freude. Solche Momente vergesse ich nie.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht Ihr normaler Arbeitstag aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Um sieben Uhr beginnt die Arbeit in der Werkstatt, vorher trinke ich in Ruhe einen Kaffee. Am Vormittag plane ich die Aufträge und spreche mit Kunden, am Nachmittag stehe ich meistens selbst an der Maschine. Gegen vier Uhr räumen wir gemeinsam auf, und danach mache ich noch die Rechnungen im Büro.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Arbeiten Sie auch mit modernen Maschinen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, natürlich. Wir haben eine Maschine, die Holz nach dem Computerplan zuschneidet, das spart viel Zeit. Aber das Feine, zum Beispiel Verbindungen und die Oberfläche, machen wir nach wie vor von Hand. Gerade die Kunden schätzen das, weil jedes Stück am Ende ein Einzelstück ist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Möchten Sie noch etwas sagen?",
    "p": 0.6,
    "r": "-8%"
@@ -301,6 +403,12 @@
    "r": "+0%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Guten Tag, Sie sind verbunden mit der Personalabteilung der Firma Bauer. Wegen der Betriebsferien sind wir vom zehnten bis zum vierundzwanzigsten August nicht erreichbar. Bewerbungen können Sie weiterhin per E-Mail schicken, wir antworten dann ab dem fünfundzwanzigsten August. Für dringende Fragen erreichen Sie unsere Zentrale unter der Nummer null zwei vier acht, eins zwei drei. Wir wünschen Ihnen bis dahin einen schönen Sommer.",
    "p": 5,
@@ -317,6 +425,12 @@
    "t": "Guten Tag, Sie sind verbunden mit der Personalabteilung der Firma Bauer. Wegen der Betriebsferien sind wir vom zehnten bis zum vierundzwanzigsten August nicht erreichbar. Bewerbungen können Sie weiterhin per E-Mail schicken, wir antworten dann ab dem fünfundzwanzigsten August. Für dringende Fragen erreichen Sie unsere Zentrale unter der Nummer null zwei vier acht, eins zwei drei. Wir wünschen Ihnen bis dahin einen schönen Sommer.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -338,6 +452,12 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Hier ist die Arbeitsagentur Köln. Ihr Termin am Dienstag muss leider verschoben werden. Wir bieten Ihnen einen neuen Termin am Donnerstag um zehn Uhr an. Bitte bestätigen Sie diesen Termin telefonisch bis morgen zwölf Uhr, sonst vergeben wir ihn an andere Kunden. Bitte bringen Sie Ihren Ausweis und die Einladung mit. Das Büro in der Hohenzollernstraße ist von acht bis sechzehn Uhr geöffnet, mittwochs bis achtzehn Uhr.",
    "p": 5,
    "r": "-8%"
@@ -353,6 +473,12 @@
    "t": "Hier ist die Arbeitsagentur Köln. Ihr Termin am Dienstag muss leider verschoben werden. Wir bieten Ihnen einen neuen Termin am Donnerstag um zehn Uhr an. Bitte bestätigen Sie diesen Termin telefonisch bis morgen zwölf Uhr, sonst vergeben wir ihn an andere Kunden. Bitte bringen Sie Ihren Ausweis und die Einladung mit. Das Büro in der Hohenzollernstraße ist von acht bis sechzehn Uhr geöffnet, mittwochs bis achtzehn Uhr.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KillianNeural",
@@ -371,6 +497,12 @@
    "t": "Standesamt Mitte, guten Tag. Ihr Trautermin am Samstag um elf Uhr ist bestätigt. Bitte bringen Sie beide Ihren Ausweis und die Geburtsurkunde mit. Die Trauzeugen sollten zehn Minuten vorher da sein. Das Standesamt befindet sich im zweiten Stock, der Aufzug ist rechts neben dem Eingang. Parkplätze gibt es hinter dem Rathaus.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KatjaNeural",

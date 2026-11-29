@@ -612,7 +612,7 @@
   },
   {
    "title": "Hören Teil 2 · Interview: Erwachsene lernen eine neue Sprache. Herr Dr. Berger, Leiter der Volkshochschule",
-   "html": "<div class=\"text\"><p>Herr Berger, wie viele Menschen lernen bei Ihnen Sprachen?</p><p>Im letzten Jahr waren es rund viertausend, etwa tausend mehr als vorher. Besonders gefragt sind Deutsch, Englisch und Spanisch. Das hat auch mit den vielen neuen Einwohnern in unserer Stadt zu tun.</p><p>Wer sind Ihre Kursteilnehmer?</p><p>Das Alter reicht von achtzehn bis über achtzig. Viele sind berufstätig und lernen abends. Aber wir haben auch Rentner, die vormittags kommen, weil sie auf Reisen mehr verstehen wollen.</p><p>Wie lernt man am besten?</p><p>Regelmäßig. Zweimal pro Woche neunzig Minuten bringt mehr als ein Intensivtag im Monat. Und man muss sprechen, so früh wie möglich, auch mit Fehlern. Hausaufgaben sind dabei ebenso wichtig wie das Üben im Kurs.</p><p>Was halten Sie von Lern-Apps?</p><p>Sie sind ein gutes Extra, zum Beispiel für Vokabeln. Aber Apps ersetzen keinen Kurs, weil man dort kaum Gespräche führt.</p><p>Wie lange dauert es bis zum Niveau B1?</p><p>Das hängt vom Vorwissen ab. Im Durchschnitt braucht man etwa 350 bis 400 Unterrichtsstunden, also ungefähr ein bis eineinhalb Jahre. Wer täglich etwas liest oder Radio hört, kommt natürlich schneller voran.</p><p>Gibt es Förderung?</p><p>Ja. Für Zugewanderte übernimmt der Staat einen großen Teil der Kosten. Berufstätige können in manchen Bundesländern Bildungsurlaub nehmen, das heißt, sie bekommen dafür bezahlt frei.</p><p>Welche Rolle spielt die Prüfung?</p><p>Für viele ist sie wichtig, zum Beispiel für den Beruf oder für die Einbürgerung. Wir bereiten darauf mit Probeprüfungen vor.</p><p>Haben Sie einen Tipp für die Motivation?</p><p>Ja, sich kleine Ziele setzen. Wer nach drei Monaten ein Gespräch im Café führt, ist stolz und macht weiter.</p></div>"
+   "html": "<div class=\"text\"><p>Herr Berger, wie viele Menschen lernen bei Ihnen Sprachen?</p><p>Im letzten Jahr waren es rund viertausend, etwa tausend mehr als vorher. Besonders gefragt sind Deutsch, Englisch und Spanisch. Das hat auch mit den vielen neuen Einwohnern in unserer Stadt zu tun.</p><p>Wer sind Ihre Kursteilnehmer?</p><p>Das Alter reicht von achtzehn bis über achtzig. Viele sind berufstätig und lernen abends. Aber wir haben auch Rentner, die vormittags kommen, weil sie auf Reisen mehr verstehen wollen.</p><p>Wie lernt man am besten?</p><p>Regelmäßig. Zweimal pro Woche neunzig Minuten bringt mehr als ein Intensivtag im Monat. Und man muss sprechen, so früh wie möglich, auch mit Fehlern. Hausaufgaben sind dabei ebenso wichtig wie das Üben im Kurs.</p><p>Was halten Sie von Lern-Apps?</p><p>Sie sind ein gutes Extra, zum Beispiel für Vokabeln. Aber Apps ersetzen keinen Kurs, weil man dort kaum Gespräche führt.</p><p>Wie lange dauert es bis zum Niveau B1?</p><p>Das hängt vom Vorwissen ab. Im Durchschnitt braucht man etwa 350 bis 400 Unterrichtsstunden, also ungefähr ein bis eineinhalb Jahre. Wer täglich etwas liest oder Radio hört, kommt natürlich schneller voran.</p><p>Gibt es Förderung?</p><p>Ja. Für Zugewanderte übernimmt der Staat einen großen Teil der Kosten. Berufstätige können in manchen Bundesländern Bildungsurlaub nehmen, das heißt, sie bekommen dafür bezahlt frei.</p><p>Welche Rolle spielt die Prüfung?</p><p>Für viele ist sie wichtig, zum Beispiel für den Beruf oder für die Einbürgerung. Wir bereiten darauf mit Probeprüfungen vor.</p><p>Wie sind Ihre Kurse aufgebaut?</p><p>Die meisten Kurse laufen zweimal pro Woche für zwei Stunden. Es gibt Kurse am Vormittag, am Abend und am Wochenende, damit jeder einen passenden Termin findet. Die Gruppen sind klein, in der Regel zwischen zwölf und fünfzehn Personen.</p><p>Wie wichtig ist der Kontakt zwischen den Teilnehmern?</p><p>Sehr wichtig. Viele gründen Lerngruppen und treffen sich auch außerhalb des Unterrichts. Wir organisieren außerdem Ausflüge und ein Sprachencafé, in dem man ohne Druck sprechen kann. Dabei entstehen oft Freundschaften.</p><p>Wie finden die Menschen Ihre Angebote?</p><p>Das meiste läuft über Empfehlungen von Freunden und Kollegen. Dazu kommen unser Programmheft, das wir zweimal im Jahr verschicken, und natürlich unsere Internetseite. Außerdem gibt es im Herbst einen Tag der offenen Tür.</p><p>Haben Sie einen Tipp für die Motivation?</p><p>Ja, sich kleine Ziele setzen. Wer nach drei Monaten ein Gespräch im Café führt, ist stolz und macht weiter.</p></div>"
   },
   {
    "title": "Hören Teil 3",
@@ -655,9 +655,21 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Ich lerne Deutsch seit einem Jahr im Kurs. Eigentlich gefällt mir der Unterricht, aber die Gruppe ist groß, und ich spreche selten. Deshalb übe ich zusätzlich mit meiner Nachbarin, die mir viel hilft. In der Pause sprechen die anderen Teilnehmer leider meistens ihre Muttersprache. Meine Lehrerin sagt, ich soll mutiger sein.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -666,16 +678,34 @@
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Mein Mann und ich sprechen zu Hause nur Deutsch, obwohl wir beide aus Spanien kommen. Am Anfang war das komisch, aber jetzt macht es uns Spaß. Unsere Kinder lachen manchmal über unsere Fehler. Das Lustige ist, dass unsere Kinder uns am Tisch verbessern. Zum Geburtstag haben sie uns ein Wörterbuch geschenkt.",
    "p": 16,
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KillianNeural",
    "t": "Ich habe in der Schule sechs Jahre Englisch gelernt, aber ich habe fast alles vergessen. Jetzt brauche ich es für die Arbeit und besuche einen Kurs am Abend. Das ist anstrengend, aber ich merke Fortschritte. Meine Lehrerin ist freundlich und gibt uns viele Übungen für zu Hause. Vor der Arbeit lerne ich eine halbe Stunde Vokabeln im Zug.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-AmalaNeural",
@@ -787,6 +817,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie sind Ihre Kurse aufgebaut?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Die meisten Kurse laufen zweimal pro Woche für zwei Stunden. Es gibt Kurse am Vormittag, am Abend und am Wochenende, damit jeder einen passenden Termin findet. Die Gruppen sind klein, in der Regel zwischen zwölf und fünfzehn Personen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie wichtig ist der Kontakt zwischen den Teilnehmern?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Sehr wichtig. Viele gründen Lerngruppen und treffen sich auch außerhalb des Unterrichts. Wir organisieren außerdem Ausflüge und ein Sprachencafé, in dem man ohne Druck sprechen kann. Dabei entstehen oft Freundschaften.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie finden die Menschen Ihre Angebote?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Das meiste läuft über Empfehlungen von Freunden und Kollegen. Dazu kommen unser Programmheft, das wir zweimal im Jahr verschicken, und natürlich unsere Internetseite. Außerdem gibt es im Herbst einen Tag der offenen Tür.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Haben Sie einen Tipp für die Motivation?",
    "p": 0.6,
    "r": "-8%"
@@ -889,6 +955,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie sind Ihre Kurse aufgebaut?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Die meisten Kurse laufen zweimal pro Woche für zwei Stunden. Es gibt Kurse am Vormittag, am Abend und am Wochenende, damit jeder einen passenden Termin findet. Die Gruppen sind klein, in der Regel zwischen zwölf und fünfzehn Personen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie wichtig ist der Kontakt zwischen den Teilnehmern?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Sehr wichtig. Viele gründen Lerngruppen und treffen sich auch außerhalb des Unterrichts. Wir organisieren außerdem Ausflüge und ein Sprachencafé, in dem man ohne Druck sprechen kann. Dabei entstehen oft Freundschaften.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie finden die Menschen Ihre Angebote?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Das meiste läuft über Empfehlungen von Freunden und Kollegen. Dazu kommen unser Programmheft, das wir zweimal im Jahr verschicken, und natürlich unsere Internetseite. Außerdem gibt es im Herbst einen Tag der offenen Tür.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Haben Sie einen Tipp für die Motivation?",
    "p": 0.6,
    "r": "-8%"
@@ -918,6 +1020,12 @@
    "r": "+0%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Hier ist die Volkshochschule. Wegen der Ferien beginnen die neuen Kurse erst am zweiten Oktober, nicht wie geplant am fünfundzwanzigsten September. Anmeldungen sind weiter online möglich. Die Kursbücher können Sie ab nächster Woche im Sekretariat abholen. Das Büro ist montags bis donnerstags von neun bis zwölf Uhr geöffnet.",
    "p": 5,
@@ -934,6 +1042,12 @@
    "t": "Hier ist die Volkshochschule. Wegen der Ferien beginnen die neuen Kurse erst am zweiten Oktober, nicht wie geplant am fünfundzwanzigsten September. Anmeldungen sind weiter online möglich. Die Kursbücher können Sie ab nächster Woche im Sekretariat abholen. Das Büro ist montags bis donnerstags von neun bis zwölf Uhr geöffnet.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -955,6 +1069,12 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Und nun die Verkehrsmeldung: Wegen einer Baustelle ist die Hauptstraße zwischen Rathaus und Bahnhof gesperrt. Autofahrer fahren bitte über die Ringstraße. Dort kommt es zu Verzögerungen von etwa zehn Minuten. Bitte beachten Sie auch, dass die Parkplätze am Rathaus in dieser Zeit nicht zur Verfügung stehen. Die Busse fahren weiterhin im Zehn-Minuten-Takt.",
    "p": 5,
    "r": "-8%"
@@ -970,6 +1090,12 @@
    "t": "Und nun die Verkehrsmeldung: Wegen einer Baustelle ist die Hauptstraße zwischen Rathaus und Bahnhof gesperrt. Autofahrer fahren bitte über die Ringstraße. Dort kommt es zu Verzögerungen von etwa zehn Minuten. Bitte beachten Sie auch, dass die Parkplätze am Rathaus in dieser Zeit nicht zur Verfügung stehen. Die Busse fahren weiterhin im Zehn-Minuten-Takt.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KillianNeural",
@@ -988,6 +1114,12 @@
    "t": "Liebe Gäste, herzlich willkommen im Stadion. Das Spiel beginnt heute nicht um fünfzehn Uhr, sondern erst um sechzehn Uhr dreißig. Die Tore öffnen um fünfzehn Uhr. Bitte halten Sie Ihre Eintrittskarten bereit. Für Rollstuhlfahrer gibt es einen eigenen Eingang an der Ostseite. Parkplätze sind nur begrenzt vorhanden, bitte nutzen Sie die öffentlichen Verkehrsmittel.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KatjaNeural",

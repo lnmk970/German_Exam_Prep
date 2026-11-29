@@ -612,7 +612,7 @@
   },
   {
    "title": "Hören Teil 2 · Interview: Wohnungssuche in der Großstadt. Frau Ivanova, Studentin",
-   "html": "<div class=\"text\"><p>Frau Ivanova, Sie haben gerade eine Wohnung in München gefunden. Wie lange haben Sie gesucht?</p><p>Fast sieben Monate. Ich habe über hundert E-Mails geschrieben und zwölf Wohnungen besichtigt. Meistens kam gar keine Antwort. Dabei hatte ich eigentlich gehofft, schon nach zwei Monaten fündig zu werden.</p><p>Wo haben Sie in dieser Zeit gewohnt?</p><p>Zuerst bei einer Freundin, später in einem Hostel. Das war teuer, fast 600 Euro im Monat für ein Bett im Mehrbettzimmer.</p><p>Was war das größte Problem?</p><p>Dass so viele Leute gleichzeitig suchen. Bei einer Besichtigung standen fünfzig Personen im Treppenhaus. Am Ende bekommt jemand mit festem Einkommen die Wohnung, und als Studentin hat man schlechte Chancen.</p><p>Wie haben Sie dann doch ein Zimmer gefunden?</p><p>Über einen Aushang in der Mensa. Eine Studentin, die ins Ausland geht, hat jemanden für ihr Zimmer gesucht. Das Studentenwerk hatte mir nur einen Platz auf der Warteliste angeboten. Die Studentin und ich haben uns dann beim Kaffee kennengelernt, und es hat sofort gepasst.</p><p>Wie groß ist das Zimmer, und was kostet es?</p><p>Es hat 14 Quadratmeter und kostet 480 Euro warm. Bad und Küche teile ich mit zwei anderen Frauen. Das ist für München eigentlich günstig.</p><p>Was raten Sie anderen Studenten?</p><p>Früh anfangen, am besten drei Monate vor dem Semester. Und nicht aufgeben. Außerdem sollte man Eltern oder Freunde bitten, eine Bürgschaft zu geben. Ich habe zum Beispiel auch bei Nachbarn nachgefragt und im Internet Anzeigen aufgegeben.</p><p>Wie ist es in der neuen Wohnung?</p><p>Wir verstehen uns gut, und die Lage ist ideal. Zur Uni brauche ich nur zehn Minuten mit dem Rad.</p><p>Gibt es auch Nachteile?</p><p>Die Küche ist sehr klein, und wir haben nur ein Bad für drei Personen. Aber daran gewöhnt man sich.</p></div>"
+   "html": "<div class=\"text\"><p>Frau Ivanova, Sie haben gerade eine Wohnung in München gefunden. Wie lange haben Sie gesucht?</p><p>Fast sieben Monate. Ich habe über hundert E-Mails geschrieben und zwölf Wohnungen besichtigt. Meistens kam gar keine Antwort. Dabei hatte ich eigentlich gehofft, schon nach zwei Monaten fündig zu werden.</p><p>Wo haben Sie in dieser Zeit gewohnt?</p><p>Zuerst bei einer Freundin, später in einem Hostel. Das war teuer, fast 600 Euro im Monat für ein Bett im Mehrbettzimmer.</p><p>Was war das größte Problem?</p><p>Dass so viele Leute gleichzeitig suchen. Bei einer Besichtigung standen fünfzig Personen im Treppenhaus. Am Ende bekommt jemand mit festem Einkommen die Wohnung, und als Studentin hat man schlechte Chancen.</p><p>Wie haben Sie dann doch ein Zimmer gefunden?</p><p>Über einen Aushang in der Mensa. Eine Studentin, die ins Ausland geht, hat jemanden für ihr Zimmer gesucht. Das Studentenwerk hatte mir nur einen Platz auf der Warteliste angeboten. Die Studentin und ich haben uns dann beim Kaffee kennengelernt, und es hat sofort gepasst.</p><p>Wie groß ist das Zimmer, und was kostet es?</p><p>Es hat 14 Quadratmeter und kostet 480 Euro warm. Bad und Küche teile ich mit zwei anderen Frauen. Das ist für München eigentlich günstig.</p><p>Was raten Sie anderen Studenten?</p><p>Früh anfangen, am besten drei Monate vor dem Semester. Und nicht aufgeben. Außerdem sollte man Eltern oder Freunde bitten, eine Bürgschaft zu geben. Ich habe zum Beispiel auch bei Nachbarn nachgefragt und im Internet Anzeigen aufgegeben.</p><p>Wie ist es in der neuen Wohnung?</p><p>Wir verstehen uns gut, und die Lage ist ideal. Zur Uni brauche ich nur zehn Minuten mit dem Rad.</p><p>Studieren Sie schon lange in München?</p><p>Nein, ich bin erst im Herbst aus Bulgarien gekommen. Zuerst habe ich einen Sprachkurs gemacht, danach habe ich mit dem Studium begonnen. Es gefällt mir sehr gut, auch wenn die Vorlesungen am Anfang schwer zu verstehen waren.</p><p>Wie kommen Sie zur Universität?</p><p>Mit der U-Bahn, das dauert ungefähr zwanzig Minuten. Ich habe eine Semesterkarte, mit der ich auch am Wochenende durch die ganze Stadt fahren kann. Manche Kommilitonen fahren lieber mit dem Fahrrad, aber mir ist es im Winter zu kalt.</p><p>Was machen Sie in Ihrer Freizeit?</p><p>Ich treffe mich oft mit Freundinnen aus dem Kurs, und wir kochen zusammen. Am Wochenende gehe ich gern im Englischen Garten spazieren. Außerdem habe ich angefangen, im Chor der Universität zu singen, weil ich dort viele Leute kennenlerne.</p><p>Gibt es auch Nachteile?</p><p>Die Küche ist sehr klein, und wir haben nur ein Bad für drei Personen. Aber daran gewöhnt man sich.</p></div>"
   },
   {
    "title": "Hören Teil 3",
@@ -655,9 +655,21 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Ich wohne in einer kleinen Wohnung im Zentrum. Alles ist in der Nähe: Supermarkt, Arzt, Café. Dafür ist es laut, und die Miete ist hoch. Einen Balkon habe ich nicht, aber das stört mich nicht, weil ich ohnehin viel unterwegs bin. Im Haus kennt man sich, und im Sommer sitzen wir abends manchmal gemeinsam im Hof. Eine größere Wohnung könnte ich mir aber nicht leisten.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -666,16 +678,34 @@
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Ich lebe in einer Wohngemeinschaft mit drei anderen Studenten. Wir teilen uns Küche und Bad, das spart Geld. Meistens verstehen wir uns gut, nur beim Putzen gibt es manchmal Streit. Später möchte ich trotzdem allein wohnen. Zum Glück haben wir einen großen Küchentisch, an dem wir abends alle zusammen essen. Putzpläne haben wir schon mehrmals neu geschrieben.",
    "p": 16,
    "r": "-8%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KillianNeural",
    "t": "Ich wohne bei meinen Eltern, obwohl ich schon 28 bin. Das ist bequem, meine Mutter kocht, und ich zahle kaum Miete. Aber ich möchte unabhängiger sein und suche seit Monaten eine kleine Wohnung, bisher ohne Erfolg. Meine Eltern sind sehr nett und stellen keine Fragen, wenn ich spät nach Hause komme. Trotzdem fehlt mir mein eigener Raum.",
    "p": 16,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-AmalaNeural",
@@ -787,6 +817,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Studieren Sie schon lange in München?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nein, ich bin erst im Herbst aus Bulgarien gekommen. Zuerst habe ich einen Sprachkurs gemacht, danach habe ich mit dem Studium begonnen. Es gefällt mir sehr gut, auch wenn die Vorlesungen am Anfang schwer zu verstehen waren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie kommen Sie zur Universität?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Mit der U-Bahn, das dauert ungefähr zwanzig Minuten. Ich habe eine Semesterkarte, mit der ich auch am Wochenende durch die ganze Stadt fahren kann. Manche Kommilitonen fahren lieber mit dem Fahrrad, aber mir ist es im Winter zu kalt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was machen Sie in Ihrer Freizeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich treffe mich oft mit Freundinnen aus dem Kurs, und wir kochen zusammen. Am Wochenende gehe ich gern im Englischen Garten spazieren. Außerdem habe ich angefangen, im Chor der Universität zu singen, weil ich dort viele Leute kennenlerne.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Gibt es auch Nachteile?",
    "p": 0.6,
    "r": "-8%"
@@ -889,6 +955,42 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Studieren Sie schon lange in München?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nein, ich bin erst im Herbst aus Bulgarien gekommen. Zuerst habe ich einen Sprachkurs gemacht, danach habe ich mit dem Studium begonnen. Es gefällt mir sehr gut, auch wenn die Vorlesungen am Anfang schwer zu verstehen waren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie kommen Sie zur Universität?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Mit der U-Bahn, das dauert ungefähr zwanzig Minuten. Ich habe eine Semesterkarte, mit der ich auch am Wochenende durch die ganze Stadt fahren kann. Manche Kommilitonen fahren lieber mit dem Fahrrad, aber mir ist es im Winter zu kalt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was machen Sie in Ihrer Freizeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich treffe mich oft mit Freundinnen aus dem Kurs, und wir kochen zusammen. Am Wochenende gehe ich gern im Englischen Garten spazieren. Außerdem habe ich angefangen, im Chor der Universität zu singen, weil ich dort viele Leute kennenlerne.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Gibt es auch Nachteile?",
    "p": 0.6,
    "r": "-8%"
@@ -918,6 +1020,12 @@
    "r": "+0%"
   },
   {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
    "v": "de-DE-KatjaNeural",
    "t": "Liebe Mieter, im Namen der Hausverwaltung teilen wir Ihnen mit, dass am Mittwoch zwischen acht und zwölf Uhr das Wasser abgestellt wird. Grund sind Arbeiten an den Rohren im Keller. Bitte füllen Sie rechtzeitig Wasser ab. Bitte schalten Sie in dieser Zeit auch die Waschmaschine und die Spülmaschine nicht ein. Ab dreizehn Uhr steht Ihnen das Wasser wieder wie gewohnt zur Verfügung.",
    "p": 5,
@@ -934,6 +1042,12 @@
    "t": "Liebe Mieter, im Namen der Hausverwaltung teilen wir Ihnen mit, dass am Mittwoch zwischen acht und zwölf Uhr das Wasser abgestellt wird. Grund sind Arbeiten an den Rohren im Keller. Bitte füllen Sie rechtzeitig Wasser ab. Bitte schalten Sie in dieser Zeit auch die Waschmaschine und die Spülmaschine nicht ein. Ab dreizehn Uhr steht Ihnen das Wasser wieder wie gewohnt zur Verfügung.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-ConradNeural",
@@ -955,6 +1069,12 @@
   },
   {
    "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
    "t": "Guten Tag, Sie sind verbunden mit der Praxis Doktor Lenz. Wegen einer Fortbildung bleibt die Praxis bis Freitag geschlossen. In dringenden Fällen wenden Sie sich bitte an den ärztlichen Bereitschaftsdienst unter der Nummer eins eins sechs, eins eins sieben. Das Praxisteam ist ab Montag um acht Uhr wieder für Sie da. Rezepte für Dauermedikamente können Sie in dieser Zeit online bestellen.",
    "p": 5,
    "r": "-8%"
@@ -970,6 +1090,12 @@
    "t": "Guten Tag, Sie sind verbunden mit der Praxis Doktor Lenz. Wegen einer Fortbildung bleibt die Praxis bis Freitag geschlossen. In dringenden Fällen wenden Sie sich bitte an den ärztlichen Bereitschaftsdienst unter der Nummer eins eins sechs, eins eins sieben. Das Praxisteam ist ab Montag um acht Uhr wieder für Sie da. Rezepte für Dauermedikamente können Sie in dieser Zeit online bestellen.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KillianNeural",
@@ -988,6 +1114,12 @@
    "t": "Guten Tag, hier spricht das Elektrogeschäft Meier. Ihre Waschmaschine ist leider noch nicht eingetroffen. Die Lieferung verzögert sich um eine Woche. Wir rufen Sie an, sobald das Gerät da ist. Falls Sie die Waschmaschine dringend brauchen, können wir Ihnen ein Leihgerät anbieten. Das kostet zehn Euro pro Woche.",
    "p": 15,
    "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
   },
   {
    "v": "de-DE-KatjaNeural",
