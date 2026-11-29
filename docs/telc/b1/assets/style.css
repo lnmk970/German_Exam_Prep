@@ -111,3 +111,4 @@ textarea{width:100%;min-height:340px;font:1.06rem/1.7 var(--serif);padding:15px 
 .res{border-radius:14px;padding:16px 20px;margin:0 0 16px;display:block;border:2px solid}.res b,.res span{display:block}.res span{margin-top:4px}.res b{font:800 1.5rem/1.2 var(--sans)}.res span{font-size:.95rem}.res.ok{background:#e4f6ea;border-color:#1e9e4a;color:#0f6b30}.res.warn{background:#fff1dd;border-color:#f08a00;color:#9a5200}.res.wait{background:#eef1f5;border-color:#9aa8bb;color:#3d4c63}
 .tband .en{display:block;margin-top:6px;color:#e6efff;font-size:.85rem;font-style:italic;flex-basis:100%}.tband span{flex:1 1 60%}
 .mail{background:#fff;border:1px solid #d5dde8;border-left:4px solid #f2b84b;border-radius:8px;padding:10px 16px;margin:10px 0;font-family:Georgia,serif}.mail p{margin:.45em 0}.mail .mh{border-bottom:1px solid #e3e8ef;padding-bottom:.4em}
+.en-help{margin:.6em 0 0;color:#4a5b73;font-size:.88rem}
