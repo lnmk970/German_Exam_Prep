@@ -8,7 +8,7 @@ const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}
 const DB=()=>{const d=LS.get('pg:v1',null)||{};d.ev=d.ev||[];d.rounds=d.rounds||[];return d};
 const saveDB=d=>{if(d.ev.length>30000)d.ev=d.ev.slice(-30000);if(d.rounds.length>3000)d.rounds=d.rounds.slice(-3000);LS.set('pg:v1',d)};
 const banks={};
-async function bank(ex,sec){const k=ex+'-'+sec;if(!banks[k]){const r=await fetch('bank-'+k+'.json?v=1');if(!r.ok)throw new Error('bank');banks[k]=await r.json()}return banks[k]}
+async function bank(ex,sec){const k=ex+'-'+sec;if(!banks[k]){const r=await fetch('bank-'+k+'.json?v=2');if(!r.ok)throw new Error('bank');banks[k]=await r.json()}return banks[k]}
 const dayKey=t=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const view=$('#view');let cur=null,activity={last:0,sec:0,timer:null};
 
@@ -122,12 +122,17 @@ async function startGram(){
    inp.forEach(x=>{const l=x.closest('label');x.disabled=true;if(x.value===it.ok)l.classList.add('is-correct');else if(x.checked)l.classList.add('is-wrong')});
    const w=document.createElement('div');w.className='why'+(good?'':' bad');w.innerHTML='<b>'+(good?'Richtig':(ch?'Falsch':'Nicht beantwortet'))+' · Richtig ist: '+esc(it.ok)+'</b>'+esc(it.why)+'<div class="mut" style="margin-top:6px">'+esc(it.tip)+'</div>';inp[0].closest('.qb').appendChild(w)});
   d.rounds.push([now,Math.min(activity.sec,3600),items.length,ok,'gram','grammatik']);saveDB(d);
-  const pct=Math.round(ok/items.length*100);$('.bar').outerHTML='<div class="card"><div class="score '+(pct>=75?'ok':pct>=50?'mid':'bad')+'"><div class="big">'+ok+' / '+items.length+'</div><div><b>'+pct+' % richtig</b></div></div><div class="row" style="margin-top:12px"><button class="btn" id="nx">Nächste Runde</button><a class="btn ghost" href="#stats">Statistik</a></div></div>';$('#nx').onclick=()=>startGram();window.scrollTo(0,0)};
+  const pct=Math.round(ok/items.length*100);$('.bar').outerHTML='<div class="card"><div class="score '+(pct>=75?'ok':pct>=50?'mid':'bad')+'"><div class="big">'+ok+' / '+items.length+'</div><div><b>'+pct+' % richtig</b></div></div><div class="row" style="margin-top:12px"><button class="btn" id="nx">Nächste Runde</button><a class="btn ghost" href="#stats">Statistik</a></div></div>'+(u.model?'<div class="card"><h3>Beispiel-Lösung</h3><div>'+u.model.de+'</div><details><summary>English</summary><div class="mut">'+u.model.en+'</div></details><p class="mut">'+u.model.why+'</p></div>':'');$('#nx').onclick=()=>startGram();window.scrollTo(0,0)};
  window.scrollTo(0,0)}
 
 /* ---------- Schreiben & Sprechen ---------- */
 const CHK={schreiben:['Anrede passt (Sehr geehrte Damen und Herren / Liebe …)','Alle Leitpunkte behandelt','Gruß am Ende (Mit freundlichen Grüßen / Viele Grüße) und Name','Sie/du passt zum Adressaten','Verb steht im Hauptsatz an Position 2, im Nebensatz am Ende','Mindestens zwei Sätze mit weil/dass/wenn','Text laut gelesen, Fehler korrigiert (Artikel, Endungen, Komma)'],
  sprechen:['Laut und ohne Notizen gesprochen','Alle Punkte der Aufgabe genannt','Mindestens ein Beispiel oder eine Begründung (weil …)','Verbindungswörter benutzt (und dann, außerdem, deshalb)','Ganze Sätze, keine langen Pausen','Zum Schluss kurz abgeschlossen / Frage gestellt']};
+const CHKT={schreiben:['Anrede passt zum Adressaten (Liebe/Lieber … oder Sehr geehrte …)','Alle 4 Leitpunkte behandelt, je ein kurzer Absatz','Verbindungswörter benutzt (weil, deshalb, außerdem, aber)','Satzanfänge variiert, nicht nur „Ich …“','Höflich und passend (du/Sie, würde gern, Bitte teilen Sie mir mit)','Gruß am Ende und Name','Text laut gelesen, Fehler korrigiert (Artikel, Endungen, Komma)'],
+ s1:['Alle sieben Punkte genannt (Name, Herkunft, Wohnort, Sprachen, Beruf, Hobbys, Familie)','Zu jedem Punkt ein ganzer Satz plus ein Detail','Dem Partner passende Fragen gestellt','Auf seine Antworten reagiert'],
+ s2:['Thema genannt','Text mit eigenen Worten berichtet (nicht vorgelesen, noch keine Meinung)','Eigene Meinung mit Grund und Beispiel','Partner gefragt und auf ihn/sie reagiert','Zugestimmt oder höflich widersprochen'],
+ s3:['Alle Punkte der Aufgabe angesprochen','Vorschläge gemacht (Wie wäre es mit …?)','Auf den Partner reagiert (zustimmen, Zweifel, Gegenvorschlag)','Am Ende auf Zeit und Ort geeinigt']};
+const TIPS={schreiben:'telc-Tipp: 30 Minuten, höchstens 45 Punkte. Antwort auf eine private oder halbformelle E-Mail, vier Leitpunkte. Erst Notizen (3 Min.), dann schreiben, zuletzt 2 Min. lesen.',1:'telc-Tipp: Teil 1 (15 Punkte, ca. 3 Min.): immer dieselben sieben Punkte. Ganze Sätze plus ein Detail.',2:'telc-Tipp: Teil 2 (30 Punkte, ca. 6 Min.): erst berichten, was im Text steht, dann eigene Meinung, dann diskutieren.',3:'telc-Tipp: Teil 3 (30 Punkte, ca. 6 Min.): gemeinsam planen. Alle Punkte ansprechen, reagieren, am Ende einigen.'};
 const PW=()=>LS.get('pg:pw',[]);
 async function startProd(){
  const b=await bank(sel.ex,sel.sec);let c=b.units.slice();if(sel.sec==='sprechen'&&sel.teil!=='0')c=c.filter(u=>String(u.teil)===sel.teil);
@@ -135,8 +140,8 @@ async function startProd(){
  const u=c[0];if(!u){view.innerHTML='<div class="card empty">Keine Aufgabe gefunden.</div>';return}
  startTimer();const sec=sel.sec,ex=sel.ex,sk='pg:w:'+u.id;const saved=LS.get(sk,'');
  const items=Array.from(new DOMParser().parseFromString('<div>'+u.html+'</div>','text/html').querySelectorAll('li')).map(l=>l.textContent.trim());
- const ck=(sec==='schreiben'?items.map(t=>'Leitpunkt: '+t):[]).concat(CHK[sec]);
- view.innerHTML='<div class="bar"><span><b>'+EXAMS[ex].name+' · '+SECS[sec]+'</b> · Modelltest '+u.test+'</span><button class="btn sm ghost" id="skip">Andere Aufgabe</button></div><div class="pg-unit"><div class="uh"><b>'+esc(u.title)+'</b><span>Kein Timer.</span></div><div class="card" style="margin:0">'+u.html+'</div></div>'
+ const tl=ex==='telc',ck=(sec==='schreiben'?items.map(t=>'Leitpunkt: '+t):[]).concat(tl?(sec==='schreiben'?CHKT.schreiben:CHKT['s'+u.teil]||CHK[sec]):CHK[sec]);
+ view.innerHTML='<div class="bar"><span><b>'+EXAMS[ex].name+' · '+SECS[sec]+'</b> · '+(typeof u.test==='number'?'Modelltest '+u.test:u.test)+'</span><button class="btn sm ghost" id="skip">Andere Aufgabe</button></div><div class="pg-unit"><div class="uh"><b>'+esc(u.title)+'</b><span>Kein Timer.</span></div>'+(tl?'<p class="mut" style="margin:0 0 8px">'+esc(sec==='schreiben'?TIPS.schreiben:TIPS[u.teil]||'')+'</p>':'')+'<div class="card" style="margin:0">'+u.html+'</div></div>'
  +'<div class="card"><h3>'+(sec==='schreiben'?'Dein Text':'Deine Notizen')+'</h3><textarea id="tx" spellcheck="false" style="width:100%;min-height:'+(sec==='schreiben'?'200':'90')+'px;font:inherit;padding:10px;border:1px solid var(--line,#d5deea);border-radius:10px" placeholder="'+(sec==='schreiben'?'Schreibe hier deinen Brief …':'Stichwörter (freiwillig) – sprich die Antwort danach laut.')+'">'+esc(saved)+'</textarea><div class="mut" id="wc">0 Wörter</div></div>'
  +'<div class="card"><h3>Selbstcheck</h3>'+ck.map((t,i)=>'<label class="task"><input type="checkbox" data-i="'+i+'"><span>'+esc(t)+'</span></label>').join('')
  +'<div class="row" style="margin-top:12px"><button class="btn" id="fin">Fertig – speichern</button>'+(sec==='schreiben'?'<button class="btn ghost" id="cp">Für Claude kopieren</button>':'')+'</div><p class="mut" id="res" style="margin:8px 0 0">'+(sec==='schreiben'?'Für eine echte Bewertung: Text kopieren und im Claude-Chat einfügen.':'')+'</p></div>';
