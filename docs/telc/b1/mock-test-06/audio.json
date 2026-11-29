@@ -212,6 +212,30 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie reagieren die Eigentümer auf Ihre Vorschläge?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist sehr unterschiedlich. Manche sind begeistert und wollen sofort anfangen, andere haben Angst vor den Kosten. Ich zeige dann immer eine Rechnung, damit man sieht, wie viel man langfristig spart. Meistens überzeugt das auch die vorsichtigen Eigentümer.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht ein Haus der Zukunft aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich denke, es produziert fast so viel Energie, wie es braucht. Es hat gute Fenster, eine moderne Heizung und ein Dach mit Solarzellen. Wichtig ist aber auch, dass die Menschen darin gern wohnen. Ein Haus muss also nicht nur sparsam, sondern auch gemütlich und schön sein.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Welchen Rat geben Sie zum Schluss?",
    "p": 0.6,
    "r": "-8%"
@@ -345,6 +369,30 @@
   {
    "v": "de-DE-AmalaNeural",
    "t": "Hilfreich ist ein Thermometer im Zimmer, damit man die Temperatur im Blick behält. Schon ein Grad weniger spart spürbar Energie. Außerdem sollten Möbel nicht direkt vor der Heizung stehen, weil sonst die Wärme im Raum schlechter verteilt wird.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie reagieren die Eigentümer auf Ihre Vorschläge?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist sehr unterschiedlich. Manche sind begeistert und wollen sofort anfangen, andere haben Angst vor den Kosten. Ich zeige dann immer eine Rechnung, damit man sieht, wie viel man langfristig spart. Meistens überzeugt das auch die vorsichtigen Eigentümer.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht ein Haus der Zukunft aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich denke, es produziert fast so viel Energie, wie es braucht. Es hat gute Fenster, eine moderne Heizung und ein Dach mit Solarzellen. Wichtig ist aber auch, dass die Menschen darin gern wohnen. Ein Haus muss also nicht nur sparsam, sondern auch gemütlich und schön sein.",
    "p": 0.6,
    "r": "-8%"
   },

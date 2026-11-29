@@ -212,6 +212,30 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Was war die schwierigste Entscheidung in Ihrer Amtszeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Die Entscheidung über das neue Schwimmbad. Es war sehr teuer, und viele Bürger waren dagegen. Am Ende haben wir ein kleineres Bad gebaut, das auch für Schulklassen und Vereine geeignet ist. Ich glaube, das war ein guter Kompromiss, den die meisten akzeptieren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie wichtig sind junge Menschen für die Stadt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sehr wichtig, denn sie bringen neue Ideen. Wir haben deshalb einen Jugendrat gegründet, der sich regelmäßig trifft und mitentscheiden darf, wofür ein Teil des Geldes ausgegeben wird. Ich hoffe, dass dadurch mehr junge Leute in der Stadt bleiben und später hier arbeiten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Möchten Sie zum Schluss noch etwas sagen?",
    "p": 0.6,
    "r": "-8%"
@@ -345,6 +369,30 @@
   {
    "v": "de-DE-AmalaNeural",
    "t": "Neustadt ist grün und hat eine lebendige Kulturszene. Im Sommer gibt es Konzerte auf dem Marktplatz, und im Herbst ein großes Stadtfest. Die Menschen sind offen und freundlich, und viele engagieren sich in Vereinen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was war die schwierigste Entscheidung in Ihrer Amtszeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Die Entscheidung über das neue Schwimmbad. Es war sehr teuer, und viele Bürger waren dagegen. Am Ende haben wir ein kleineres Bad gebaut, das auch für Schulklassen und Vereine geeignet ist. Ich glaube, das war ein guter Kompromiss, den die meisten akzeptieren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie wichtig sind junge Menschen für die Stadt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sehr wichtig, denn sie bringen neue Ideen. Wir haben deshalb einen Jugendrat gegründet, der sich regelmäßig trifft und mitentscheiden darf, wofür ein Teil des Geldes ausgegeben wird. Ich hoffe, dass dadurch mehr junge Leute in der Stadt bleiben und später hier arbeiten.",
    "p": 0.6,
    "r": "-8%"
   },

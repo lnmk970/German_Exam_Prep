@@ -224,6 +224,30 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie wichtig ist Ihnen Zeit mit Ihrer Frau allein?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Sehr wichtig, auch wenn es schwierig ist. Wir versuchen, einmal im Monat abends zu zweit auszugehen. Dann passt meine Mutter auf die Kinder auf. Es tut uns beiden gut, einmal nicht über Schule, Einkauf und Termine zu sprechen, sondern über uns.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was würden Sie Eltern raten, die ein viertes Kind bekommen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ruhig zu bleiben und sich nicht zu viele Sorgen zu machen. Man wächst mit jeder Aufgabe, und die Kinder helfen einander. Wichtig ist, dass man sich Hilfe holt, wenn man sie braucht, zum Beispiel bei Verwandten oder Nachbarn. Allein schafft das niemand.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Wünschen Sie sich etwas für die Zukunft?",
    "p": 0.6,
    "r": "-8%"
@@ -369,6 +393,30 @@
   {
    "v": "de-DE-ConradNeural",
    "t": "Meistens freundlich. Im Bus oder im Supermarkt werde ich oft gefragt, ob alle Kinder wirklich meine sind. Manche Leute finden es erstaunlich, andere helfen mir sogar mit dem Kinderwagen. Das freut mich.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie wichtig ist Ihnen Zeit mit Ihrer Frau allein?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Sehr wichtig, auch wenn es schwierig ist. Wir versuchen, einmal im Monat abends zu zweit auszugehen. Dann passt meine Mutter auf die Kinder auf. Es tut uns beiden gut, einmal nicht über Schule, Einkauf und Termine zu sprechen, sondern über uns.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was würden Sie Eltern raten, die ein viertes Kind bekommen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ruhig zu bleiben und sich nicht zu viele Sorgen zu machen. Man wächst mit jeder Aufgabe, und die Kinder helfen einander. Wichtig ist, dass man sich Hilfe holt, wenn man sie braucht, zum Beispiel bei Verwandten oder Nachbarn. Allein schafft das niemand.",
    "p": 0.6,
    "r": "-8%"
   },

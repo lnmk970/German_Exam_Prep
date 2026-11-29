@@ -236,6 +236,30 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie reagieren Kinder auf Ihre Aktionen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sehr positiv. Wir besuchen Schulen und zeigen, wie man aus alten Dingen etwas Neues machen kann. Die Kinder sind oft begeisterter als die Erwachsenen. Manche erzählen am nächsten Tag ihren Eltern, was sie gelernt haben, und dann ändert sich manchmal auch zu Hause etwas.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was sagen Sie Menschen, die sich nicht dafür interessieren?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich versuche nicht, jemanden zu überreden. Es hilft mehr, ein gutes Beispiel zu geben. Wenn Nachbarn sehen, dass es einfach ist und sogar Geld spart, machen sie oft von selbst mit. Und wer gar nicht mitmachen will, den lasse ich in Ruhe.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Würden Sie das alles wieder tun?",
    "p": 0.6,
    "r": "-8%"
@@ -393,6 +417,30 @@
   {
    "v": "de-DE-AmalaNeural",
    "t": "Ich versuche, so wenig Müll wie möglich zu machen. Ich gehe mit einer Stofftasche einkaufen und repariere kaputte Dinge, statt sie wegzuwerfen. Das gelingt mir nicht immer, aber mein Mülleimer ist inzwischen ziemlich klein geworden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie reagieren Kinder auf Ihre Aktionen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sehr positiv. Wir besuchen Schulen und zeigen, wie man aus alten Dingen etwas Neues machen kann. Die Kinder sind oft begeisterter als die Erwachsenen. Manche erzählen am nächsten Tag ihren Eltern, was sie gelernt haben, und dann ändert sich manchmal auch zu Hause etwas.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was sagen Sie Menschen, die sich nicht dafür interessieren?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich versuche nicht, jemanden zu überreden. Es hilft mehr, ein gutes Beispiel zu geben. Wenn Nachbarn sehen, dass es einfach ist und sogar Geld spart, machen sie oft von selbst mit. Und wer gar nicht mitmachen will, den lasse ich in Ruhe.",
    "p": 0.6,
    "r": "-8%"
   },

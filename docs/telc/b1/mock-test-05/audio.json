@@ -236,6 +236,30 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie wichtig ist Ihre Familie für das Restaurant?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ohne sie würde es nicht funktionieren. Meine Frau kümmert sich um die Bestellungen und die Buchhaltung, mein Bruder steht manchmal in der Küche. Auch die Kinder helfen am Wochenende mit, auch wenn sie das nicht immer begeistert macht. Aber so lernen sie früh, was Arbeit bedeutet.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche Fehler sollte man als Gastronom vermeiden?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Man sollte nicht zu viel auf einmal wollen. Viele eröffnen ein großes Restaurant und merken zu spät, dass sie nicht genug Gäste haben. Besser ist es, klein zu beginnen und langsam zu wachsen. Und man sollte immer auf die Meinung der Gäste hören, auch wenn sie manchmal kritisch ist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Gibt es etwas, das Sie besonders stolz macht?",
    "p": 0.6,
    "r": "-8%"
@@ -393,6 +417,30 @@
   {
    "v": "de-DE-ConradNeural",
    "t": "Ehrlich gesagt nur wenig. Wir schließen aber zwei Wochen im August, dann fahren wir alle gemeinsam nach Italien zu meiner Mutter. Dort schaue ich mir auch an, wie man in anderen Restaurants arbeitet, und bringe neue Ideen mit.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie wichtig ist Ihre Familie für das Restaurant?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ohne sie würde es nicht funktionieren. Meine Frau kümmert sich um die Bestellungen und die Buchhaltung, mein Bruder steht manchmal in der Küche. Auch die Kinder helfen am Wochenende mit, auch wenn sie das nicht immer begeistert macht. Aber so lernen sie früh, was Arbeit bedeutet.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche Fehler sollte man als Gastronom vermeiden?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Man sollte nicht zu viel auf einmal wollen. Viele eröffnen ein großes Restaurant und merken zu spät, dass sie nicht genug Gäste haben. Besser ist es, klein zu beginnen und langsam zu wachsen. Und man sollte immer auf die Meinung der Gäste hören, auch wenn sie manchmal kritisch ist.",
    "p": 0.6,
    "r": "-8%"
   },

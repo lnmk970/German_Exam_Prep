@@ -212,6 +212,30 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Welche Rolle spielen die Lehrkräfte?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Eine sehr große. Gute Lehrer motivieren die Teilnehmer und erklären Grammatik so, dass man sie versteht. Wir achten bei der Auswahl darauf, dass sie Erfahrung mit Erwachsenen haben. Wer nur mit Kindern gearbeitet hat, braucht oft ein bisschen Zeit, um den richtigen Ton zu finden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was lernt man außer der Sprache?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Man lernt viel über das Leben in Deutschland, zum Beispiel wie man zum Arzt geht, eine Wohnung sucht oder mit Behörden spricht. Das ist für viele fast so wichtig wie die Grammatik. Außerdem lernen die Teilnehmer, wie man selbstständig übt, und das hilft ihnen auch nach dem Kurs.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Haben Sie einen Tipp für die Motivation?",
    "p": 0.6,
    "r": "-8%"
@@ -345,6 +369,30 @@
   {
    "v": "de-DE-ConradNeural",
    "t": "Das meiste läuft über Empfehlungen von Freunden und Kollegen. Dazu kommen unser Programmheft, das wir zweimal im Jahr verschicken, und natürlich unsere Internetseite. Außerdem gibt es im Herbst einen Tag der offenen Tür.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche Rolle spielen die Lehrkräfte?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Eine sehr große. Gute Lehrer motivieren die Teilnehmer und erklären Grammatik so, dass man sie versteht. Wir achten bei der Auswahl darauf, dass sie Erfahrung mit Erwachsenen haben. Wer nur mit Kindern gearbeitet hat, braucht oft ein bisschen Zeit, um den richtigen Ton zu finden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was lernt man außer der Sprache?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Man lernt viel über das Leben in Deutschland, zum Beispiel wie man zum Arzt geht, eine Wohnung sucht oder mit Behörden spricht. Das ist für viele fast so wichtig wie die Grammatik. Außerdem lernen die Teilnehmer, wie man selbstständig übt, und das hilft ihnen auch nach dem Kurs.",
    "p": 0.6,
    "r": "-8%"
   },

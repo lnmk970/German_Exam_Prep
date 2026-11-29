@@ -236,6 +236,30 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Gibt es Trainer, die Sie als Vorbild sehen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ja, meinen eigenen Trainer von früher. Er war streng, aber immer fair. Er hat mir beigebracht, dass man auch verlieren können muss. Diesen Satz sage ich bis heute zu meinen Kindern, wenn sie nach einem Spiel enttäuscht sind und glauben, alles sei schlecht gelaufen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie feiern Sie Erfolge mit der Mannschaft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Nach einem wichtigen Spiel gehen wir alle zusammen zur Eisdiele. Das ist seit Jahren eine Tradition. Die Eltern bezahlen abwechselnd, und die Kinder dürfen sich ein Eis aussuchen. Auch wenn wir verloren haben, bekommen sie eins, denn der Spaß steht bei uns immer im Vordergrund.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Was möchten Sie Eltern sagen?",
    "p": 0.6,
    "r": "-8%"
@@ -393,6 +417,30 @@
   {
    "v": "de-DE-ConradNeural",
    "t": "Die meisten sind sehr nett und kommen am Wochenende zu den Spielen. Sie bringen Kuchen und Getränke mit und feuern die Kinder an. Manchmal sind einige Eltern etwas zu ehrgeizig, aber mit einem Gespräch lässt sich das meistens klären.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gibt es Trainer, die Sie als Vorbild sehen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ja, meinen eigenen Trainer von früher. Er war streng, aber immer fair. Er hat mir beigebracht, dass man auch verlieren können muss. Diesen Satz sage ich bis heute zu meinen Kindern, wenn sie nach einem Spiel enttäuscht sind und glauben, alles sei schlecht gelaufen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie feiern Sie Erfolge mit der Mannschaft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Nach einem wichtigen Spiel gehen wir alle zusammen zur Eisdiele. Das ist seit Jahren eine Tradition. Die Eltern bezahlen abwechselnd, und die Kinder dürfen sich ein Eis aussuchen. Auch wenn wir verloren haben, bekommen sie eins, denn der Spaß steht bei uns immer im Vordergrund.",
    "p": 0.6,
    "r": "-8%"
   },

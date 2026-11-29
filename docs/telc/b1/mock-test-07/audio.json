@@ -224,6 +224,30 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie wichtig sind Zeugnisse für Sie?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Sie sind wichtig, aber nicht das Wichtigste. Mich interessiert mehr, was jemand kann und wie er mit anderen umgeht. Schlechte Noten sind für mich kein Grund, jemanden abzulehnen, wenn er motiviert ist. Eine Chance bekommt bei uns jeder, der ehrlich über seine Schwächen spricht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie lange bleiben Mitarbeiter durchschnittlich bei Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Die meisten bleiben viele Jahre. Wir haben Kollegen, die seit der Ausbildung bei uns arbeiten. Das liegt, glaube ich, am guten Betriebsklima. Wir feiern gemeinsam Geburtstage, machen einen Betriebsausflug im Sommer und haben im Dezember eine kleine Weihnachtsfeier für alle.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Was wünschen Sie sich von Bewerbern?",
    "p": 0.6,
    "r": "-8%"
@@ -369,6 +393,30 @@
   {
    "v": "de-DE-KillianNeural",
    "t": "Ich lerne jeden Tag neue Menschen kennen und sehe, wie sie sich entwickeln. Wenn ein junger Mensch nach drei Jahren seine Prüfung besteht und stolz sein Zeugnis zeigt, ist das für mich der schönste Moment.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie wichtig sind Zeugnisse für Sie?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Sie sind wichtig, aber nicht das Wichtigste. Mich interessiert mehr, was jemand kann und wie er mit anderen umgeht. Schlechte Noten sind für mich kein Grund, jemanden abzulehnen, wenn er motiviert ist. Eine Chance bekommt bei uns jeder, der ehrlich über seine Schwächen spricht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie lange bleiben Mitarbeiter durchschnittlich bei Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Die meisten bleiben viele Jahre. Wir haben Kollegen, die seit der Ausbildung bei uns arbeiten. Das liegt, glaube ich, am guten Betriebsklima. Wir feiern gemeinsam Geburtstage, machen einen Betriebsausflug im Sommer und haben im Dezember eine kleine Weihnachtsfeier für alle.",
    "p": 0.6,
    "r": "-8%"
   },

@@ -224,6 +224,30 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Haben Sie Dinge entdeckt, die Sie vorher nie bemerkt haben?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ja, viele. Ich sehe jetzt, wie schön die Häuser in meiner Straße sind, und ich kenne die Namen vieler Bäume im Park. Früher habe ich beim Gehen immer auf das Display geschaut. Jetzt hebe ich den Kopf und merke, wie viel um mich herum passiert.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was ist mit Fotos und Erinnerungen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich habe eine kleine Kamera, die ich mitnehme, wenn es sich lohnt. Die Bilder drucke ich später aus und klebe sie in ein Album. Das ist mehr Arbeit, aber ich schaue die Bilder viel öfter an als früher die Tausenden auf dem Telefon, die ich nie wieder gesehen habe.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Was möchten Sie anderen mit auf den Weg geben?",
    "p": 0.6,
    "r": "-8%"
@@ -369,6 +393,30 @@
   {
    "v": "de-DE-ConradNeural",
    "t": "Im Unterricht hat sich nicht viel geändert. Ich bereite meine Stunden am Computer vor und drucke die Blätter in der Schule aus. Im Klassenzimmer lasse ich allerdings die Handys der Schüler während des Unterrichts in einer Kiste liegen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Haben Sie Dinge entdeckt, die Sie vorher nie bemerkt haben?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ja, viele. Ich sehe jetzt, wie schön die Häuser in meiner Straße sind, und ich kenne die Namen vieler Bäume im Park. Früher habe ich beim Gehen immer auf das Display geschaut. Jetzt hebe ich den Kopf und merke, wie viel um mich herum passiert.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was ist mit Fotos und Erinnerungen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich habe eine kleine Kamera, die ich mitnehme, wenn es sich lohnt. Die Bilder drucke ich später aus und klebe sie in ein Album. Das ist mehr Arbeit, aber ich schaue die Bilder viel öfter an als früher die Tausenden auf dem Telefon, die ich nie wieder gesehen habe.",
    "p": 0.6,
    "r": "-8%"
   },

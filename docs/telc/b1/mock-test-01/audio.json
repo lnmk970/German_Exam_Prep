@@ -224,6 +224,30 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Was bedeutet Ihnen Ihr Beruf persönlich?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sehr viel. Ich habe mir meinen Betrieb Stück für Stück aufgebaut, und ich bin stolz darauf. Wenn ich morgens die Werkstatt aufschließe, freue ich mich auf den Tag. Das war nicht immer so, vor allem in den ersten Jahren, als das Geld knapp war und ich viel Unsicherheit hatte.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche Fähigkeiten braucht man als Tischlerin?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Man braucht Geduld und ein gutes Auge für Maße. Mathematik ist wichtig, weil man viel rechnen muss. Außerdem sollte man mit Kunden sprechen können, denn viele wissen am Anfang nicht genau, was sie wollen. Dann hilft es, Fragen zu stellen und Beispiele zu zeigen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Möchten Sie noch etwas sagen?",
    "p": 0.6,
    "r": "-8%"
@@ -369,6 +393,30 @@
   {
    "v": "de-DE-AmalaNeural",
    "t": "Ja, natürlich. Wir haben eine Maschine, die Holz nach dem Computerplan zuschneidet, das spart viel Zeit. Aber das Feine, zum Beispiel Verbindungen und die Oberfläche, machen wir nach wie vor von Hand. Gerade die Kunden schätzen das, weil jedes Stück am Ende ein Einzelstück ist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was bedeutet Ihnen Ihr Beruf persönlich?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sehr viel. Ich habe mir meinen Betrieb Stück für Stück aufgebaut, und ich bin stolz darauf. Wenn ich morgens die Werkstatt aufschließe, freue ich mich auf den Tag. Das war nicht immer so, vor allem in den ersten Jahren, als das Geld knapp war und ich viel Unsicherheit hatte.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche Fähigkeiten braucht man als Tischlerin?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Man braucht Geduld und ein gutes Auge für Maße. Mathematik ist wichtig, weil man viel rechnen muss. Außerdem sollte man mit Kunden sprechen können, denn viele wissen am Anfang nicht genau, was sie wollen. Dann hilft es, Fragen zu stellen und Beispiele zu zeigen.",
    "p": 0.6,
    "r": "-8%"
   },

@@ -224,6 +224,30 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie bereiten Sie sich auf eine neue Reise vor?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zuerst lese ich Bücher und Blogs über das Land. Dann schaue ich mir an, was für Kleidung ich brauche und welche Impfungen sinnvoll sind. Ich packe immer nur einen Rucksack, denn ich möchte nicht zu viel tragen. Das Wichtigste ist eine gute Karte, auch auf dem Handy.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was war Ihr schönster Moment auf Reisen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das war in einem kleinen Dorf in den Bergen. Eine Familie hat mich zum Essen eingeladen, obwohl wir uns kaum verstehen konnten. Wir haben den ganzen Abend gelacht, getanzt und gegessen. Solche Begegnungen sind für mich viel mehr wert als jede Sehenswürdigkeit.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Haben Sie ein Lieblingsland?",
    "p": 0.6,
    "r": "-8%"
@@ -369,6 +393,30 @@
   {
    "v": "de-DE-AmalaNeural",
    "t": "Meine Familie und meinen Hund. Wir telefonieren fast jeden Sonntag, und meine Schwester schickt mir Fotos aus dem Garten. Manchmal vermisse ich auch einfach mein eigenes Bett, ehrlich gesagt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie bereiten Sie sich auf eine neue Reise vor?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zuerst lese ich Bücher und Blogs über das Land. Dann schaue ich mir an, was für Kleidung ich brauche und welche Impfungen sinnvoll sind. Ich packe immer nur einen Rucksack, denn ich möchte nicht zu viel tragen. Das Wichtigste ist eine gute Karte, auch auf dem Handy.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was war Ihr schönster Moment auf Reisen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das war in einem kleinen Dorf in den Bergen. Eine Familie hat mich zum Essen eingeladen, obwohl wir uns kaum verstehen konnten. Wir haben den ganzen Abend gelacht, getanzt und gegessen. Solche Begegnungen sind für mich viel mehr wert als jede Sehenswürdigkeit.",
    "p": 0.6,
    "r": "-8%"
   },

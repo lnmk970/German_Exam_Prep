@@ -212,6 +212,30 @@
   },
   {
    "v": "de-DE-KatjaNeural",
+   "t": "Wie funktioniert das Zusammenleben mit Ihren Mitbewohnern?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Gut, wir haben einen Putzplan und kochen am Sonntag meistens zusammen. Natürlich gibt es manchmal kleine Probleme, zum Beispiel wenn das Bad lange besetzt ist. Aber wir sprechen offen darüber, und bisher haben wir immer eine Lösung gefunden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie finanzieren Sie Ihr Leben in München?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich bekomme etwas Geld von meinen Eltern und arbeite zehn Stunden pro Woche in einer Bibliothek. Das reicht, wenn ich vorsichtig bin. Im Supermarkt kaufe ich meistens günstige Angebote, und auf Reisen verzichte ich zurzeit lieber, weil das Geld sonst nicht reicht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
    "t": "Gibt es auch Nachteile?",
    "p": 0.6,
    "r": "-8%"
@@ -345,6 +369,30 @@
   {
    "v": "de-DE-AmalaNeural",
    "t": "Ich treffe mich oft mit Freundinnen aus dem Kurs, und wir kochen zusammen. Am Wochenende gehe ich gern im Englischen Garten spazieren. Außerdem habe ich angefangen, im Chor der Universität zu singen, weil ich dort viele Leute kennenlerne.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie funktioniert das Zusammenleben mit Ihren Mitbewohnern?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Gut, wir haben einen Putzplan und kochen am Sonntag meistens zusammen. Natürlich gibt es manchmal kleine Probleme, zum Beispiel wenn das Bad lange besetzt ist. Aber wir sprechen offen darüber, und bisher haben wir immer eine Lösung gefunden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie finanzieren Sie Ihr Leben in München?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich bekomme etwas Geld von meinen Eltern und arbeite zehn Stunden pro Woche in einer Bibliothek. Das reicht, wenn ich vorsichtig bin. Im Supermarkt kaufe ich meistens günstige Angebote, und auf Reisen verzichte ich zurzeit lieber, weil das Geld sonst nicht reicht.",
    "p": 0.6,
    "r": "-8%"
   },
