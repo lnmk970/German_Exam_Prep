@@ -1,0 +1,1179 @@
+{
+ "n": 14,
+ "theme": "Nachbarschaft und Ehrenamt",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Am Samstag findet im Hof der Lindenstraße 12 das jährliche Nachbarschaftsfest statt. Jede Familie bringt etwas zu essen mit, Getränke gibt es vor Ort. Für die Kinder organisiert eine Studentin Spiele und eine Schatzsuche. Wer Musik machen möchte, kann sich bis Mittwoch bei Frau Kaya melden. Bei Regen wird das Fest auf den Sonntag verschoben.</p><p><b>2</b>&nbsp; Die Stadtbibliothek sucht Freiwillige, die Kindern im Grundschulalter vorlesen. Die Lesepaten kommen einmal pro Woche für eine Stunde und lesen in kleinen Gruppen. Vorkenntnisse sind nicht nötig, eine kurze Schulung zeigt, wie man spannend vorliest. Geld gibt es dafür nicht, dafür bekommt jeder Helfer am Ende ein Zertifikat.</p><p><b>3</b>&nbsp; Der Verein Brücke begleitet Menschen, die neu in der Stadt sind, zu Ämtern und Ärzten. Die Begleiter helfen beim Ausfüllen von Formularen und übersetzen, wenn es nötig ist. Das Angebot ist kostenlos, nur eine Anmeldung ist erforderlich. Beratungszeiten sind montags und donnerstags von 14 bis 17 Uhr im Bürgerhaus.</p><p><b>4</b>&nbsp; Im Bürgerhaus gibt es jeden ersten Samstag im Monat eine Kleidertauschbörse. Man bringt bis zu zehn saubere Kleidungsstücke mit und kann dafür andere mitnehmen. Geld wird nicht verlangt. Was übrig bleibt, wird an eine soziale Einrichtung gespendet. Der Eintritt ist frei, Kaffee gibt es gegen eine kleine Spende.</p><p><b>5</b>&nbsp; Wegen einer Baustelle in der Schulstraße gelten ab Montag neue Regeln für Autofahrer. Die Straße wird zur Einbahnstraße, und die Parkplätze vor der Schule fallen weg. Eltern sollen ihre Kinder deshalb nach Möglichkeit zu Fuß bringen. Die Stadt richtet an der Ecke Marktstraße einen Haltepunkt für Elterntaxis ein.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Deutschkurs für Senioren<br><b>b</b>&nbsp; Fest im Hof mit Essen und Spielen<br><b>c</b>&nbsp; Neue Verkehrsregeln vor der Schule<br><b>d</b>&nbsp; Einladung zum Chorfest<br><b>e</b>&nbsp; Begleitung zu Ämtern und Ärzten<br><b>f</b>&nbsp; Neue Spielgeräte im Park<br><b>g</b>&nbsp; Kleidung tauschen statt kaufen<br><b>h</b>&nbsp; Hilfe bei der Wohnungssuche<br><b>i</b>&nbsp; Freiwillige zum Vorlesen gesucht<br><b>j</b>&nbsp; Straßenfest wegen Regen abgesagt</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "b",
+     "why": "Passt zu „Fest im Hof mit Essen und Spielen“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "i",
+     "why": "Passt zu „Freiwillige zum Vorlesen gesucht“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "e",
+     "why": "Passt zu „Begleitung zu Ämtern und Ärzten“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "g",
+     "why": "Passt zu „Kleidung tauschen statt kaufen“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "c",
+     "why": "Passt zu „Neue Verkehrsregeln vor der Schule“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Nach dem Unfall kam die Hilfe</p><p>Anna Berger, 34, Mutter von zwei Kindern, erinnert sich genau an den Moment. Es war ein Dienstag im Februar, es hatte geschneit, und sie war mit zwei Einkaufstüten auf dem Weg ins Haus. Auf der letzten Treppenstufe rutschte sie aus und stürzte. Das Bein war gebrochen. „Ich lag da und dachte nur: Wer holt jetzt die Kinder aus dem Kindergarten?“</p><p>Die Antwort kam schneller, als sie dachte. Ihre Nachbarin Frau Roth hatte den Sturz aus dem Fenster gesehen und rief sofort den Krankenwagen. Während Anna im Krankenhaus war, holte ein anderer Nachbar, Herr Demir, die Kinder ab und gab ihnen Abendessen. Am nächsten Tag schrieb jemand eine Nachricht in die Hausgruppe im Internet, in der sonst nur über Mülltonnen und Fahrräder gesprochen wurde.</p><p>Innerhalb eines Tages hatten die Nachbarn einen Plan gemacht. Jeder Tag der Woche hatte einen Verantwortlichen: Montags kochte Familie Roth, dienstags brachte ein Student die Kinder zur Schule, mittwochs ging eine Rentnerin einkaufen. Anna musste nichts organisieren. Ihr Mann, der als Fahrer oft bis spätabends unterwegs ist, konnte in Ruhe weiterarbeiten.</p><p>Besonders berührt hat Anna, dass auch Menschen halfen, mit denen sie bisher kaum gesprochen hatte. Ein älterer Herr aus dem vierten Stock, den sie nur vom Sehen kannte, brachte jeden Freitag selbst gebackenen Kuchen. „Er sagte, er habe sonst niemanden zum Backen“, erzählt sie. „Ich glaube, es hat ihm genauso viel gegeben wie mir.“</p><p>Nach acht Wochen konnte Anna wieder ohne Krücken gehen. Zum Dank lud sie das ganze Haus zu einem Essen im Hof ein. Mehr als dreißig Nachbarn kamen. Bei dieser Gelegenheit schlug jemand vor, die Hausgruppe nicht aufzulösen, sondern dauerhaft zu nutzen. Seitdem melden sich dort Menschen, die ein Werkzeug brauchen oder jemanden suchen, der für einen Tag auf eine Katze aufpasst.</p><p>Inzwischen hat Anna selbst eine Aufgabe übernommen. Zweimal im Monat bietet sie einen Spieleabend für Kinder an, damit andere Eltern einmal in Ruhe ausgehen können. „Man bekommt so viel zurück“, sagt sie. „Wenn ich daran denke, wie klein der Anfang war, bin ich immer noch erstaunt.“</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Was ist Anna Berger passiert?",
+     "opts": [
+      "Sie hat sich beim Einkaufen auf der Straße verletzt.",
+      "Sie ist im Hausflur gestürzt und hat sich das Bein gebrochen.",
+      "Sie ist auf einer Treppe vor dem Haus ausgerutscht."
+     ],
+     "key": "c",
+     "why": "Auf der letzten Treppenstufe, Bein gebrochen."
+    },
+    {
+     "id": "l7",
+     "q": "Wer hat zuerst geholfen?",
+     "opts": [
+      "Eine Nachbarin hat den Krankenwagen gerufen.",
+      "Ihr Mann hat die Kinder abgeholt.",
+      "Der Kindergarten hat die Familie angerufen."
+     ],
+     "key": "a",
+     "why": "Frau Roth rief den Krankenwagen."
+    },
+    {
+     "id": "l8",
+     "q": "Wie wurde die Hilfe organisiert?",
+     "opts": [
+      "Anna hat einen genauen Plan geschrieben.",
+      "Die Nachbarn haben die Tage unter sich aufgeteilt.",
+      "Eine Sozialarbeiterin hat die Helfer vermittelt."
+     ],
+     "key": "b",
+     "why": "Jeder Tag hatte einen Verantwortlichen."
+    },
+    {
+     "id": "l9",
+     "q": "Warum hat Anna die Hilfe des älteren Herrn besonders gefreut?",
+     "opts": [
+      "Er kannte sie schon lange gut.",
+      "Er wollte dafür bezahlt werden.",
+      "Er half, obwohl sie sich kaum kannten."
+     ],
+     "key": "c",
+     "why": "Sie kannten sich nur vom Sehen."
+    },
+    {
+     "id": "l10",
+     "q": "Was geschah nach der Genesung?",
+     "opts": [
+      "Die Hausgruppe wurde aufgelöst.",
+      "Die Gruppe blieb bestehen und wird weiter genutzt.",
+      "Anna zog in ein anderes Haus."
+     ],
+     "key": "b",
+     "why": "Die Gruppe wurde dauerhaft genutzt."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Seniorenhilfe Zuhause: Unsere Helfer gehen für ältere Menschen einkaufen, begleiten sie zum Arzt und erledigen kleine Aufgaben im Haushalt. Anruf genügt, die Hilfe ist kostenlos. Sie finden uns in der Marktstraße 11, Telefon 0221 / 43 90 93. Wir nehmen uns Zeit für Ihre Fragen und erklären alles in Ruhe.</p><p><b>b</b>&nbsp; Reparaturcafé Flick & Fix: Jeden Samstag reparieren Freiwillige gemeinsam mit Ihnen defekte Elektrogeräte, Fahrräder und Kleidung. Werkzeug ist vorhanden, Spenden willkommen. Besuchen Sie uns in der Kirchgasse 19 oder rufen Sie an unter 030 / 53 92 56. Zahlung ist bar oder mit EC-Karte möglich, eine Quittung bekommen Sie immer.</p><p><b>c</b>&nbsp; Notfall-Kinderbetreuung Löwenzahn: Wenn die Betreuung ausfällt, springen wir kurzfristig ein. Kinder von 2 bis 10 Jahren, auch am frühen Morgen, Anmeldung telefonisch. Unsere Adresse: Mühlenweg 18. Rückfragen beantworten wir gern am Telefon unter 069 / 50 50 51. Wir freuen uns auf Ihren Besuch und auf Ihre Anfragen.</p><p><b>d</b>&nbsp; Sprachcafé International: Jeden Donnerstag treffen sich Menschen zum Deutschsprechen bei Kaffee und Kuchen. Keine Anmeldung nötig, alle Niveaus willkommen. Kommen Sie einfach vorbei, wir sind in der Schillerstraße 26 zu finden, Telefon 0241 / 43 23 56. Gern beantworten wir Ihnen alle weiteren Fragen persönlich.</p><p><b>e</b>&nbsp; Fahrradwerkstatt Selbsthilfe: Sie reparieren Ihr Rad selbst, wir geben Werkzeug und Tipps. Dienstags und freitags von 16 bis 19 Uhr, Ersatzteile zum Selbstkostenpreis. Sie finden uns in der Hauptstraße 26, Telefon 0211 / 46 74 62. Vor dem Haus gibt es genug Parkplätze, und die Bushaltestelle ist nur zwei Minuten entfernt.</p><p><b>f</b>&nbsp; Mittagstisch im Seniorentreff: Warmes Essen von Montag bis Freitag um 12 Uhr für Menschen ab 60. Preis 4 Euro, Anmeldung bis 10 Uhr am Vortag. Besuchen Sie uns in der Gartenweg 35 oder rufen Sie an unter 069 / 58 23 99. Der Eingang ist barrierefrei, und unser Team hilft Ihnen gern weiter.</p><p><b>g</b>&nbsp; Umzugshelfer Studenten: Kräftige Studenten tragen Möbel und Kartons, auf Wunsch mit eigenem Transporter. Stundenpreis 15 Euro pro Person, Buchung online. Unsere Adresse: Bahnhofstraße 32. Rückfragen beantworten wir gern am Telefon unter 069 / 45 36 42. Wir nehmen uns Zeit für Ihre Fragen und erklären alles in Ruhe.</p><p><b>h</b>&nbsp; Leihladen Alles Mögliche: Leihen Sie Werkzeug, Bohrmaschinen, Leitern und Zelte für ein Wochenende. Mitgliedschaft 10 Euro im Jahr, danach ist das Ausleihen kostenlos. Kommen Sie einfach vorbei, wir sind in der Ringstraße 33 zu finden, Telefon 0221 / 45 27 29. Zahlung ist bar oder mit EC-Karte möglich, eine Quittung bekommen Sie immer.</p><p><b>i</b>&nbsp; Gemeinschaftsgarten Grüne Oase: Hobbygärtner ohne eigenen Garten bauen gemeinsam Gemüse an. Beete können für die Saison gemietet werden, Gerätehaus vorhanden. Sie finden uns in der Kirchgasse 6, Telefon 0211 / 46 27 14. Wir freuen uns auf Ihren Besuch und auf Ihre Anfragen.</p><p><b>j</b>&nbsp; Mieterschutzverein: Beratung bei Mieterhöhung, Nebenkostenabrechnung und Streit mit dem Vermieter. Sprechstunde dienstags 17 bis 19 Uhr, Mitglieder kostenlos. Besuchen Sie uns in der Bahnhofstraße 9 oder rufen Sie an unter 0211 / 44 19 48. Gern beantworten wir Ihnen alle weiteren Fragen persönlich.</p><p><b>k</b>&nbsp; Blutspendedienst: Termine im Bürgerhaus am 12. und 13. des Monats von 15 bis 20 Uhr. Bitte Ausweis mitbringen. Für Spender gibt es einen kleinen Imbiss. Unsere Adresse: Mühlenweg 47. Rückfragen beantworten wir gern am Telefon unter 0221 / 42 68 71. Vor dem Haus gibt es genug Parkplätze, und die Bushaltestelle ist nur zwei Minuten entfernt.</p><p><b>l</b>&nbsp; Tafel Lebensmittelausgabe: Frische Lebensmittel für Menschen mit geringem Einkommen, ausgegeben jeden Mittwoch von 14 bis 16 Uhr. Bitte Berechtigungskarte mitbringen. Kommen Sie einfach vorbei, wir sind in der Lindenstraße 38 zu finden, Telefon 0241 / 41 76 14. Der Eingang ist barrierefrei, und unser Team hilft Ihnen gern weiter.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Ihre Waschmaschine ist kaputt, aber ein Techniker wäre zu teuer. Sie würden sie gern mit Hilfe selbst reparieren.",
+     "letters": "abcdefghijklx",
+     "key": "b",
+     "why": "Passt zu Anzeige b."
+    },
+    {
+     "id": "l12",
+     "q": "Ihre Mutter ist 82 und kann nicht mehr allein einkaufen gehen.",
+     "letters": "abcdefghijklx",
+     "key": "a",
+     "why": "Passt zu Anzeige a."
+    },
+    {
+     "id": "l13",
+     "q": "Sie sind alleinerziehend und haben morgen früh einen wichtigen Termin, aber niemand passt auf Ihr Kind auf.",
+     "letters": "abcdefghijklx",
+     "key": "c",
+     "why": "Passt zu Anzeige c."
+    },
+    {
+     "id": "l14",
+     "q": "Sie möchten mit Nachbarn Deutsch üben, am liebsten bei einer Tasse Kaffee und ohne Anmeldung.",
+     "letters": "abcdefghijklx",
+     "key": "d",
+     "why": "Passt zu Anzeige d."
+    },
+    {
+     "id": "l15",
+     "q": "Sie brauchen für ein Wochenende eine Bohrmaschine, möchten aber keine kaufen.",
+     "letters": "abcdefghijklx",
+     "key": "h",
+     "why": "Passt zu Anzeige h."
+    },
+    {
+     "id": "l16",
+     "q": "Sie ziehen nächste Woche um und suchen kräftige Helfer für den Transport.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    },
+    {
+     "id": "l17",
+     "q": "Sie haben wenig Geld und suchen eine Möglichkeit, günstig an frische Lebensmittel zu kommen.",
+     "letters": "abcdefghijklx",
+     "key": "l",
+     "why": "Passt zu Anzeige l."
+    },
+    {
+     "id": "l18",
+     "q": "Sie möchten Gemüse anbauen, haben aber selbst keinen Garten.",
+     "letters": "abcdefghijklx",
+     "key": "i",
+     "why": "Passt zu Anzeige i."
+    },
+    {
+     "id": "l19",
+     "q": "Sie möchten einen Nähkurs besuchen und suchen einen günstigen Anbieter.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l20",
+     "q": "Sie wollen nach 22 Uhr noch warm essen gehen und suchen ein Restaurant in der Nähe.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Frau Kaya,</p><p>mein Name ist Mehmet Aydin, und ich wohne seit einem Jahr im Haus Lindenstraße 12. Ich habe gelesen, (21) Sie am Samstag ein Nachbarschaftsfest organisieren. Gern möchte ich (22) helfen. Ich kann am Vormittag Tische und Stühle aufbauen und nachmittags beim Getränkestand (23). Wenn es Ihnen recht ist, bringe ich auch einen großen Salat (24). Leider kenne ich die anderen Nachbarn noch nicht so gut, (25) würde ich mich freuen, sie bei dieser Gelegenheit kennenzulernen. Könnten Sie mir bitte sagen, (26) Uhr ich am Samstag da sein soll? Ich habe in der Zeit (27) einem Café gearbeitet und bin das Arbeiten mit Menschen (28). Meine Handynummer ist 0151 555 1234, Sie können mich jederzeit anrufen. Ich bedanke mich im Voraus (29) Ihre Antwort und freue mich auf das Fest. Es wäre schön, (30) das Wetter gut ist.</p><p>Mit freundlichen Grüßen<br>Mehmet Aydin</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "ob",
+      "wenn",
+      "dass"
+     ],
+     "key": "c",
+     "why": "lesen, dass …"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "Sie",
+      "Ihnen",
+      "Ihr"
+     ],
+     "key": "b",
+     "why": "helfen + Dativ."
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "hilft",
+      "geholfen",
+      "helfen"
+     ],
+     "key": "c",
+     "why": "Modalverb + Infinitiv."
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "bei",
+      "mit",
+      "für"
+     ],
+     "key": "b",
+     "why": "mitbringen: mit."
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "weil",
+      "obwohl",
+      "deshalb"
+     ],
+     "key": "c",
+     "why": "Folge: deshalb (Verb an Position 2)."
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "an",
+      "um",
+      "in"
+     ],
+     "key": "b",
+     "why": "um … Uhr."
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "in",
+      "bei",
+      "auf"
+     ],
+     "key": "a",
+     "why": "in einem Café arbeiten."
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "gewöhnt",
+      "gewohnt",
+      "gewohnen"
+     ],
+     "key": "b",
+     "why": "Ich bin das Arbeiten gewohnt."
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "über",
+      "für",
+      "um"
+     ],
+     "key": "b",
+     "why": "sich bedanken für."
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "dass",
+      "ob",
+      "wenn"
+     ],
+     "key": "c",
+     "why": "Es wäre schön, wenn … (Wunsch)."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Liebe Frau Roth,</p><p>ich schreibe Ihnen, weil ich mich bei Ihnen und allen anderen Nachbarn noch einmal richtig (31) möchte. Als ich im Februar gestürzt bin, war ich völlig (32). Ich hatte Angst, dass meine Kinder und mein Mann es nicht allein schaffen. Aber dann kam so viel Hilfe, dass ich es kaum (33) konnte. Das Essen, das Sie jeden Montag für uns gekocht haben, war nicht nur sehr lecker, sondern hat uns auch gezeigt, dass wir (34).. Ich habe mir schon überlegt, wie ich mich (35) kann. Deshalb möchte ich alle Nachbarn zu einem Essen im Hof (36). Es findet am 21. April statt, und ich würde mich sehr (37), wenn Sie kommen. Bringen Sie bitte nur Ihre gute Laune mit, (38) Essen und Getränke besorge ich selbst. Falls Sie jemanden mitbringen möchten, ist das kein Problem, geben Sie mir nur kurz (39), wie viele Personen es sind. Ich freue mich darauf, Sie bald wieder (40) zu sehen. Auch meine Kinder erzählen oft von Ihnen.</p><p>Herzliche Grüße<br>Anna Berger</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> bedanken &nbsp;·&nbsp; <b>b</b> verzweifelt &nbsp;·&nbsp; <b>c</b> glauben &nbsp;·&nbsp; <b>d</b> nicht allein &nbsp;·&nbsp; <b>e</b> revanchieren &nbsp;·&nbsp; <b>f</b> einladen &nbsp;·&nbsp; <b>g</b> freuen &nbsp;·&nbsp; <b>h</b> denn &nbsp;·&nbsp; <b>i</b> Bescheid &nbsp;·&nbsp; <b>j</b> gesund &nbsp;·&nbsp; <b>k</b> schnell &nbsp;·&nbsp; <b>l</b> oft &nbsp;·&nbsp; <b>m</b> nach &nbsp;·&nbsp; <b>n</b> lange &nbsp;·&nbsp; <b>o</b> bunt</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "a",
+     "why": "sich bedanken."
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "b",
+     "why": "war völlig verzweifelt."
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "c",
+     "why": "kaum glauben können."
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "d",
+     "why": "wir sind nicht allein."
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "e",
+     "why": "sich revanchieren (zurückgeben)."
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "f",
+     "why": "zu einem Essen einladen."
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "g",
+     "why": "ich würde mich freuen."
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "h",
+     "why": "Haupt-Nebensatz: denn Essen …"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "i",
+     "why": "Bescheid geben."
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "j",
+     "why": "gesund wiedersehen."
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie helfen Sie anderen?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Die Sprecherin geht mit der älteren Dame gemeinsam einkaufen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie bringt ihr das Essen und trinkt dann Tee."
+    },
+    {
+     "id": "h2",
+     "q": "Der Sprecher muss bei einem Notfall sofort zur Wache.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h3",
+     "q": "Die Sprecherin hilft regelmäßig jeden Samstag.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: nur wenn jemand Hilfe braucht."
+    },
+    {
+     "id": "h4",
+     "q": "Der Sprecher bekommt das Spielzeug für seine eigenen Kinder.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das Spielzeug bekommen arme Familien."
+    },
+    {
+     "id": "h5",
+     "q": "Die Sprecherin spendet Geld, weil sie wenig Zeit hat.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Der Verein wurde von Frau Özdemir und ihrem Mann gegründet.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "Am Anfang haben sich mehr als zwanzig Menschen gemeldet.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: zwölf Menschen"
+    },
+    {
+     "id": "h8",
+     "q": "Der Verein arbeitet nur in einem Stadtteil.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: vier Stadtteile"
+    },
+    {
+     "id": "h9",
+     "q": "Hilfe wird meistens innerhalb von zwei Tagen vermittelt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h10",
+     "q": "Die Helfer bekommen ein kleines Honorar.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: kein Geld."
+    },
+    {
+     "id": "h11",
+     "q": "Einige Menschen zögern, um Hilfe zu bitten.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h12",
+     "q": "Heute melden sich mehr Rentner als früher.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h13",
+     "q": "Die Stadt bezahlt die Miete des Vereinsbüros komplett.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: nur einen kleinen Zuschuss."
+    },
+    {
+     "id": "h14",
+     "q": "Der Verein besitzt einen Kleinbus für Fahrten zum Arzt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Das neue Nachbarschaftshaus ist schon eröffnet.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: muss noch renoviert werden."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Die Linie 7 fährt heute durchgehend.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie fährt nicht zwischen Bahnhof und Marktplatz."
+    },
+    {
+     "id": "h17",
+     "q": "Im Supermarkt gibt es Obst im Angebot.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h18",
+     "q": "Der Arzttermin wird auf Donnerstag verschoben.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h19",
+     "q": "Die Bibliothek ist ab März auch sonntags geöffnet.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: sonntags geschlossen"
+    },
+    {
+     "id": "h20",
+     "q": "Katrin bittet um Hilfe bei ihrem Umzug.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Freundin (du)",
+  "situation": "<p><b>Sie haben eine E-Mail von Ihrer Freundin Lena bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Hilfe beim Flohmarkt</p><p>Liebe/Lieber …,</p><p>stell dir vor, unser Haus organisiert am 18. Mai einen Flohmarkt im Hof, und ich habe mich als Helferin gemeldet! Wir verkaufen Kleidung, Spielzeug und Bücher, und der Erlös geht an das Tierheim. Hast du Lust, mir an dem Tag zu helfen? Wir brauchen jemanden, der Kaffee und Kuchen verkauft. Hast du vielleicht auch alte Sachen, die du spenden möchtest? Und noch etwas: Mein Auto ist leider kaputt. Könntest du mich morgens vielleicht abholen, damit wir die Tische gemeinsam transportieren? Schreib mir doch kurz, was du denkst. Liebe Grüße, Lena</p></div>",
+  "points": [
+   "Zusage oder Absage zur Hilfe",
+   "Kaffee und Kuchen: Was bringen Sie mit?",
+   "Spende alter Sachen",
+   "Abholen am Morgen"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "gern|komme|helfe|kann|leider|lust|dabei",
+   "kuchen|kaffee|backe|bringe|mitbringen|verkaufe",
+   "spende|sachen|bücher|kleidung|spielzeug|habe|alte",
+   "abholen|hole|auto|uhr|morgens|morgen|ich komme"
+  ],
+  "rg": "du"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Ehrenamt – Zeit für andere?</b></p><div class=\"text\"><p><b>Text A</b> · Monika Weber, 49, Verkäuferin</p><p>„Ich helfe seit fünf Jahren im Nachbarschaftsverein. Einmal pro Woche begleite ich ältere Menschen zum Arzt. Für mich ist das der beste Ausgleich zur Arbeit. Ich habe viele neue Freunde gefunden und fühle mich gebraucht. Ich kann jedem empfehlen, es einmal auszuprobieren.“</p></div><div class=\"text\"><p><b>Text B</b> · Stefan Voigt, 38, Ingenieur</p><p>„Ich arbeite oft zehn Stunden am Tag, und am Wochenende möchte ich Zeit für meine Familie haben. Für ein Ehrenamt habe ich keine Energie. Ich spende lieber Geld an eine Organisation, die das professionell macht. Ich glaube, dass Profis besser helfen können als Freiwillige.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie planen gemeinsam ein Hoffest</b> für Ihre Nachbarn. Besprechen Sie: Wann? · Essen und Getränke · Wer organisiert was? · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Liebe Lena, danke für deine Nachricht. Das ist eine tolle Idee! Ich helfe dir sehr gern am 18. Mai. Für den Kaffee- und Kuchenstand backe ich zu Hause einen Apfelkuchen und bringe auch eine große Thermoskanne mit. Alte Bücher und etwas Kinderspielzeug habe ich auch, die spende ich gern. Am Morgen hole ich dich um acht Uhr mit dem Auto ab, dann nehmen wir die Tische mit. Ich freue mich schon auf den Tag. Liebe Grüße, Manoj</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Frau Weber sagt, dass sie seit Jahren im Verein hilft, weil sie gern Menschen trifft. Ich kenne meine Nachbarn noch nicht so gut, aber ich möchte gern helfen. Hast du schon einmal ehrenamtlich gearbeitet?</p><p><b>Teil 3:</b> Ich schlage Samstag vor, weil dann viele Nachbarn Zeit haben. Wir feiern im Hof, und jeder bringt etwas zu essen mit. Ich besorge die Getränke, du fragst die Nachbarn.</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie helfen Sie anderen?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Ich bringe jede Woche einer älteren Dame aus unserem Haus das Essen. Sie hat Schwierigkeiten beim Gehen und kann kaum noch einkaufen. Das ist für mich nicht viel Arbeit, weil ich sowieso zum Supermarkt gehe. Wir sitzen dann oft noch eine halbe Stunde zusammen und trinken Tee. Sie erzählt wunderbare Geschichten aus ihrer Jugend.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Ich bin bei der Freiwilligen Feuerwehr. Wir treffen uns jeden Dienstagabend und üben. Im Notfall bekommen wir auf dem Handy eine Nachricht und müssen sofort zur Wache. Das kann auch mitten in der Nacht sein. Mein Chef weiß davon und erlaubt mir, früher zu gehen. Ohne diese Unterstützung wäre es unmöglich.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Ich helfe nicht regelmäßig, sondern nur, wenn jemand Hilfe braucht. Letzte Woche habe ich zum Beispiel einem Nachbarn geholfen, seine Wohnung zu streichen. Das hat Spaß gemacht, weil wir dabei viel geredet haben. Ich glaube, im Alltag fehlt oft nur jemand, der fragt, ob man etwas braucht.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Ich unterstütze einen Verein, der Spielzeug für Kinder sammelt. Einmal im Monat fahre ich mit meinem Auto durch die Stadt und hole die Kartons ab. Dann sortieren wir alles im Vereinsraum. Das Spielzeug bekommen Familien, die wenig Geld haben. Im Dezember gibt es dafür sogar ein kleines Fest, auf das ich mich schon freue.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Leider habe ich keine Zeit, um regelmäßig zu helfen, weil ich Vollzeit arbeite und zwei kleine Kinder habe. Aber ich spende jeden Monat Geld an eine Organisation, die Brunnen in Afrika baut. Das ist mein Weg, etwas Gutes zu tun. Vielleicht habe ich später mehr Zeit, wenn die Kinder größer sind.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Nachbarschaftshilfe. Frau Özdemir, Vorsitzende des Vereins „Gute Nachbarn“",
+   "html": "<div class=\"text\"><p>Frau Özdemir, Ihr Verein „Gute Nachbarn“ feiert dieses Jahr sein zehnjähriges Bestehen. Wie hat alles angefangen?</p><p>Ganz klein. Vor zehn Jahren haben mein Mann und ich gemerkt, dass in unserem Haus viele ältere Menschen allein leben. Wir haben einen Zettel an die Tür gehängt und gefragt, wer bei kleinen Dingen helfen kann. Innerhalb einer Woche haben sich zwölf Menschen gemeldet.</p><p>Und heute?</p><p>Heute haben wir etwa zweihundert aktive Mitglieder in vier Stadtteilen. Die meisten sind zwischen 30 und 60 Jahre alt. Wir haben auch einige junge Leute, die nach der Schule hineinschnuppern wollen.</p><p>Wie funktioniert die Hilfe konkret?</p><p>Wer Hilfe braucht, ruft in unserem Büro an oder schreibt eine Nachricht. Wir fragen, was benötigt wird, und suchen dann jemanden, der in der Nähe wohnt. Meistens finden wir innerhalb von zwei Tagen eine Lösung. Bei Notfällen geht es auch schneller.</p><p>Was sind die häufigsten Anfragen?</p><p>Einkaufen, Arztbesuche und Hilfe mit Formularen. Dann gibt es viele Anfragen für kleine Reparaturen, zum Beispiel eine Lampe aufhängen oder eine Tür einstellen. Manchmal braucht auch einfach jemand Gesellschaft für einen Spaziergang.</p><p>Kosten die Angebote etwas?</p><p>Nein, alles ist kostenlos. Wir finanzieren uns durch Mitgliedsbeiträge von zehn Euro im Jahr und durch Spenden von Firmen. Die Stadt gibt außerdem einen kleinen Zuschuss für das Büro.</p><p>Gibt es auch Probleme?</p><p>Ja, natürlich. Manche Menschen trauen sich nicht, nach Hilfe zu fragen, weil sie sich schämen. Andere wollen zu viel und sehen uns als billige Hausmeister. Da müssen wir freundlich, aber klar sein. Wir sagen dann, wofür wir da sind und wofür nicht.</p><p>Wie schwer ist es, Freiwillige zu finden?</p><p>Es wird schwieriger. Viele Menschen haben heute weniger Zeit, weil beide Partner arbeiten. Dafür melden sich mehr Rentner. Wir bieten auch kurze Einsätze an, damit man nicht gleich jede Woche kommen muss. Das hilft.</p><p>Was bekommen die Helfer dafür?</p><p>Kein Geld, aber viel Dank. Einmal im Jahr laden wir alle zu einem Fest ein, und wer will, bekommt eine kleine Schulung, zum Beispiel einen Erste-Hilfe-Kurs. Viele sagen mir, dass sie selbst am meisten profitieren, weil sie Kontakte knüpfen.</p><p>Was ist Ihre schönste Erfahrung?</p><p>Eine alte Dame, die wir drei Jahre lang betreut haben, hat uns in ihrem Testament eine Geldsumme hinterlassen. Davon haben wir einen Kleinbus gekauft, mit dem wir Menschen zu Ärzten fahren. Das war ein bewegender Moment.</p><p>Welche Pläne haben Sie für die Zukunft?</p><p>Wir möchten ein Nachbarschaftshaus eröffnen, in dem man sich treffen, essen und lernen kann. Die Stadt hat uns ein leeres Gebäude angeboten. Wir müssen es noch renovieren, und das kostet viel. Deshalb sammeln wir jetzt Spenden.</p><p>Und was würden Sie Menschen raten, die sich engagieren möchten?</p><p>Einfach anfangen, am besten mit etwas Kleinem. Wer einmal gesehen hat, wie dankbar die Menschen sind, bleibt meistens dabei. Und man sollte keine Angst haben, Fehler zu machen. Wir lernen alle dazu.</p><p>Vielen Dank für das Gespräch, Frau Özdemir.</p><p>Sehr gern. Und wer Interesse hat, kann uns einfach besuchen. Wir freuen uns über jeden, der vorbeikommt.</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Achtung, eine Durchsage der Verkehrsbetriebe: Wegen einer Baustelle fährt die Linie 7 heute zwischen Hauptbahnhof und Marktplatz nicht. Bitte benutzen Sie den Ersatzbus, der vor dem Bahnhof abfährt. Die Fahrt dauert etwa zehn Minuten länger als sonst. Wir bitten um Ihr Verständnis.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Liebe Kunden, heute im Supermarkt am Markt: Alle Milchprodukte sind bis Samstag um zwanzig Prozent reduziert. Frisches Obst aus der Region gibt es im Angebot, zum Beispiel Äpfel für nur einen Euro pro Kilo. Außerdem lädt unsere Bäckerei Sie zu einer kostenlosen Probe ein.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Hier ist die Praxis Dr. Brandt. Leider ist Ihr Termin am Mittwoch um zehn Uhr nicht möglich, weil Dr. Brandt an einem Kongress teilnimmt. Wir bieten Ihnen stattdessen Donnerstag um elf Uhr an. Bitte rufen Sie zurück, ob Ihnen der neue Termin passt.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Die Stadtbibliothek informiert: Ab dem ersten März gelten neue Öffnungszeiten. Montag bis Freitag öffnen wir von zehn bis neunzehn Uhr, samstags von zehn bis vierzehn Uhr. Neu ist, dass wir sonntags geschlossen haben. Bücher können Sie weiterhin jederzeit im Briefkasten zurückgeben.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Hallo, hier ist Katrin. Ich wollte dich fragen, ob du am Samstag Zeit hast, mir beim Umzug zu helfen. Mein Bruder fährt mit dem Transporter, wir treffen uns um neun Uhr vor meiner Wohnung. Danach lade ich alle zu einer Pizza ein. Ruf mich bitte zurück, danke!</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich bringe jede Woche einer älteren Dame aus unserem Haus das Essen. Sie hat Schwierigkeiten beim Gehen und kann kaum noch einkaufen. Das ist für mich nicht viel Arbeit, weil ich sowieso zum Supermarkt gehe. Wir sitzen dann oft noch eine halbe Stunde zusammen und trinken Tee. Sie erzählt wunderbare Geschichten aus ihrer Jugend.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich bin bei der Freiwilligen Feuerwehr. Wir treffen uns jeden Dienstagabend und üben. Im Notfall bekommen wir auf dem Handy eine Nachricht und müssen sofort zur Wache. Das kann auch mitten in der Nacht sein. Mein Chef weiß davon und erlaubt mir, früher zu gehen. Ohne diese Unterstützung wäre es unmöglich.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich helfe nicht regelmäßig, sondern nur, wenn jemand Hilfe braucht. Letzte Woche habe ich zum Beispiel einem Nachbarn geholfen, seine Wohnung zu streichen. Das hat Spaß gemacht, weil wir dabei viel geredet haben. Ich glaube, im Alltag fehlt oft nur jemand, der fragt, ob man etwas braucht.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ich unterstütze einen Verein, der Spielzeug für Kinder sammelt. Einmal im Monat fahre ich mit meinem Auto durch die Stadt und hole die Kartons ab. Dann sortieren wir alles im Vereinsraum. Das Spielzeug bekommen Familien, die wenig Geld haben. Im Dezember gibt es dafür sogar ein kleines Fest, auf das ich mich schon freue.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Leider habe ich keine Zeit, um regelmäßig zu helfen, weil ich Vollzeit arbeite und zwei kleine Kinder habe. Aber ich spende jeden Monat Geld an eine Organisation, die Brunnen in Afrika baut. Das ist mein Weg, etwas Gutes zu tun. Vielleicht habe ich später mehr Zeit, wenn die Kinder größer sind.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Frau Özdemir, Ihr Verein „Gute Nachbarn“ feiert dieses Jahr sein zehnjähriges Bestehen. Wie hat alles angefangen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ganz klein. Vor zehn Jahren haben mein Mann und ich gemerkt, dass in unserem Haus viele ältere Menschen allein leben. Wir haben einen Zettel an die Tür gehängt und gefragt, wer bei kleinen Dingen helfen kann. Innerhalb einer Woche haben sich zwölf Menschen gemeldet.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und heute?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Heute haben wir etwa zweihundert aktive Mitglieder in vier Stadtteilen. Die meisten sind zwischen 30 und 60 Jahre alt. Wir haben auch einige junge Leute, die nach der Schule hineinschnuppern wollen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie funktioniert die Hilfe konkret?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wer Hilfe braucht, ruft in unserem Büro an oder schreibt eine Nachricht. Wir fragen, was benötigt wird, und suchen dann jemanden, der in der Nähe wohnt. Meistens finden wir innerhalb von zwei Tagen eine Lösung. Bei Notfällen geht es auch schneller.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was sind die häufigsten Anfragen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Einkaufen, Arztbesuche und Hilfe mit Formularen. Dann gibt es viele Anfragen für kleine Reparaturen, zum Beispiel eine Lampe aufhängen oder eine Tür einstellen. Manchmal braucht auch einfach jemand Gesellschaft für einen Spaziergang.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Kosten die Angebote etwas?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nein, alles ist kostenlos. Wir finanzieren uns durch Mitgliedsbeiträge von zehn Euro im Jahr und durch Spenden von Firmen. Die Stadt gibt außerdem einen kleinen Zuschuss für das Büro.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gibt es auch Probleme?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, natürlich. Manche Menschen trauen sich nicht, nach Hilfe zu fragen, weil sie sich schämen. Andere wollen zu viel und sehen uns als billige Hausmeister. Da müssen wir freundlich, aber klar sein. Wir sagen dann, wofür wir da sind und wofür nicht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie schwer ist es, Freiwillige zu finden?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Es wird schwieriger. Viele Menschen haben heute weniger Zeit, weil beide Partner arbeiten. Dafür melden sich mehr Rentner. Wir bieten auch kurze Einsätze an, damit man nicht gleich jede Woche kommen muss. Das hilft.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was bekommen die Helfer dafür?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Kein Geld, aber viel Dank. Einmal im Jahr laden wir alle zu einem Fest ein, und wer will, bekommt eine kleine Schulung, zum Beispiel einen Erste-Hilfe-Kurs. Viele sagen mir, dass sie selbst am meisten profitieren, weil sie Kontakte knüpfen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was ist Ihre schönste Erfahrung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Eine alte Dame, die wir drei Jahre lang betreut haben, hat uns in ihrem Testament eine Geldsumme hinterlassen. Davon haben wir einen Kleinbus gekauft, mit dem wir Menschen zu Ärzten fahren. Das war ein bewegender Moment.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche Pläne haben Sie für die Zukunft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wir möchten ein Nachbarschaftshaus eröffnen, in dem man sich treffen, essen und lernen kann. Die Stadt hat uns ein leeres Gebäude angeboten. Wir müssen es noch renovieren, und das kostet viel. Deshalb sammeln wir jetzt Spenden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und was würden Sie Menschen raten, die sich engagieren möchten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Einfach anfangen, am besten mit etwas Kleinem. Wer einmal gesehen hat, wie dankbar die Menschen sind, bleibt meistens dabei. Und man sollte keine Angst haben, Fehler zu machen. Wir lernen alle dazu.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vielen Dank für das Gespräch, Frau Özdemir.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sehr gern. Und wer Interesse hat, kann uns einfach besuchen. Wir freuen uns über jeden, der vorbeikommt.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Frau Özdemir, Ihr Verein „Gute Nachbarn“ feiert dieses Jahr sein zehnjähriges Bestehen. Wie hat alles angefangen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ganz klein. Vor zehn Jahren haben mein Mann und ich gemerkt, dass in unserem Haus viele ältere Menschen allein leben. Wir haben einen Zettel an die Tür gehängt und gefragt, wer bei kleinen Dingen helfen kann. Innerhalb einer Woche haben sich zwölf Menschen gemeldet.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und heute?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Heute haben wir etwa zweihundert aktive Mitglieder in vier Stadtteilen. Die meisten sind zwischen 30 und 60 Jahre alt. Wir haben auch einige junge Leute, die nach der Schule hineinschnuppern wollen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie funktioniert die Hilfe konkret?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wer Hilfe braucht, ruft in unserem Büro an oder schreibt eine Nachricht. Wir fragen, was benötigt wird, und suchen dann jemanden, der in der Nähe wohnt. Meistens finden wir innerhalb von zwei Tagen eine Lösung. Bei Notfällen geht es auch schneller.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was sind die häufigsten Anfragen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Einkaufen, Arztbesuche und Hilfe mit Formularen. Dann gibt es viele Anfragen für kleine Reparaturen, zum Beispiel eine Lampe aufhängen oder eine Tür einstellen. Manchmal braucht auch einfach jemand Gesellschaft für einen Spaziergang.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Kosten die Angebote etwas?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nein, alles ist kostenlos. Wir finanzieren uns durch Mitgliedsbeiträge von zehn Euro im Jahr und durch Spenden von Firmen. Die Stadt gibt außerdem einen kleinen Zuschuss für das Büro.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gibt es auch Probleme?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, natürlich. Manche Menschen trauen sich nicht, nach Hilfe zu fragen, weil sie sich schämen. Andere wollen zu viel und sehen uns als billige Hausmeister. Da müssen wir freundlich, aber klar sein. Wir sagen dann, wofür wir da sind und wofür nicht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie schwer ist es, Freiwillige zu finden?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Es wird schwieriger. Viele Menschen haben heute weniger Zeit, weil beide Partner arbeiten. Dafür melden sich mehr Rentner. Wir bieten auch kurze Einsätze an, damit man nicht gleich jede Woche kommen muss. Das hilft.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was bekommen die Helfer dafür?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Kein Geld, aber viel Dank. Einmal im Jahr laden wir alle zu einem Fest ein, und wer will, bekommt eine kleine Schulung, zum Beispiel einen Erste-Hilfe-Kurs. Viele sagen mir, dass sie selbst am meisten profitieren, weil sie Kontakte knüpfen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was ist Ihre schönste Erfahrung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Eine alte Dame, die wir drei Jahre lang betreut haben, hat uns in ihrem Testament eine Geldsumme hinterlassen. Davon haben wir einen Kleinbus gekauft, mit dem wir Menschen zu Ärzten fahren. Das war ein bewegender Moment.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche Pläne haben Sie für die Zukunft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wir möchten ein Nachbarschaftshaus eröffnen, in dem man sich treffen, essen und lernen kann. Die Stadt hat uns ein leeres Gebäude angeboten. Wir müssen es noch renovieren, und das kostet viel. Deshalb sammeln wir jetzt Spenden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und was würden Sie Menschen raten, die sich engagieren möchten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Einfach anfangen, am besten mit etwas Kleinem. Wer einmal gesehen hat, wie dankbar die Menschen sind, bleibt meistens dabei. Und man sollte keine Angst haben, Fehler zu machen. Wir lernen alle dazu.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vielen Dank für das Gespräch, Frau Özdemir.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sehr gern. Und wer Interesse hat, kann uns einfach besuchen. Wir freuen uns über jeden, der vorbeikommt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Achtung, eine Durchsage der Verkehrsbetriebe: Wegen einer Baustelle fährt die Linie 7 heute zwischen Hauptbahnhof und Marktplatz nicht. Bitte benutzen Sie den Ersatzbus, der vor dem Bahnhof abfährt. Die Fahrt dauert etwa zehn Minuten länger als sonst. Wir bitten um Ihr Verständnis.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Achtung, eine Durchsage der Verkehrsbetriebe: Wegen einer Baustelle fährt die Linie 7 heute zwischen Hauptbahnhof und Marktplatz nicht. Bitte benutzen Sie den Ersatzbus, der vor dem Bahnhof abfährt. Die Fahrt dauert etwa zehn Minuten länger als sonst. Wir bitten um Ihr Verständnis.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Liebe Kunden, heute im Supermarkt am Markt: Alle Milchprodukte sind bis Samstag um zwanzig Prozent reduziert. Frisches Obst aus der Region gibt es im Angebot, zum Beispiel Äpfel für nur einen Euro pro Kilo. Außerdem lädt unsere Bäckerei Sie zu einer kostenlosen Probe ein.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Liebe Kunden, heute im Supermarkt am Markt: Alle Milchprodukte sind bis Samstag um zwanzig Prozent reduziert. Frisches Obst aus der Region gibt es im Angebot, zum Beispiel Äpfel für nur einen Euro pro Kilo. Außerdem lädt unsere Bäckerei Sie zu einer kostenlosen Probe ein.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Hier ist die Praxis Dr. Brandt. Leider ist Ihr Termin am Mittwoch um zehn Uhr nicht möglich, weil Dr. Brandt an einem Kongress teilnimmt. Wir bieten Ihnen stattdessen Donnerstag um elf Uhr an. Bitte rufen Sie zurück, ob Ihnen der neue Termin passt.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Hier ist die Praxis Dr. Brandt. Leider ist Ihr Termin am Mittwoch um zehn Uhr nicht möglich, weil Dr. Brandt an einem Kongress teilnimmt. Wir bieten Ihnen stattdessen Donnerstag um elf Uhr an. Bitte rufen Sie zurück, ob Ihnen der neue Termin passt.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Die Stadtbibliothek informiert: Ab dem ersten März gelten neue Öffnungszeiten. Montag bis Freitag öffnen wir von zehn bis neunzehn Uhr, samstags von zehn bis vierzehn Uhr. Neu ist, dass wir sonntags geschlossen haben. Bücher können Sie weiterhin jederzeit im Briefkasten zurückgeben.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Die Stadtbibliothek informiert: Ab dem ersten März gelten neue Öffnungszeiten. Montag bis Freitag öffnen wir von zehn bis neunzehn Uhr, samstags von zehn bis vierzehn Uhr. Neu ist, dass wir sonntags geschlossen haben. Bücher können Sie weiterhin jederzeit im Briefkasten zurückgeben.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo, hier ist Katrin. Ich wollte dich fragen, ob du am Samstag Zeit hast, mir beim Umzug zu helfen. Mein Bruder fährt mit dem Transporter, wir treffen uns um neun Uhr vor meiner Wohnung. Danach lade ich alle zu einer Pizza ein. Ruf mich bitte zurück, danke!",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo, hier ist Katrin. Ich wollte dich fragen, ob du am Samstag Zeit hast, mir beim Umzug zu helfen. Mein Bruder fährt mit dem Transporter, wir treffen uns um neun Uhr vor meiner Wohnung. Danach lade ich alle zu einer Pizza ein. Ruf mich bitte zurück, danke!",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

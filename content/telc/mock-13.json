@@ -1,0 +1,1227 @@
+{
+ "n": 13,
+ "theme": "Haustiere und Natur",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Im Tierheim Waldblick warten zurzeit vierzig Hunde und sechzig Katzen auf ein neues Zuhause. Wer ein Tier aufnehmen möchte, muss zuerst zu einem Gespräch kommen. Danach darf man das Tier mehrmals besuchen und mit ihm spazieren gehen. Erst wenn alles passt, wird der Vertrag unterschrieben. Der Verein bittet außerdem um Spenden für Futter.</p><p><b>2</b>&nbsp; Die Hundeschule Pfote lädt Hundebesitzer zu einem kostenlosen Schnuppertag ein. Am Samstag zeigen die Trainer, wie man mit dem Hund übt, ohne laut zu werden. Besucher dürfen Fragen stellen und die Übungen selbst ausprobieren. Danach gibt es Kaffee und Kuchen. Wer anschließend einen Kurs buchen möchte, bekommt einen kleinen Rabatt.</p><p><b>3</b>&nbsp; Im Stadtpark wurden in diesem Frühjahr vierzehn Nester seltener Vögel entdeckt. Deshalb bleibt ein Teil der Wiese bis Juli gesperrt. Spaziergänger werden gebeten, auf den Wegen zu bleiben und Hunde an der Leine zu führen. Der Naturschutzbund bietet an zwei Abenden Führungen an, bei denen man die Vögel aus sicherer Entfernung beobachten kann.</p><p><b>4</b>&nbsp; Seit einer Woche sucht Familie Brandt ihre Katze Mimi. Sie ist grau, hat weiße Pfoten und trägt ein rotes Halsband. Zuletzt wurde sie in der Schillerstraße gesehen. Die Familie hat Zettel aufgehängt und bittet alle Nachbarn, in Garagen und Gärten nachzusehen. Wer etwas weiß, soll sich bitte unter der Nummer auf dem Zettel melden.</p><p><b>5</b>&nbsp; Wer mit seinem Hund in den Urlaub fahren will, sollte früh planen. Viele Hotels erlauben Tiere nur gegen eine Gebühr, und in Zügen müssen größere Hunde einen Maulkorb tragen. Wer sein Tier nicht mitnehmen kann, findet in der Tierpension Sonnenhof einen Platz. Dort werden die Tiere täglich ausgeführt und gut betreut.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Streit um laute Hunde im Haus<br><b>b</b>&nbsp; Neue Besitzer müssen sich Zeit nehmen<br><b>c</b>&nbsp; Reitkurse für Kinder in den Ferien<br><b>d</b>&nbsp; Probetag für Hund und Besitzer<br><b>e</b>&nbsp; Tierarzt auch am Wochenende erreichbar<br><b>f</b>&nbsp; Ferien mit dem vierbeinigen Begleiter<br><b>g</b>&nbsp; Teil der Wiese wegen Vogelnestern gesperrt<br><b>h</b>&nbsp; Neues Tierheim wird gebaut<br><b>i</b>&nbsp; Vermisste Katze gesucht<br><b>j</b>&nbsp; Fische im Aquarium richtig füttern</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "b",
+     "why": "Passt zu „Neue Besitzer müssen sich Zeit nehmen“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "d",
+     "why": "Passt zu „Probetag für Hund und Besitzer“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "g",
+     "why": "Passt zu „Teil der Wiese wegen Vogelnestern gesperrt“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "i",
+     "why": "Passt zu „Vermisste Katze gesucht“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "f",
+     "why": "Passt zu „Ferien mit dem vierbeinigen Begleiter“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Wenn der Hund zum Kollegen wird</p><p>Jeden Morgen um acht Uhr betritt Tobias Keller sein Büro in einer Werbeagentur in Hamburg. Neben ihm läuft Bruno, ein dreijähriger Labrador. Bruno hat einen eigenen Korb unter dem Schreibtisch und einen Napf in der Küche. „Am Anfang war ich unsicher, ob das gutgeht“, sagt Keller. „Aber nach einer Woche hat niemand mehr über den Hund gesprochen.“</p><p>Die Idee kam vor zwei Jahren, als der Grafiker sich einen Hund anschaffen wollte, aber den ganzen Tag arbeiten musste. Ein Hundesitter war ihm zu teuer, und seine Eltern wohnen weit weg. Also fragte er seine Chefin. Sie sagte nicht sofort ja, sondern verlangte zuerst, dass alle Kollegen zustimmen. Zwei von zwölf hatten Bedenken, weil sie Angst vor Hunden haben oder allergisch sind.</p><p>Die Lösung war ein Probemonat. Bruno durfte nur in Kellers Zimmer bleiben, und die Tür blieb offen, wenn jemand Kontakt wollte. Nach vier Wochen waren beide Kollegen überzeugt. Eine von ihnen sagt heute, dass sie sich seit Brunos Ankunft ruhiger fühlt. „Wenn er zu mir kommt und seinen Kopf auf mein Knie legt, vergesse ich den Stress.“</p><p>Wissenschaftler bestätigen diesen Eindruck. In einer Studie wurde gemessen, dass Mitarbeiter mit einem Hund im Büro weniger Stresshormone im Blut haben. Außerdem machen sie häufiger kurze Pausen an der frischen Luft, weil das Tier hinausmuss. Das ist gut für Rücken und Kopf. Allerdings gilt das nur, wenn der Hund ruhig ist und gut erzogen wurde.</p><p>Deshalb hat die Agentur klare Regeln aufgeschrieben. Der Hund muss geimpft sein, darf nicht betteln und wird bei Besprechungen nicht mitgenommen. Kunden werden vorher informiert. Wenn jemand Probleme hat, bleibt der Hund ausnahmsweise zu Hause. Das ist bisher nur zweimal vorgekommen, einmal wegen einer Krankheit des Tieres.</p><p>Inzwischen haben drei weitere Firmen im Viertel dieselbe Regel eingeführt. Eine Bäckerei lässt Hunde sogar im Verkaufsraum zu, solange sie angeleint sind. Nicht alle Chefs sind begeistert. Ein Versicherungsmakler sagt, dass ein Tier im Büro schnell zur Ablenkung werden kann. Keller sieht das gelassen: „Jede Firma muss selbst entscheiden. Bei uns funktioniert es, weil wir offen darüber geredet haben.“</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Wie hat Tobias Keller am Anfang auf die Idee reagiert?",
+     "opts": [
+      "Er war sicher, dass es gut gehen würde.",
+      "Er war unsicher, ob es klappt.",
+      "Er hatte keine Zweifel, aber seine Kollegen schon."
+     ],
+     "key": "b",
+     "why": "Am Anfang war er unsicher."
+    },
+    {
+     "id": "l7",
+     "q": "Warum wollte er den Hund mit ins Büro nehmen?",
+     "opts": [
+      "Ein Hundesitter war zu teuer und andere Hilfe fehlte.",
+      "Seine Chefin hat ihn dazu eingeladen.",
+      "Er wollte neue Kunden gewinnen."
+     ],
+     "key": "a",
+     "why": "Hundesitter zu teuer, Eltern weit weg."
+    },
+    {
+     "id": "l8",
+     "q": "Wie hat die Firma auf Bedenken von Kollegen reagiert?",
+     "opts": [
+      "Der Hund durfte sofort in alle Räume.",
+      "Die beiden Kollegen mussten ins Homeoffice.",
+      "Es gab einen Probemonat mit klaren Grenzen."
+     ],
+     "key": "c",
+     "why": "Probemonat, Hund nur in Kellers Zimmer."
+    },
+    {
+     "id": "l9",
+     "q": "Was haben die Wissenschaftler festgestellt?",
+     "opts": [
+      "Hunde im Büro machen Mitarbeiter müde.",
+      "Hunde sind im Büro nur bei kleinen Rassen sinnvoll.",
+      "Mitarbeiter mit Hund machen mehr Pausen und haben weniger Stress."
+     ],
+     "key": "c",
+     "why": "Weniger Stresshormone, mehr Pausen."
+    },
+    {
+     "id": "l10",
+     "q": "Wie geht es im Viertel weiter?",
+     "opts": [
+      "Einige Firmen haben die Idee übernommen, aber nicht alle sind überzeugt.",
+      "Alle Firmen haben Hunde verboten.",
+      "Die Bäckerei hat die Hunde wieder abgeschafft."
+     ],
+     "key": "a",
+     "why": "Drei Firmen übernehmen, nicht alle Chefs begeistert."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Hundepension Sonnenhof: Wir betreuen Ihren Hund, wenn Sie verreisen. Täglich lange Spaziergänge, Platz im Garten. Aufnahme auch kurzfristig möglich, Impfpass bitte mitbringen. Sie finden uns in der Gartenweg 44, Telefon 0241 / 46 26 89. Der Eingang ist barrierefrei, und unser Team hilft Ihnen gern weiter.</p><p><b>b</b>&nbsp; Tierärztin Dr. Maier: Impfungen, Untersuchungen und Operationen für Hunde, Katzen und Kleintiere. Sprechstunde montags bis freitags, Notdienst am Wochenende. Besuchen Sie uns in der Kirchgasse 2 oder rufen Sie an unter 030 / 58 46 51. Wir nehmen uns Zeit für Ihre Fragen und erklären alles in Ruhe.</p><p><b>c</b>&nbsp; Zoohandlung Bunte Welt: Futter, Körbe, Spielzeug und Zubehör für Katzen und Hunde. Beratung bei Neuanschaffung, Lieferung ab 30 Euro kostenlos. Unsere Adresse: Lindenstraße 37. Rückfragen beantworten wir gern am Telefon unter 0211 / 49 98 65. Zahlung ist bar oder mit EC-Karte möglich, eine Quittung bekommen Sie immer.</p><p><b>d</b>&nbsp; Reiterhof Birkenhain: Reitstunden für Kinder und Erwachsene, auch für Anfänger. Ponyreiten am Wochenende, Geburtstagsfeiern auf Anfrage. Kommen Sie einfach vorbei, wir sind in der Rosenstraße 47 zu finden, Telefon 0211 / 56 23 56. Wir freuen uns auf Ihren Besuch und auf Ihre Anfragen.</p><p><b>e</b>&nbsp; Fischteich Angelzentrum: Angelscheine, Ausrüstung und Köder. Anfängerkurs jeden ersten Samstag im Monat. Fischen am Vereinsteich nach Anmeldung. Sie finden uns in der Bahnhofstraße 48, Telefon 0211 / 45 16 83. Gern beantworten wir Ihnen alle weiteren Fragen persönlich.</p><p><b>f</b>&nbsp; Vogelwarte am See: Führungen durch das Naturschutzgebiet, dienstags und samstags um 8 Uhr. Ferngläser können ausgeliehen werden. Eintritt frei. Besuchen Sie uns in der Mühlenweg 39 oder rufen Sie an unter 0211 / 42 34 41. Vor dem Haus gibt es genug Parkplätze, und die Bushaltestelle ist nur zwei Minuten entfernt.</p><p><b>g</b>&nbsp; Imkerei Honigtau: Frischer Honig aus der Region, Wachskerzen und Bienenprodukte. Einsteigerkurs Imkern im Frühjahr, Ausrüstung kann geliehen werden. Unsere Adresse: Gartenweg 37. Rückfragen beantworten wir gern am Telefon unter 0241 / 57 65 54. Der Eingang ist barrierefrei, und unser Team hilft Ihnen gern weiter.</p><p><b>h</b>&nbsp; Katzenhilfe e. V.: Wir suchen Pflegefamilien für Katzen, die auf ein Zuhause warten. Futter und Tierarztkosten werden vom Verein übernommen. Kommen Sie einfach vorbei, wir sind in der Parkallee 17 zu finden, Telefon 0211 / 52 92 70. Wir nehmen uns Zeit für Ihre Fragen und erklären alles in Ruhe.</p><p><b>i</b>&nbsp; Hundefriseur Schnauze: Waschen, Schneiden und Pflege für alle Rassen. Termine auch abends. Wellness-Paket für Hunde ab 35 Euro. Sie finden uns in der Kirchgasse 3, Telefon 0211 / 46 59 37. Zahlung ist bar oder mit EC-Karte möglich, eine Quittung bekommen Sie immer.</p><p><b>j</b>&nbsp; Naturkindergarten Waldzwerge: Betreuung für Kinder von 3 bis 6 Jahren, fast immer draußen im Wald. Warme Kleidung wird empfohlen. Besuchen Sie uns in der Bahnhofstraße 34 oder rufen Sie an unter 0211 / 52 65 23. Wir freuen uns auf Ihren Besuch und auf Ihre Anfragen.</p><p><b>k</b>&nbsp; Kleintiermarkt am Stadtrand: Jeden ersten Sonntag im Monat Verkauf und Tausch von Kaninchen, Meerschweinchen und Zubehör. Eintritt 2 Euro. Unsere Adresse: Rosenstraße 36. Rückfragen beantworten wir gern am Telefon unter 030 / 49 62 99. Gern beantworten wir Ihnen alle weiteren Fragen persönlich.</p><p><b>l</b>&nbsp; Gartenbau Grüner Daumen: Wir planen und pflegen Gärten, Hecken und Terrassen. Kostenlose Beratung vor Ort, auf Wunsch auch Winterdienst. Kommen Sie einfach vorbei, wir sind in der Rosenstraße 5 zu finden, Telefon 030 / 57 97 70. Vor dem Haus gibt es genug Parkplätze, und die Bushaltestelle ist nur zwei Minuten entfernt.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Ihre Katze wird nicht mehr gebraucht, weil Sie ins Ausland ziehen. Sie suchen jemanden, der ihr ein neues Zuhause gibt.",
+     "letters": "abcdefghijklx",
+     "key": "h",
+     "why": "Passt zu Anzeige h."
+    },
+    {
+     "id": "l12",
+     "q": "Sie fahren drei Wochen nach Spanien und können Ihren Hund nicht mitnehmen. Er braucht viel Bewegung.",
+     "letters": "abcdefghijklx",
+     "key": "a",
+     "why": "Passt zu Anzeige a."
+    },
+    {
+     "id": "l13",
+     "q": "Ihre Tochter ist neun und möchte reiten lernen. Sie hat noch nie auf einem Pferd gesessen.",
+     "letters": "abcdefghijklx",
+     "key": "d",
+     "why": "Passt zu Anzeige d."
+    },
+    {
+     "id": "l14",
+     "q": "Ihr Kater hat seit gestern Fieber, und es ist Samstag. Sie brauchen schnell einen Arzt für das Tier.",
+     "letters": "abcdefghijklx",
+     "key": "b",
+     "why": "Passt zu Anzeige b."
+    },
+    {
+     "id": "l15",
+     "q": "Sie möchten Vögel beobachten und besitzen kein eigenes Fernglas.",
+     "letters": "abcdefghijklx",
+     "key": "f",
+     "why": "Passt zu Anzeige f."
+    },
+    {
+     "id": "l16",
+     "q": "Sie interessieren sich für Bienen und möchten eine Imkerausbildung beginnen.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    },
+    {
+     "id": "l17",
+     "q": "Ihr Hund hat langes Fell und muss dringend geschnitten werden, aber Sie können nur abends.",
+     "letters": "abcdefghijklx",
+     "key": "i",
+     "why": "Passt zu Anzeige i."
+    },
+    {
+     "id": "l18",
+     "q": "Ihr Sohn ist vier. Sie suchen einen Kindergarten, in dem die Kinder viel Zeit im Freien verbringen.",
+     "letters": "abcdefghijklx",
+     "key": "j",
+     "why": "Passt zu Anzeige j."
+    },
+    {
+     "id": "l19",
+     "q": "Sie möchten Ihren Mietvertrag kündigen, weil Ihr Vermieter Hunde nicht erlaubt.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l20",
+     "q": "Sie haben Ihr Auto verkauft und möchten ein Fahrrad mit Anhänger für Ihren Hund kaufen.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Liebe Frau Schneider,</p><p>vielen Dank für Ihre freundliche Nachricht. Ich habe mich sehr (21), dass Sie meine Katze Lilli in den Ferien nehmen können. Wie ich Ihnen schon erzählt habe, fahre ich am 12. August (22) Italien und komme erst Anfang September zurück. Lilli ist sehr ruhig und bekommt (23) Tag zweimal Futter und frisches Wasser. Sie mag es gern, (24) man sie am Abend ein bisschen streichelt. Ich bringe sie am Samstag (25) Ihnen. (26) Katzenklo und die Decke bringe ich auch mit. Meine Telefonnummer steht (27) dem Zettel, den ich Ihnen gegeben habe. Auf dem Zettel finden Sie auch die Nummer meiner Tierärztin, falls Lilli einmal krank wird. Falls sonst etwas passiert, (28) Sie mich bitte sofort an. Ich werde Ihnen aus dem Urlaub eine Karte (29), damit Sie sehen, wo ich bin. Vielen Dank für Ihre Hilfe, und ich freue (30) auf Ihre Antwort.</p><p>Mit freundlichen Grüßen<br>Karin Leitner</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "freue",
+      "gefreut",
+      "freuen"
+     ],
+     "key": "b",
+     "why": "Perfekt: habe mich gefreut."
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "in",
+      "nach",
+      "zu"
+     ],
+     "key": "b",
+     "why": "fahren nach + Land."
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "jeder",
+      "jedem",
+      "jeden"
+     ],
+     "key": "c",
+     "why": "Zeit im Akkusativ: jeden Tag."
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "dass",
+      "ob",
+      "wenn"
+     ],
+     "key": "c",
+     "why": "mögen, wenn man … (Bedingung)."
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "bei",
+      "zu",
+      "für"
+     ],
+     "key": "b",
+     "why": "zu + Dativ: zu Ihnen."
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "Den",
+      "Dem",
+      "Das"
+     ],
+     "key": "c",
+     "why": "das Katzenklo: Akkusativ Neutrum."
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "auf",
+      "in",
+      "an"
+     ],
+     "key": "a",
+     "why": "auf dem Zettel."
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "ruft",
+      "rufen",
+      "rufe"
+     ],
+     "key": "b",
+     "why": "Höflichkeitsform: rufen Sie an."
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "schickte",
+      "schicken",
+      "schickt"
+     ],
+     "key": "b",
+     "why": "werde + Infinitiv."
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "sich",
+      "mir",
+      "mich"
+     ],
+     "key": "c",
+     "why": "sich freuen: ich freue mich."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Hallo Jonas,</p><p>ich muss dir etwas Schönes erzählen: Seit einer Woche habe ich einen Hund! Er heißt Pepe und ist ein Mischling aus dem Tierheim. Ich habe lange (31), ob ich mir ein Tier leisten kann. Dann habe ich ihn (32) und wusste sofort: Das ist er. Die Pflegerin dort hat mir viel erklärt und mir einen Plan für die ersten Wochen gegeben. Am Anfang war alles ein bisschen (33), denn Pepe hatte Angst vor lauten Geräuschen und wollte nicht allein bleiben. Jetzt hat er sich schon (34). Morgens bin ich mit ihm eine Stunde (35), und abends gehen wir noch einmal durch den Park. Dabei habe ich schon viele neue Menschen (36). Eine Nachbarin hat mir sogar einen Napf und eine Leine (37). Ich habe auch einen Kurs bei der Hundeschule gebucht, der nächste Woche beginnt. Hast du Lust, uns am Wochenende zu besuchen? Wir können zusammen (38) gehen oder im Garten grillen. Sag mir nur, (39) du kommst. Ich freue mich riesig darauf, dir Pepe zu (40)!</p><p>Liebe Grüße<br>Sarah</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> überlegt &nbsp;·&nbsp; <b>b</b> oft &nbsp;·&nbsp; <b>c</b> schwierig &nbsp;·&nbsp; <b>d</b> gewöhnt &nbsp;·&nbsp; <b>e</b> gelaufen &nbsp;·&nbsp; <b>f</b> weil &nbsp;·&nbsp; <b>g</b> kennengelernt &nbsp;·&nbsp; <b>h</b> besucht &nbsp;·&nbsp; <b>i</b> geschenkt &nbsp;·&nbsp; <b>j</b> wandern &nbsp;·&nbsp; <b>k</b> wann &nbsp;·&nbsp; <b>l</b> gedacht &nbsp;·&nbsp; <b>m</b> zeigen &nbsp;·&nbsp; <b>n</b> gegessen &nbsp;·&nbsp; <b>o</b> teuer</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "a",
+     "why": "überlegen, ob."
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "h",
+     "why": "das Tierheim besuchen."
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "c",
+     "why": "Adjektiv nach war."
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "d",
+     "why": "sich gewöhnt haben."
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "e",
+     "why": "bin … gelaufen."
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "g",
+     "why": "Perfekt: kennengelernt."
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "i",
+     "why": "Perfekt: geschenkt."
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "j",
+     "why": "wandern gehen."
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "k",
+     "why": "Frage nach der Zeit."
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "m",
+     "why": "jemandem etwas zeigen."
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Haustiere – ja oder nein?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Zu Hause warten die Tiere schon auf die Sprecherin.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h2",
+     "q": "Der Sprecher hat heute einen Hund und geht täglich spazieren.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: er hat keinen Hund mehr."
+    },
+    {
+     "id": "h3",
+     "q": "Die Familie hat einen Vogel, weil die Wohnung klein ist.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h4",
+     "q": "Die Sprecherin darf in ihrer Wohnung ein Tier halten, möchte aber keines.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Der Vermieter erlaubt keine Tiere."
+    },
+    {
+     "id": "h5",
+     "q": "Der Sprecher hat sich gegen ein Tier entschieden, weil sein Bruder Katzen nicht mag.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Der Bruder hat eine Allergie."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Frau Lange wollte schon immer im Tierheim arbeiten.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie wollte Tierärztin werden."
+    },
+    {
+     "id": "h7",
+     "q": "Am Vormittag kommen oft Besucher ins Tierheim.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h8",
+     "q": "Die meisten Tiere im Tierheim wurden auf der Straße gefunden.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Viele wurden abgegeben."
+    },
+    {
+     "id": "h9",
+     "q": "Im Sommer hat das Tierheim mehr Tiere als sonst.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h10",
+     "q": "Die Vermittlung eines Tieres dauert meistens nur einen Tag.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: zwei bis drei Wochen"
+    },
+    {
+     "id": "h11",
+     "q": "Dieses Jahr wurden sieben Tiere zurückgebracht.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h12",
+     "q": "Eine Katze kostet bei der Aufnahme 250 Euro.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Hund 250, Katze 100."
+    },
+    {
+     "id": "h13",
+     "q": "Das Tierheim hat mehr Freiwillige als feste Mitarbeiter.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h14",
+     "q": "Ältere Katzen finden besonders schnell ein Zuhause.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: am schwersten"
+    },
+    {
+     "id": "h15",
+     "q": "Frau Lange wünscht sich, dass mehr Menschen Tiere aus dem Tierheim nehmen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Der Zoo schließt heute früher als normal.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h17",
+     "q": "Die Tierarztpraxis hat heute geöffnet.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie ist geschlossen."
+    },
+    {
+     "id": "h18",
+     "q": "Am Sonntag wird es wärmer als am Samstag.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es wird kühler."
+    },
+    {
+     "id": "h19",
+     "q": "Die Biotonne wird diese Woche zusätzlich abgeholt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h20",
+     "q": "Der Hundekurs findet am Dienstag nicht statt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Nachbarin (Sie)",
+  "situation": "<p><b>Sie haben eine E-Mail von Ihrer Nachbarin Frau Vogel bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Hilfe für meinen Hund</p><p>Guten Tag,</p><p>wie Sie wissen, muss ich nächste Woche für drei Tage ins Krankenhaus. Mein Hund Bello kann in dieser Zeit nicht allein bleiben. Ich weiß, dass Sie Hunde mögen. Könnten Sie ihn vielleicht jeden Tag ausführen? Das wäre mir eine große Hilfe. Bello ist sehr lieb, braucht aber morgens und abends einen langen Spaziergang. Würden Sie auch sein Futter geben, wenn ich Ihnen den Schlüssel gebe? Außerdem würde ich mich freuen, wenn wir uns vorher einmal treffen, damit Bello Sie kennenlernt. Ich hoffe, dass Sie Zeit haben. Viele Grüße, Anna Vogel</p></div>",
+  "points": [
+   "Zusage oder Absage",
+   "Wann können Sie Bello ausführen?",
+   "Futter und Schlüssel",
+   "Treffen vor dem Krankenhaus"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "gern|kann|helfe|leider|zusage|mache|übernehme",
+   "morgens|abends|uhr|spazier|vormittag|nachmittag|täglich",
+   "futter|schlüssel|gebe|geben|füttern|nehmen",
+   "treffen|treffe|vorbeikommen|kennenlernen|besuch|samstag|sonntag|montag|dienstag"
+  ],
+  "rg": "sie"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Haustiere in der Stadt</b></p><div class=\"text\"><p><b>Text A</b> · Peter Meier, 58, Rentner</p><p>„Seit mein Hund Rex bei mir ist, gehe ich jeden Tag drei Stunden spazieren. Ich habe viele neue Bekannte gefunden, und meine Gesundheit ist besser geworden. Die Kosten sind nicht hoch, und für mich lohnt sich jeder Euro.“</p></div><div class=\"text\"><p><b>Text B</b> · Laura Kern, 31, Krankenschwester</p><p>„Ich arbeite im Schichtdienst und bin oft zwölf Stunden weg. Ein Tier wäre unfair, weil es zu lange allein bleiben müsste. Außerdem sind Wohnungen in der Stadt klein. Ich finde, dass Haustiere in die Natur oder aufs Land gehören.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie planen gemeinsam einen Ausflug ins Tierheim</b> für Ihre Deutschgruppe. Besprechen Sie: Wann? · Wie kommen Sie hin? · Was nehmen Sie mit? · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Sehr geehrte Frau Vogel, vielen Dank für Ihre E-Mail. Ich helfe Ihnen gern und übernehme Bello für die drei Tage. Ich kann ihn jeden Morgen um sieben Uhr und jeden Abend um achtzehn Uhr ausführen. Den Schlüssel nehme ich gern von Ihnen, und das Futter gebe ich ihm natürlich auch. Wir können uns schon morgen Nachmittag treffen, dann lernen wir uns kennen. Ich wünsche Ihnen alles Gute für den Krankenhausaufenthalt. Viele Grüße, Manoj Kumar</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen in einer Wohnung. Ich habe eine Frau, wir haben noch keine Kinder. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Herr Meier sagt, dass sein Hund ihm hilft, weil er jeden Tag spazieren gehen muss. Ich habe kein Tier, aber ich finde Hunde schön. Ich habe in Indien oft Hunde auf der Straße gesehen. Hast du ein Haustier?</p><p><b>Teil 3:</b> Ich schlage Samstag vor, um 11 Uhr. Wir fahren mit dem Bus zum Tierheim und gehen dort mit den Hunden spazieren. Danach essen wir etwas. Ich bringe Wasser mit, du kümmerst dich um die Anmeldung.</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Haustiere – ja oder nein?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Wir haben zwei Katzen, und ich möchte sie nicht mehr missen. Wenn ich abends nach Hause komme, warten sie schon an der Tür. Das ist für mich der schönste Moment des Tages. Allerdings muss man sich im Urlaub immer jemanden suchen, der sie versorgt. Das ist manchmal schwierig, weil nicht jeder Zeit hat.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Ich habe als Kind einen Hund gehabt, aber heute möchte ich keinen mehr. Ich arbeite viel und bin oft unterwegs. Ein Tier braucht Zeit, und die habe ich nicht. Ich beneide aber Freunde, die mit ihrem Hund täglich spazieren gehen, denn sie sind immer an der frischen Luft.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Bei uns zu Hause gibt es einen Wellensittich. Meine Tochter wollte unbedingt ein Tier, aber ich wollte keine Katze oder keinen Hund, weil wir in einer kleinen Wohnung wohnen. Der Vogel ist ein guter Kompromiss. Er ist leise und braucht wenig Platz, nur der Käfig muss regelmäßig gereinigt werden.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Meine Wohnung ist leider zu klein für ein Haustier, und mein Vermieter erlaubt keine Tiere. Aber ich gehe jede Woche ins Tierheim und führe dort die Hunde aus. Das macht mir viel Spaß, und ich habe dadurch neue Freunde gefunden. Vielleicht kann ich später einmal einen eigenen Hund aufnehmen.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Ich finde Haustiere zu teuer. Futter, Tierarzt und Versicherung kosten im Monat bestimmt hundert Euro. Davon könnte ich andere Dinge bezahlen. Außerdem hat mein Bruder eine Allergie gegen Katzenhaare, und deshalb kann er uns nicht besuchen, wenn wir ein Tier hätten. Deshalb haben wir uns dagegen entschieden.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Das Leben im Tierheim. Frau Lange, Tierpflegerin",
+   "html": "<div class=\"text\"><p>Frau Lange, Sie arbeiten seit zwölf Jahren im Tierheim. Wie sind Sie zu diesem Beruf gekommen?</p><p>Eigentlich wollte ich Tierärztin werden, aber für das Studium hatten meine Noten nicht gereicht. Dann habe ich ein Praktikum im Tierheim gemacht und bin einfach geblieben. Heute möchte ich nichts anderes machen.</p><p>Wie sieht Ihr Arbeitstag aus?</p><p>Um sieben Uhr beginnt die Fütterung. Danach reinigen wir die Zwinger und gehen mit den Hunden hinaus. Am Vormittag kommen oft Besucher, die sich Tiere ansehen möchten. Nachmittags habe ich Büroarbeit, zum Beispiel die Verträge und die Gespräche mit Interessenten.</p><p>Woher kommen die Tiere, die bei Ihnen landen?</p><p>Ein Teil wird gefunden, zum Beispiel auf der Straße oder im Wald. Viele werden aber von ihren Besitzern abgegeben, weil sie umziehen, ein Baby bekommen oder die Kosten nicht mehr bezahlen können. Das macht uns traurig.</p><p>Wie viele Tiere haben Sie zurzeit?</p><p>Im Moment sind es etwa hundert, vierzig Hunde, sechzig Katzen und ein paar Kaninchen. Im Sommer sind es meist mehr, weil nach den Ferien viele Tiere ausgesetzt werden.</p><p>Wie läuft eine Vermittlung ab?</p><p>Zuerst sprechen wir mit den Interessenten und fragen nach Wohnung, Arbeit und Erfahrung. Dann dürfen sie das Tier mehrmals besuchen. Wenn es passt, kommt eine Vor-Ort-Kontrolle bei den neuen Besitzern. Die ganze Prozedur dauert oft zwei bis drei Wochen.</p><p>Ist das nicht sehr aufwendig?</p><p>Doch, aber wir wollen sicher sein, dass das Tier ein gutes Zuhause bekommt. Leider gibt es immer wieder Rückgaben. In diesem Jahr waren es schon sieben, meistens weil der Hund zu viel Bewegung brauchte.</p><p>Was kostet die Aufnahme eines Tieres?</p><p>Für einen Hund verlangen wir 250 Euro, für eine Katze 100. Das ist weniger, als wir selbst für Impfung, Chip und Untersuchung ausgegeben haben. Der Rest kommt aus Spenden.</p><p>Wer hilft Ihnen bei der Arbeit?</p><p>Wir sind fünf feste Mitarbeiter und etwa dreißig Freiwillige. Viele kommen am Wochenende und gehen mit den Hunden spazieren. Besonders Schüler und Rentner sind sehr engagiert. Ohne sie könnten wir die Arbeit nicht schaffen.</p><p>Welche Tiere finden am schwersten ein Zuhause?</p><p>Große schwarze Hunde und ältere Katzen. Viele Menschen wollen lieber junge Tiere. Dabei sind ältere Tiere oft ruhiger und besser erzogen. Wir versuchen, das den Besuchern zu erklären.</p><p>Haben Sie selbst Tiere zu Hause?</p><p>Ja, zwei Katzen und einen Hund. Alle drei kommen aus dem Tierheim. Der Hund war ein sogenanntes Problemtier, aber nach einem Jahr hat er sich total verändert.</p><p>Gibt es Tiere, die Ihnen besonders in Erinnerung geblieben sind?</p><p>Ja, eine alte Katze namens Frieda. Sie war sechzehn und lebte vier Jahre bei uns, weil niemand sie wollte. Dann kam eine Familie mit zwei Kindern, die sie sofort ins Herz geschlossen haben. Solche Geschichten geben mir Kraft für schwierige Tage.</p><p>Wie finanziert sich das Tierheim?</p><p>Zum großen Teil durch Spenden und durch Zuschüsse der Stadt. Wir veranstalten auch jedes Jahr im Sommer ein Fest, bei dem Besucher Kuchen kaufen und Tiere kennenlernen können. Das bringt oft mehrere tausend Euro.</p><p>Was wünschen Sie sich von den Menschen?</p><p>Dass sie vorher gut überlegen, ob sie ein Tier wirklich wollen. Ein Hund lebt zwölf Jahre oder länger. Und ich wünsche mir, dass mehr Menschen ein Tier aus dem Tierheim nehmen, statt es beim Züchter zu kaufen.</p><p>Möchten Sie noch etwas sagen?</p><p>Nur, dass jeder, der Zeit hat, uns besuchen darf. Auch ohne Tier. Ein Spaziergang mit einem Hund aus dem Tierheim macht beide glücklich.</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Liebe Besucherinnen und Besucher, der Zoo schließt heute wegen eines Gewitters schon um fünfzehn Uhr. Bitte gehen Sie zum Ausgang am Haupteingang. Karten behalten ihre Gültigkeit und können bis Ende des Monats an einem anderen Tag benutzt werden. Die Elefantenfütterung am Nachmittag fällt aus.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Hier ist der Anrufbeantworter der Tierarztpraxis Dr. Maier. Unsere Praxis ist heute geschlossen, wir sind morgen wieder ab acht Uhr für Sie da. In Notfällen erreichen Sie den Tierärztlichen Notdienst unter der Nummer 0211 / 55 42 78. Bitte sprechen Sie nach dem Signalton.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Und nun der Wetterbericht für das Wochenende: Am Samstag scheint in ganz Norddeutschland die Sonne bei Temperaturen bis zu zweiundzwanzig Grad. Am Sonntag zieht von Westen Regen auf, und es wird deutlich kühler. In den Alpen schneit es bereits ab tausendfünfhundert Metern.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Achtung, eine Durchsage der Stadtreinigung: Wegen des Laubes im Stadtpark können die Mülltonnen am Montag erst am Nachmittag geleert werden. Bitte stellen Sie die Tonnen trotzdem bis sechs Uhr morgens an die Straße. Die Biotonne wird in dieser Woche zusätzlich am Donnerstag abgeholt.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Hallo Frau Weber, hier spricht Herr Brandt von der Hundeschule. Leider muss unser Kurs am Dienstag ausfallen, weil die Trainerin krank ist. Wir holen die Stunde am Freitag um 17 Uhr nach. Bitte rufen Sie kurz zurück und sagen Sie mir, ob Sie kommen können. Vielen Dank.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wir haben zwei Katzen, und ich möchte sie nicht mehr missen. Wenn ich abends nach Hause komme, warten sie schon an der Tür. Das ist für mich der schönste Moment des Tages. Allerdings muss man sich im Urlaub immer jemanden suchen, der sie versorgt. Das ist manchmal schwierig, weil nicht jeder Zeit hat.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich habe als Kind einen Hund gehabt, aber heute möchte ich keinen mehr. Ich arbeite viel und bin oft unterwegs. Ein Tier braucht Zeit, und die habe ich nicht. Ich beneide aber Freunde, die mit ihrem Hund täglich spazieren gehen, denn sie sind immer an der frischen Luft.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Bei uns zu Hause gibt es einen Wellensittich. Meine Tochter wollte unbedingt ein Tier, aber ich wollte keine Katze oder keinen Hund, weil wir in einer kleinen Wohnung wohnen. Der Vogel ist ein guter Kompromiss. Er ist leise und braucht wenig Platz, nur der Käfig muss regelmäßig gereinigt werden.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Meine Wohnung ist leider zu klein für ein Haustier, und mein Vermieter erlaubt keine Tiere. Aber ich gehe jede Woche ins Tierheim und führe dort die Hunde aus. Das macht mir viel Spaß, und ich habe dadurch neue Freunde gefunden. Vielleicht kann ich später einmal einen eigenen Hund aufnehmen.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich finde Haustiere zu teuer. Futter, Tierarzt und Versicherung kosten im Monat bestimmt hundert Euro. Davon könnte ich andere Dinge bezahlen. Außerdem hat mein Bruder eine Allergie gegen Katzenhaare, und deshalb kann er uns nicht besuchen, wenn wir ein Tier hätten. Deshalb haben wir uns dagegen entschieden.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Frau Lange, Sie arbeiten seit zwölf Jahren im Tierheim. Wie sind Sie zu diesem Beruf gekommen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Eigentlich wollte ich Tierärztin werden, aber für das Studium hatten meine Noten nicht gereicht. Dann habe ich ein Praktikum im Tierheim gemacht und bin einfach geblieben. Heute möchte ich nichts anderes machen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht Ihr Arbeitstag aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Um sieben Uhr beginnt die Fütterung. Danach reinigen wir die Zwinger und gehen mit den Hunden hinaus. Am Vormittag kommen oft Besucher, die sich Tiere ansehen möchten. Nachmittags habe ich Büroarbeit, zum Beispiel die Verträge und die Gespräche mit Interessenten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Woher kommen die Tiere, die bei Ihnen landen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ein Teil wird gefunden, zum Beispiel auf der Straße oder im Wald. Viele werden aber von ihren Besitzern abgegeben, weil sie umziehen, ein Baby bekommen oder die Kosten nicht mehr bezahlen können. Das macht uns traurig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie viele Tiere haben Sie zurzeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Im Moment sind es etwa hundert, vierzig Hunde, sechzig Katzen und ein paar Kaninchen. Im Sommer sind es meist mehr, weil nach den Ferien viele Tiere ausgesetzt werden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie läuft eine Vermittlung ab?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zuerst sprechen wir mit den Interessenten und fragen nach Wohnung, Arbeit und Erfahrung. Dann dürfen sie das Tier mehrmals besuchen. Wenn es passt, kommt eine Vor-Ort-Kontrolle bei den neuen Besitzern. Die ganze Prozedur dauert oft zwei bis drei Wochen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ist das nicht sehr aufwendig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Doch, aber wir wollen sicher sein, dass das Tier ein gutes Zuhause bekommt. Leider gibt es immer wieder Rückgaben. In diesem Jahr waren es schon sieben, meistens weil der Hund zu viel Bewegung brauchte.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was kostet die Aufnahme eines Tieres?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Für einen Hund verlangen wir 250 Euro, für eine Katze 100. Das ist weniger, als wir selbst für Impfung, Chip und Untersuchung ausgegeben haben. Der Rest kommt aus Spenden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wer hilft Ihnen bei der Arbeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wir sind fünf feste Mitarbeiter und etwa dreißig Freiwillige. Viele kommen am Wochenende und gehen mit den Hunden spazieren. Besonders Schüler und Rentner sind sehr engagiert. Ohne sie könnten wir die Arbeit nicht schaffen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche Tiere finden am schwersten ein Zuhause?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Große schwarze Hunde und ältere Katzen. Viele Menschen wollen lieber junge Tiere. Dabei sind ältere Tiere oft ruhiger und besser erzogen. Wir versuchen, das den Besuchern zu erklären.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Haben Sie selbst Tiere zu Hause?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, zwei Katzen und einen Hund. Alle drei kommen aus dem Tierheim. Der Hund war ein sogenanntes Problemtier, aber nach einem Jahr hat er sich total verändert.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gibt es Tiere, die Ihnen besonders in Erinnerung geblieben sind?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, eine alte Katze namens Frieda. Sie war sechzehn und lebte vier Jahre bei uns, weil niemand sie wollte. Dann kam eine Familie mit zwei Kindern, die sie sofort ins Herz geschlossen haben. Solche Geschichten geben mir Kraft für schwierige Tage.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie finanziert sich das Tierheim?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zum großen Teil durch Spenden und durch Zuschüsse der Stadt. Wir veranstalten auch jedes Jahr im Sommer ein Fest, bei dem Besucher Kuchen kaufen und Tiere kennenlernen können. Das bringt oft mehrere tausend Euro.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was wünschen Sie sich von den Menschen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Dass sie vorher gut überlegen, ob sie ein Tier wirklich wollen. Ein Hund lebt zwölf Jahre oder länger. Und ich wünsche mir, dass mehr Menschen ein Tier aus dem Tierheim nehmen, statt es beim Züchter zu kaufen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Möchten Sie noch etwas sagen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nur, dass jeder, der Zeit hat, uns besuchen darf. Auch ohne Tier. Ein Spaziergang mit einem Hund aus dem Tierheim macht beide glücklich.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Frau Lange, Sie arbeiten seit zwölf Jahren im Tierheim. Wie sind Sie zu diesem Beruf gekommen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Eigentlich wollte ich Tierärztin werden, aber für das Studium hatten meine Noten nicht gereicht. Dann habe ich ein Praktikum im Tierheim gemacht und bin einfach geblieben. Heute möchte ich nichts anderes machen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht Ihr Arbeitstag aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Um sieben Uhr beginnt die Fütterung. Danach reinigen wir die Zwinger und gehen mit den Hunden hinaus. Am Vormittag kommen oft Besucher, die sich Tiere ansehen möchten. Nachmittags habe ich Büroarbeit, zum Beispiel die Verträge und die Gespräche mit Interessenten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Woher kommen die Tiere, die bei Ihnen landen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ein Teil wird gefunden, zum Beispiel auf der Straße oder im Wald. Viele werden aber von ihren Besitzern abgegeben, weil sie umziehen, ein Baby bekommen oder die Kosten nicht mehr bezahlen können. Das macht uns traurig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie viele Tiere haben Sie zurzeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Im Moment sind es etwa hundert, vierzig Hunde, sechzig Katzen und ein paar Kaninchen. Im Sommer sind es meist mehr, weil nach den Ferien viele Tiere ausgesetzt werden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie läuft eine Vermittlung ab?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zuerst sprechen wir mit den Interessenten und fragen nach Wohnung, Arbeit und Erfahrung. Dann dürfen sie das Tier mehrmals besuchen. Wenn es passt, kommt eine Vor-Ort-Kontrolle bei den neuen Besitzern. Die ganze Prozedur dauert oft zwei bis drei Wochen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ist das nicht sehr aufwendig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Doch, aber wir wollen sicher sein, dass das Tier ein gutes Zuhause bekommt. Leider gibt es immer wieder Rückgaben. In diesem Jahr waren es schon sieben, meistens weil der Hund zu viel Bewegung brauchte.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was kostet die Aufnahme eines Tieres?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Für einen Hund verlangen wir 250 Euro, für eine Katze 100. Das ist weniger, als wir selbst für Impfung, Chip und Untersuchung ausgegeben haben. Der Rest kommt aus Spenden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wer hilft Ihnen bei der Arbeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wir sind fünf feste Mitarbeiter und etwa dreißig Freiwillige. Viele kommen am Wochenende und gehen mit den Hunden spazieren. Besonders Schüler und Rentner sind sehr engagiert. Ohne sie könnten wir die Arbeit nicht schaffen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche Tiere finden am schwersten ein Zuhause?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Große schwarze Hunde und ältere Katzen. Viele Menschen wollen lieber junge Tiere. Dabei sind ältere Tiere oft ruhiger und besser erzogen. Wir versuchen, das den Besuchern zu erklären.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Haben Sie selbst Tiere zu Hause?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, zwei Katzen und einen Hund. Alle drei kommen aus dem Tierheim. Der Hund war ein sogenanntes Problemtier, aber nach einem Jahr hat er sich total verändert.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gibt es Tiere, die Ihnen besonders in Erinnerung geblieben sind?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, eine alte Katze namens Frieda. Sie war sechzehn und lebte vier Jahre bei uns, weil niemand sie wollte. Dann kam eine Familie mit zwei Kindern, die sie sofort ins Herz geschlossen haben. Solche Geschichten geben mir Kraft für schwierige Tage.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie finanziert sich das Tierheim?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zum großen Teil durch Spenden und durch Zuschüsse der Stadt. Wir veranstalten auch jedes Jahr im Sommer ein Fest, bei dem Besucher Kuchen kaufen und Tiere kennenlernen können. Das bringt oft mehrere tausend Euro.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was wünschen Sie sich von den Menschen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Dass sie vorher gut überlegen, ob sie ein Tier wirklich wollen. Ein Hund lebt zwölf Jahre oder länger. Und ich wünsche mir, dass mehr Menschen ein Tier aus dem Tierheim nehmen, statt es beim Züchter zu kaufen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Möchten Sie noch etwas sagen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nur, dass jeder, der Zeit hat, uns besuchen darf. Auch ohne Tier. Ein Spaziergang mit einem Hund aus dem Tierheim macht beide glücklich.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Liebe Besucherinnen und Besucher, der Zoo schließt heute wegen eines Gewitters schon um fünfzehn Uhr. Bitte gehen Sie zum Ausgang am Haupteingang. Karten behalten ihre Gültigkeit und können bis Ende des Monats an einem anderen Tag benutzt werden. Die Elefantenfütterung am Nachmittag fällt aus.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Liebe Besucherinnen und Besucher, der Zoo schließt heute wegen eines Gewitters schon um fünfzehn Uhr. Bitte gehen Sie zum Ausgang am Haupteingang. Karten behalten ihre Gültigkeit und können bis Ende des Monats an einem anderen Tag benutzt werden. Die Elefantenfütterung am Nachmittag fällt aus.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Hier ist der Anrufbeantworter der Tierarztpraxis Dr. Maier. Unsere Praxis ist heute geschlossen, wir sind morgen wieder ab acht Uhr für Sie da. In Notfällen erreichen Sie den Tierärztlichen Notdienst unter der Nummer 0211 / 55 42 78. Bitte sprechen Sie nach dem Signalton.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Hier ist der Anrufbeantworter der Tierarztpraxis Dr. Maier. Unsere Praxis ist heute geschlossen, wir sind morgen wieder ab acht Uhr für Sie da. In Notfällen erreichen Sie den Tierärztlichen Notdienst unter der Nummer 0211 / 55 42 78. Bitte sprechen Sie nach dem Signalton.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Und nun der Wetterbericht für das Wochenende: Am Samstag scheint in ganz Norddeutschland die Sonne bei Temperaturen bis zu zweiundzwanzig Grad. Am Sonntag zieht von Westen Regen auf, und es wird deutlich kühler. In den Alpen schneit es bereits ab tausendfünfhundert Metern.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Und nun der Wetterbericht für das Wochenende: Am Samstag scheint in ganz Norddeutschland die Sonne bei Temperaturen bis zu zweiundzwanzig Grad. Am Sonntag zieht von Westen Regen auf, und es wird deutlich kühler. In den Alpen schneit es bereits ab tausendfünfhundert Metern.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Achtung, eine Durchsage der Stadtreinigung: Wegen des Laubes im Stadtpark können die Mülltonnen am Montag erst am Nachmittag geleert werden. Bitte stellen Sie die Tonnen trotzdem bis sechs Uhr morgens an die Straße. Die Biotonne wird in dieser Woche zusätzlich am Donnerstag abgeholt.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Achtung, eine Durchsage der Stadtreinigung: Wegen des Laubes im Stadtpark können die Mülltonnen am Montag erst am Nachmittag geleert werden. Bitte stellen Sie die Tonnen trotzdem bis sechs Uhr morgens an die Straße. Die Biotonne wird in dieser Woche zusätzlich am Donnerstag abgeholt.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo Frau Weber, hier spricht Herr Brandt von der Hundeschule. Leider muss unser Kurs am Dienstag ausfallen, weil die Trainerin krank ist. Wir holen die Stunde am Freitag um 17 Uhr nach. Bitte rufen Sie kurz zurück und sagen Sie mir, ob Sie kommen können. Vielen Dank.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo Frau Weber, hier spricht Herr Brandt von der Hundeschule. Leider muss unser Kurs am Dienstag ausfallen, weil die Trainerin krank ist. Wir holen die Stunde am Freitag um 17 Uhr nach. Bitte rufen Sie kurz zurück und sagen Sie mir, ob Sie kommen können. Vielen Dank.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

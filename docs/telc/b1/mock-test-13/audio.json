@@ -1,0 +1,586 @@
+{
+ "hoeren.mp3": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wir haben zwei Katzen, und ich möchte sie nicht mehr missen. Wenn ich abends nach Hause komme, warten sie schon an der Tür. Das ist für mich der schönste Moment des Tages. Allerdings muss man sich im Urlaub immer jemanden suchen, der sie versorgt. Das ist manchmal schwierig, weil nicht jeder Zeit hat.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich habe als Kind einen Hund gehabt, aber heute möchte ich keinen mehr. Ich arbeite viel und bin oft unterwegs. Ein Tier braucht Zeit, und die habe ich nicht. Ich beneide aber Freunde, die mit ihrem Hund täglich spazieren gehen, denn sie sind immer an der frischen Luft.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Bei uns zu Hause gibt es einen Wellensittich. Meine Tochter wollte unbedingt ein Tier, aber ich wollte keine Katze oder keinen Hund, weil wir in einer kleinen Wohnung wohnen. Der Vogel ist ein guter Kompromiss. Er ist leise und braucht wenig Platz, nur der Käfig muss regelmäßig gereinigt werden.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Meine Wohnung ist leider zu klein für ein Haustier, und mein Vermieter erlaubt keine Tiere. Aber ich gehe jede Woche ins Tierheim und führe dort die Hunde aus. Das macht mir viel Spaß, und ich habe dadurch neue Freunde gefunden. Vielleicht kann ich später einmal einen eigenen Hund aufnehmen.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich finde Haustiere zu teuer. Futter, Tierarzt und Versicherung kosten im Monat bestimmt hundert Euro. Davon könnte ich andere Dinge bezahlen. Außerdem hat mein Bruder eine Allergie gegen Katzenhaare, und deshalb kann er uns nicht besuchen, wenn wir ein Tier hätten. Deshalb haben wir uns dagegen entschieden.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Frau Lange, Sie arbeiten seit zwölf Jahren im Tierheim. Wie sind Sie zu diesem Beruf gekommen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Eigentlich wollte ich Tierärztin werden, aber für das Studium hatten meine Noten nicht gereicht. Dann habe ich ein Praktikum im Tierheim gemacht und bin einfach geblieben. Heute möchte ich nichts anderes machen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht Ihr Arbeitstag aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Um sieben Uhr beginnt die Fütterung. Danach reinigen wir die Zwinger und gehen mit den Hunden hinaus. Am Vormittag kommen oft Besucher, die sich Tiere ansehen möchten. Nachmittags habe ich Büroarbeit, zum Beispiel die Verträge und die Gespräche mit Interessenten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Woher kommen die Tiere, die bei Ihnen landen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ein Teil wird gefunden, zum Beispiel auf der Straße oder im Wald. Viele werden aber von ihren Besitzern abgegeben, weil sie umziehen, ein Baby bekommen oder die Kosten nicht mehr bezahlen können. Das macht uns traurig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie viele Tiere haben Sie zurzeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Im Moment sind es etwa hundert, vierzig Hunde, sechzig Katzen und ein paar Kaninchen. Im Sommer sind es meist mehr, weil nach den Ferien viele Tiere ausgesetzt werden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie läuft eine Vermittlung ab?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zuerst sprechen wir mit den Interessenten und fragen nach Wohnung, Arbeit und Erfahrung. Dann dürfen sie das Tier mehrmals besuchen. Wenn es passt, kommt eine Vor-Ort-Kontrolle bei den neuen Besitzern. Die ganze Prozedur dauert oft zwei bis drei Wochen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ist das nicht sehr aufwendig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Doch, aber wir wollen sicher sein, dass das Tier ein gutes Zuhause bekommt. Leider gibt es immer wieder Rückgaben. In diesem Jahr waren es schon sieben, meistens weil der Hund zu viel Bewegung brauchte.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was kostet die Aufnahme eines Tieres?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Für einen Hund verlangen wir 250 Euro, für eine Katze 100. Das ist weniger, als wir selbst für Impfung, Chip und Untersuchung ausgegeben haben. Der Rest kommt aus Spenden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wer hilft Ihnen bei der Arbeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wir sind fünf feste Mitarbeiter und etwa dreißig Freiwillige. Viele kommen am Wochenende und gehen mit den Hunden spazieren. Besonders Schüler und Rentner sind sehr engagiert. Ohne sie könnten wir die Arbeit nicht schaffen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche Tiere finden am schwersten ein Zuhause?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Große schwarze Hunde und ältere Katzen. Viele Menschen wollen lieber junge Tiere. Dabei sind ältere Tiere oft ruhiger und besser erzogen. Wir versuchen, das den Besuchern zu erklären.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Haben Sie selbst Tiere zu Hause?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, zwei Katzen und einen Hund. Alle drei kommen aus dem Tierheim. Der Hund war ein sogenanntes Problemtier, aber nach einem Jahr hat er sich total verändert.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gibt es Tiere, die Ihnen besonders in Erinnerung geblieben sind?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, eine alte Katze namens Frieda. Sie war sechzehn und lebte vier Jahre bei uns, weil niemand sie wollte. Dann kam eine Familie mit zwei Kindern, die sie sofort ins Herz geschlossen haben. Solche Geschichten geben mir Kraft für schwierige Tage.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie finanziert sich das Tierheim?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zum großen Teil durch Spenden und durch Zuschüsse der Stadt. Wir veranstalten auch jedes Jahr im Sommer ein Fest, bei dem Besucher Kuchen kaufen und Tiere kennenlernen können. Das bringt oft mehrere tausend Euro.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was wünschen Sie sich von den Menschen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Dass sie vorher gut überlegen, ob sie ein Tier wirklich wollen. Ein Hund lebt zwölf Jahre oder länger. Und ich wünsche mir, dass mehr Menschen ein Tier aus dem Tierheim nehmen, statt es beim Züchter zu kaufen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Möchten Sie noch etwas sagen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nur, dass jeder, der Zeit hat, uns besuchen darf. Auch ohne Tier. Ein Spaziergang mit einem Hund aus dem Tierheim macht beide glücklich.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Frau Lange, Sie arbeiten seit zwölf Jahren im Tierheim. Wie sind Sie zu diesem Beruf gekommen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Eigentlich wollte ich Tierärztin werden, aber für das Studium hatten meine Noten nicht gereicht. Dann habe ich ein Praktikum im Tierheim gemacht und bin einfach geblieben. Heute möchte ich nichts anderes machen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie sieht Ihr Arbeitstag aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Um sieben Uhr beginnt die Fütterung. Danach reinigen wir die Zwinger und gehen mit den Hunden hinaus. Am Vormittag kommen oft Besucher, die sich Tiere ansehen möchten. Nachmittags habe ich Büroarbeit, zum Beispiel die Verträge und die Gespräche mit Interessenten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Woher kommen die Tiere, die bei Ihnen landen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ein Teil wird gefunden, zum Beispiel auf der Straße oder im Wald. Viele werden aber von ihren Besitzern abgegeben, weil sie umziehen, ein Baby bekommen oder die Kosten nicht mehr bezahlen können. Das macht uns traurig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie viele Tiere haben Sie zurzeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Im Moment sind es etwa hundert, vierzig Hunde, sechzig Katzen und ein paar Kaninchen. Im Sommer sind es meist mehr, weil nach den Ferien viele Tiere ausgesetzt werden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie läuft eine Vermittlung ab?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zuerst sprechen wir mit den Interessenten und fragen nach Wohnung, Arbeit und Erfahrung. Dann dürfen sie das Tier mehrmals besuchen. Wenn es passt, kommt eine Vor-Ort-Kontrolle bei den neuen Besitzern. Die ganze Prozedur dauert oft zwei bis drei Wochen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ist das nicht sehr aufwendig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Doch, aber wir wollen sicher sein, dass das Tier ein gutes Zuhause bekommt. Leider gibt es immer wieder Rückgaben. In diesem Jahr waren es schon sieben, meistens weil der Hund zu viel Bewegung brauchte.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was kostet die Aufnahme eines Tieres?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Für einen Hund verlangen wir 250 Euro, für eine Katze 100. Das ist weniger, als wir selbst für Impfung, Chip und Untersuchung ausgegeben haben. Der Rest kommt aus Spenden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wer hilft Ihnen bei der Arbeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wir sind fünf feste Mitarbeiter und etwa dreißig Freiwillige. Viele kommen am Wochenende und gehen mit den Hunden spazieren. Besonders Schüler und Rentner sind sehr engagiert. Ohne sie könnten wir die Arbeit nicht schaffen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche Tiere finden am schwersten ein Zuhause?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Große schwarze Hunde und ältere Katzen. Viele Menschen wollen lieber junge Tiere. Dabei sind ältere Tiere oft ruhiger und besser erzogen. Wir versuchen, das den Besuchern zu erklären.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Haben Sie selbst Tiere zu Hause?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, zwei Katzen und einen Hund. Alle drei kommen aus dem Tierheim. Der Hund war ein sogenanntes Problemtier, aber nach einem Jahr hat er sich total verändert.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gibt es Tiere, die Ihnen besonders in Erinnerung geblieben sind?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, eine alte Katze namens Frieda. Sie war sechzehn und lebte vier Jahre bei uns, weil niemand sie wollte. Dann kam eine Familie mit zwei Kindern, die sie sofort ins Herz geschlossen haben. Solche Geschichten geben mir Kraft für schwierige Tage.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie finanziert sich das Tierheim?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zum großen Teil durch Spenden und durch Zuschüsse der Stadt. Wir veranstalten auch jedes Jahr im Sommer ein Fest, bei dem Besucher Kuchen kaufen und Tiere kennenlernen können. Das bringt oft mehrere tausend Euro.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was wünschen Sie sich von den Menschen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Dass sie vorher gut überlegen, ob sie ein Tier wirklich wollen. Ein Hund lebt zwölf Jahre oder länger. Und ich wünsche mir, dass mehr Menschen ein Tier aus dem Tierheim nehmen, statt es beim Züchter zu kaufen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Möchten Sie noch etwas sagen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nur, dass jeder, der Zeit hat, uns besuchen darf. Auch ohne Tier. Ein Spaziergang mit einem Hund aus dem Tierheim macht beide glücklich.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Liebe Besucherinnen und Besucher, der Zoo schließt heute wegen eines Gewitters schon um fünfzehn Uhr. Bitte gehen Sie zum Ausgang am Haupteingang. Karten behalten ihre Gültigkeit und können bis Ende des Monats an einem anderen Tag benutzt werden. Die Elefantenfütterung am Nachmittag fällt aus.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Liebe Besucherinnen und Besucher, der Zoo schließt heute wegen eines Gewitters schon um fünfzehn Uhr. Bitte gehen Sie zum Ausgang am Haupteingang. Karten behalten ihre Gültigkeit und können bis Ende des Monats an einem anderen Tag benutzt werden. Die Elefantenfütterung am Nachmittag fällt aus.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Hier ist der Anrufbeantworter der Tierarztpraxis Dr. Maier. Unsere Praxis ist heute geschlossen, wir sind morgen wieder ab acht Uhr für Sie da. In Notfällen erreichen Sie den Tierärztlichen Notdienst unter der Nummer 0211 / 55 42 78. Bitte sprechen Sie nach dem Signalton.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Hier ist der Anrufbeantworter der Tierarztpraxis Dr. Maier. Unsere Praxis ist heute geschlossen, wir sind morgen wieder ab acht Uhr für Sie da. In Notfällen erreichen Sie den Tierärztlichen Notdienst unter der Nummer 0211 / 55 42 78. Bitte sprechen Sie nach dem Signalton.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Und nun der Wetterbericht für das Wochenende: Am Samstag scheint in ganz Norddeutschland die Sonne bei Temperaturen bis zu zweiundzwanzig Grad. Am Sonntag zieht von Westen Regen auf, und es wird deutlich kühler. In den Alpen schneit es bereits ab tausendfünfhundert Metern.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Und nun der Wetterbericht für das Wochenende: Am Samstag scheint in ganz Norddeutschland die Sonne bei Temperaturen bis zu zweiundzwanzig Grad. Am Sonntag zieht von Westen Regen auf, und es wird deutlich kühler. In den Alpen schneit es bereits ab tausendfünfhundert Metern.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Achtung, eine Durchsage der Stadtreinigung: Wegen des Laubes im Stadtpark können die Mülltonnen am Montag erst am Nachmittag geleert werden. Bitte stellen Sie die Tonnen trotzdem bis sechs Uhr morgens an die Straße. Die Biotonne wird in dieser Woche zusätzlich am Donnerstag abgeholt.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Achtung, eine Durchsage der Stadtreinigung: Wegen des Laubes im Stadtpark können die Mülltonnen am Montag erst am Nachmittag geleert werden. Bitte stellen Sie die Tonnen trotzdem bis sechs Uhr morgens an die Straße. Die Biotonne wird in dieser Woche zusätzlich am Donnerstag abgeholt.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo Frau Weber, hier spricht Herr Brandt von der Hundeschule. Leider muss unser Kurs am Dienstag ausfallen, weil die Trainerin krank ist. Wir holen die Stunde am Freitag um 17 Uhr nach. Bitte rufen Sie kurz zurück und sagen Sie mir, ob Sie kommen können. Vielen Dank.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo Frau Weber, hier spricht Herr Brandt von der Hundeschule. Leider muss unser Kurs am Dienstag ausfallen, weil die Trainerin krank ist. Wir holen die Stunde am Freitag um 17 Uhr nach. Bitte rufen Sie kurz zurück und sagen Sie mir, ob Sie kommen können. Vielen Dank.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}
