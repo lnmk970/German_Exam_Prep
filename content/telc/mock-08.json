@@ -4,7 +4,7 @@
  "lesen": [
   {
    "title": "Lesen · Teil 1: Überschriften zuordnen",
-   "instr": "Lesen Sie die fünf Texte und die zehn Überschriften a bis j. Wählen Sie zu jedem Text die passende Überschrift. Fünf Überschriften bleiben übrig. Jede Überschrift passt nur einmal.",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
    "left": "<div class=\"text\"><p><b>1</b>&nbsp; Wegen Bauarbeiten fahren zwischen Hannover und Göttingen vom 3. bis zum 24. Juni keine Züge. Die Bahn setzt Ersatzbusse ein, die an allen Bahnhöfen der Strecke halten. Reisende müssen etwa 40 Minuten mehr Fahrzeit einplanen. Fahrräder können in den Bussen nicht mitgenommen werden. Aktuelle Informationen gibt es im Internet.</p><p><b>2</b>&nbsp; Im Hof des Hauses Nummer 12 gibt es ab Mai einen Gemeinschaftsgarten. Alle Mieter dürfen dort Salat, Tomaten und Kräuter anbauen. Die Beete werden von der Hausverwaltung angelegt, Erde und Samen sind kostenlos. Wer mitmachen möchte, trägt sich auf der Liste im Eingang ein. Das erste Treffen ist am 3. Mai um 17 Uhr.</p><p><b>3</b>&nbsp; Die Autobahn A 7 ist wegen eines Unfalls bei Kassel in Richtung Süden gesperrt. Ein Lastwagen ist umgekippt und hat Ladung verloren. Es gibt acht Kilometer Stau. Die Polizei empfiehlt, die Strecke großräumig zu umfahren. Die Aufräumarbeiten dauern voraussichtlich bis zum Abend.</p><p><b>4</b>&nbsp; Die Stadtwerke bitten alle Haushalte, ihren Stromzählerstand bis zum 15. Dezember mitzuteilen. Das geht telefonisch, auf der Internetseite oder mit der Postkarte, die in diesen Tagen im Briefkasten liegt. Wer nichts meldet, bekommt eine geschätzte Rechnung, die höher oder niedriger sein kann als der tatsächliche Verbrauch.</p><p><b>5</b>&nbsp; Am Flughafen Düsseldorf wird ab nächster Woche das Parkhaus P3 für Kurzparker eingerichtet. Wer weniger als zwei Stunden bleibt, zahlt nur 3 Euro und muss kein Ticket ziehen. Das Kennzeichen wird automatisch erkannt. Damit soll die Zufahrt zum Terminal entlastet werden, weil dort oft Stau entsteht.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Lange Wartezeiten für Autofahrer<br><b>b</b>&nbsp; Pflanzen und Ernten mit den Nachbarn<br><b>c</b>&nbsp; Aufforderung an Kunden zur Ablesung<br><b>d</b>&nbsp; Mehr Platz für Abholer und Besucher<br><b>e</b>&nbsp; Preise für Taxifahrten steigen<br><b>f</b>&nbsp; Ersatz für ausfallende Verbindungen<br><b>g</b>&nbsp; Neue Sommerfahrpläne ab Juli<br><b>h</b>&nbsp; Mehr Kontrollen am Bahnhof<br><b>i</b>&nbsp; Streik bei der Fluggesellschaft<br><b>j</b>&nbsp; Urlaub mit dem Nachtzug</div>",
    "items": [
     {
@@ -46,7 +46,7 @@
   },
   {
    "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
-   "instr": "Lesen Sie den Text und die Aufgaben 6 bis 10. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
    "left": "<div class=\"text\"><p>Zug fahren ohne Ticketschalter</p><p>Die Deutsche Bahn schließt in diesem Jahr in 40 kleineren Bahnhöfen den Fahrkartenschalter. Statt Mitarbeitern stehen dort künftig Automaten und eine Telefonnummer für Fragen. Die Bahn begründet den Schritt mit dem Kaufverhalten: Nur noch jede zehnte Fahrkarte wird am Schalter gekauft, die meisten Reisenden buchen online oder per App.</p><p>Für ältere Reisende ist das ein Problem. „Ich verstehe den Automaten nicht, und mit dem Handy komme ich nicht zurecht“, sagt Gerda Winkler, 78, die am Bahnhof Lengerich oft ihre Tochter besucht. Der Fahrgastverband kritisiert, dass die Bahn zu wenig an Menschen denke, die keine digitalen Geräte benutzen.</p><p>Die Bahn will die Kritik ernst nehmen. In den Bahnhöfen ohne Schalter sollen in den ersten Wochen Mitarbeiter stehen und den Reisenden die Automaten erklären. Außerdem kann man die Fahrkarte im Zug beim Personal kaufen, ohne Aufpreis. Das gilt allerdings nur in Regionalzügen, nicht im Fernverkehr.</p><p>Die Bahn plant zudem, bis Jahresende an 100 Bahnhöfen kostenloses WLAN anzubieten und die Anzeigetafeln zu erneuern. Das soll den Reisenden helfen, Verspätungen früher zu erkennen. Wer bei einer Verspätung von mehr als einer Stunde einen Teil des Fahrpreises zurückfordern will, kann das bereits per App erledigen.</p><p>Ob die Maßnahmen reichen, bleibt offen. Der Verband fordert, dass in jeder Stadt mit mehr als 5.000 Einwohnern ein Schalter bleibt. Die Bahn lehnt das ab, will aber nach einem Jahr prüfen, ob sich die Lage für die Kunden verschlechtert hat, und gegebenenfalls einzelne Schalter wieder öffnen.</p><p>Beim Bahnhof in Marburg hat man mit dem neuen System bereits erste Erfahrungen gesammelt. Dort steht nun ein großer Automat mit einem Bildschirm, auf dem man die Sprache wählen kann. Ein Mitarbeiter einer Servicefirma erklärt den Reisenden zu festen Zeiten, wie man ein Ticket kauft.</p></div>",
    "items": [
     {
@@ -108,7 +108,7 @@
   },
   {
    "title": "Lesen · Teil 3: Anzeigen zuordnen",
-   "instr": "Zehn Personen suchen etwas Bestimmtes. Lesen Sie die Situationen 1 bis 10 und die Anzeigen a bis l. Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Wenn keine Anzeige passt, wählen Sie x.",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
    "left": "<div class=\"text\"><p><b>a</b>&nbsp; Fahrradservice Speiche: Reparatur an einem Tag. Wer sein Rad bis 9 Uhr bringt, bekommt es abends zurück. Leihräder für die Wartezeit gratis.</p><p><b>b</b>&nbsp; Mietwagen Sonne: Kleinwagen ab 29 Euro pro Tag, Kindersitze kostenlos.</p><p><b>c</b>&nbsp; Reisebüro Weitblick: Last-Minute-Reisen nach Spanien und Griechenland, Beratung ohne Termin.</p><p><b>d</b>&nbsp; Fahrschule Global: Führerschein-Ausbildung in Englisch, Türkisch und Russisch. Theorie in der eigenen Sprache.</p><p><b>e</b>&nbsp; Installateur Brandt: Rohre, Armaturen und Heizungen. Notdienst auch am Wochenende, Anfahrt in unter einer Stunde.</p><p><b>f</b>&nbsp; Kofferfabrik Outlet: Reisetaschen und Koffer aus der letzten Saison, bis zu 50 Prozent reduziert.</p><p><b>g</b>&nbsp; Sprachreisen Jugend: Zwei oder vier Wochen England, Unterkunft in einer Gastfamilie, mit Betreuung. Für Jugendliche von 14 bis 17 Jahren.</p><p><b>h</b>&nbsp; Bahnhofsbuchhandlung: Reiseführer, Landkarten und Zeitungen, täglich bis 22 Uhr.</p><p><b>i</b>&nbsp; Sozialkaufhaus Zweite Chance: Gut erhaltene gebrauchte Möbel und Hausrat schon ab 5 Euro. Lieferung gegen kleine Gebühr.</p><p><b>j</b>&nbsp; Ferienhäuser Nordsee: Kleine Häuser direkt am Strand mit Platz für vier bis sechs Personen. Spielplatz und Kinderbetten vorhanden.</p><p><b>k</b>&nbsp; Bergbus Express: Sonntags Fahrten in die Alpen, Abfahrt 8 Uhr am Hauptbahnhof, Rückkehr gegen 19 Uhr. Preis 25 Euro.</p><p><b>l</b>&nbsp; Energieberatung Stadtwerke: Wir zeigen Ihnen, wie Sie Heizkosten sparen, und prüfen Fenster und Heizung. Beratung für Mieter und Eigentümer kostenlos.</p></div>",
    "items": [
     {
@@ -185,7 +185,7 @@
   },
   {
    "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
-   "instr": "Lesen Sie den Brief. Wählen Sie für jede Lücke das passende Wort a, b oder c.",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
    "left": "<div class=\"text\"><p>Liebe Anna,</p><p>vielen Dank für deine Einladung. Ich habe mich sehr <b>(21)</b>, von dir zu hören. Leider kann ich nicht am 12. Juni kommen, <b>(22)</b> ich an diesem Wochenende arbeiten muss. Ich habe aber schon überlegt, wie wir uns trotzdem sehen <b>(23)</b>. Wenn du <b>(24)</b> Mitte Juli Zeit hast, könnte ich dich besuchen. Die Fahrt dauert <b>(25)</b> dem Zug nur drei Stunden. Ich würde aber lieber mit dem Auto fahren, <b>(26)</b> ich dann mehr Gepäck mitnehmen kann. Die Reise wäre allerdings <b>(27)</b> teurer. Was <b>(28)</b> du davon? Du kannst mir gern einen Termin <b>(29)</b>, der dir passt. Ich freue mich <b>(30)</b> dich zu sehen.</p><p>Viele Grüße<br>Eva</p></div>",
    "items": [
     {
@@ -302,7 +302,7 @@
   },
   {
    "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
-   "instr": "Lesen Sie den Text. Wählen Sie für jede Lücke das passende Wort aus dem Kasten. Fünf Wörter bleiben übrig. Jedes Wort passt nur einmal.",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
    "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>ich habe bei Ihnen für den 14. August eine Reise nach Lissabon <b>(31)</b>. Leider muss ich meine Buchung ändern, <b>(32)</b> ich im August doch nicht fahren kann. Ich würde <b>(33)</b> gern im Oktober fliegen. Könnten Sie mir bitte <b>(34)</b>, ob das möglich ist und ob dabei zusätzliche Kosten <b>(35)</b>? Ich habe gehört, dass bei einer Umbuchung eine <b>(36)</b> fällig wird. Außerdem möchte ich <b>(37)</b>, ob die Versicherung weiter gilt. Ich wäre Ihnen dankbar, <b>(38)</b> Sie mir bis Ende der Woche antworten würden, <b>(39)</b> ich meinen Urlaub rechtzeitig <b>(40)</b> kann.</p><p>Mit freundlichen Grüßen<br>Ivan Petrov</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> gebucht &nbsp;·&nbsp; <b>b</b> da &nbsp;·&nbsp; <b>c</b> stattdessen &nbsp;·&nbsp; <b>d</b> mitteilen &nbsp;·&nbsp; <b>e</b> entstehen &nbsp;·&nbsp; <b>f</b> Gebühr &nbsp;·&nbsp; <b>g</b> wissen &nbsp;·&nbsp; <b>h</b> wenn &nbsp;·&nbsp; <b>i</b> damit &nbsp;·&nbsp; <b>j</b> planen &nbsp;·&nbsp; <b>k</b> obwohl &nbsp;·&nbsp; <b>l</b> deshalb &nbsp;·&nbsp; <b>m</b> Preis &nbsp;·&nbsp; <b>n</b> gebuchte &nbsp;·&nbsp; <b>o</b> bevor</div>",
    "items": [
     {
@@ -381,7 +381,7 @@
  "hoeren": [
   {
    "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
-   "instr": "Sie hören fünf Personen, die ihre Meinung zum Thema „Wie reisen Sie am liebsten?“ sagen. Sie hören jeden Text nur einmal. Entscheiden Sie: richtig oder falsch. Lesen Sie zuerst die Aufgaben (im Audio: 30 Sekunden).",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie reisen Sie am liebsten?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
    "left": null,
    "items": [
     {
@@ -423,7 +423,7 @@
   },
   {
    "title": "Hören · Teil 2: Interview (zweimal hören)",
-   "instr": "Sie hören ein Interview. Sie hören den Text zweimal. Entscheiden Sie: richtig oder falsch. Lesen Sie zuerst die Aufgaben (im Audio: eine Minute).",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
    "left": null,
    "items": [
     {
@@ -500,7 +500,7 @@
   },
   {
    "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
-   "instr": "Sie hören fünf kurze Ansagen oder Durchsagen. Sie hören jeden Text zweimal. Entscheiden Sie: richtig oder falsch. Lesen Sie zuerst die Aufgaben (im Audio: 30 Sekunden).",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
    "left": null,
    "items": [
     {
@@ -643,7 +643,7 @@
  "audio": [
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben eins bis fünf. Dafür haben Sie dreißig Sekunden.",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
    "p": 0.5,
    "r": "+0%"
   },
@@ -691,7 +691,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechs bis fünfzehn. Dafür haben Sie eine Minute.",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
    "p": 0.5,
    "r": "+0%"
   },
@@ -931,7 +931,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechzehn bis zwanzig. Dafür haben Sie dreißig Sekunden.",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
    "p": 0.5,
    "r": "+0%"
   },
