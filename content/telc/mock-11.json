@@ -542,20 +542,20 @@
   }
  ],
  "schreiben": {
-  "title": "Schreiben: Brief an das Amt (formell)",
-  "situation": "<b>Sie sind vor kurzem innerhalb der Stadt umgezogen.</b> Sie möchten Ihre neue Adresse bei der Stadt melden. Schreiben Sie an das Bürgeramt. Sagen Sie, warum Sie schreiben. Fragen Sie, welche Unterlagen Sie brauchen. Fragen Sie nach einem Termin. Fragen Sie, ob es etwas kostet.",
+  "title": "Schreiben: Antwort auf die E-Mail vom Bürgeramt (Sie)",
+  "situation": "<p><b>Sie haben eine E-Mail von dem Bürgeramt Ihrer Stadt bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Ihr Termin am 14. März</p><p>Guten Tag,</p><p>für Ihren Termin zur Verlängerung des Aufenthaltstitels müssen wir den Tag leider ändern, weil ein Mitarbeiter krank ist. Wir können Ihnen den Dienstag um 9 Uhr oder den Donnerstag um 14 Uhr anbieten. Welcher Tag passt Ihnen besser? Bitte denken Sie an Ihren Pass und an ein aktuelles Foto. Falls Sie Fragen haben, können Sie uns telefonisch erreichen. Wir bitten um Entschuldigung für die Umstände. Die Termine dauern etwa zwanzig Minuten, und Sie müssen nicht lange warten.</p><p>Mit freundlichen Grüßen<br>Bürgeramt</p></div>",
   "points": [
-   "Grund des Schreibens",
-   "Frage: Welche Unterlagen?",
-   "Frage: Termin",
-   "Frage: Kosten"
+   "Neuer Termin: Dienstag oder Donnerstag?",
+   "Grund für Ihre Wahl",
+   "Welche Unterlagen bringen Sie mit?",
+   "Frage zum Amt"
   ],
-  "len": "Schreiben Sie etwa 80 bis 100 Wörter. Zeit: 30 Minuten. Schreiben Sie zu allen vier Leitpunkten.",
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
   "kw": [
-   "umgezogen|umzug|neue adresse|ummelden|anmelden|wohne",
-   "unterlagen|dokumente|mitbringen|brauche|ausweis|mietvertrag",
-   "termin|wann|vereinbaren|öffnungszeit",
-   "kosten|gebühr|kostet|zahlen|euro"
+   "dienstag|donnerstag|termin|passt|9|14|uhr",
+   "weil|grund|arbeit|kurs|kann|nicht|vormittag|nachmittag",
+   "pass|foto|unterlagen|mitbringen|bringe|vertrag|bescheinigung",
+   "frage|wie lange|dauert|kosten|gebühr|\\?|öffnungszeit"
   ],
   "rg": "sie"
  },
@@ -574,11 +574,11 @@
   }
  ],
  "model": {
-  "letter": "<p>Sehr geehrte Damen und Herren, ich bin am 1. Mai innerhalb der Stadt umgezogen und möchte meine neue Adresse melden. Welche Unterlagen muss ich zum Bürgeramt mitbringen? Brauche ich einen Termin, oder kann ich auch ohne Termin kommen? Außerdem möchte ich wissen, ob die Ummeldung etwas kostet. Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen, Manoj Kumar</p>",
+  "letter": "<p>Sehr geehrte Damen und Herren, vielen Dank für Ihre E-Mail. Der Termin am Donnerstag um 14 Uhr passt mir besser, weil ich vormittags arbeiten muss. Ich bringe meinen Pass, ein aktuelles Foto und meinen Mietvertrag mit. Eine Frage habe ich noch: Wie lange dauert der Termin und was kostet die Verlängerung? Vielen Dank im Voraus. Ich danke Ihnen sehr für Ihre Hilfe und entschuldige mich für die Rückfragen. Mit freundlichen Grüßen, Manoj Kumar</p>",
   "check": [
    "Alle vier Leitpunkte beantwortet",
-   "Anrede und Gruß passend (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
-   "Sätze verbinden (weil, dass, deshalb …)",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
    "Verb an der richtigen Stelle, Nomen groß",
    "Etwa 80 bis 100 Wörter, in 30 Minuten"
   ],

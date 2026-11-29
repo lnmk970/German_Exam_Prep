@@ -542,20 +542,20 @@
   }
  ],
  "schreiben": {
-  "title": "Schreiben: E-Mail an eine Kollegin (informell)",
-  "situation": "<b>Ihre Kollegin Eva hat Sie für Samstag zum Abendessen zu sich nach Hause eingeladen.</b> Sie können an diesem Tag leider nicht kommen. Schreiben Sie ihr eine E-Mail. Bedanken Sie sich für die Einladung. Erklären Sie, warum Sie nicht kommen können. Schlagen Sie einen anderen Termin vor. Fragen Sie, ob Sie beim nächsten Mal etwas mitbringen sollen.",
+  "title": "Schreiben: Antwort auf die Einladung einer Kollegin (du)",
+  "situation": "<p><b>Sie haben eine E-Mail von Ihrer Kollegin Mia bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Abendessen bei uns</p><p>Liebe/Lieber …,</p><p>wir haben in der Firma schon so lange nicht mehr privat gesprochen! Deshalb möchte ich dich am Freitagabend zum Essen zu mir einladen. Ich koche ein Gericht mit Gemüse und Reis. Isst du alles, oder gibt es etwas, das du nicht magst? Wenn du möchtest, kannst du einen Nachtisch mitbringen. Ich wohne in der Lindenstraße, die Haltestelle liegt direkt vor dem Haus. Sag mir bitte, ob du kommen kannst und wie du am besten zu mir kommst. Ich freue mich wirklich sehr auf einen gemütlichen Abend mit dir.</p><p>Bis bald<br>Mia</p></div>",
   "points": [
-   "Dank für die Einladung",
-   "Grund für die Absage",
-   "Vorschlag für einen anderen Termin",
-   "Frage: Was mitbringen?"
+   "Zusage oder Absage",
+   "Was essen Sie gern, was nicht?",
+   "Welchen Nachtisch bringen Sie mit?",
+   "Wie kommen Sie zu Mia?"
   ],
-  "len": "Schreiben Sie etwa 80 bis 100 Wörter. Zeit: 30 Minuten. Schreiben Sie zu allen vier Leitpunkten.",
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
   "kw": [
-   "danke|dank\\b|bedanke|freue mich (sehr )?(über|auf) (die|deine) einladung|nett.{0,20}einlad|einladung",
-   "nicht kommen|leider|kann nicht|keine zeit|arbeit|krank|besuch|termin|muss|familie|verreis|verhindert",
-   "anderen termin|anderen tag|nächste|treffen wir|wie wäre|vorschlag|stattdessen|dafür|sonntag|wochenende|freitag|vorschlagen|zeit",
-   "mitbring|soll ich|was (soll|kann|darf) ich|bring.{0,15}mit"
+   "komme|kann|gern|leider|danke|einladung|freue",
+   "esse|mag|gern|nicht|vegetarisch|fleisch|alles",
+   "nachtisch|kuchen|eis|obst|mitbringen|bringe|mousse",
+   "bus|bahn|auto|fahrrad|haltestelle|linie|zu fuß"
   ],
   "rg": "du"
  },
@@ -574,11 +574,11 @@
   }
  ],
  "model": {
-  "letter": "<p>Liebe Eva, vielen Dank für deine Einladung zum Abendessen! Ich habe mich sehr darüber gefreut. Leider kann ich am Samstag nicht kommen, weil ich schon einen Termin habe: Ich helfe einem Freund beim Umzug. Wie wäre es stattdessen mit dem nächsten Freitag? Dann habe ich nach der Arbeit Zeit und komme gern zu dir. Soll ich etwas mitbringen, zum Beispiel einen Nachtisch oder etwas zu trinken? Schreib mir einfach, was dir am besten passt. Ich freue mich schon auf unseren Abend. Viele Grüße, Manoj</p>",
+  "letter": "<p>Liebe Mia, vielen Dank für die Einladung. Ich komme sehr gern am Freitag! Ich esse fast alles, nur Fisch mag ich nicht so gern. Als Nachtisch bringe ich einen Obstsalat mit. Zu dir fahre ich mit dem Bus bis zur Haltestelle vor deinem Haus. Ich freue mich auf den Abend. Ich freue mich wirklich auf einen netten Abend mit leckerem Essen und Gesprächen. Liebe Grüße, Manoj</p>",
   "check": [
    "Alle vier Leitpunkte beantwortet",
-   "Anrede und Gruß passend (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
-   "Sätze verbinden (weil, dass, deshalb …)",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
    "Verb an der richtigen Stelle, Nomen groß",
    "Etwa 80 bis 100 Wörter, in 30 Minuten"
   ],

@@ -542,20 +542,20 @@
   }
  ],
  "schreiben": {
-  "title": "Schreiben: E-Mail an eine Sprachschule (formell)",
-  "situation": "<b>Sie haben vor zwei Wochen einen Deutschkurs bei der Sprachschule Lingua begonnen.</b> Leider ist der Kurs für Sie zu schwer, weil die Gruppe schon fortgeschritten ist. Schreiben Sie eine E-Mail an die Leiterin, Frau Neumann. Erklären Sie das Problem. Fragen Sie, ob Sie in eine andere Gruppe wechseln können. Sagen Sie, wann Sie Zeit haben. Bitten Sie um eine schnelle Antwort.",
+  "title": "Schreiben: Antwort auf die E-Mail der Kursleiterin (Sie)",
+  "situation": "<p><b>Sie haben eine E-Mail von Ihrer Deutschlehrerin Frau Roth bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Ihre Meinung zum Abendkurs</p><p>Guten Tag,</p><p>Ihr Deutschkurs endet bald, und ich möchte gern wissen, wie er Ihnen gefallen hat. Was war für Sie besonders gut, und was können wir besser machen? Im nächsten Semester gibt es außerdem einen neuen Kurs am Samstagvormittag. Möchten Sie daran teilnehmen, oder ist der Abendkurs besser für Sie? Die Anmeldung ist noch bis Ende des Monats möglich. Bitte teilen Sie mir auch mit, ob Sie Fragen zur Prüfung haben. Ich freue mich über jede ehrliche Rückmeldung, auch wenn sie kritisch ist.</p><p>Mit freundlichen Grüßen<br>Petra Roth</p></div>",
   "points": [
-   "Problem im Kurs beschreiben",
-   "Frage nach Gruppenwechsel",
-   "Zeitangabe: Wann haben Sie Zeit?",
-   "Bitte um schnelle Antwort"
+   "Wie hat Ihnen der Kurs gefallen?",
+   "Was können wir besser machen?",
+   "Samstagskurs oder Abendkurs?",
+   "Frage zur Prüfung"
   ],
-  "len": "Schreiben Sie etwa 80 bis 100 Wörter. Zeit: 30 Minuten. Schreiben Sie zu allen vier Leitpunkten.",
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
   "kw": [
-   "zu schwer|schwierig|fortgeschritten|zu schnell|nicht folgen|problem|verstehe|überfordert",
-   "gruppe|wechsel|anderen kurs|niedrigere|anfänger|einsteiger|ob ich",
-   "zeit|termin|gespräch|nachmittag|vormittag|\\buhr\\b|montag|dienstag|mittwoch|donnerstag|freitag|wochenende|vorbeikommen|besprechen",
-   "schnell|bald|baldige|rasch|zeitnah|möglichst|umgehend|dringend|rückmeldung|antworten sie|antwort bis|bis (zum |spätestens )?\\w+"
+   "gefallen|gut|gelernt|interessant|toll|danke",
+   "besser|vorschlag|wünsche|mehr|weniger|könnte|sollte",
+   "samstag|abend|kurs|teilnehmen|zeit|arbeit",
+   "prüfung|termin|übung|vorbereit|wann|\\?"
   ],
   "rg": "sie"
  },
@@ -574,11 +574,11 @@
   }
  ],
  "model": {
-  "letter": "<p>Sehr geehrte Frau Neumann, vor zwei Wochen habe ich bei Ihnen den Deutschkurs am Abend begonnen. Leider ist der Kurs für mich zu schwer, weil die anderen Teilnehmer schon viel besser sprechen als ich. Ich verstehe oft nicht, was die Lehrerin erklärt. Deshalb möchte ich fragen, ob ich in eine Anfängergruppe wechseln kann. Ich habe montags und mittwochs nach 18 Uhr Zeit. Bitte antworten Sie mir möglichst schnell, damit ich den Platz nicht verliere. Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen, Marko Petrović</p>",
+  "letter": "<p>Sehr geehrte Frau Roth, vielen Dank für Ihre E-Mail. Der Kurs hat mir sehr gut gefallen, weil ich viel gelernt habe. Besser wäre vielleicht noch mehr Sprechen im Unterricht. Ich möchte im nächsten Semester lieber den Samstagskurs besuchen, denn abends arbeite ich oft lange. Eine Frage habe ich noch: Wann ist der Termin für die Prüfung? Auch Ihre Tipps zu den Hausaufgaben haben mir sehr geholfen, und dafür danke ich Ihnen. Mit freundlichen Grüßen, Manoj Kumar</p>",
   "check": [
    "Alle vier Leitpunkte beantwortet",
-   "Anrede und Gruß passend (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
-   "Sätze verbinden (weil, dass, deshalb …)",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
    "Verb an der richtigen Stelle, Nomen groß",
    "Etwa 80 bis 100 Wörter, in 30 Minuten"
   ],

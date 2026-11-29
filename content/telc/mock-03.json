@@ -542,22 +542,22 @@
   }
  ],
  "schreiben": {
-  "title": "Schreiben: formelle E-Mail (Sie) – Beschwerde",
-  "situation": "<b>Sie haben im Internet eine Jacke bestellt.</b> Die Lieferung ist angekommen, aber die Jacke hat die falsche Größe und einen Fleck. Schreiben Sie an den Kundenservice. Beschreiben Sie, was Sie bestellt haben und was nicht in Ordnung ist. Sagen Sie, was Sie von der Firma erwarten. Nennen Sie eine Frist für die Antwort. Bitten Sie um Entschuldigung für die Umstände.",
+  "title": "Schreiben: Antwort auf die Einladung eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail von Ihrem Freund Jonas bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Aufräumaktion im Wald</p><p>Hallo …,</p><p>stell dir vor, unser Sportverein organisiert am nächsten Samstag eine Aufräumaktion im Stadtwald. Wir sammeln Müll, und danach gibt es für alle ein gemeinsames Grillen. Hast du Lust mitzukommen? Wir treffen uns um 10 Uhr am Parkplatz, du kannst aber auch mit mir im Auto fahren. Bring bitte feste Schuhe mit. Und noch etwas: Ich suche eine Idee für unser nächstes Vereinsfest. Hast du einen Vorschlag? Schreib mir doch bald, wie du dich entschieden hast. Wir wollen am Ende alle zusammen essen, und ich würde mich freuen, wenn viele Freunde dabei sind.</p><p>Viele Grüße<br>Jonas</p></div>",
   "points": [
-   "Was bestellt / was nicht in Ordnung",
-   "Was erwarten Sie?",
-   "Frist für die Antwort",
-   "Höflicher Abschluss"
+   "Zusage oder Absage zur Aktion",
+   "Wie kommen Sie zum Treffpunkt?",
+   "Was bringen Sie mit?",
+   "Idee für das Vereinsfest"
   ],
-  "len": "Schreiben Sie etwa 80 bis 100 Wörter. Zeit: 30 Minuten. Schreiben Sie zu allen vier Leitpunkten.",
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
   "kw": [
-   "bestellt|jacke|größe|fleck|falsch|nicht in ordnung|beschädigt|bestellnummer",
-   "erwarte|möchte|wünsche|umtausch|tausch|erstatt|geld zurück|ersatz|neue jacke|rückgabe|zurückschick|richtige größe",
-   "frist|spätestens|innerhalb|\\d+ tage|zwei wochen|eine woche|bis (zum )?\\d|bis (montag|dienstag|mittwoch|donnerstag|freitag|ende)",
-   "vielen dank|danke|freundlichen gr|bedanke|im voraus|hoffe|verständnis|entschuldig|höflich"
+   "komme|kann|mitkommen|lust|leider|zusage|dabei",
+   "auto|bus|fahrrad|bahn|abholen|mitfahren|treffpunkt",
+   "mitbringen|bringe|schuhe|handschuhe|salat|getränke|kuchen",
+   "fest|idee|vorschlag|musik|spiele|vorschlagen"
   ],
-  "rg": "sie"
+  "rg": "du"
  },
  "sprechen": [
   {
@@ -574,11 +574,11 @@
   }
  ],
  "model": {
-  "letter": "<p>Sehr geehrte Damen und Herren, am 3. März habe ich bei Ihnen eine Winterjacke in Größe M bestellt. Heute ist das Paket angekommen, aber die Jacke hat Größe XL und außerdem einen Fleck am Ärmel. Ich bitte Sie, mir die richtige Jacke zuzuschicken oder das Geld zurückzuzahlen. Bitte antworten Sie mir bis zum 15. März, weil ich die Jacke bald brauche. Ich entschuldige mich für die Umstände und bedanke mich im Voraus für Ihre Hilfe. Mit freundlichen Grüßen, Manoj Kumar</p>",
+  "letter": "<p>Hallo Jonas, vielen Dank für die Einladung. Ich komme sehr gern zur Aufräumaktion! Ich fahre lieber mit dir im Auto, dann müssen wir nur einen Parkplatz suchen. Feste Schuhe habe ich und ich bringe einen Salat für das Grillen mit. Für das Vereinsfest habe ich auch eine Idee: Wir könnten Spiele für Kinder organisieren. Was denkst du? Bis Samstag! Ich finde es toll, dass der Verein so etwas organisiert, und freue mich schon auf den Tag. Liebe Grüße, Manoj</p>",
   "check": [
    "Alle vier Leitpunkte beantwortet",
-   "Anrede und Gruß passend (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
-   "Sätze verbinden (weil, dass, deshalb …)",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
    "Verb an der richtigen Stelle, Nomen groß",
    "Etwa 80 bis 100 Wörter, in 30 Minuten"
   ],

@@ -542,20 +542,20 @@
   }
  ],
  "schreiben": {
-  "title": "Schreiben: E-Mail an die Hausverwaltung (formell)",
-  "situation": "<b>Sie wohnen seit einem Jahr in einer Mietwohnung.</b> Seit drei Tagen funktioniert die Heizung im Wohnzimmer nicht mehr, und es ist sehr kalt. Schreiben Sie eine E-Mail an die Hausverwaltung, Frau Berger. Beschreiben Sie das Problem und sagen Sie, seit wann es besteht. Bitten Sie um eine schnelle Reparatur. Sagen Sie, wann Sie in der Wohnung sind.",
+  "title": "Schreiben: Antwort auf die E-Mail eines Nachbarn (Sie)",
+  "situation": "<p><b>Sie haben eine E-Mail von Ihrem Nachbarn Herrn Wagner bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Hoffest und Mülltrennung</p><p>Guten Tag,</p><p>ich bin der Sprecher unserer Hausgemeinschaft und möchte im Juni ein kleines Hoffest für alle Nachbarn organisieren. Würden Sie gern kommen? Ich suche noch Helfer für den Aufbau am Vormittag. Könnten Sie uns unterstützen? Leider sind die Mülltonnen im Hof oft falsch befüllt. Haben Sie eine Idee, wie wir das Problem lösen können? Es wäre schön, wenn Sie mir bis nächste Woche antworten, damit ich planen kann. Alle Nachbarn sind herzlich eingeladen, auch die Kinder und die Gäste aus anderen Häusern.</p><p>Freundliche Grüße<br>Dieter Wagner</p></div>",
   "points": [
-   "Problem beschreiben",
-   "Seit wann besteht das Problem?",
-   "Bitte um schnelle Reparatur",
-   "Wann sind Sie zu Hause?"
+   "Kommen Sie zum Hoffest?",
+   "Können Sie beim Aufbau helfen?",
+   "Ihre Idee zur Mülltrennung",
+   "Bis wann antworten Sie?"
   ],
-  "len": "Schreiben Sie etwa 80 bis 100 Wörter. Zeit: 30 Minuten. Schreiben Sie zu allen vier Leitpunkten.",
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
   "kw": [
-   "heizung|funktioniert nicht|kalt|defekt|kaputt|wohnzimmer|ausgefallen",
-   "seit (drei|3|vorgestern|montag|dienstag|mittwoch|donnerstag|freitag|\\w+ tagen)|drei tage|3 tage|vor drei tagen|seit .{0,15}tagen",
-   "reparatur|repariere|reparieren|schnell|möglichst|dringend|handwerker|techniker|monteur|bald|bitte.{0,25}(kommen|schicken|lassen)",
-   "zu hause|zuhause|erreichbar|bin .{0,25}da|ab \\d|nach \\d|\\buhr\\b|nachmittag|abends|vormittag|wochenende|termin"
+   "komme|kann|gern|leider|fest|teilnehmen|danke",
+   "helfen|aufbau|unterstütz|tische|stühle|zeit|vormittag",
+   "müll|tonne|schild|zettel|idee|vorschlag|trennen",
+   "bis|woche|montag|dienstag|mittwoch|donnerstag|freitag|bald|antwort"
   ],
   "rg": "sie"
  },
@@ -574,11 +574,11 @@
   }
  ],
  "model": {
-  "letter": "<p>Sehr geehrte Frau Berger, ich wohne seit einem Jahr in der Lindenstraße 14, Wohnung 3. Leider funktioniert die Heizung im Wohnzimmer seit drei Tagen nicht mehr. Der Heizkörper bleibt kalt, obwohl ich alles geprüft habe. Weil es draußen sehr kalt ist, ist die Wohnung abends kaum noch zu heizen. Ich bitte Sie deshalb, schnell einen Techniker zu schicken. Ich bin an den Werktagen ab 17 Uhr zu Hause, am Samstag den ganzen Tag. Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen, Ivan Petrov</p>",
+  "letter": "<p>Sehr geehrter Herr Wagner, vielen Dank für Ihre Einladung. Ich komme sehr gern zum Hoffest. Beim Aufbau am Vormittag kann ich Ihnen helfen und Tische und Stühle tragen. Zum Müll habe ich eine Idee: Wir könnten Schilder an die Tonnen hängen, die zeigen, was wohin gehört. Ich schicke Ihnen bis Mittwoch noch eine genauere Antwort. Vielleicht können wir auch noch weitere Nachbarn zum Fest einladen. Freundliche Grüße, Manoj Kumar</p>",
   "check": [
    "Alle vier Leitpunkte beantwortet",
-   "Anrede und Gruß passend (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
-   "Sätze verbinden (weil, dass, deshalb …)",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
    "Verb an der richtigen Stelle, Nomen groß",
    "Etwa 80 bis 100 Wörter, in 30 Minuten"
   ],

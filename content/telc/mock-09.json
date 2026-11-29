@@ -542,20 +542,20 @@
   }
  ],
  "schreiben": {
-  "title": "Schreiben: E-Mail an Bekannte (informell)",
-  "situation": "<b>Ihre Freundin Sara feiert ihren 30. Geburtstag und hat Sie eingeladen.</b> Schreiben Sie ihr. Bedanken Sie sich für die Einladung. Sagen Sie, ob Sie kommen können. Fragen Sie, was Sie mitbringen können. Schlagen Sie vor, wie Sie früher helfen können.",
+  "title": "Schreiben: Antwort auf die E-Mail einer Cousine (du)",
+  "situation": "<p><b>Sie haben eine E-Mail von Ihrer Cousine Anna bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Omas 80. Geburtstag</p><p>Liebe …,</p><p>Oma wird im Juli 80 Jahre alt, und wir wollen sie mit einer Familienfeier überraschen. Wir haben einen Saal im Gasthaus am See reserviert. Kommst du mit deiner Familie? Wir brauchen auch noch ein Geschenk. Hast du eine Idee, was wir ihr schenken können? Meine Eltern können einige Gäste übernachten lassen. Brauchst du ein Bett, oder suchst du lieber ein Hotel? Sag mir bitte Bescheid, damit ich alles planen kann. Es soll ein richtig schöner Tag mit gutem Essen, Musik und vielen Gesprächen werden.</p><p>Liebe Grüße<br>Anna</p></div>",
   "points": [
-   "Dank für die Einladung",
-   "Kommen Sie? Warum (nicht)?",
-   "Frage: Was kann ich mitbringen?",
-   "Vorschlag: Wie kann ich helfen?"
+   "Zusage zur Feier",
+   "Idee für ein Geschenk",
+   "Übernachtung: Bett oder Hotel?",
+   "Beitrag zur Feier (z. B. Essen)"
   ],
-  "len": "Schreiben Sie etwa 80 bis 100 Wörter. Zeit: 30 Minuten. Schreiben Sie zu allen vier Leitpunkten.",
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
   "kw": [
-   "danke|vielen dank|einladung|freue mich",
-   "komme|kann|leider|gern|nicht kommen|zusagen|absagen",
-   "mitbringen|mitbringe|soll ich|bring",
-   "helfen|helfe|aufbauen|früher|vorbereiten|kochen"
+   "komme|kommen|kann|gern|leider|dabei|freue",
+   "geschenk|schenken|idee|blumen|buch|foto|album|gutschein",
+   "übernacht|bett|hotel|schlafen|zimmer|gästezimmer",
+   "kuchen|salat|mitbringen|bringe|helfen|essen|musik|dekoration"
   ],
   "rg": "du"
  },
@@ -574,11 +574,11 @@
   }
  ],
  "model": {
-  "letter": "<p>Liebe Sara, vielen Dank für deine Einladung zu deinem 30. Geburtstag! Ich freue mich sehr darauf. Leider kann ich erst um 19 Uhr kommen, weil ich bis 18 Uhr arbeiten muss. Was soll ich mitbringen? Soll ich einen Salat machen oder lieber etwas zu trinken kaufen? Wenn du möchtest, kann ich am Nachmittag früher kommen und beim Aufbauen helfen. Sag mir einfach Bescheid. Bis bald, Manoj</p>",
+  "letter": "<p>Liebe Anna, was für eine schöne Idee! Ich komme gern mit meiner Frau zur Feier. Als Geschenk könnten wir ein Fotoalbum mit Bildern aus ihrem Leben machen. Ein Bett brauchen wir nicht, wir nehmen ein Hotel in der Nähe. Ich bringe außerdem einen Kuchen mit. Danke, dass du alles organisierst! Ich finde es toll, dass die ganze Familie zusammenkommt, und freue mich schon sehr auf den Tag. Liebe Grüße, Manoj</p>",
   "check": [
    "Alle vier Leitpunkte beantwortet",
-   "Anrede und Gruß passend (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
-   "Sätze verbinden (weil, dass, deshalb …)",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
    "Verb an der richtigen Stelle, Nomen groß",
    "Etwa 80 bis 100 Wörter, in 30 Minuten"
   ],

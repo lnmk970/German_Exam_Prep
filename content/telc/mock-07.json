@@ -542,20 +542,20 @@
   }
  ],
  "schreiben": {
-  "title": "Schreiben: E-Mail an einen Freund (informell)",
-  "situation": "<b>Ihr Freund Max hat eine neue Arbeitsstelle gefunden.</b> Er hat Ihnen davon in einer Nachricht erzählt. Schreiben Sie ihm eine E-Mail. Gratulieren Sie ihm. Fragen Sie, wie ihm die neue Arbeit gefällt. Schlagen Sie vor, dass Sie zusammen feiern. Fragen Sie, ob er am Wochenende Zeit hat.",
+  "title": "Schreiben: Antwort auf die E-Mail eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail von Ihrem Freund Paul bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Ich suche einen neuen Job</p><p>Lieber …,</p><p>ich habe gehört, dass in deiner Firma Stellen frei sind. Ich suche seit Monaten einen neuen Job, weil ich in meiner Firma keine Zukunft sehe. Wie gefällt es dir bei euch? Wie sind die Arbeitszeiten und die Kollegen? Ich überlege, mich zu bewerben, aber ich weiß nicht, an wen ich die Bewerbung schicken soll. Hast du vielleicht auch einen Tipp für das Vorstellungsgespräch? Ich würde mich freuen, wenn wir uns bald auf einen Kaffee treffen. Es ist mir wichtig, vorher mit jemandem zu sprechen, der die Firma gut kennt.</p><p>Viele Grüße<br>Paul</p></div>",
   "points": [
-   "Glückwunsch",
-   "Frage: Wie gefällt dir die neue Arbeit?",
-   "Vorschlag: gemeinsam feiern",
-   "Frage: Hast du am Wochenende Zeit?"
+   "Wie gefällt es Ihnen in der Firma?",
+   "Arbeitszeiten und Kollegen",
+   "An wen soll Paul die Bewerbung schicken?",
+   "Tipp für das Vorstellungsgespräch"
   ],
-  "len": "Schreiben Sie etwa 80 bis 100 Wörter. Zeit: 30 Minuten. Schreiben Sie zu allen vier Leitpunkten.",
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
   "kw": [
-   "gratul|glückwunsch|herzlichen|freue mich (so |sehr )?für dich|super|toll|prima",
-   "wie gefällt|gefällt dir|wie ist|neue arbeit|neuen job|neue stelle|wie läuft|kollegen|chef",
-   "feier|anstoßen|essen gehen|zusammen|gemeinsam|ausgehen|treffen wir|einladen|sekt",
-   "wochenende|hast du zeit|samstag|sonntag|zeit"
+   "gefällt|gern|gut|toll|spaß|zufrieden|firma",
+   "arbeitszeit|stunden|kolleg|nett|flexibel|montag|uhr",
+   "personal|abteilung|frau|herr|chef|adresse|e-mail|schicken|an",
+   "tipp|pünktlich|vorbereit|vorstellungsgespräch|fragen|kleidung|freundlich"
   ],
   "rg": "du"
  },
@@ -574,11 +574,11 @@
   }
  ],
  "model": {
-  "letter": "<p>Lieber Max, herzlichen Glückwunsch zu deiner neuen Stelle! Ich habe mich sehr gefreut, als ich deine Nachricht gelesen habe. Wie gefällt dir die Arbeit? Sind die Kollegen nett, und ist der Weg weit? Ich finde, wir müssen das feiern. Wollen wir zusammen essen gehen und etwas trinken? Hast du am Wochenende Zeit? Ich habe am Samstagabend frei und könnte einen Tisch reservieren. Schreib mir bitte, was dir am besten passt. Ich freue mich schon auf dich. Viele Grüße, Manoj</p>",
+  "letter": "<p>Lieber Paul, danke für deine Nachricht. Mir gefällt es bei uns sehr gut, weil die Arbeit abwechslungsreich ist. Die Arbeitszeiten sind flexibel und die Kollegen sind alle nett. Deine Bewerbung kannst du an die Personalabteilung schicken, ich gebe dir die E-Mail-Adresse. Für das Vorstellungsgespräch ist es wichtig, pünktlich zu sein und dich gut vorzubereiten. Wir treffen uns gern am Samstag auf einen Kaffee. Meld dich einfach, wenn du noch mehr wissen willst, und viel Erfolg bei der Bewerbung! Viele Grüße, Manoj</p>",
   "check": [
    "Alle vier Leitpunkte beantwortet",
-   "Anrede und Gruß passend (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
-   "Sätze verbinden (weil, dass, deshalb …)",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
    "Verb an der richtigen Stelle, Nomen groß",
    "Etwa 80 bis 100 Wörter, in 30 Minuten"
   ],

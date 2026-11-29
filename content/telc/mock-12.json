@@ -542,20 +542,20 @@
   }
  ],
  "schreiben": {
-  "title": "Schreiben: E-Mail an Bekannte (informell)",
-  "situation": "<b>Ihr Freund Jan hat einen Verein gegründet</b> und möchte, dass Sie dort mitmachen. Schreiben Sie ihm. Bedanken Sie sich für die Idee. Sagen Sie, ob Sie Interesse haben. Fragen Sie, wann die Treffen sind. Fragen Sie, was der Beitrag kostet.",
+  "title": "Schreiben: Antwort auf die E-Mail eines Bekannten (du)",
+  "situation": "<p><b>Sie haben eine E-Mail von Ihrem Bekannten Max bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Neue Stimmen für unseren Chor</p><p>Lieber …,</p><p>du hast mir erzählt, dass du gern singst. Unser Chor trifft sich jeden Mittwoch um 19 Uhr im Gemeindehaus, und wir suchen neue Mitglieder. Hast du Lust, einmal zur Probe zu kommen? Du musst keine Noten lesen können. Im Sommer geben wir ein Konzert im Park, und ich suche noch Leute, die Plakate verteilen. Kannst du uns dabei helfen? Schreib mir, wie du über die Idee denkst und ob du am Mittwoch Zeit hast. Es ist eine sehr nette Gruppe, und wir singen Lieder aus vielen Ländern.</p><p>Viele Grüße<br>Max</p></div>",
   "points": [
-   "Dank für die Idee",
-   "Interesse? Warum?",
-   "Frage: Wann sind die Treffen?",
-   "Frage: Was kostet es?"
+   "Haben Sie Lust auf eine Probe?",
+   "Sie singen schon lange/noch nie",
+   "Hilfe bei den Plakaten",
+   "Zeit am Mittwoch"
   ],
-  "len": "Schreiben Sie etwa 80 bis 100 Wörter. Zeit: 30 Minuten. Schreiben Sie zu allen vier Leitpunkten.",
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
   "kw": [
-   "danke|vielen dank|idee|freue mich",
-   "interesse|gern|gerne|mitmachen|interessant|leider",
-   "wann|treffen|uhrzeit|tag|abend|wochenende",
-   "kostet|beitrag|kosten|euro|zahlen|mitgliedsbeitrag"
+   "lust|gern|komme|probe|chor|idee|interessiert|leider",
+   "singe|singen|schon|noch nie|früher|zu hause|stimme|musik",
+   "plakat|helfen|verteilen|kann|unterstütz|flyer",
+   "mittwoch|zeit|uhr|19|abend|arbeit"
   ],
   "rg": "du"
  },
@@ -574,11 +574,11 @@
   }
  ],
  "model": {
-  "letter": "<p>Lieber Jan, vielen Dank für deine tolle Idee! Ich habe großes Interesse, denn ich spiele gern Volleyball. Wann finden die Treffen statt? Ich kann am besten am Wochenende oder abends nach 19 Uhr. Was kostet der Mitgliedsbeitrag? Schick mir bitte alle Informationen. Ich freue mich darauf, dich bald zu sehen. Viele Grüße, Manoj</p>",
+  "letter": "<p>Lieber Max, danke für deine Einladung. Die Idee finde ich toll und ich komme gern zu einer Probe! Ich singe zu Hause oft, aber in einem Chor habe ich noch nie gesungen. Bei den Plakaten helfe ich dir gern, ich kann sie in meiner Straße verteilen. Am Mittwoch habe ich ab 18 Uhr Zeit, das passt also gut. Bis bald! Ich freue mich darauf, neue Leute kennenzulernen, und bin gespannt auf das Konzert. Viele Grüße, Manoj</p>",
   "check": [
    "Alle vier Leitpunkte beantwortet",
-   "Anrede und Gruß passend (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
-   "Sätze verbinden (weil, dass, deshalb …)",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
    "Verb an der richtigen Stelle, Nomen groß",
    "Etwa 80 bis 100 Wörter, in 30 Minuten"
   ],

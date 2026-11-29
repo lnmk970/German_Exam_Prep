@@ -542,20 +542,20 @@
   }
  ],
  "schreiben": {
-  "title": "Schreiben: Brief an Ihren Arbeitgeber (formell)",
-  "situation": "<b>Sie arbeiten seit zwei Jahren in einer Firma.</b> Sie möchten nächsten Monat eine Woche Urlaub nehmen, weil Ihre Familie zu Besuch kommt. Schreiben Sie an Ihren Chef/Ihre Chefin. Sagen Sie, warum Sie schreiben. Nennen Sie den Zeitraum. Fragen Sie, wer Sie vertreten kann. Bitten Sie um eine schnelle Antwort.",
+  "title": "Schreiben: Antwort auf die E-Mail der Teamleiterin (Sie)",
+  "situation": "<p><b>Sie haben eine E-Mail von Ihrer Teamleiterin Frau Keller bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Samstagsdienst im Lager</p><p>Guten Tag,</p><p>am nächsten Samstag liefert ein großer Kunde sehr viele Pakete, und wir brauchen im Lager mehr Personal. Könnten Sie an diesem Tag von 8 bis 14 Uhr arbeiten? Dafür bekommen Sie natürlich in der folgenden Woche einen freien Tag. Außerdem würde ich gern wissen, ob Sie mit Ihrer Arbeitszeit im Moment zufrieden sind. Ich möchte Ihnen noch heute eine Antwort geben können, deshalb schicken Sie mir bitte schnell eine kurze Nachricht. Falls ich Sie anrufen soll, brauche ich Ihre aktuelle Handynummer. Ich weiß, dass Sie viel zu tun haben, und danke Ihnen für Ihr Verständnis.</p><p>Viele Grüße<br>Karin Keller</p></div>",
   "points": [
-   "Grund des Schreibens",
-   "Zeitraum des Urlaubs",
-   "Frage: Wer vertritt Sie?",
-   "Bitte um Antwort"
+   "Samstagsdienst: Können Sie arbeiten?",
+   "Welchen Tag möchten Sie frei haben?",
+   "Zufriedenheit mit der Arbeitszeit",
+   "Ihre Handynummer"
   ],
-  "len": "Schreiben Sie etwa 80 bis 100 Wörter. Zeit: 30 Minuten. Schreiben Sie zu allen vier Leitpunkten.",
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
   "kw": [
-   "urlaub|frei|familie|besuch|schreibe",
-   "woche|vom|bis|montag|juni|juli|august|nächsten monat",
-   "vertret|vertreten|kollege|kollegin|übernehmen",
-   "antwort|bald|schnell|bitte|rückmeldung"
+   "samstag|kann|gern|arbeit",
+   "frei|montag|dienstag|mittwoch|donnerstag|freitag",
+   "zufrieden|arbeitszeit|stunden|schicht|passt",
+   "handy|nummer|\\d{4,}|erreich"
   ],
   "rg": "sie"
  },
@@ -574,11 +574,11 @@
   }
  ],
  "model": {
-  "letter": "<p>Sehr geehrte Frau Berger, ich schreibe Ihnen, weil ich im nächsten Monat Urlaub nehmen möchte. Meine Familie aus Indien kommt zu Besuch. Ich möchte vom 10. bis zum 17. Juni frei nehmen. Könnte mich in dieser Zeit ein Kollege vertreten? Ich wäre Ihnen dankbar, wenn Sie mir bald antworten könnten. Mit freundlichen Grüßen, Manoj Kumar</p>",
+  "letter": "<p>Sehr geehrte Frau Keller, vielen Dank für Ihre E-Mail. Ich kann am Samstag gern von 8 bis 14 Uhr arbeiten. Als freien Tag möchte ich den Dienstag nehmen, weil ich dann einen Termin beim Amt habe. Mit meiner Arbeitszeit bin ich im Moment zufrieden, nur die Frühschicht ist manchmal schwierig. Meine Handynummer ist 0151 2345678. Falls Sie noch Fragen haben, rufen Sie mich gern an. Ich danke Ihnen für Ihr Vertrauen und freue mich auf Ihre Antwort. Mit freundlichen Grüßen, Manoj Kumar</p>",
   "check": [
    "Alle vier Leitpunkte beantwortet",
-   "Anrede und Gruß passend (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
-   "Sätze verbinden (weil, dass, deshalb …)",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
    "Verb an der richtigen Stelle, Nomen groß",
    "Etwa 80 bis 100 Wörter, in 30 Minuten"
   ],

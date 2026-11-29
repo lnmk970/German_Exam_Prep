@@ -542,20 +542,20 @@
   }
  ],
  "schreiben": {
-  "title": "Schreiben: E-Mail an eine Firma (formell)",
-  "situation": "<b>Sie haben vor einer Woche online einen Fernseher gekauft.</b> Das Gerät ist angekommen, aber der Bildschirm hat einen Kratzer. Schreiben Sie an den Kundenservice. Beschreiben Sie das Problem. Sagen Sie, was Sie möchten (Umtausch oder Geld zurück). Fragen Sie, wie Sie das Gerät zurückschicken können. Bitten Sie um eine schnelle Antwort.",
+  "title": "Schreiben: Antwort auf die E-Mail eines Online-Shops (Sie)",
+  "situation": "<p><b>Sie haben eine E-Mail von dem Kundenservice des Online-Shops bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Ihre Bestellung</p><p>Guten Tag,</p><p>leider kann Ihre Bestellung, ein Laptop, nicht wie geplant geliefert werden. Der Hersteller hat uns das Gerät erst für den 20. des Monats versprochen. Möchten Sie noch warten, oder sollen wir die Bestellung stornieren? Wenn Sie warten, schenken wir Ihnen eine Tasche für den Laptop. Ihre Lieferadresse ist die Schillerstraße 4. Stimmt diese noch? Bitte antworten Sie uns bis Ende der Woche. Wir bedauern die Verspätung und möchten Ihnen die beste Lösung anbieten.</p><p>Mit freundlichen Grüßen<br>Ihr Kundenservice</p></div>",
   "points": [
-   "Problem beschreiben",
-   "Was möchten Sie?",
-   "Frage: Wie zurückschicken?",
-   "Bitte um schnelle Antwort"
+   "Möchten Sie warten oder stornieren?",
+   "Warum? Ihr Grund",
+   "Ist die Lieferadresse richtig?",
+   "Wunsch zur Tasche"
   ],
-  "len": "Schreiben Sie etwa 80 bis 100 Wörter. Zeit: 30 Minuten. Schreiben Sie zu allen vier Leitpunkten.",
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
   "kw": [
-   "kratzer|defekt|kaputt|beschädigt|problem|bildschirm",
-   "umtausch|umtauschen|geld|zurück|ersatz|erstatt",
-   "zurückschicken|zurücksenden|schicken|senden|wie kann ich|versand",
-   "schnell|bald|antwort|dringend|bis"
+   "warte|warten|storn|lieber|möchte|bestellung|aufheben",
+   "weil|grund|brauche|dringend|arbeit|studium|schule|deshalb",
+   "adresse|straße|stimmt|richtig|umgezogen|schillerstraße",
+   "tasche|farbe|schwarz|grau|größe|gern|schenk"
   ],
   "rg": "sie"
  },
@@ -574,11 +574,11 @@
   }
  ],
  "model": {
-  "letter": "<p>Sehr geehrte Damen und Herren, am 10. Mai habe ich bei Ihnen einen Fernseher bestellt. Das Gerät ist heute angekommen, aber der Bildschirm hat einen großen Kratzer. Ich möchte das Gerät umtauschen oder mein Geld zurückbekommen. Bitte teilen Sie mir mit, wie ich den Fernseher zurückschicken kann. Ich wäre Ihnen dankbar, wenn Sie mir bald antworten würden. Mit freundlichen Grüßen, Manoj Kumar</p>",
+  "letter": "<p>Sehr geehrte Damen und Herren, vielen Dank für Ihre E-Mail. Ich möchte lieber die Bestellung stornieren, weil ich den Laptop für meine Arbeit dringend brauche. Die Lieferadresse stimmt, ich wohne weiter in der Schillerstraße 4. Eine Tasche hätte ich gern, aber ich bestelle bei Ihnen vielleicht später noch einmal. Bitte bestätigen Sie mir die Stornierung. Ich hoffe, dass wir die Sache in der nächsten Woche schnell klären können. Mit freundlichen Grüßen, Manoj Kumar</p>",
   "check": [
    "Alle vier Leitpunkte beantwortet",
-   "Anrede und Gruß passend (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
-   "Sätze verbinden (weil, dass, deshalb …)",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
    "Verb an der richtigen Stelle, Nomen groß",
    "Etwa 80 bis 100 Wörter, in 30 Minuten"
   ],
