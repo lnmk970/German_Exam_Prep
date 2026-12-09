@@ -1,0 +1,1203 @@
+{
+ "n": 20,
+ "theme": "Wetter und Klimawandel",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Betreff: Änderung der Arbeitszeiten ab April Liebe Kolleginnen und Kollegen, ab dem 1. April führen wir die Gleitzeit ein. Die Kernzeit, in der alle anwesend sein müssen, ist von 9.30 bis 15 Uhr. Davor und danach können Sie Ihre Arbeitszeit frei einteilen, solange Sie auf 40 Stunden pro Woche kommen.</p><p><b>2</b>&nbsp; Gesundheitsamt · Information für Eltern Liebe Eltern, im Kindergarten Sonnenschein wurden Fälle von Läusen festgestellt. Wir bitten Sie, die Haare Ihrer Kinder in den nächsten Tagen täglich zu kontrollieren. Betroffene Kinder dürfen die Einrichtung erst wieder besuchen, wenn die Behandlung durchgeführt wurde und eine schriftliche Bestätigung der Eltern vorliegt. Ein ärztliches Attest ist nicht erforderlich. Mützen und Schals sollten nicht getauscht werden.</p><p><b>3</b>&nbsp; Betreff: Ihre Terminverlegung Sehr geehrter Herr Kovacs, leider muss Ihr Termin am Dienstag, den 14. Mai, wegen einer Erkrankung des Arztes verschoben werden. Wir bieten Ihnen stattdessen Donnerstag, den 16. Mai, um 9.15 Uhr an. Falls Ihnen dieser Termin nicht passt, rufen Sie uns bitte bis spätestens Freitag der laufenden Woche an. Die vorbereitende Blutabnahme müssen Sie nicht wiederholen, sie bleibt gültig.</p><p><b>4</b>&nbsp; Fitnessstudio Aktiv · Mitgliedschaft Sehr geehrte Frau Petrova, vielen Dank für Ihre Kündigung zum 30. Juni. Leider ist Ihre Kündigung nur per Brief oder über unser Online-Portal wirksam; eine Kündigung per E-Mail können wir nicht akzeptieren. Wenn Sie uns den Brief bis zum 31. Mai zusenden, bleibt Ihre Mitgliedschaft bis zum 30. Juni bestehen und endet dann automatisch.</p><p><b>5</b>&nbsp; Elternbrief · Grundschule Am Park Liebe Eltern, wegen der Hitze endet der Unterricht am Dienstag und Mittwoch bereits um 11.30 Uhr. Die Schulbusse fahren entsprechend früher. Bitte geben Sie Ihrem Kind ausreichend Wasser und eine Kopfbedeckung mit. Kinder, deren Eltern keine Betreuung organisieren können, bleiben bis 14 Uhr in der Mittagsbetreuung.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Kündigung nur schriftlich<br><b>b</b>&nbsp; Kürzerer Schultag wegen Hitze<br><b>c</b>&nbsp; Neue flexible Arbeitszeiten<br><b>d</b>&nbsp; Termin beim Zahnarzt abgesagt<br><b>e</b>&nbsp; Neuer Termin beim Arzt<br><b>f</b>&nbsp; Vorsicht im Kindergarten<br><b>g</b>&nbsp; Neues Fitnessstudio eröffnet<br><b>h</b>&nbsp; Impfung für Kinder kostenlos<br><b>i</b>&nbsp; Mehr Urlaub für alle Mitarbeiter<br><b>j</b>&nbsp; Schulfest im Sommer</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "c",
+     "why": "Passt zu „Neue flexible Arbeitszeiten“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "f",
+     "why": "Passt zu „Vorsicht im Kindergarten“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "e",
+     "why": "Passt zu „Neuer Termin beim Arzt“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "a",
+     "why": "Passt zu „Kündigung nur schriftlich“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "b",
+     "why": "Passt zu „Kürzerer Schultag wegen Hitze“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Wenn die Stadt zum Backofen wird</p><p>An heißen Sommertagen kann es in der Innenstadt bis zu zehn Grad wärmer sein als auf dem Land. Der Grund: Asphalt und Beton speichern die Wärme tagsüber und geben sie in der Nacht nur langsam ab. Besonders alte Menschen und Kleinkinder leiden darunter, weil der Körper nachts nicht abkühlen kann.</p><p>Die Stadt Aachen hat deshalb vor drei Jahren ein Programm gestartet, das den Namen „Kühle Quartiere“ trägt. Leiterin Birgit Klein, 47, erklärt: „Wir wollen die Temperatur in den heißesten Straßen um mindestens zwei Grad senken.“ Das klingt wenig, macht aber für viele Menschen einen großen Unterschied.</p><p>Die wichtigste Maßnahme sind Bäume. Bis zum Ende des Jahres sollen fünfhundert neue Bäume gepflanzt werden, vor allem entlang breiter Straßen und auf großen Plätzen. Ein ausgewachsener Baum kann an einem Sommertag so viel Kühlung bringen wie zehn Klimaanlagen. Allerdings dauert es etwa zwanzig Jahre, bis die Bäume groß genug sind.</p><p>Deshalb gibt es auch schnellere Lösungen. An mehreren Haltestellen stehen jetzt Sonnensegel, auf dem Marktplatz wurden Trinkbrunnen aufgestellt, und einige Straßen werden mit hellem Material belegt, das weniger Wärme aufnimmt. Auf Dächern entstehen außerdem begrünte Flächen, die Hausbesitzer mit bis zu fünfzig Prozent der Kosten von der Stadt gefördert bekommen.</p><p>Auch die Bürger sind gefragt. Wer einen Vorgarten hat, soll Rasen oder Kies durch Büsche und Blumen ersetzen. Die Stadt bietet kostenlose Beratung und verschenkt jedes Frühjahr tausend Pflanzen. „Wir wissen, dass nicht jeder einen Garten hat“, sagt Birgit Klein, „deshalb helfen schon Balkonkästen mit Pflanzen.“</p><p>Kritiker meinen, dass die Maßnahmen zu langsam wirken und das Programm mit zwei Millionen Euro pro Jahr zu teuer ist. Birgit Klein widerspricht: „Nichts tun würde langfristig mehr kosten.“ Sie hofft, dass bis zum nächsten Sommer die ersten Straßen spürbar kühler sind.</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Warum ist es in der Innenstadt oft so heiß?",
+     "opts": [
+      "Asphalt und Beton speichern die Wärme.",
+      "Die Innenstadt liegt höher als das Land.",
+      "Es gibt dort zu viele Klimaanlagen."
+     ],
+     "key": "a",
+     "why": "Die Wärme bleibt in den Straßen."
+    },
+    {
+     "id": "l7",
+     "q": "Was ist das Ziel von „Kühle Quartiere“?",
+     "opts": [
+      "Alle Autos sollen aus der Innenstadt verschwinden.",
+      "Alle Häuser sollen eine Klimaanlage bekommen.",
+      "Die heißesten Straßen sollen mindestens zwei Grad kühler werden."
+     ],
+     "key": "c",
+     "why": "Zwei Grad weniger."
+    },
+    {
+     "id": "l8",
+     "q": "Was sagt der Text über die neuen Bäume?",
+     "opts": [
+      "Es dauert Jahre, bis sie ihre volle Wirkung haben.",
+      "Sie kühlen schon im ersten Jahr stark.",
+      "Sie werden nur in Parks gepflanzt."
+     ],
+     "key": "a",
+     "why": "Es dauert etwa zwanzig Jahre."
+    },
+    {
+     "id": "l9",
+     "q": "Welche schnelle Maßnahme gibt es?",
+     "opts": [
+      "Kostenlose Klimaanlagen für Senioren.",
+      "Ein Fahrverbot im Sommer.",
+      "Trinkbrunnen und Sonnensegel."
+     ],
+     "key": "c",
+     "why": "Trinkbrunnen auf dem Marktplatz."
+    },
+    {
+     "id": "l10",
+     "q": "Wie sieht Birgit Klein die Kosten?",
+     "opts": [
+      "Sie möchte das Programm beenden.",
+      "Das Programm ist ihrer Meinung nach zu teuer.",
+      "Nichts zu tun wäre langfristig teurer."
+     ],
+     "key": "c",
+     "why": "Nichts tun kostet mehr."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Ferienlager für Jugendliche zwischen 12 und 16 Jahren: zwei Wochen am See, Sport und Zelten, 360 Euro. Anmeldung bis 1. Mai, Plätze begrenzt. Die Jugendlichen schlafen in Zelten, Schlafsack und Isomatte bitte mitbringen. Betreut werden sie von ausgebildeten Jugendleitern. Die Anreise erfolgt mit dem Reisebus.</p><p><b>b</b>&nbsp; Babysitter gesucht: für zwei Kinder (3 und 6) an zwei Abenden in der Woche. Erfahrung erwünscht, Bezahlung 12 Euro pro Stunde. Tel. 0170 555 777. Die Kinder gehen um 20 Uhr ins Bett. Sie sollten freundlich sein und etwas Deutsch sprechen. Wir wohnen in der Nähe vom Stadtpark.</p><p><b>c</b>&nbsp; Schwimmkurs für Kinder ab 5 Jahren: Anfänger, Dienstag und Donnerstag am Nachmittag, 8 Termine für 80 Euro. Eltern können zuschauen. Der Kurs findet im Hallenbad am Stadtpark statt. Bitte bringen Sie Badekappe und Handtuch mit. Am Ende bekommt jedes Kind das Seepferdchen, wenn es die Prüfung besteht.</p><p><b>d</b>&nbsp; Zimmer in Wohngemeinschaft: 14 m², möbliert, 320 Euro warm. Zwei Mitbewohner, beide berufstätig. Frei ab 1. des Monats. Katzen nicht erwünscht. Die Küche und ein großes Bad werden gemeinsam genutzt. Die Wohnung liegt im dritten Stock, nahe der Straßenbahn. Bitte nur Anrufe nach 18 Uhr.</p><p><b>e</b>&nbsp; Erziehungsberatung der Stadt: Kostenlose Gespräche für Eltern, die sich Sorgen um ihre Kinder machen. Termine nach Vereinbarung, auch abends möglich. Unsere Beraterinnen sprechen Deutsch, Türkisch und Arabisch. Die Beratung unterliegt der Schweigepflicht. Sie finden uns in der Hauptstraße 8, Eingang rechts.</p><p><b>f</b>&nbsp; Kinderkleiderbasar: Gut erhaltene Kleidung bis Größe 140 und Spielsachen. Samstag in der Turnhalle, Eintritt frei. Verkäufer melden sich bis Donnerstag an. Verkäufer erhalten einen Tisch für 5 Euro und bauen ihre Sachen selbst auf. Die Einnahmen gehen an den Kindergarten. Kaffee und Kuchen gibt es im Foyer.</p><p><b>g</b>&nbsp; Studentenwohnheim: Einzelzimmer, 220 Euro warm, Internet inklusive. Nur für Studierende, Bewerbung online mit Immatrikulationsbescheinigung. Die Zimmer haben ein eigenes Bad, Gemeinschaftsküchen gibt es auf jedem Stockwerk. Die Bushaltestelle zur Uni ist direkt vor dem Haus. Kaution 200 Euro.</p><p><b>h</b>&nbsp; Möbel günstig! Sofa, Tisch, 2 Betten, gebraucht, nur heute und morgen abzuholen. Preise Verhandlungssache. Tel. 0151 8888. Die Möbel sind gut erhalten und stammen aus einem Nichtraucherhaushalt. Abholung nur mit eigenem Transporter, keine Lieferung. Bitte melden Sie sich vorher telefonisch.</p><p><b>i</b>&nbsp; Umzugsservice Günther: Mit Fahrer, Möbelpacker und Transporter ab 180 Euro. Kostenlose Besichtigung vor Angebot. Auch am Wochenende. Wir verkaufen außerdem Kartons und Verpackungsmaterial. Unsere Mitarbeiter sind versichert. Bitte rufen Sie mindestens drei Tage vorher an.</p><p><b>j</b>&nbsp; Familienbildungsstätte: Kochkurs „Gesund essen mit Kleinkindern“. Freitag 16 bis 18 Uhr, 10 Euro, Kinder dürfen mitkommen, Betreuung ist vorhanden. Sie lernen einfache Rezepte für Babys und Kleinkinder, zum Beispiel Gemüsebrei und Obstsalat. Bitte bringen Sie Schürze und Behälter für die Reste mit. Anmeldung im Büro.</p><p><b>k</b>&nbsp; Nachhilfe in Englisch und Mathe für Grundschüler, bei Ihnen zu Hause oder online. 18 Euro pro Stunde, Probestunde gratis. Tel. 0152 666 000. Unsere Lehrer sind Studenten und haben viel Erfahrung. Sie können die Stunden auch kurzfristig absagen. Für Familien mit mehreren Kindern gibt es Rabatt.</p><p><b>l</b>&nbsp; Mieterverein Nordstadt: Beratung bei Streit mit dem Vermieter, Mieterhöhungen und Nebenkostenabrechnungen. Beitrag 7 Euro pro Monat. Unsere Juristen beraten Sie dienstags und donnerstags von 16 bis 19 Uhr. Die erste Beratung für neue Mitglieder ist kostenlos. Bitte bringen Sie alle Unterlagen mit.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Sie ziehen am Wochenende um und brauchen Hilfe beim Transport der Möbel.",
+     "letters": "abcdefghijklx",
+     "key": "i",
+     "why": "Passt zu Anzeige i."
+    },
+    {
+     "id": "l12",
+     "q": "Sie suchen Hilfe für Ihre Tochter (9), die in Mathe Schwierigkeiten hat. Die Nachhilfe soll bei Ihnen zu Hause stattfinden.",
+     "letters": "abcdefghijklx",
+     "key": "k",
+     "why": "Passt zu Anzeige k."
+    },
+    {
+     "id": "l13",
+     "q": "Sie möchten Spielsachen und Kinderkleidung verkaufen, die Ihre Kinder nicht mehr brauchen.",
+     "letters": "abcdefghijklx",
+     "key": "f",
+     "why": "Passt zu Anzeige f."
+    },
+    {
+     "id": "l14",
+     "q": "Sie wollen für Ihr neues Zuhause günstig ein Sofa kaufen.",
+     "letters": "abcdefghijklx",
+     "key": "h",
+     "why": "Passt zu Anzeige h."
+    },
+    {
+     "id": "l15",
+     "q": "Sie haben eine Mieterhöhung erhalten und sind nicht sicher, ob sie erlaubt ist.",
+     "letters": "abcdefghijklx",
+     "key": "l",
+     "why": "Passt zu Anzeige l."
+    },
+    {
+     "id": "l16",
+     "q": "Sie suchen eine 2-Zimmer-Wohnung im Stadtzentrum für sich allein.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l17",
+     "q": "Sie möchten Ihre Tochter (7) im Schwimmen unterrichten lassen. Sie haben nur am Nachmittag Zeit.",
+     "letters": "abcdefghijklx",
+     "key": "c",
+     "why": "Passt zu Anzeige c."
+    },
+    {
+     "id": "l18",
+     "q": "Ihr Sohn (14) fährt gern Fahrrad und zeltet. Sie suchen etwas für den Sommer.",
+     "letters": "abcdefghijklx",
+     "key": "a",
+     "why": "Passt zu Anzeige a."
+    },
+    {
+     "id": "l19",
+     "q": "Sie suchen eine Möglichkeit, Ihr Kind für einen Abend professionell betreuen zu lassen, damit Sie ins Kino gehen können.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l20",
+     "q": "Sie sind Student und suchen ein günstiges Zimmer mit Internet.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Lieber Paul,</p><p>wir sind schon seit drei Tagen (21) der Nordsee, und ich möchte dir kurz schreiben. Das Wetter ist hier ganz anders, (22) wir gedacht haben. Gestern hat es den ganzen Tag (23), und es war so kalt, dass wir Pullover anziehen mussten. Heute scheint endlich die Sonne, (24) wir einen langen Strandspaziergang machen konnten. Das Wasser ist leider noch zu (25), um zu schwimmen. Meine Frau, (26)  sonst immer friert, hat sich überraschenderweise nicht beschwert. Wir haben viele Muscheln (27) und werden daraus für dich eine kleine Kette machen. Morgen wollen wir eine Fähre zur Insel (28). Wie ist das Wetter bei (29) zu Hause? Ich hoffe, du hast (30) Regen. Schreib mir bald, ich bin gespannt auf deine Neuigkeiten.</p><p>Viele Grüße<br>Lena</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "bei",
+      "in",
+      "an"
+     ],
+     "key": "c",
+     "why": "an der Nordsee"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "denn",
+      "als",
+      "wie"
+     ],
+     "key": "b",
+     "why": "anders als"
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "geregnet",
+      "regnen",
+      "regnete"
+     ],
+     "key": "a",
+     "why": "Perfekt: hat geregnet"
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "weil",
+      "sodass",
+      "aber"
+     ],
+     "key": "b",
+     "why": "Folge: sodass"
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "kälter",
+      "kalte",
+      "kalt"
+     ],
+     "key": "c",
+     "why": "zu + Adjektiv ohne Endung"
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "die",
+      "der",
+      "das"
+     ],
+     "key": "a",
+     "why": "Relativpronomen feminin"
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "sammeln",
+      "gesammelt",
+      "sammelt"
+     ],
+     "key": "b",
+     "why": "Perfekt: haben … gesammelt"
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "genommen",
+      "nimmt",
+      "nehmen"
+     ],
+     "key": "c",
+     "why": "Modalverb + Infinitiv"
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "dich",
+      "dir",
+      "du"
+     ],
+     "key": "b",
+     "why": "bei + Dativ"
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "kein",
+      "keinen",
+      "keine"
+     ],
+     "key": "b",
+     "why": "Akkusativ maskulin"
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>wir hatten bei Ihnen eine Reise nach Mallorca vom 12. bis zum 19. August (31). Wegen eines schweren Unwetters wurde der Flug leider (32). Ihre Mitarbeiterin hat uns am Telefon gesagt, dass wir erst zwei Tage später (33) können. Das war für uns sehr ärgerlich, denn wir hatten bereits Urlaub (34) und das Hotel für die gesamte Zeit bezahlt. Deshalb bitten wir Sie, uns einen Teil des Reisepreises (35). Außerdem möchten wir wissen, ob die Reiserücktrittsversicherung die (36) übernimmt. Wir erwarten eine Antwort innerhalb von vierzehn Tagen, (37) werden wir uns an die Verbraucherzentrale wenden. Die Buchungsnummer (38) 4711. Ich bedanke (39) schon jetzt für Ihre Hilfe. Bitte teilen Sie uns mit, welche (40) Sie noch benötigen. Wir sind unter der Nummer 0176 555 4321 jederzeit erreichbar.</p><p>Mit freundlichen Grüßen<br>Familie Kumar</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> Kosten &nbsp;·&nbsp; <b>b</b> Unterlagen &nbsp;·&nbsp; <b>c</b> regnen &nbsp;·&nbsp; <b>d</b> genommen &nbsp;·&nbsp; <b>e</b> andernfalls &nbsp;·&nbsp; <b>f</b> freundlich &nbsp;·&nbsp; <b>g</b> Sommer &nbsp;·&nbsp; <b>h</b> zurückzuzahlen &nbsp;·&nbsp; <b>i</b> morgen &nbsp;·&nbsp; <b>j</b> mich &nbsp;·&nbsp; <b>k</b> kaufen &nbsp;·&nbsp; <b>l</b> fliegen &nbsp;·&nbsp; <b>m</b> lautet &nbsp;·&nbsp; <b>n</b> gebucht &nbsp;·&nbsp; <b>o</b> annulliert</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "n",
+     "why": "Perfekt: hatten gebucht"
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "o",
+     "why": "Passiv: wurde annulliert"
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "l",
+     "why": "Modalverb + Infinitiv"
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "d",
+     "why": "Urlaub nehmen: Partizip"
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "h",
+     "why": "bitten, zu + Infinitiv"
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "a",
+     "why": "Nomen: Kosten übernehmen"
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "e",
+     "why": "sonst"
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "m",
+     "why": "lauten: Nummer lautet"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "j",
+     "why": "sich bedanken"
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "b",
+     "why": "Nomen: Unterlagen"
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Diese Person findet die Mitarbeiter unfreundlich.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h2",
+     "q": "Diese Person treibt Sport, weil ein Arzt es empfohlen hat.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h3",
+     "q": "Diese Person nimmt Medikamente gegen Rückenschmerzen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person nimmt Medikamente gegen Rückenschmerzen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h5",
+     "q": "Diese Person hält die Menge der Hausaufgaben für zu hoch.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Seit 1990 ist es in Deutschland im Durchschnitt etwa zwei Grad wärmer geworden.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "In Aachen gibt es heute weniger Hitzetage als früher.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es gibt mehr Hitzetage."
+    },
+    {
+     "id": "h8",
+     "q": "Starkregen führt zu Überschwemmungen, weil die Kanalisation das Wasser nicht schnell genug ableitet.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h9",
+     "q": "Bei einer Schwammstadt wird Regenwasser sofort in den Fluss geleitet.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das Wasser soll versickern."
+    },
+    {
+     "id": "h10",
+     "q": "Nicht jede Hitzewelle ist eine Folge des Klimawandels, aber sie werden häufiger.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h11",
+     "q": "Im vergangenen Sommer sind in Deutschland etwa dreißigtausend Menschen an Hitze gestorben.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es waren rund dreitausend."
+    },
+    {
+     "id": "h12",
+     "q": "Bei Hitze soll man nachts die Fenster öffnen und tagsüber schließen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h13",
+     "q": "In der Eifel liegt heute häufiger Schnee als vor fünfzig Jahren.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Nur noch halb so oft."
+    },
+    {
+     "id": "h14",
+     "q": "Wettervorhersagen für zehn Tage sind nur noch zu etwa fünfzig Prozent genau.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Herr Neumann ist völlig optimistisch.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Er ist nur vorsichtig optimistisch."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Die Königstraße ist heute am Nachmittag einige Stunden gesperrt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h17",
+     "q": "Das Girokonto für Kinder kostet Gebühren.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es ist kostenlos."
+    },
+    {
+     "id": "h18",
+     "q": "Nach einem Umzug muss man sich innerhalb von zwei Wochen ummelden.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h19",
+     "q": "Das Paket kann man noch heute in der Filiale abholen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Erst ab morgen."
+    },
+    {
+     "id": "h20",
+     "q": "Wer seine Bankkarte verloren hat, soll die Eins drücken.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Freundin/eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Wanderung am Wochenende</p><p>Liebe/Lieber …,</p><p>ich möchte am Wochenende eine Wanderung in der Eifel machen und fragen, ob du mitkommen möchtest. Der Wetterbericht sagt leider Regen für den Samstag voraus, aber am Sonntag soll die Sonne scheinen. Was meinst du, welcher Tag ist besser? Was sollen wir zum Anziehen mitnehmen? Und können wir uns am Bahnhof treffen? Ich kann Essen für uns beide mitbringen, wenn du die Getränke übernimmst. Schreib mir bald. Viele Grüße, Karin</p></div>",
+  "points": [
+   "Sonntag oder Samstag?",
+   "Kleidung",
+   "Essen und Getränke",
+   "Treffpunkt am Bahnhof"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "sonntag|samstag|tag|besser|lieber",
+   "kleidung|jacke|regen|schuhe|anziehen|wander",
+   "essen|trinken|getränk|wasser|mitbringen|bringe",
+   "bahnhof|treffen|uhr|um|treffpunkt"
+  ],
+  "rg": "du"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Wetter: Wie wichtig ist es für Sie?</b></p><div class=\"text\"><p><b>Text A</b> · Heike Wolf, 55, Landwirtin</p><p>„Das Wetter bestimmt mein ganzes Leben. Wenn es zu trocken ist, wachsen die Pflanzen nicht, und zu viel Regen macht die Ernte kaputt. Ich schaue jeden Morgen um sechs Uhr auf den Wetterbericht, bevor ich meinen Tag plane. In den letzten Jahren sind die Sommer immer trockener geworden, und das macht mir Sorgen.“</p></div><div class=\"text\"><p><b>Text B</b> · Jan Peters, 31, Büroangestellter</p><p>„Ich arbeite den ganzen Tag im Büro, deshalb ist das Wetter für mich nicht so wichtig. Ich schaue nur kurz auf mein Handy, ob ich eine Jacke brauche. Am Wochenende mache ich meistens Dinge, die nicht vom Wetter abhängen: Kino, Freunde treffen oder Kochen. Nur im Urlaub hoffe ich auf Sonne.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie planen gemeinsam ein Picknick</b> im Park mit Ihrer Deutschkursgruppe. Besprechen Sie: Wann? · Was bei schlechtem Wetter? · Essen und Getränke · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Liebe Karin, danke für die Einladung! Ich komme sehr gern mit. Der Sonntag ist bestimmt besser, weil es dann nicht regnet. Ich nehme feste Wanderschuhe und eine Regenjacke mit, falls das Wetter doch schlechter wird. Ich bringe gern Getränke mit, zum Beispiel Wasser und Tee. Wir können uns um neun Uhr am Bahnhof treffen. Bis Sonntag, liebe Grüße, Manoj</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Frau Wolf ist Landwirtin, deshalb ist das Wetter für ihre Arbeit sehr wichtig. Für mich ist es nicht so wichtig, aber ich mag Sonne am Wochenende. Wie ist das bei dir?</p><p><b>Teil 3:</b> Ich schlage den Sonntag vor, denn dann soll es sonnig sein. Bei Regen können wir im Gemeindehaus feiern. Ich bringe Obst und Getränke mit, und du kümmerst dich um den Kuchen.</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Bei uns im Dorf gibt es kein Bürgeramt mehr. Ich muss zwanzig Kilometer in die Stadt fahren, und mit dem Bus dauert das eine Stunde. Für Familien ohne Auto ist das schwierig. Es wäre schön, wenn zumindest einmal pro Woche ein Mitarbeiter ins Dorf käme. Viele ältere Leute im Dorf haben außerdem kein Internet, deshalb hilft ihnen das auch nicht weiter.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Ich gehe dreimal in der Woche ins Fitnessstudio, aber nur, weil mein Arzt es mir geraten hat. Ich sitze den ganzen Tag im Büro, und mein Rücken tat ständig weh. Seit ich trainiere, sind die Schmerzen viel besser. Spaß macht es mir nicht, aber ich merke, dass es mir guttut. Mein Chef findet das gut, er lässt mich sogar früher gehen, wenn ich zum Training will.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Ich esse seit ein paar Jahren kein Fleisch mehr und koche fast alles selbst. Meine Familie war am Anfang skeptisch, aber inzwischen schmeckt es allen. Sport mache ich eher selten. Ich gehe lieber spazieren, am liebsten mit meinem Hund, und das jeden Tag mindestens eine Stunde. Mein Mann isst dagegen sehr gern Fleisch, deshalb mache ich zweimal in der Woche etwas extra für ihn. Das ist nicht schlimm, ich koche gern.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Bei uns steht die Gesundheit der Kinder an erster Stelle. Wir gehen regelmäßig zu den Vorsorgeuntersuchungen, und die Kinder bekommen kein Fastfood. Für mich selbst habe ich leider keine Zeit. Ich war schon seit drei Jahren nicht mehr beim Arzt. Das sollte ich dringend ändern. Mein Mann sagt, ich soll mir mehr Zeit nehmen, aber nach der Arbeit bin ich einfach zu müde. Vielleicht fange ich nach dem Sommer mit etwas an.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Mein Sohn ist in der dritten Klasse und hat jeden Tag fast zwei Stunden Hausaufgaben. Das finde ich zu viel. Kinder brauchen Zeit zum Spielen und für Freunde. Ich spreche mit der Lehrerin, ob das weniger werden kann. Ich helfe ihm gern, aber abends ist er einfach zu müde. Mein Mann sieht das anders, er findet, ein bisschen Disziplin schadet nicht.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Klimawandel im Alltag. Herr Dr. Neumann, Meteorologe",
+   "html": "<div class=\"text\"><p>Herr Neumann, viele sagen, die Sommer werden heißer. Stimmt das?</p><p>Ja, und die Daten sind eindeutig. Seit 1990 ist die Durchschnittstemperatur in Deutschland um etwa zwei Grad gestiegen. Die zehn wärmsten Jahre seit Beginn der Messungen liegen alle in den letzten zwei Jahrzehnten.</p><p>Was bedeutet das konkret für unser Wetter?</p><p>Mehr Hitzetage, mehr Starkregen und mildere Winter. Früher hatte Aachen etwa zehn Hitzetage pro Jahr, heute sind es manchmal über zwanzig. Schnee gibt es im Flachland nur noch selten.</p><p>Warum regnet es heute oft so stark?</p><p>Warme Luft kann mehr Wasser aufnehmen. Wenn sie abkühlt, fällt der Regen in kurzer Zeit. Das führt zu Überschwemmungen, weil die Kanalisation das Wasser nicht schnell genug ableitet.</p><p>Was können Städte dagegen tun?</p><p>Mehr Grün und mehr Flächen, auf denen Regenwasser versickern kann. Man nennt das Schwammstadt. Parks, Dachbegrünungen und durchlässige Parkplätze helfen sehr. Außerdem braucht man größere Auffangbecken.</p><p>Ist jede Hitzewelle eine Folge des Klimawandels?</p><p>Nicht jede einzelne, aber ihre Häufigkeit schon. Man kann das mit einem Würfel vergleichen: Der Klimawandel sorgt dafür, dass häufiger eine Sechs fällt.</p><p>Wie gefährlich ist Hitze für den Menschen?</p><p>Sehr, besonders für ältere Menschen und Kinder. Im Sommer des vergangenen Jahres starben in Deutschland nach Schätzungen rund dreitausend Menschen an den Folgen der Hitze. Deshalb gibt es jetzt Hitzewarnungen vom Wetterdienst.</p><p>Was rät der Wetterdienst bei Hitze?</p><p>Viel trinken, mittags im Schatten bleiben, Fenster nachts öffnen und tagsüber schließen. Wichtig ist auch, nach Nachbarn zu sehen, die allein leben.</p><p>Und der Winter? Werden die Winter wirklich milder?</p><p>Ja, aber nicht überall gleich. In den Bergen gibt es noch Schnee, doch die Skisaison wird kürzer. In der Eifel liegt heute nur noch halb so oft Schnee wie vor fünfzig Jahren.</p><p>Wie sicher sind eigentlich Wettervorhersagen?</p><p>Für drei Tage sind sie sehr gut, über neunzig Prozent. Für zehn Tage sinkt die Genauigkeit auf etwa fünfzig Prozent. Eine genaue Vorhersage für einen Monat ist nicht möglich.</p><p>Was kann jeder persönlich tun?</p><p>Weniger Energie verbrauchen, mit dem Rad oder dem Bus fahren und weniger Fleisch essen. Jede kleine Änderung hilft, aber es braucht auch Entscheidungen der Politik und der Wirtschaft.</p><p>Sind Sie optimistisch?</p><p>Vorsichtig. Es gibt gute Nachrichten, zum Beispiel wächst die Zahl der Solaranlagen sehr schnell. Aber wir müssen schneller werden, sonst werden die Folgen teuer.</p><p>Sprechen Sie auch mit Schulklassen über das Thema?</p><p>Sehr gern, etwa zehnmal im Jahr. Die Kinder stellen oft die besten Fragen, zum Beispiel, ob es in Zukunft im Winter noch Schlittenfahren gibt. Das bringt mich manchmal zum Nachdenken.</p><p>Vielen Dank, Herr Neumann.</p><p>Sehr gern. Auf unserer Internetseite gibt es täglich eine neue Vorhersage und viele Tipps für den Alltag.</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Verkehrsinformation: Wegen einer Demonstration in der Innenstadt ist die Königstraße heute zwischen vierzehn und sechzehn Uhr gesperrt. Das betrifft auch die Busse der Linien eins und fünf. Die Fahrgäste sollen auf die Linie sieben ausweichen. Das Bürgeramt am Rathausplatz ist aber normal erreichbar. Die Polizei bittet alle Autofahrer, die Innenstadt in dieser Zeit zu umfahren. Danach soll die Straße wieder frei sein.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Ihre Sparkasse macht ein Angebot: Eröffnen Sie bis Ende des Monats ein Girokonto für Ihr Kind unter achtzehn Jahren, und Sie erhalten fünfundzwanzig Euro. Das Konto ist für Kinder kostenlos und hat bis zum Alter von achtzehn Jahren keine Gebühren. Weitere Informationen erhalten Sie in jeder Filiale oder auf unserer Internetseite. Das Angebot gilt nur für neue Konten.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Das Einwohnermeldeamt erinnert: Wer umgezogen ist, muss sich innerhalb von zwei Wochen bei der Stadt ummelden. Dazu braucht man den Mietvertrag oder eine Bestätigung des Vermieters sowie den Ausweis. Die Anmeldung ist kostenlos und auch online möglich. Wer die Frist verpasst, muss mit einem Bußgeld rechnen. Termine für die Anmeldung können Sie im Internet oder telefonisch vereinbaren. Das Amt ist montags bis freitags am Vormittag geöffnet.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Guten Tag, hier ist die Post, Filiale Mitte. Ihr Paket konnte heute nicht zugestellt werden, da niemand zu Hause war. Sie können es ab morgen zwischen neun und achtzehn Uhr in der Filiale abholen. Bitte bringen Sie den Benachrichtigungszettel und Ihren Ausweis mit. Das Paket wird sieben Tage aufbewahrt. Vor der Filiale gibt es Parkplätze, und der Eingang ist barrierefrei. Bei Fragen helfen Ihnen unsere Mitarbeiter gern weiter. Vielen Dank für Ihr Verständnis.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Sie haben die Servicenummer Ihrer Sparkasse gewählt. Wenn Sie Ihre Bankkarte verloren haben, drücken Sie bitte die Eins, damit wir sie sofort sperren. Für Fragen zu Überweisungen drücken Sie die Zwei. Für einen Termin in einer Filiale drücken Sie die Drei. In allen anderen Fällen bleiben Sie bitte in der Leitung. Unsere Mitarbeiter sind montags bis freitags von acht bis achtzehn Uhr persönlich für Sie da. Vielen Dank für Ihren Anruf und auf Wiederhören.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Bei uns im Dorf gibt es kein Bürgeramt mehr. Ich muss zwanzig Kilometer in die Stadt fahren, und mit dem Bus dauert das eine Stunde. Für Familien ohne Auto ist das schwierig. Es wäre schön, wenn zumindest einmal pro Woche ein Mitarbeiter ins Dorf käme. Viele ältere Leute im Dorf haben außerdem kein Internet, deshalb hilft ihnen das auch nicht weiter.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich gehe dreimal in der Woche ins Fitnessstudio, aber nur, weil mein Arzt es mir geraten hat. Ich sitze den ganzen Tag im Büro, und mein Rücken tat ständig weh. Seit ich trainiere, sind die Schmerzen viel besser. Spaß macht es mir nicht, aber ich merke, dass es mir guttut. Mein Chef findet das gut, er lässt mich sogar früher gehen, wenn ich zum Training will.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich esse seit ein paar Jahren kein Fleisch mehr und koche fast alles selbst. Meine Familie war am Anfang skeptisch, aber inzwischen schmeckt es allen. Sport mache ich eher selten. Ich gehe lieber spazieren, am liebsten mit meinem Hund, und das jeden Tag mindestens eine Stunde. Mein Mann isst dagegen sehr gern Fleisch, deshalb mache ich zweimal in der Woche etwas extra für ihn. Das ist nicht schlimm, ich koche gern.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Bei uns steht die Gesundheit der Kinder an erster Stelle. Wir gehen regelmäßig zu den Vorsorgeuntersuchungen, und die Kinder bekommen kein Fastfood. Für mich selbst habe ich leider keine Zeit. Ich war schon seit drei Jahren nicht mehr beim Arzt. Das sollte ich dringend ändern. Mein Mann sagt, ich soll mir mehr Zeit nehmen, aber nach der Arbeit bin ich einfach zu müde. Vielleicht fange ich nach dem Sommer mit etwas an.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Mein Sohn ist in der dritten Klasse und hat jeden Tag fast zwei Stunden Hausaufgaben. Das finde ich zu viel. Kinder brauchen Zeit zum Spielen und für Freunde. Ich spreche mit der Lehrerin, ob das weniger werden kann. Ich helfe ihm gern, aber abends ist er einfach zu müde. Mein Mann sieht das anders, er findet, ein bisschen Disziplin schadet nicht.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Herr Neumann, viele sagen, die Sommer werden heißer. Stimmt das?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, und die Daten sind eindeutig. Seit 1990 ist die Durchschnittstemperatur in Deutschland um etwa zwei Grad gestiegen. Die zehn wärmsten Jahre seit Beginn der Messungen liegen alle in den letzten zwei Jahrzehnten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was bedeutet das konkret für unser Wetter?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mehr Hitzetage, mehr Starkregen und mildere Winter. Früher hatte Aachen etwa zehn Hitzetage pro Jahr, heute sind es manchmal über zwanzig. Schnee gibt es im Flachland nur noch selten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Warum regnet es heute oft so stark?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Warme Luft kann mehr Wasser aufnehmen. Wenn sie abkühlt, fällt der Regen in kurzer Zeit. Das führt zu Überschwemmungen, weil die Kanalisation das Wasser nicht schnell genug ableitet.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was können Städte dagegen tun?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mehr Grün und mehr Flächen, auf denen Regenwasser versickern kann. Man nennt das Schwammstadt. Parks, Dachbegrünungen und durchlässige Parkplätze helfen sehr. Außerdem braucht man größere Auffangbecken.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ist jede Hitzewelle eine Folge des Klimawandels?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nicht jede einzelne, aber ihre Häufigkeit schon. Man kann das mit einem Würfel vergleichen: Der Klimawandel sorgt dafür, dass häufiger eine Sechs fällt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie gefährlich ist Hitze für den Menschen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr, besonders für ältere Menschen und Kinder. Im Sommer des vergangenen Jahres starben in Deutschland nach Schätzungen rund dreitausend Menschen an den Folgen der Hitze. Deshalb gibt es jetzt Hitzewarnungen vom Wetterdienst.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was rät der Wetterdienst bei Hitze?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Viel trinken, mittags im Schatten bleiben, Fenster nachts öffnen und tagsüber schließen. Wichtig ist auch, nach Nachbarn zu sehen, die allein leben.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Und der Winter? Werden die Winter wirklich milder?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, aber nicht überall gleich. In den Bergen gibt es noch Schnee, doch die Skisaison wird kürzer. In der Eifel liegt heute nur noch halb so oft Schnee wie vor fünfzig Jahren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie sicher sind eigentlich Wettervorhersagen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Für drei Tage sind sie sehr gut, über neunzig Prozent. Für zehn Tage sinkt die Genauigkeit auf etwa fünfzig Prozent. Eine genaue Vorhersage für einen Monat ist nicht möglich.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kann jeder persönlich tun?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weniger Energie verbrauchen, mit dem Rad oder dem Bus fahren und weniger Fleisch essen. Jede kleine Änderung hilft, aber es braucht auch Entscheidungen der Politik und der Wirtschaft.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Sind Sie optimistisch?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vorsichtig. Es gibt gute Nachrichten, zum Beispiel wächst die Zahl der Solaranlagen sehr schnell. Aber wir müssen schneller werden, sonst werden die Folgen teuer.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Sprechen Sie auch mit Schulklassen über das Thema?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr gern, etwa zehnmal im Jahr. Die Kinder stellen oft die besten Fragen, zum Beispiel, ob es in Zukunft im Winter noch Schlittenfahren gibt. Das bringt mich manchmal zum Nachdenken.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Herr Neumann.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr gern. Auf unserer Internetseite gibt es täglich eine neue Vorhersage und viele Tipps für den Alltag.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Herr Neumann, viele sagen, die Sommer werden heißer. Stimmt das?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, und die Daten sind eindeutig. Seit 1990 ist die Durchschnittstemperatur in Deutschland um etwa zwei Grad gestiegen. Die zehn wärmsten Jahre seit Beginn der Messungen liegen alle in den letzten zwei Jahrzehnten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was bedeutet das konkret für unser Wetter?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mehr Hitzetage, mehr Starkregen und mildere Winter. Früher hatte Aachen etwa zehn Hitzetage pro Jahr, heute sind es manchmal über zwanzig. Schnee gibt es im Flachland nur noch selten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Warum regnet es heute oft so stark?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Warme Luft kann mehr Wasser aufnehmen. Wenn sie abkühlt, fällt der Regen in kurzer Zeit. Das führt zu Überschwemmungen, weil die Kanalisation das Wasser nicht schnell genug ableitet.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was können Städte dagegen tun?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mehr Grün und mehr Flächen, auf denen Regenwasser versickern kann. Man nennt das Schwammstadt. Parks, Dachbegrünungen und durchlässige Parkplätze helfen sehr. Außerdem braucht man größere Auffangbecken.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ist jede Hitzewelle eine Folge des Klimawandels?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nicht jede einzelne, aber ihre Häufigkeit schon. Man kann das mit einem Würfel vergleichen: Der Klimawandel sorgt dafür, dass häufiger eine Sechs fällt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie gefährlich ist Hitze für den Menschen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr, besonders für ältere Menschen und Kinder. Im Sommer des vergangenen Jahres starben in Deutschland nach Schätzungen rund dreitausend Menschen an den Folgen der Hitze. Deshalb gibt es jetzt Hitzewarnungen vom Wetterdienst.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was rät der Wetterdienst bei Hitze?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Viel trinken, mittags im Schatten bleiben, Fenster nachts öffnen und tagsüber schließen. Wichtig ist auch, nach Nachbarn zu sehen, die allein leben.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Und der Winter? Werden die Winter wirklich milder?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, aber nicht überall gleich. In den Bergen gibt es noch Schnee, doch die Skisaison wird kürzer. In der Eifel liegt heute nur noch halb so oft Schnee wie vor fünfzig Jahren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie sicher sind eigentlich Wettervorhersagen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Für drei Tage sind sie sehr gut, über neunzig Prozent. Für zehn Tage sinkt die Genauigkeit auf etwa fünfzig Prozent. Eine genaue Vorhersage für einen Monat ist nicht möglich.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kann jeder persönlich tun?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weniger Energie verbrauchen, mit dem Rad oder dem Bus fahren und weniger Fleisch essen. Jede kleine Änderung hilft, aber es braucht auch Entscheidungen der Politik und der Wirtschaft.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Sind Sie optimistisch?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vorsichtig. Es gibt gute Nachrichten, zum Beispiel wächst die Zahl der Solaranlagen sehr schnell. Aber wir müssen schneller werden, sonst werden die Folgen teuer.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Sprechen Sie auch mit Schulklassen über das Thema?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr gern, etwa zehnmal im Jahr. Die Kinder stellen oft die besten Fragen, zum Beispiel, ob es in Zukunft im Winter noch Schlittenfahren gibt. Das bringt mich manchmal zum Nachdenken.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Herr Neumann.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr gern. Auf unserer Internetseite gibt es täglich eine neue Vorhersage und viele Tipps für den Alltag.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Verkehrsinformation: Wegen einer Demonstration in der Innenstadt ist die Königstraße heute zwischen vierzehn und sechzehn Uhr gesperrt. Das betrifft auch die Busse der Linien eins und fünf. Die Fahrgäste sollen auf die Linie sieben ausweichen. Das Bürgeramt am Rathausplatz ist aber normal erreichbar. Die Polizei bittet alle Autofahrer, die Innenstadt in dieser Zeit zu umfahren. Danach soll die Straße wieder frei sein.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Verkehrsinformation: Wegen einer Demonstration in der Innenstadt ist die Königstraße heute zwischen vierzehn und sechzehn Uhr gesperrt. Das betrifft auch die Busse der Linien eins und fünf. Die Fahrgäste sollen auf die Linie sieben ausweichen. Das Bürgeramt am Rathausplatz ist aber normal erreichbar. Die Polizei bittet alle Autofahrer, die Innenstadt in dieser Zeit zu umfahren. Danach soll die Straße wieder frei sein.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ihre Sparkasse macht ein Angebot: Eröffnen Sie bis Ende des Monats ein Girokonto für Ihr Kind unter achtzehn Jahren, und Sie erhalten fünfundzwanzig Euro. Das Konto ist für Kinder kostenlos und hat bis zum Alter von achtzehn Jahren keine Gebühren. Weitere Informationen erhalten Sie in jeder Filiale oder auf unserer Internetseite. Das Angebot gilt nur für neue Konten.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ihre Sparkasse macht ein Angebot: Eröffnen Sie bis Ende des Monats ein Girokonto für Ihr Kind unter achtzehn Jahren, und Sie erhalten fünfundzwanzig Euro. Das Konto ist für Kinder kostenlos und hat bis zum Alter von achtzehn Jahren keine Gebühren. Weitere Informationen erhalten Sie in jeder Filiale oder auf unserer Internetseite. Das Angebot gilt nur für neue Konten.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das Einwohnermeldeamt erinnert: Wer umgezogen ist, muss sich innerhalb von zwei Wochen bei der Stadt ummelden. Dazu braucht man den Mietvertrag oder eine Bestätigung des Vermieters sowie den Ausweis. Die Anmeldung ist kostenlos und auch online möglich. Wer die Frist verpasst, muss mit einem Bußgeld rechnen. Termine für die Anmeldung können Sie im Internet oder telefonisch vereinbaren. Das Amt ist montags bis freitags am Vormittag geöffnet.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das Einwohnermeldeamt erinnert: Wer umgezogen ist, muss sich innerhalb von zwei Wochen bei der Stadt ummelden. Dazu braucht man den Mietvertrag oder eine Bestätigung des Vermieters sowie den Ausweis. Die Anmeldung ist kostenlos und auch online möglich. Wer die Frist verpasst, muss mit einem Bußgeld rechnen. Termine für die Anmeldung können Sie im Internet oder telefonisch vereinbaren. Das Amt ist montags bis freitags am Vormittag geöffnet.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Guten Tag, hier ist die Post, Filiale Mitte. Ihr Paket konnte heute nicht zugestellt werden, da niemand zu Hause war. Sie können es ab morgen zwischen neun und achtzehn Uhr in der Filiale abholen. Bitte bringen Sie den Benachrichtigungszettel und Ihren Ausweis mit. Das Paket wird sieben Tage aufbewahrt. Vor der Filiale gibt es Parkplätze, und der Eingang ist barrierefrei. Bei Fragen helfen Ihnen unsere Mitarbeiter gern weiter. Vielen Dank für Ihr Verständnis.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Guten Tag, hier ist die Post, Filiale Mitte. Ihr Paket konnte heute nicht zugestellt werden, da niemand zu Hause war. Sie können es ab morgen zwischen neun und achtzehn Uhr in der Filiale abholen. Bitte bringen Sie den Benachrichtigungszettel und Ihren Ausweis mit. Das Paket wird sieben Tage aufbewahrt. Vor der Filiale gibt es Parkplätze, und der Eingang ist barrierefrei. Bei Fragen helfen Ihnen unsere Mitarbeiter gern weiter. Vielen Dank für Ihr Verständnis.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie haben die Servicenummer Ihrer Sparkasse gewählt. Wenn Sie Ihre Bankkarte verloren haben, drücken Sie bitte die Eins, damit wir sie sofort sperren. Für Fragen zu Überweisungen drücken Sie die Zwei. Für einen Termin in einer Filiale drücken Sie die Drei. In allen anderen Fällen bleiben Sie bitte in der Leitung. Unsere Mitarbeiter sind montags bis freitags von acht bis achtzehn Uhr persönlich für Sie da. Vielen Dank für Ihren Anruf und auf Wiederhören.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie haben die Servicenummer Ihrer Sparkasse gewählt. Wenn Sie Ihre Bankkarte verloren haben, drücken Sie bitte die Eins, damit wir sie sofort sperren. Für Fragen zu Überweisungen drücken Sie die Zwei. Für einen Termin in einer Filiale drücken Sie die Drei. In allen anderen Fällen bleiben Sie bitte in der Leitung. Unsere Mitarbeiter sind montags bis freitags von acht bis achtzehn Uhr persönlich für Sie da. Vielen Dank für Ihren Anruf und auf Wiederhören.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

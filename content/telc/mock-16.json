@@ -1,0 +1,1203 @@
+{
+ "n": 16,
+ "theme": "Fahrrad und Stadtverkehr",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Liebe Eltern, am Freitag, den 20. November, bleibt unser Kindergarten wegen einer Fortbildung der Erzieherinnen geschlossen. Wenn Sie keine andere Betreuung für Ihr Kind finden, melden Sie sich bitte bis Dienstag bei Frau Lehmann. Wir bieten dann eine Notbetreuung von 8 bis 12 Uhr an. Bitte geben Sie Ihrem Kind ein Frühstück mit, weil es am Freitag kein Essen gibt.</p><p><b>2</b>&nbsp; Mitteilung an alle Mieter In der Woche vom 23. bis 27. November wird das Treppenhaus gestrichen. Bitte stellen Sie in dieser Zeit keine Schuhe, Fahrräder oder Kinderwagen auf den Flur. Das Haus ist wie immer zugänglich. Wer nicht zu Hause sein kann, bittet bitte einen Nachbarn, Pakete anzunehmen.</p><p><b>3</b>&nbsp; Aachen baut neue Radwege Die Stadt Aachen will in den nächsten zwei Jahren zwanzig Kilometer neue Radwege bauen. Der Bürgermeister sagt, dass immer mehr Menschen mit dem Fahrrad zur Arbeit fahren und dass das gut für die Umwelt ist. Kritik kommt von einigen Autofahrern, weil dafür Parkplätze wegfallen. Die Stadt verspricht aber neue Parkhäuser am Stadtrand. Die Bauarbeiten beginnen im Frühjahr.</p><p><b>4</b>&nbsp; Betreff: Ihre Bestellung Nr. 48213 Sehr geehrter Herr Aksoy, vielen Dank für Ihre Bestellung. Leider ist der Schrank, den Sie bestellt haben, im Moment nicht lieferbar. Wir erwarten neue Ware in zwei Wochen. Wenn Sie nicht so lange warten möchten, können Sie die Bestellung kostenlos stornieren. Antworten Sie dazu einfach auf diese E-Mail.</p><p><b>5</b>&nbsp; Sprachkurs im Wohnzimmer In Aachen treffen sich jeden Dienstag zehn Frauen bei Frau Dogan zum Deutschlernen. Eine pensionierte Lehrerin leitet den Kurs ehrenamtlich. Die Teilnehmerinnen kommen aus fünf Ländern und haben kleine Kinder. Die Kinder spielen im Nebenzimmer. Der Kurs ist kostenlos, nur für Kaffee und Kuchen sammeln die Frauen jede Woche zwei Euro. Neue Teilnehmerinnen sind willkommen.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Wohnung zu vermieten<br><b>b</b>&nbsp; Möbel zum halben Preis<br><b>c</b>&nbsp; Kindergarten bleibt am Freitag zu<br><b>d</b>&nbsp; Mehr Platz für Radfahrer<br><b>e</b>&nbsp; Neue Parkplätze am Stadtrand<br><b>f</b>&nbsp; Schulfest im Juni<br><b>g</b>&nbsp; Deutsch lernen bei einer Nachbarin<br><b>h</b>&nbsp; Malerarbeiten im Haus<br><b>i</b>&nbsp; Lieferung verzögert sich<br><b>j</b>&nbsp; Sprachkurs an der Volkshochschule</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "c",
+     "why": "Passt zu „Kindergarten bleibt am Freitag zu“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "h",
+     "why": "Passt zu „Malerarbeiten im Haus“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "d",
+     "why": "Passt zu „Mehr Platz für Radfahrer“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "i",
+     "why": "Passt zu „Lieferung verzögert sich“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "g",
+     "why": "Passt zu „Deutsch lernen bei einer Nachbarin“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Zwanzig Minuten bis zur Arbeit</p><p>Jens Koch, 42, Bürokaufmann in Aachen, fährt seit drei Jahren jeden Morgen mit dem Rad ins Büro. Früher nahm er das Auto, doch der Weg durch die Innenstadt dauerte oft vierzig Minuten, weil er im Stau stand und danach noch einen Parkplatz suchen musste. „Ich habe jeden Tag geflucht“, erzählt er.</p><p>Den Anstoß gab ein Kollege, der ihm sein altes Rad zeigte und sagte: „Probier es doch einfach eine Woche aus.“ Jens Koch war skeptisch, denn er hatte seit der Schulzeit kaum noch auf einem Rad gesessen. Schon nach drei Tagen merkte er jedoch, dass er mit dem Rad schneller war als mit dem Auto. Heute braucht er für die acht Kilometer lange Strecke nur zwanzig Minuten.</p><p>Natürlich gibt es auch Nachteile. Im Winter ist es morgens oft dunkel und kalt, und bei Regen kommt er manchmal nass im Büro an. Deshalb hat er in seinem Schrank immer ein zweites Hemd. Seine Firma hat zum Glück eine Dusche eingebaut und einen überdachten Fahrradparkplatz für alle Mitarbeiter gebaut. Dafür bekommt sie sogar einen Zuschuss von der Stadt.</p><p>Auch finanziell lohnt sich der Wechsel. Das Auto hat ihn jeden Monat etwa 350 Euro gekostet, für Benzin, Versicherung und Parkgebühren. Heute gibt er nur etwa 25 Euro für Reparaturen und Licht aus. Das gesparte Geld legt die Familie für den Sommerurlaub zurück. Außerdem fühlt sich Jens Koch fitter und hat zwei Kilo abgenommen, obwohl er nicht auf Diät ist.</p><p>Die Stadt Aachen möchte, dass noch mehr Menschen so denken. Deshalb baut sie in den nächsten Jahren einen Radschnellweg, auf dem man ohne Ampeln bis in die Nachbarstadt fahren kann. Auch sollen an den wichtigsten Kreuzungen eigene Spuren für Radfahrer markiert werden. Kritiker bemängeln, dass dafür Autospuren wegfallen und Geschäfte weniger Kunden bekommen könnten.</p><p>Jens Koch ist trotzdem überzeugt. „Wer es einmal probiert hat, will nicht mehr zurück“, sagt er. Seine nächste Idee: Er möchte im Frühjahr mit seinen Kindern auf dem neuen Radweg eine Tour machen. Das Auto bleibt dann in der Garage.</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Was störte Jens Koch an der Fahrt mit dem Auto?",
+     "opts": [
+      "Sie dauerte wegen Stau und Parkplatzsuche lange.",
+      "Er mochte das Autofahren grundsätzlich nicht.",
+      "Das Auto war oft kaputt."
+     ],
+     "key": "a",
+     "why": "Er stand im Stau und suchte einen Parkplatz."
+    },
+    {
+     "id": "l7",
+     "q": "Wer brachte ihn zum Radfahren?",
+     "opts": [
+      "Sein Arzt.",
+      "Seine Frau.",
+      "Ein Kollege."
+     ],
+     "key": "c",
+     "why": "Ein Kollege schlug ihm vor, es auszuprobieren."
+    },
+    {
+     "id": "l8",
+     "q": "Was bietet seine Firma den Mitarbeitern?",
+     "opts": [
+      "Eine Dusche und einen überdachten Fahrradparkplatz.",
+      "Einen Zuschuss für ein neues Fahrrad.",
+      "Kostenlose Fahrradreparaturen."
+     ],
+     "key": "a",
+     "why": "Dusche und überdachter Parkplatz."
+    },
+    {
+     "id": "l9",
+     "q": "Was stimmt über die Kosten?",
+     "opts": [
+      "Das Rad kostet viel weniger als das Auto.",
+      "Das Rad kostet ungefähr so viel wie früher das Auto.",
+      "Die Firma bezahlt die Reparaturen."
+     ],
+     "key": "a",
+     "why": "25 Euro statt 350 Euro im Monat."
+    },
+    {
+     "id": "l10",
+     "q": "Wie reagieren Kritiker auf den Radschnellweg?",
+     "opts": [
+      "Sie halten ihn für zu kurz.",
+      "Sie fürchten, dass Autospuren und Kunden verloren gehen.",
+      "Sie wollen ihn viel früher fertig haben."
+     ],
+     "key": "b",
+     "why": "Kritiker: Autospuren fallen weg, weniger Kunden."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Kleiderspende: Der Verein Hilfe-Direkt sammelt gut erhaltene Winterkleidung. Abgabe jeden Samstag 10–14 Uhr, Karlstraße 12. Auch Schuhe und Mützen sind willkommen. Bitte nur saubere Kleidung bringen. Der Verein verteilt die Sachen an Familien in Not.</p><p><b>b</b>&nbsp; Nähkurs für Anfänger. Samstags 10–13 Uhr. Material wird gestellt. Frauenzentrum Nord, Anmeldung bis 10.12. Der Kurs dauert acht Wochen. Für Kinderbetreuung ist gesorgt. Der Kurs findet im ersten Stock statt. Nähmaschinen stehen im Kursraum bereit, eigene Maschinen sind nicht nötig.</p><p><b>c</b>&nbsp; Sprachcafé: Treffen Sie Menschen aus aller Welt und üben Sie Deutsch. Mittwochs 17 Uhr, Kulturzentrum. Kostenlos. Wir sprechen langsam und helfen bei Fragen. Es gibt Tee und Gebäck. Einfach vorbeikommen, eine Anmeldung ist nicht nötig.</p><p><b>d</b>&nbsp; Umzug? Wir helfen! Zwei Männer und ein Transporter, 45 € pro Stunde. Auch am Wochenende. Umzugsteam Blitz, Tel. 0241 998877 Das Team trägt Möbel auch in den vierten Stock. Verpackungsmaterial kann gemietet werden. Angebot nach Besichtigung kostenlos.</p><p><b>e</b>&nbsp; Gebrauchte Kindermöbel zu verkaufen: Bett, Schrank, Schreibtisch. Alles zusammen 150 €. Selbstabholung. Tel. 0151 77665 Die Möbel sind in sehr gutem Zustand und stammen aus einem Nichtraucherhaushalt. Besichtigung jederzeit nach Anruf möglich. Die Möbel stehen in Aachen-Nord, Parkplätze sind vor dem Haus vorhanden.</p><p><b>f</b>&nbsp; Schnelle Hilfe bei Computerproblemen! Wir kommen zu Ihnen nach Hause. 30 € pro Stunde. Tel. 0241 909090 Wir installieren auch Programme und richten Ihr Internet ein. Termine auch am Abend. Rechnung nach der Arbeit.</p><p><b>g</b>&nbsp; Gesucht: Reinigungskraft für Büro, 3 Abende pro Woche, 18–21 Uhr. Bewerbung per E-Mail an reinigung@clean.example Wir bieten einen sicheren Arbeitsplatz und faire Bezahlung. Erfahrung ist nicht nötig. Wir freuen uns auf Ihre Bewerbung.</p><p><b>h</b>&nbsp; Computerkurs für Senioren: E-Mail und Internet. Beginn 5. Dezember, 6 Termine, 40 € insgesamt. VHS Aachen Bringen Sie Ihr eigenes Gerät mit oder leihen Sie eines. Die Kurse finden nachmittags statt. Anmeldung im Büro der VHS.</p><p><b>i</b>&nbsp; Tanzabend für alle! Freitag, 20 Uhr, Gemeindehaus. Eintritt 5 €. Live-Musik. Es gibt Getränke und Snacks an der Bar. Auch Anfänger sind willkommen. Kleidung bitte bequem. Der Saal ist barrierefrei, und Parkplätze finden Sie hinter dem Haus.</p><p><b>j</b>&nbsp; Nachhilfe Mathe und Physik für Schüler, auch online. Erste Stunde gratis. Frau Dr. Weiß, Tel. 0176 123123 Kleine Gruppen, individuelle Förderung. Hausaufgabenhilfe auch für jüngere Kinder. Termine nach Vereinbarung. Frau Dr. Weiß unterrichtet seit zehn Jahren und bereitet auch auf Prüfungen vor.</p><p><b>k</b>&nbsp; Fahrradwerkstatt Schneider: Reparatur ab 15 €, ohne Termin, Mo–Sa 9–18 Uhr. Gebrauchte Räder ab 80 €. Wir verkaufen auch Zubehör wie Lampen und Schlösser. Kostenvoranschlag gratis. Kinderräder immer vorrätig. Die Werkstatt liegt direkt neben dem Bahnhof, und Sie können Ihr Rad auch über Nacht dalassen.</p><p><b>l</b>&nbsp; Babysitterin gesucht für zwei Kinder (4 und 7 Jahre), montags und mittwochs nachmittags. Tel. 0170 445566 Erfahrung mit Kindern ist wichtig. Bitte rufen Sie am Abend an. Bezahlung pro Stunde nach Absprache. Die Familie wohnt in der Nähe des Stadtgartens und freut sich über eine zuverlässige Hilfe.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Ihr Fahrrad ist kaputt. Sie haben nur am Samstag Zeit.",
+     "letters": "abcdefghijklx",
+     "key": "k",
+     "why": "Passt zu Anzeige k."
+    },
+    {
+     "id": "l12",
+     "q": "Sie möchten Ihre alten Winterjacken verschenken.",
+     "letters": "abcdefghijklx",
+     "key": "a",
+     "why": "Passt zu Anzeige a."
+    },
+    {
+     "id": "l13",
+     "q": "Ihr Sohn hat Probleme in Mathe.",
+     "letters": "abcdefghijklx",
+     "key": "j",
+     "why": "Passt zu Anzeige j."
+    },
+    {
+     "id": "l14",
+     "q": "Sie suchen einen günstigen Kurs, in dem Sie Spanisch lernen können.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l15",
+     "q": "Sie ziehen nächste Woche um und haben kein Auto.",
+     "letters": "abcdefghijklx",
+     "key": "d",
+     "why": "Passt zu Anzeige d."
+    },
+    {
+     "id": "l16",
+     "q": "Sie brauchen ein günstiges Kinderbett.",
+     "letters": "abcdefghijklx",
+     "key": "e",
+     "why": "Passt zu Anzeige e."
+    },
+    {
+     "id": "l17",
+     "q": "Ihr Computer startet nicht mehr. Sie möchten, dass jemand zu Ihnen kommt.",
+     "letters": "abcdefghijklx",
+     "key": "f",
+     "why": "Passt zu Anzeige f."
+    },
+    {
+     "id": "l18",
+     "q": "Sie möchten Deutsch üben und neue Leute kennenlernen.",
+     "letters": "abcdefghijklx",
+     "key": "c",
+     "why": "Passt zu Anzeige c."
+    },
+    {
+     "id": "l19",
+     "q": "Sie suchen eine Arbeit für die Abendstunden.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    },
+    {
+     "id": "l20",
+     "q": "Sie suchen einen Kurs, in dem man Gitarre spielen lernt.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Lieber Tom,</p><p>danke für deine Nachricht! Es ist schön, dass wir uns endlich wiedersehen, denn das letzte Treffen ist schon über ein Jahr her. Ich habe viele Pläne für unser Wochenende gemacht. Ich freue mich schon (21) deinen Besuch im Mai. Du fragst, (22) ich dir ein Fahrrad leihen kann. Ich habe leider nur eins, (23) mein Nachbar hat ein altes Rad, das er (24) gern gibt. Ich habe ihn gestern (25), und er war sofort einverstanden. Die Stadt ist ziemlich flach, (26) kannst du alles bequem mit dem Rad erreichen. Am Samstag möchte ich mit dir eine Tour (27). Wir fahren zuerst durch den Wald und (28) zum See. Bring bitte eine (29) Jacke mit, denn am Wasser ist es oft windig. Wenn es regnet, bleiben wir (30) und kochen zusammen. Wenn du Fragen hast, ruf mich einfach an. Meine Nummer hast du ja noch.</p><p>Liebe Grüße<br>Anna</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "auf",
+      "an",
+      "über"
+     ],
+     "key": "a",
+     "why": "sich freuen auf + Akkusativ"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "ob",
+      "wenn",
+      "dass"
+     ],
+     "key": "a",
+     "why": "indirekte Frage (ja/nein)"
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "denn",
+      "aber",
+      "sondern"
+     ],
+     "key": "b",
+     "why": "Gegensatz"
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "du",
+      "dich",
+      "dir"
+     ],
+     "key": "c",
+     "why": "geben + Dativ"
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "gefragt",
+      "fragst",
+      "fragen"
+     ],
+     "key": "a",
+     "why": "Perfekt: habe … gefragt"
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "weil",
+      "deshalb",
+      "obwohl"
+     ],
+     "key": "b",
+     "why": "Folge; danach Verb an Position 2"
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "gemacht",
+      "macht",
+      "machen"
+     ],
+     "key": "c",
+     "why": "Modalverb + Infinitiv am Ende"
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "damit",
+      "danach",
+      "darum"
+     ],
+     "key": "b",
+     "why": "zeitliche Folge"
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "warmen",
+      "warmes",
+      "warme"
+     ],
+     "key": "c",
+     "why": "Akkusativ feminin: eine warme Jacke"
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "im Haus",
+      "zu Hause",
+      "am Haus"
+     ],
+     "key": "b",
+     "why": "feste Wendung"
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>mein Name ist Peter Hoffmann, und ich bin seit vielen Jahren Kunde in Ihrem Geschäft. Vor drei Wochen habe ich in Ihrem Geschäft ein Fahrrad (31). Die Verkäuferin hat mir damals versichert, dass das Rad in einwandfreiem Zustand ist. Leider (32) die Gangschaltung seit dem ersten Tag nicht richtig. Ich habe das Rad schon einmal in Ihre Werkstatt gebracht, aber das Problem wurde nicht (33). Deshalb schreibe ich Ihnen noch einmal. Bitte (34) Sie die Schaltung kostenlos, denn das Fahrrad hat noch (35). Falls das nicht möglich ist, möchte ich mein Geld (36). Ich brauche das Rad jeden Tag für den Weg zur Arbeit und bin deshalb (37) ein schnelles Ergebnis angewiesen. Bitte (38) Sie mir innerhalb von einer Woche, sonst muss ich einen (39) einschalten. Eine Kopie der Rechnung (40) ich bei. Ich hoffe auf eine schnelle und faire Lösung des Problems und danke Ihnen im Voraus für Ihre Mühe.</p><p>Mit freundlichen Grüßen<br>Peter Hoffmann</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> gekauft &nbsp;·&nbsp; <b>b</b> lege &nbsp;·&nbsp; <b>c</b> reparieren &nbsp;·&nbsp; <b>d</b> bestellen &nbsp;·&nbsp; <b>e</b> Garantie &nbsp;·&nbsp; <b>f</b> antworten &nbsp;·&nbsp; <b>g</b> zurück &nbsp;·&nbsp; <b>h</b> Fahrer &nbsp;·&nbsp; <b>i</b> gestern &nbsp;·&nbsp; <b>j</b> wegen &nbsp;·&nbsp; <b>k</b> auf &nbsp;·&nbsp; <b>l</b> freundlich &nbsp;·&nbsp; <b>m</b> Rechtsanwalt &nbsp;·&nbsp; <b>n</b> funktioniert &nbsp;·&nbsp; <b>o</b> gelöst</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "a",
+     "why": "Partizip nach „habe“"
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "n",
+     "why": "Verb im Präsens"
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "o",
+     "why": "Passiv: wurde nicht gelöst"
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "c",
+     "why": "Bitte + Verb"
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "e",
+     "why": "Nomen: noch Garantie"
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "g",
+     "why": "Geld zurück verlangen"
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "k",
+     "why": "angewiesen auf"
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "f",
+     "why": "Bitte + Verb"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "m",
+     "why": "Nomen"
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "b",
+     "why": "Verb, 1. Person"
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Diese Person macht Sport zusammen mit einer Kollegin.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h2",
+     "q": "Diese Person trainiert immer vor der Arbeit.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h3",
+     "q": "Diese Person macht Ausflüge mit der Familie.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person arbeitet nur am Wochenende.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h5",
+     "q": "Diese Person arbeitet nur am Wochenende.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Heute wird etwa jeder sechste Weg in Aachen mit dem Rad gefahren.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "Der Radschnellweg hat mehrere Ampeln.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Er hat keine Ampeln."
+    },
+    {
+     "id": "h8",
+     "q": "Ein erster Teil des Radschnellwegs soll im Herbst eröffnet werden.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h9",
+     "q": "Die Stadt bezahlt den Radschnellweg allein.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das Land bezahlt etwa die Hälfte."
+    },
+    {
+     "id": "h10",
+     "q": "Einige Geschäftsleute befürchten, dass weniger Kunden kommen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h11",
+     "q": "Die meisten Unfälle passieren auf langen geraden Strecken.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: An Kreuzungen."
+    },
+    {
+     "id": "h12",
+     "q": "Im Winter werden zuerst die kleinen Nebenstraßen geräumt.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Zuerst die wichtigsten Radwege."
+    },
+    {
+     "id": "h13",
+     "q": "Autofahrer müssen beim Überholen mindestens eineinhalb Meter Abstand halten.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h14",
+     "q": "Das neue Fahrradparkhaus am Bahnhof ist schon zum großen Teil belegt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Frau Lenz fährt jeden Tag mit dem Auto zur Arbeit.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie fährt mit dem Rad."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Am Samstagabend wird es kühler, und man braucht eine Jacke.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h17",
+     "q": "Im Supermarkt kosten die Äpfel heute einen Euro pro Kilo.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie kosten neunundneunzig Cent."
+    },
+    {
+     "id": "h18",
+     "q": "Wegen eines Unfalls verliert man auf der A4 etwa vierzig Minuten.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h19",
+     "q": "Der Arzttermin morgen findet wie geplant um 10.30 Uhr statt.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Der Termin wird verschoben."
+    },
+    {
+     "id": "h20",
+     "q": "Das Auto von Herrn Demir kann sofort abgeholt werden.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Freundin/eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Fahrrad kaufen</p><p>Liebe/Lieber …,</p><p>stell dir vor, ich möchte ab nächsten Monat mit dem Rad zur Arbeit fahren! Der Weg ist nur sechs Kilometer lang, und mein Auto kostet mir einfach zu viel. Ich brauche aber ein Fahrrad. Meinst du, ich soll ein gebrauchtes oder ein neues kaufen? Du fährst ja schon lange Rad. Was für eine Ausrüstung brauche ich außerdem, zum Beispiel Helm oder Licht? Und hättest du am Samstag Zeit, mit mir in ein Fahrradgeschäft zu gehen? Schreib mir bitte auch, wo wir uns treffen können. Liebe Grüße, Marta</p></div>",
+  "points": [
+   "Gebraucht oder neu?",
+   "Ausrüstung",
+   "Samstag: Zeit?",
+   "Treffpunkt"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "gebraucht|neu|kaufen|rad",
+   "helm|licht|schloss|ausrüstung|brauch",
+   "samstag|zeit|gern|komme",
+   "treffpunkt|uhr|treffen|bahnhof|um"
+  ],
+  "rg": "du"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Fahrrad oder Auto im Alltag?</b></p><div class=\"text\"><p><b>Text A</b> · Sabine Brandt, 36, Krankenschwester</p><p>„Ich fahre mit dem Rad zur Arbeit, auch im Winter. Der Weg dauert zwanzig Minuten, und ich muss nie einen Parkplatz suchen. Das Rad ist billig, gesund und gut für die Umwelt. Nur wenn ich mit den Kindern große Einkäufe mache, nehme ich manchmal das Auto.“</p></div><div class=\"text\"><p><b>Text B</b> · Markus Vogel, 52, Handwerker</p><p>„Ich brauche mein Auto für die Arbeit, weil ich Werkzeug und Material transportieren muss. Privat fahre ich selten Rad, denn in unserer Stadt gibt es viel Verkehr, und ich habe Angst vor Unfällen. Mehr sichere Radwege würden mich aber überzeugen.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie planen gemeinsam eine Radtour</b> mit Freunden am Wochenende. Besprechen Sie: Ziel · Strecke · Essen und Trinken · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Liebe Marta, das ist eine tolle Idee! Ich würde dir ein gebrauchtes Rad empfehlen, denn für den Anfang reicht das völlig. Wichtig sind ein Helm, ein gutes Schloss und Licht, damit du auch im Dunkeln sicher fährst. Am Samstag habe ich gern Zeit. Wir können uns um zehn Uhr vor dem Hauptbahnhof treffen und dann zusammen zum Fahrradgeschäft gehen. Bis Samstag, liebe Grüße, Manoj</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Frau Brandt fährt mit dem Rad zur Arbeit, weil das billig und gesund ist. Ich fahre auch gern Rad, aber im Winter ist es mir zu kalt. Fährst du Rad?</p><p><b>Teil 3:</b> Ich schlage den Samstag vor, weil dann das Wetter besser ist. Wir können zum See fahren und dort picknicken. Ich bringe Getränke mit, du kümmerst dich um das Essen.</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Ich arbeite viel und habe wenig Zeit. Aber dienstags gehe ich nach der Arbeit schwimmen. Das macht mich fit, und ich kann dabei gut abschalten. Allein würde ich nicht gehen, aber meine Kollegin kommt immer mit. Meine Kollegin hat mir den Kurs empfohlen, und seitdem schlafe ich viel besser. Nach dem Schwimmen gehen wir manchmal noch zusammen einen Tee trinken.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Ich bin Rentner und habe viel Zeit. Ich spiele jeden Tag im Park Schach mit Freunden. Früher bin ich viel Rad gefahren, aber jetzt tun mir die Knie weh. Meine Frau sagt, ich soll mehr spazieren gehen, aber das mache ich nur bei schönem Wetter. Mit den Freunden treffe ich mich auch zum Kaffee. Das ist für mich der schönste Teil des Tages.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Ich gehe am liebsten wandern. Am Wochenende fahre ich mit meiner Familie in die Eifel. Das ist billig, und die Kinder lieben die Natur. Im Winter gehe ich nicht, da ist es mir zu kalt. Im Sommer übernachten wir manchmal im Zelt. Die Kinder sammeln dann Blätter und Steine. Teure Ausrüstung braucht man nicht, und die Fahrt zur Eifel dauert nur eine Stunde.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Ich arbeite in einem Krankenhaus. Ich habe oft Nachtschicht, das ist anstrengend. Aber meine Kollegen sind nett, und ich verdiene gut. Ich möchte nicht wechseln. Zum Glück wohne ich nur zehn Minuten vom Krankenhaus entfernt. Die Patienten sind meistens sehr dankbar, und das gibt mir Kraft. Am meisten freue ich mich auf meine freien Tage.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Ich bin Busfahrer. Ich fange schon um fünf Uhr morgens an und habe dafür nachmittags frei. Mir gefällt, dass ich viele Menschen treffe. Nur der Verkehr in der Stadt nervt manchmal. Manchmal sind die Fahrgäste unfreundlich, aber die meisten grüßen mich. Im Sommer ist es im Bus sehr heiß. Trotzdem möchte ich den Beruf nicht wechseln.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Radverkehr in Aachen. Frau Lenz, Verkehrsplanerin der Stadt",
+   "html": "<div class=\"text\"><p>Frau Lenz, Aachen will fahrradfreundlicher werden. Wie viele Menschen fahren denn heute schon Rad?</p><p>Etwa jeder sechste Weg in der Stadt wird heute mit dem Rad zurückgelegt. Vor zehn Jahren war es nur jeder zehnte. Wir haben uns vorgenommen, den Anteil bis zum Jahr 2030 auf ein Viertel zu erhöhen.</p><p>Was sind die wichtigsten Projekte?</p><p>Das größte Projekt ist der Radschnellweg in Richtung Herzogenrath. Er ist etwa acht Kilometer lang, hat keine Ampeln und ist vier Meter breit. Außerdem bauen wir an zwanzig Kreuzungen eigene Ampeln für Radfahrer.</p><p>Wann wird der Weg fertig?</p><p>Die ersten drei Kilometer sollen im Herbst eröffnet werden. Der Rest ist für das übernächste Jahr geplant. Leider gibt es Verzögerungen, weil wir ein paar Grundstücke kaufen müssen.</p><p>Was kostet das alles?</p><p>Der Radschnellweg kostet insgesamt rund fünfzehn Millionen Euro. Das Land bezahlt davon etwa die Hälfte, den Rest trägt die Stadt. Das klingt viel, aber eine Straße für Autos kostet pro Kilometer deutlich mehr.</p><p>Gibt es auch Kritik?</p><p>Natürlich. Manche Geschäftsleute fürchten, dass weniger Kunden kommen, wenn Parkplätze wegfallen. Wir haben aber in anderen Städten gesehen, dass Radfahrer genauso oft einkaufen, nur in kleineren Mengen.</p><p>Was ist mit der Sicherheit?</p><p>Das ist unser wichtigstes Thema. Im letzten Jahr gab es in Aachen rund dreihundert Unfälle mit Radfahrern. Die meisten passieren an Kreuzungen, wenn Autofahrer abbiegen. Deshalb bekommen die Busse und Lastwagen der Stadt jetzt zusätzliche Spiegel und Warnsignale.</p><p>Und im Winter? Fahren dann noch Leute?</p><p>Weniger, aber überraschend viele. Wir räumen die wichtigsten Radwege im Winter zuerst, noch vor den kleinen Nebenstraßen. Das war früher anders und hat vielen Radfahrern geholfen.</p><p>Was können Autofahrer tun?</p><p>Vor allem Abstand halten. Beim Überholen verlangt das Gesetz mindestens eineinhalb Meter. Außerdem sollte man vor dem Aussteigen immer nach hinten schauen, damit niemand gegen die Autotür fährt.</p><p>Wie viele Fahrradparkplätze gibt es?</p><p>Am Hauptbahnhof gibt es jetzt ein neues Parkhaus für tausend Fahrräder. Es ist rund um die Uhr geöffnet und kostet fünfzig Cent pro Tag. Im Moment ist es allerdings schon zu zwei Dritteln belegt.</p><p>Was wünschen Sie sich für die Zukunft?</p><p>Dass Kinder wieder allein zur Schule radeln können. Dafür brauchen wir sichere Wege, vor allem rund um die Schulen. Ich glaube, in zehn Jahren schaffen wir das.</p><p>Haben Sie selbst ein Auto?</p><p>Ja, aber ich benutze es nur selten, vielleicht zweimal im Monat für größere Einkäufe. Zur Arbeit fahre ich seit zwölf Jahren mit dem Rad, bei fast jedem Wetter.</p><p>Wie reagieren die Menschen auf die neuen Radwege?</p><p>Überwiegend positiv. Bei unserer letzten Umfrage haben sechzig Prozent gesagt, dass sie sich mehr Radwege wünschen. Etwa ein Viertel ist skeptisch, vor allem Anwohner, die Parkplätze verlieren.</p><p>Vielen Dank, Frau Lenz.</p><p>Sehr gern. Und wer Ideen hat, kann sie bis Ende des Monats auf unserer Internetseite einreichen.</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Und nun das Wetter. Heute bleibt es in ganz Nordrhein-Westfalen trocken und sonnig, bei Temperaturen bis zu zweiundzwanzig Grad. Morgen ziehen im Laufe des Tages Wolken auf, und am Abend kann es regnen. Am Wochenende bleibt es meist trocken, doch die Temperaturen sinken auf etwa zwölf Grad. Nehmen Sie deshalb eine Jacke mit, wenn Sie am Samstagabend unterwegs sind. Ab Montag wird es wieder wärmer.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Liebe Kunden, nur heute im Supermarkt Frisch und Gut: Alle Äpfel kosten nur neunundneunzig Cent das Kilo. Außerdem gibt es an der Fleischtheke bei einem Einkauf ab zwanzig Euro ein Kilo Kartoffeln gratis. Auch Bananen und Orangen sind heute im Angebot, allerdings nur solange der Vorrat reicht. Der Supermarkt hat bis zwanzig Uhr geöffnet. Kinder bekommen an der Kasse einen kleinen Apfel geschenkt.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Verkehrsmeldung: Auf der A vier zwischen Aachen und Köln gibt es nach einem Unfall sieben Kilometer Stau. Sie verlieren etwa vierzig Minuten. Fahren Sie wenn möglich über die Bundesstraße zweihundertvierundsechzig. Die Polizei bittet alle Autofahrer um Vorsicht und genügend Abstand. Der Stau soll sich nach Angaben der Polizei gegen achtzehn Uhr auflösen. Aktuelle Informationen hören Sie in fünfzehn Minuten wieder.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Guten Tag, hier ist die Praxis von Doktor Weber. Sie haben morgen um zehn Uhr dreißig einen Termin. Leider muss Doktor Weber den Termin verschieben. Bitte rufen Sie uns zurück unter der Nummer null zwei vier eins, fünf fünf, sieben acht, neun null. Wir sind heute bis sechzehn Uhr erreichbar. Wir bitten um Verständnis und bieten Ihnen gern einen neuen Termin in der nächsten Woche an. Bitte nennen Sie uns dann einfach Ihren Namen und Ihre Versichertennummer.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Hallo Herr Demir, hier spricht Frau Kaya von der Autowerkstatt Schulz. Ihr Auto ist fertig. Die Reparatur hat hundertachtzig Euro gekostet. Sie können es ab sofort abholen, wir haben bis achtzehn Uhr geöffnet. Die Rechnung können Sie bar oder mit Karte bezahlen. Bitte bringen Sie den Fahrzeugschein mit. Wir freuen uns auf Ihren Besuch und wünschen Ihnen eine gute Fahrt.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich arbeite viel und habe wenig Zeit. Aber dienstags gehe ich nach der Arbeit schwimmen. Das macht mich fit, und ich kann dabei gut abschalten. Allein würde ich nicht gehen, aber meine Kollegin kommt immer mit. Meine Kollegin hat mir den Kurs empfohlen, und seitdem schlafe ich viel besser. Nach dem Schwimmen gehen wir manchmal noch zusammen einen Tee trinken.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich bin Rentner und habe viel Zeit. Ich spiele jeden Tag im Park Schach mit Freunden. Früher bin ich viel Rad gefahren, aber jetzt tun mir die Knie weh. Meine Frau sagt, ich soll mehr spazieren gehen, aber das mache ich nur bei schönem Wetter. Mit den Freunden treffe ich mich auch zum Kaffee. Das ist für mich der schönste Teil des Tages.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich gehe am liebsten wandern. Am Wochenende fahre ich mit meiner Familie in die Eifel. Das ist billig, und die Kinder lieben die Natur. Im Winter gehe ich nicht, da ist es mir zu kalt. Im Sommer übernachten wir manchmal im Zelt. Die Kinder sammeln dann Blätter und Steine. Teure Ausrüstung braucht man nicht, und die Fahrt zur Eifel dauert nur eine Stunde.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ich arbeite in einem Krankenhaus. Ich habe oft Nachtschicht, das ist anstrengend. Aber meine Kollegen sind nett, und ich verdiene gut. Ich möchte nicht wechseln. Zum Glück wohne ich nur zehn Minuten vom Krankenhaus entfernt. Die Patienten sind meistens sehr dankbar, und das gibt mir Kraft. Am meisten freue ich mich auf meine freien Tage.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich bin Busfahrer. Ich fange schon um fünf Uhr morgens an und habe dafür nachmittags frei. Mir gefällt, dass ich viele Menschen treffe. Nur der Verkehr in der Stadt nervt manchmal. Manchmal sind die Fahrgäste unfreundlich, aber die meisten grüßen mich. Im Sommer ist es im Bus sehr heiß. Trotzdem möchte ich den Beruf nicht wechseln.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Lenz, Aachen will fahrradfreundlicher werden. Wie viele Menschen fahren denn heute schon Rad?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Etwa jeder sechste Weg in der Stadt wird heute mit dem Rad zurückgelegt. Vor zehn Jahren war es nur jeder zehnte. Wir haben uns vorgenommen, den Anteil bis zum Jahr 2030 auf ein Viertel zu erhöhen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was sind die wichtigsten Projekte?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das größte Projekt ist der Radschnellweg in Richtung Herzogenrath. Er ist etwa acht Kilometer lang, hat keine Ampeln und ist vier Meter breit. Außerdem bauen wir an zwanzig Kreuzungen eigene Ampeln für Radfahrer.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wann wird der Weg fertig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die ersten drei Kilometer sollen im Herbst eröffnet werden. Der Rest ist für das übernächste Jahr geplant. Leider gibt es Verzögerungen, weil wir ein paar Grundstücke kaufen müssen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet das alles?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Der Radschnellweg kostet insgesamt rund fünfzehn Millionen Euro. Das Land bezahlt davon etwa die Hälfte, den Rest trägt die Stadt. Das klingt viel, aber eine Straße für Autos kostet pro Kilometer deutlich mehr.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es auch Kritik?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Natürlich. Manche Geschäftsleute fürchten, dass weniger Kunden kommen, wenn Parkplätze wegfallen. Wir haben aber in anderen Städten gesehen, dass Radfahrer genauso oft einkaufen, nur in kleineren Mengen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist mit der Sicherheit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das ist unser wichtigstes Thema. Im letzten Jahr gab es in Aachen rund dreihundert Unfälle mit Radfahrern. Die meisten passieren an Kreuzungen, wenn Autofahrer abbiegen. Deshalb bekommen die Busse und Lastwagen der Stadt jetzt zusätzliche Spiegel und Warnsignale.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Und im Winter? Fahren dann noch Leute?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weniger, aber überraschend viele. Wir räumen die wichtigsten Radwege im Winter zuerst, noch vor den kleinen Nebenstraßen. Das war früher anders und hat vielen Radfahrern geholfen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was können Autofahrer tun?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vor allem Abstand halten. Beim Überholen verlangt das Gesetz mindestens eineinhalb Meter. Außerdem sollte man vor dem Aussteigen immer nach hinten schauen, damit niemand gegen die Autotür fährt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viele Fahrradparkplätze gibt es?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Am Hauptbahnhof gibt es jetzt ein neues Parkhaus für tausend Fahrräder. Es ist rund um die Uhr geöffnet und kostet fünfzig Cent pro Tag. Im Moment ist es allerdings schon zu zwei Dritteln belegt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wünschen Sie sich für die Zukunft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dass Kinder wieder allein zur Schule radeln können. Dafür brauchen wir sichere Wege, vor allem rund um die Schulen. Ich glaube, in zehn Jahren schaffen wir das.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie selbst ein Auto?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, aber ich benutze es nur selten, vielleicht zweimal im Monat für größere Einkäufe. Zur Arbeit fahre ich seit zwölf Jahren mit dem Rad, bei fast jedem Wetter.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie reagieren die Menschen auf die neuen Radwege?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Überwiegend positiv. Bei unserer letzten Umfrage haben sechzig Prozent gesagt, dass sie sich mehr Radwege wünschen. Etwa ein Viertel ist skeptisch, vor allem Anwohner, die Parkplätze verlieren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Lenz.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr gern. Und wer Ideen hat, kann sie bis Ende des Monats auf unserer Internetseite einreichen.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Lenz, Aachen will fahrradfreundlicher werden. Wie viele Menschen fahren denn heute schon Rad?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Etwa jeder sechste Weg in der Stadt wird heute mit dem Rad zurückgelegt. Vor zehn Jahren war es nur jeder zehnte. Wir haben uns vorgenommen, den Anteil bis zum Jahr 2030 auf ein Viertel zu erhöhen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was sind die wichtigsten Projekte?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das größte Projekt ist der Radschnellweg in Richtung Herzogenrath. Er ist etwa acht Kilometer lang, hat keine Ampeln und ist vier Meter breit. Außerdem bauen wir an zwanzig Kreuzungen eigene Ampeln für Radfahrer.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wann wird der Weg fertig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die ersten drei Kilometer sollen im Herbst eröffnet werden. Der Rest ist für das übernächste Jahr geplant. Leider gibt es Verzögerungen, weil wir ein paar Grundstücke kaufen müssen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet das alles?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Der Radschnellweg kostet insgesamt rund fünfzehn Millionen Euro. Das Land bezahlt davon etwa die Hälfte, den Rest trägt die Stadt. Das klingt viel, aber eine Straße für Autos kostet pro Kilometer deutlich mehr.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es auch Kritik?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Natürlich. Manche Geschäftsleute fürchten, dass weniger Kunden kommen, wenn Parkplätze wegfallen. Wir haben aber in anderen Städten gesehen, dass Radfahrer genauso oft einkaufen, nur in kleineren Mengen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist mit der Sicherheit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das ist unser wichtigstes Thema. Im letzten Jahr gab es in Aachen rund dreihundert Unfälle mit Radfahrern. Die meisten passieren an Kreuzungen, wenn Autofahrer abbiegen. Deshalb bekommen die Busse und Lastwagen der Stadt jetzt zusätzliche Spiegel und Warnsignale.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Und im Winter? Fahren dann noch Leute?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weniger, aber überraschend viele. Wir räumen die wichtigsten Radwege im Winter zuerst, noch vor den kleinen Nebenstraßen. Das war früher anders und hat vielen Radfahrern geholfen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was können Autofahrer tun?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vor allem Abstand halten. Beim Überholen verlangt das Gesetz mindestens eineinhalb Meter. Außerdem sollte man vor dem Aussteigen immer nach hinten schauen, damit niemand gegen die Autotür fährt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viele Fahrradparkplätze gibt es?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Am Hauptbahnhof gibt es jetzt ein neues Parkhaus für tausend Fahrräder. Es ist rund um die Uhr geöffnet und kostet fünfzig Cent pro Tag. Im Moment ist es allerdings schon zu zwei Dritteln belegt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wünschen Sie sich für die Zukunft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dass Kinder wieder allein zur Schule radeln können. Dafür brauchen wir sichere Wege, vor allem rund um die Schulen. Ich glaube, in zehn Jahren schaffen wir das.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie selbst ein Auto?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, aber ich benutze es nur selten, vielleicht zweimal im Monat für größere Einkäufe. Zur Arbeit fahre ich seit zwölf Jahren mit dem Rad, bei fast jedem Wetter.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie reagieren die Menschen auf die neuen Radwege?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Überwiegend positiv. Bei unserer letzten Umfrage haben sechzig Prozent gesagt, dass sie sich mehr Radwege wünschen. Etwa ein Viertel ist skeptisch, vor allem Anwohner, die Parkplätze verlieren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Lenz.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr gern. Und wer Ideen hat, kann sie bis Ende des Monats auf unserer Internetseite einreichen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und nun das Wetter. Heute bleibt es in ganz Nordrhein-Westfalen trocken und sonnig, bei Temperaturen bis zu zweiundzwanzig Grad. Morgen ziehen im Laufe des Tages Wolken auf, und am Abend kann es regnen. Am Wochenende bleibt es meist trocken, doch die Temperaturen sinken auf etwa zwölf Grad. Nehmen Sie deshalb eine Jacke mit, wenn Sie am Samstagabend unterwegs sind. Ab Montag wird es wieder wärmer.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und nun das Wetter. Heute bleibt es in ganz Nordrhein-Westfalen trocken und sonnig, bei Temperaturen bis zu zweiundzwanzig Grad. Morgen ziehen im Laufe des Tages Wolken auf, und am Abend kann es regnen. Am Wochenende bleibt es meist trocken, doch die Temperaturen sinken auf etwa zwölf Grad. Nehmen Sie deshalb eine Jacke mit, wenn Sie am Samstagabend unterwegs sind. Ab Montag wird es wieder wärmer.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Liebe Kunden, nur heute im Supermarkt Frisch und Gut: Alle Äpfel kosten nur neunundneunzig Cent das Kilo. Außerdem gibt es an der Fleischtheke bei einem Einkauf ab zwanzig Euro ein Kilo Kartoffeln gratis. Auch Bananen und Orangen sind heute im Angebot, allerdings nur solange der Vorrat reicht. Der Supermarkt hat bis zwanzig Uhr geöffnet. Kinder bekommen an der Kasse einen kleinen Apfel geschenkt.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Liebe Kunden, nur heute im Supermarkt Frisch und Gut: Alle Äpfel kosten nur neunundneunzig Cent das Kilo. Außerdem gibt es an der Fleischtheke bei einem Einkauf ab zwanzig Euro ein Kilo Kartoffeln gratis. Auch Bananen und Orangen sind heute im Angebot, allerdings nur solange der Vorrat reicht. Der Supermarkt hat bis zwanzig Uhr geöffnet. Kinder bekommen an der Kasse einen kleinen Apfel geschenkt.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Verkehrsmeldung: Auf der A vier zwischen Aachen und Köln gibt es nach einem Unfall sieben Kilometer Stau. Sie verlieren etwa vierzig Minuten. Fahren Sie wenn möglich über die Bundesstraße zweihundertvierundsechzig. Die Polizei bittet alle Autofahrer um Vorsicht und genügend Abstand. Der Stau soll sich nach Angaben der Polizei gegen achtzehn Uhr auflösen. Aktuelle Informationen hören Sie in fünfzehn Minuten wieder.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Verkehrsmeldung: Auf der A vier zwischen Aachen und Köln gibt es nach einem Unfall sieben Kilometer Stau. Sie verlieren etwa vierzig Minuten. Fahren Sie wenn möglich über die Bundesstraße zweihundertvierundsechzig. Die Polizei bittet alle Autofahrer um Vorsicht und genügend Abstand. Der Stau soll sich nach Angaben der Polizei gegen achtzehn Uhr auflösen. Aktuelle Informationen hören Sie in fünfzehn Minuten wieder.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Guten Tag, hier ist die Praxis von Doktor Weber. Sie haben morgen um zehn Uhr dreißig einen Termin. Leider muss Doktor Weber den Termin verschieben. Bitte rufen Sie uns zurück unter der Nummer null zwei vier eins, fünf fünf, sieben acht, neun null. Wir sind heute bis sechzehn Uhr erreichbar. Wir bitten um Verständnis und bieten Ihnen gern einen neuen Termin in der nächsten Woche an. Bitte nennen Sie uns dann einfach Ihren Namen und Ihre Versichertennummer.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Guten Tag, hier ist die Praxis von Doktor Weber. Sie haben morgen um zehn Uhr dreißig einen Termin. Leider muss Doktor Weber den Termin verschieben. Bitte rufen Sie uns zurück unter der Nummer null zwei vier eins, fünf fünf, sieben acht, neun null. Wir sind heute bis sechzehn Uhr erreichbar. Wir bitten um Verständnis und bieten Ihnen gern einen neuen Termin in der nächsten Woche an. Bitte nennen Sie uns dann einfach Ihren Namen und Ihre Versichertennummer.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo Herr Demir, hier spricht Frau Kaya von der Autowerkstatt Schulz. Ihr Auto ist fertig. Die Reparatur hat hundertachtzig Euro gekostet. Sie können es ab sofort abholen, wir haben bis achtzehn Uhr geöffnet. Die Rechnung können Sie bar oder mit Karte bezahlen. Bitte bringen Sie den Fahrzeugschein mit. Wir freuen uns auf Ihren Besuch und wünschen Ihnen eine gute Fahrt.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo Herr Demir, hier spricht Frau Kaya von der Autowerkstatt Schulz. Ihr Auto ist fertig. Die Reparatur hat hundertachtzig Euro gekostet. Sie können es ab sofort abholen, wir haben bis achtzehn Uhr geöffnet. Die Rechnung können Sie bar oder mit Karte bezahlen. Bitte bringen Sie den Fahrzeugschein mit. Wir freuen uns auf Ihren Besuch und wünschen Ihnen eine gute Fahrt.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

@@ -1,0 +1,1203 @@
+{
+ "n": 17,
+ "theme": "Geld und Versicherungen",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Wichtige Information zur Müllabfuhr Ab Januar ändern sich die Abholtage. Der Restmüll wird nicht mehr donnerstags, sondern montags abgeholt. Die Biotonne wird weiterhin jeden zweiten Mittwoch geleert. Den gelben Sack stellen Sie bitte schon am Abend vorher an die Straße. Den neuen Abfallkalender finden Sie im Internet oder im Rathaus.</p><p><b>2</b>&nbsp; Betreff: Einladung zum Vorstellungsgespräch Sehr geehrter Herr Kumar, vielen Dank für Ihre Bewerbung als Lagerarbeiter in unserem Zentrallager. Wir haben Ihre Unterlagen sorgfältig gelesen und möchten Sie gern persönlich kennenlernen. Wir laden Sie deshalb zu einem Gespräch am 24. November um 10 Uhr ein. Bitte bringen Sie Ihren Lebenslauf und Ihre Zeugnisse mit.</p><p><b>3</b>&nbsp; Neues Tarifsystem im Nahverkehr Ab dem 1. Januar gibt es in unserer Region ein neues Ticket: das Deutschlandticket. Für 58 Euro im Monat kann man in ganz Deutschland alle Busse und Regionalzüge benutzen, also auch für Fahrten in andere Bundesländer. Schnellzüge sind allerdings nicht eingeschlossen. Das Ticket kann man nur im Abo kaufen und monatlich kündigen.</p><p><b>4</b>&nbsp; Hallo Nachbarn, am Samstag, den 5. Dezember, feiern wir ab 16 Uhr ein Hoffest in unserem Innenhof. Wir möchten gern alle kennenlernen, auch die neuen Familien, die in diesem Jahr eingezogen sind. Es gibt eine Feuerschale, und die Kinder können Stockbrot backen. Jeder bringt etwas zu essen mit, zum Beispiel einen Salat oder einen Kuchen. Getränke gibt es gratis.</p><p><b>5</b>&nbsp; Liebe Eltern, vom 12. bis 16. Mai findet an unserer Schule die Projektwoche „Gesund essen“ statt. Statt des normalen Unterrichts arbeiten die Klassen 5 bis 7 in Gruppen. Am Mittwoch besuchen die Schüler einen Bauernhof; die Fahrt kostet 6 Euro pro Kind. Wer diesen Betrag nicht aufbringen kann, meldet sich bitte vertraulich im Sekretariat, dann übernimmt der Förderverein die Kosten.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Neue Mülltonnen für alle<br><b>b</b>&nbsp; Ein Ticket für ganz Deutschland<br><b>c</b>&nbsp; Fahrplanänderung bei der Bahn<br><b>d</b>&nbsp; Gemeinsam feiern im Innenhof<br><b>e</b>&nbsp; Ein Schulprojekt zum Thema Ernährung<br><b>f</b>&nbsp; Stellenanzeige für Lagerarbeiter<br><b>g</b>&nbsp; Neue Termine für die Müllabfuhr<br><b>h</b>&nbsp; Einladung zum Bewerbungsgespräch<br><b>i</b>&nbsp; Neue Schulkantine eröffnet<br><b>j</b>&nbsp; Straßenfest wegen Regen abgesagt</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "g",
+     "why": "Passt zu „Neue Termine für die Müllabfuhr“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "h",
+     "why": "Passt zu „Einladung zum Bewerbungsgespräch“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "b",
+     "why": "Passt zu „Ein Ticket für ganz Deutschland“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "d",
+     "why": "Passt zu „Gemeinsam feiern im Innenhof“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "e",
+     "why": "Passt zu „Ein Schulprojekt zum Thema Ernährung“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Ein Euro pro Tag</p><p>Anja Schulz, 38, Erzieherin, und ihr Mann Daniel, 41, Techniker, haben zwei Kinder und ein Reihenhaus mit Kredit. Zusammen verdienen sie etwa 4.200 Euro netto im Monat. Lange wussten sie am Monatsende nie genau, wohin ihr Geld verschwunden war. „Wir hatten kein Problem, aber wir hatten auch nie etwas übrig“, sagt Anja Schulz.</p><p>Vor zwei Jahren besuchte sie einen Abend der Verbraucherzentrale zum Thema Haushaltsbuch. Der Berater empfahl, einen Monat lang jede Ausgabe aufzuschreiben, ohne etwas zu ändern. Das Ergebnis war überraschend: Die Familie gab jeden Monat rund 120 Euro für Lieferdienste und Abos aus, die sie kaum nutzte, zum Beispiel für drei Streamingdienste und eine Zeitschrift.</p><p>Die Schulzes kündigten zwei Streamingdienste, sprachen mit ihrer Bank über günstigere Kontogebühren und verglichen ihre Versicherungen im Internet. Dabei stellten sie fest, dass sie zweimal gegen dasselbe Risiko versichert waren, nämlich bei der Hausrat- und bei einer älteren Reiseversicherung. Eine davon konnten sie sofort kündigen und sparen seitdem 18 Euro im Monat.</p><p>Wichtig ist der Familie, dass das Sparen kein Verzicht sein soll. Deshalb gibt es ein Fach für Dinge, die Spaß machen: Jedes Mitglied der Familie bekommt jeden Monat zehn Euro, die es für nichts Vernünftiges ausgeben darf. „Seitdem streiten wir viel weniger über Geld“, lacht Daniel Schulz.</p><p>Heute legt die Familie jeden Monat rund 200 Euro zurück. Ein Teil davon geht auf ein Tagesgeldkonto als Reserve für unerwartete Ausgaben, der Rest in einen kleinen Sparplan für die Ausbildung der Kinder. Experten raten, mindestens drei Monatsgehälter als Reserve zu haben. So weit sind die Schulzes noch nicht, aber sie sind auf einem guten Weg.</p><p>Die Verbraucherzentrale bietet solche Abende kostenlos an, und jedes Jahr nehmen mehrere hundert Menschen teil. Viele kommen, weil sie nach einer Trennung, nach einem Jobverlust oder nach der Geburt eines Kindes ihre Finanzen neu ordnen müssen. Die Berater betonen, dass es nie zu spät ist, damit anzufangen.</p><p>Anja Schulz gibt inzwischen selbst Kurse im Familienzentrum. Ihr wichtigster Tipp an Anfänger: „Fangt klein an. Schon ein Euro pro Tag macht im Jahr 365 Euro.“</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Warum hatten die Schulzes am Monatsende nie Geld übrig?",
+     "opts": [
+      "Sie verdienten sehr wenig.",
+      "Sie wussten nicht genau, wofür sie ihr Geld ausgaben.",
+      "Sie hatten hohe Schulden bei der Bank."
+     ],
+     "key": "b",
+     "why": "Sie wussten nicht, wohin das Geld verschwand."
+    },
+    {
+     "id": "l7",
+     "q": "Was zeigte das Haushaltsbuch?",
+     "opts": [
+      "Die Familie gab viel Geld für Dinge aus, die sie kaum nutzte.",
+      "Die Familie hatte weniger Einnahmen als gedacht.",
+      "Die Familie gab zu viel Geld für Kleidung aus."
+     ],
+     "key": "a",
+     "why": "Lieferdienste und Abos kosteten rund 120 Euro."
+    },
+    {
+     "id": "l8",
+     "q": "Was geschah bei den Versicherungen?",
+     "opts": [
+      "Die Bank bezahlte die Versicherung.",
+      "Die Familie kündigte eine doppelte Versicherung.",
+      "Die Familie schloss eine neue Versicherung ab."
+     ],
+     "key": "b",
+     "why": "Sie war zweimal gegen dasselbe Risiko versichert."
+    },
+    {
+     "id": "l9",
+     "q": "Wie hat die Familie das Sparen angenehmer gemacht?",
+     "opts": [
+      "Jeder bekommt monatlich Geld für persönliche Wünsche.",
+      "Die Familie macht jeden Monat einen Ausflug.",
+      "Die Kinder bekommen kein Taschengeld mehr."
+     ],
+     "key": "a",
+     "why": "Jeder bekommt zehn Euro für Spaß."
+    },
+    {
+     "id": "l10",
+     "q": "Was rät Anja Schulz Anfängern?",
+     "opts": [
+      "Man soll mit kleinen Beträgen anfangen.",
+      "Man soll sofort drei Monatsgehälter sparen.",
+      "Man soll alle Abos kündigen."
+     ],
+     "key": "a",
+     "why": "Fangt klein an."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Deutschkurs für Eltern im Familienzentrum Süd, montags und mittwochs von 9 bis 12 Uhr. Die Kinderbetreuung für Kinder ab zwei Jahren ist im Preis enthalten. Die Anmeldung ist nur persönlich im Büro möglich. Der Kurs wird von einer erfahrenen Lehrerin geleitet und hat höchstens zwölf Teilnehmer.</p><p><b>b</b>&nbsp; Hausaufgabenhilfe für die 1. bis 4. Klasse durch eine ehemalige Lehrerin, 10 € pro Stunde. Termine am Nachmittag nach Absprache, auch Kleingruppen sind möglich. Frau Lang, Tel. 0170 887766 Die Kinder bekommen am Ende der Stunde einen Tee und etwas Obst.</p><p><b>c</b>&nbsp; Kreativkurs für Kinder von 6 bis 10 Jahren: Malen und Basteln, jeden Samstag um 14 Uhr im Jugendhaus, 5 € pro Termin inklusive Material. Eine Anmeldung ist nicht nötig, kommen Sie einfach vorbei.</p><p><b>d</b>&nbsp; Mathe-Nachhilfe für die Klassen 8 bis 10 durch einen Lehramtsstudenten, 15 € pro Stunde, bei Ihnen zu Hause. Termine nur am Wochenende möglich. Die erste Stunde ist gratis. Tel. 0160 112211 Die Nachhilfe hilft besonders vor Klassenarbeiten und beim Wiederholen des Schulstoffs.</p><p><b>e</b>&nbsp; Verkaufe wegen Umzug ein gut erhaltenes Sofa: grau, 3-Sitzer, drei Jahre alt, aus einem Nichtraucherhaushalt. Der Preis beträgt nur 120 €. Das Sofa kann nicht geliefert werden, es ist nur Abholung möglich, am besten abends nach 18 Uhr. Tel. 0152 667788</p><p><b>f</b>&nbsp; Abendschule: Hauptschulabschluss in einem Jahr nachholen. Unterricht von Montag bis Donnerstag ab 18 Uhr, kostenlos. Persönliche Beratung dienstags von 16 bis 18 Uhr im Büro der Abendschule. Die Abendschule liegt in der Mozartstraße direkt an der Bushaltestelle, Lehrbücher werden gestellt.</p><p><b>g</b>&nbsp; Putzhilfe gesucht! Wir sind eine vierköpfige Familie in Aachen-Nord und suchen eine zuverlässige Hilfe für unser Haus. Zweimal pro Woche, jeweils drei Stunden am Vormittag. Wir zahlen 12 € pro Stunde. Putzmittel sind vorhanden. Bitte melden Sie sich unter Tel. 0170 998811.</p><p><b>h</b>&nbsp; Frühstücksbuffet im Café Lena: jeden Sonntag von 9 bis 13 Uhr. Brötchen, Käse, Wurst, Obst und frischer Kaffee, so viel Sie möchten. Der Preis beträgt 12 € pro Person. Kinder bis 6 Jahre essen gratis, für größere Kinder zahlen Sie 6 €. Tischreservierung unter Tel. 0241 998822.</p><p><b>i</b>&nbsp; Elternabend zum Thema Medien: Wie viel Handy ist gut für Kinder? Eine Medienpädagogin gibt Tipps für den Alltag und beantwortet Ihre Fragen. Wir laden alle Eltern herzlich ein. Dienstag, 19 Uhr, Grundschule am Park, Raum 3. Der Eintritt ist frei, eine Anmeldung ist nicht nötig.</p><p><b>j</b>&nbsp; Wir reparieren Ihr Handy in 30 Minuten! Display kaputt, Akku leer oder Wasserschaden? Kommen Sie einfach vorbei, ein Termin ist nicht nötig. Geöffnet Mo–Fr 10–18 Uhr, auch in der Mittagszeit. Handy-Doktor, Hauptstraße 5, direkt neben der Bäckerei.</p><p><b>k</b>&nbsp; Gitarrenunterricht für Kinder und Erwachsene an der Musikschule Klang. Sie müssen keine Noten kennen, wir beginnen bei null. Einzel- oder Gruppenunterricht, nachmittags und abends. Die erste Stunde ist kostenlos, danach kostet die Stunde 18 €. Informationen unter Tel. 0241 112233.</p><p><b>l</b>&nbsp; Fahrgemeinschaft Aachen–Köln: Ich fahre jeden Morgen um 7 Uhr von Aachen nach Köln und am Nachmittag gegen 17 Uhr zurück. Im Auto sind noch drei Plätze frei. Wer mitfahren möchte, zahlt nur 5 € pro Fahrt und spart so Geld und Nerven. Tel. 0160 556677</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Sie möchten Gitarre spielen lernen.",
+     "letters": "abcdefghijklx",
+     "key": "k",
+     "why": "Passt zu Anzeige k."
+    },
+    {
+     "id": "l12",
+     "q": "Sie haben zwei Kinder (3 und 5 Jahre) und möchten vormittags Deutsch lernen.",
+     "letters": "abcdefghijklx",
+     "key": "a",
+     "why": "Passt zu Anzeige a."
+    },
+    {
+     "id": "l13",
+     "q": "Sie arbeiten täglich von 7 bis 16 Uhr und möchten den Schulabschluss nachholen, ohne dafür zu bezahlen.",
+     "letters": "abcdefghijklx",
+     "key": "f",
+     "why": "Passt zu Anzeige f."
+    },
+    {
+     "id": "l14",
+     "q": "Sie möchten für Ihre Tochter in der 12. Klasse ein gebrauchtes Mathebuch kaufen. Sie haben nur samstags Zeit.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l15",
+     "q": "Ihre Tochter ist 8 Jahre alt und soll am Wochenende etwas Kreatives machen. Sie möchten sich vorher nicht anmelden.",
+     "letters": "abcdefghijklx",
+     "key": "c",
+     "why": "Passt zu Anzeige c."
+    },
+    {
+     "id": "l16",
+     "q": "Sie wollen am Sonntag mit Ihrem 4-jährigen Kind frühstücken gehen.",
+     "letters": "abcdefghijklx",
+     "key": "h",
+     "why": "Passt zu Anzeige h."
+    },
+    {
+     "id": "l17",
+     "q": "Sie fahren jeden Tag nach Köln zur Arbeit und möchten Geld sparen.",
+     "letters": "abcdefghijklx",
+     "key": "l",
+     "why": "Passt zu Anzeige l."
+    },
+    {
+     "id": "l18",
+     "q": "Ihr Sohn ist 9 und braucht Hilfe in Deutsch. Sie können ihn nur an Werktagen nachmittags begleiten.",
+     "letters": "abcdefghijklx",
+     "key": "b",
+     "why": "Passt zu Anzeige b."
+    },
+    {
+     "id": "l19",
+     "q": "Sie suchen ein Fahrrad für Ihre Tochter.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l20",
+     "q": "Ihr Handy ist kaputt, und Sie haben nur mittags Zeit.",
+     "letters": "abcdefghijklx",
+     "key": "j",
+     "why": "Passt zu Anzeige j."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Lieber Max,</p><p>mir geht es gut, und ich hoffe, dir auch. Bei uns ist im Moment viel los, weil wir gerade unsere Wohnung renovieren. Ich wollte dir schon lange schreiben, aber in den letzten Wochen hatte ich sehr viel (21). Stell dir vor, ich habe endlich ein neues Konto (22)! Mein altes Konto hat jeden Monat zwölf Euro gekostet, (23) ich fast nie in die Bank gehe. Das neue Konto kostet (24), und die Karte bekomme ich schon nächste Woche. Eine Freundin, (25) bei der Bank arbeitet, hat mich beraten. Sie hat mir auch empfohlen, jeden Monat (26) kleinen Betrag zu sparen. Ich habe mir (27), dass ich ab sofort fünfzig Euro zurücklege. Vielleicht kann ich im Sommer (28) meiner Frau in den Urlaub fahren. Hast du auch Pläne (29) den Sommer? Schreib mir bald, (30) ich weiß, wann wir uns treffen können.</p><p>Mein Mann lässt dich übrigens grüßen. Er freut sich schon auf ein Wiedersehen.<br>Liebe Grüße<br>Ali</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "zu tun",
+      "tun",
+      "getan"
+     ],
+     "key": "a",
+     "why": "viel zu tun haben"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "eröffnete",
+      "eröffnen",
+      "eröffnet"
+     ],
+     "key": "c",
+     "why": "Perfekt: habe … eröffnet"
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "weil",
+      "damit",
+      "obwohl"
+     ],
+     "key": "c",
+     "why": "Gegensatz: obwohl"
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "kein",
+      "nichts",
+      "nie"
+     ],
+     "key": "b",
+     "why": "nichts = kostenlos"
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "die",
+      "deren",
+      "der"
+     ],
+     "key": "a",
+     "why": "Relativpronomen feminin, Nominativ"
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "einen",
+      "ein",
+      "eine"
+     ],
+     "key": "a",
+     "why": "Akkusativ maskulin"
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "angenommen",
+      "genommen",
+      "vorgenommen"
+     ],
+     "key": "c",
+     "why": "sich etwas vornehmen"
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "mit",
+      "bei",
+      "von"
+     ],
+     "key": "a",
+     "why": "mit + Dativ"
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "für",
+      "zu",
+      "an"
+     ],
+     "key": "a",
+     "why": "Pläne für + Akkusativ"
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "weil",
+      "obwohl",
+      "damit"
+     ],
+     "key": "c",
+     "why": "Zweck: damit"
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>mein Name ist Ali Kumar, und ich bin seit drei Jahren Kunde bei Ihnen. Meine Versicherungsnummer lautet 4471-23. Ich möchte Ihnen einen Schaden an meinem Fahrrad (31). Das Rad wurde am vergangenen Samstag vor dem Supermarkt (32), obwohl es mit einem guten Schloss (33) war. Ich habe den Diebstahl sofort bei der Polizei (34) und eine Bestätigung mit der Nummer 2290/11 erhalten, die ich Ihnen beilege. Das Fahrrad habe ich vor zwei Jahren für 780 Euro (35); die Rechnung finden Sie ebenfalls im Anhang. Ich bitte Sie (36) eine schnelle Bearbeitung, (37) ich das Rad täglich für den Arbeitsweg gebraucht habe. Bitte teilen Sie mir mit, welche weiteren Unterlagen Sie (38) und wie hoch die (39) sein wird. Für Rückfragen bin ich unter meiner Handynummer (40). Ich hoffe, dass der Fall schnell geklärt werden kann, und bedanke mich im Voraus für Ihre Mühe.</p><p>Mit freundlichen Grüßen<br>Ali Kumar</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> melden &nbsp;·&nbsp; <b>b</b> Garten &nbsp;·&nbsp; <b>c</b> erreichbar &nbsp;·&nbsp; <b>d</b> verkaufen &nbsp;·&nbsp; <b>e</b> angezeigt &nbsp;·&nbsp; <b>f</b> gesichert &nbsp;·&nbsp; <b>g</b> benötigen &nbsp;·&nbsp; <b>h</b> da &nbsp;·&nbsp; <b>i</b> billig &nbsp;·&nbsp; <b>j</b> bevor &nbsp;·&nbsp; <b>k</b> gestohlen &nbsp;·&nbsp; <b>l</b> um &nbsp;·&nbsp; <b>m</b> Entschädigung &nbsp;·&nbsp; <b>n</b> bezahlen &nbsp;·&nbsp; <b>o</b> gekauft</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "a",
+     "why": "Verb: einen Schaden melden"
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "k",
+     "why": "Passiv: wurde gestohlen"
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "f",
+     "why": "Partizip: war gesichert"
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "e",
+     "why": "Perfekt: habe angezeigt"
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "o",
+     "why": "Perfekt: habe gekauft"
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "l",
+     "why": "bitten um + Akkusativ"
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "h",
+     "why": "da = weil"
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "g",
+     "why": "Verb: Unterlagen benötigen"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "m",
+     "why": "Nomen: Geld für den Schaden"
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "c",
+     "why": "erreichbar sein"
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Diese Person arbeitet nur am Wochenende.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h2",
+     "q": "Diese Person ist meistens schneller als andere auf dem Weg zur Arbeit.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h3",
+     "q": "Diese Person fährt nie bei schlechtem Wetter.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person fährt nicht allein zur Arbeit.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h5",
+     "q": "Diese Person lernt hauptsächlich im Zug auf dem Weg zur Arbeit.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Jeder zweite Haushalt in Deutschland spart regelmäßig.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "Man sollte mindestens zwanzig Prozent vom Einkommen sparen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Als Faustregel gelten zehn Prozent."
+    },
+    {
+     "id": "h8",
+     "q": "Eine Notreserve sollte mindestens drei Monatsgehälter betragen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h9",
+     "q": "Die Privathaftpflicht ist überflüssig.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie ist eine der nötigen Versicherungen."
+    },
+    {
+     "id": "h10",
+     "q": "Handyversicherungen findet Herr Weber meistens zu teuer.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h11",
+     "q": "Für den Urlaub empfiehlt Herr Weber einen Kredit.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Er würde keinen aufnehmen."
+    },
+    {
+     "id": "h12",
+     "q": "Wer bar zahlt, spürt den Betrag stärker.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h13",
+     "q": "Online-Banken sind immer besser als die Sparkasse.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Wer persönliche Beratung mag, ist bei der Sparkasse besser."
+    },
+    {
+     "id": "h14",
+     "q": "Wer früh anfängt zu sparen, hat später deutlich mehr Geld.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Die Erstberatung in der Verbraucherzentrale ist für alle kostenlos.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie kostet 15 Euro, nur bei wenig Geld ist sie kostenlos."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Am Montag beginnt der Unterricht später als sonst.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h17",
+     "q": "Der Zug nach Hamburg fährt von Gleis vier.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Von Gleis sieben."
+    },
+    {
+     "id": "h18",
+     "q": "Auf der A3 ist nach einem Unfall nur eine Spur frei.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h19",
+     "q": "Frau Nowak kann ihr Paket bei der Nachbarin abholen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h20",
+     "q": "Das Wasser in der Kaiserstraße ist den ganzen Tag abgestellt.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Nur von neun bis dreizehn Uhr."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Freundin/eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Konto in Deutschland</p><p>Liebe/Lieber …,</p><p>du weißt ja, ich bin erst seit zwei Monaten in Deutschland und habe noch kein deutsches Konto. Kannst du mir helfen? Bei welcher Bank hast du dein Konto, und bist du zufrieden? Welche Unterlagen muss ich zum Termin mitnehmen? Ich möchte außerdem wissen, was ein Konto im Monat kostet. Und hättest du am Freitagnachmittag Zeit, mich zur Bank zu begleiten? Vielen Dank schon jetzt! Viele Grüße, Ravi</p></div>",
+  "points": [
+   "Bank und Zufriedenheit",
+   "Unterlagen",
+   "Kosten",
+   "Freitag: Begleitung"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "bank|sparkasse|zufrieden|konto",
+   "pass|ausweis|meldebescheinigung|mietvertrag|unterlagen|mitnehmen",
+   "kosten|euro|gebühr|kostenlos|monat",
+   "freitag|zeit|gern|begleite|komme|uhr"
+  ],
+  "rg": "du"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Bar oder mit Karte bezahlen?</b></p><div class=\"text\"><p><b>Text A</b> · Helga Roth, 63, Rentnerin</p><p>„Ich zahle immer bar. Dann sehe ich genau, wie viel Geld ich ausgebe, und am Monatsende habe ich keine Überraschung. Außerdem habe ich keine Angst, dass jemand meine Kartendaten stiehlt. Ich finde, ein Geschäft sollte Bargeld immer annehmen müssen.“</p></div><div class=\"text\"><p><b>Text B</b> · Kevin Maier, 27, Programmierer</p><p>„Ich habe schon seit Jahren kein Bargeld mehr im Portemonnaie. Mit der Karte oder dem Handy bezahle ich in Sekunden, und in der App sehe ich alle Ausgaben. Auch im Ausland ist das praktisch. Nur auf dem Flohmarkt brauche ich manchmal ein paar Euro.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie planen gemeinsam ein Geschenk</b> für eine Kollegin, die in Rente geht. Besprechen Sie: Was schenken? · Wie viel Geld sammeln? · Wer kauft es? · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Lieber Ravi, ich helfe dir sehr gern! Ich habe mein Konto bei der Sparkasse und bin sehr zufrieden, denn die Beratung ist gut. Du brauchst deinen Pass, die Meldebescheinigung und deinen Mietvertrag. Das Konto kostet bei mir sieben Euro im Monat, bei Online-Banken oft nichts. Am Freitag habe ich ab 15 Uhr Zeit und komme gern mit dir zur Bank. Wir treffen uns vor dem Eingang. Bis Freitag, Manoj</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Frau Roth zahlt immer bar, weil sie so den Überblick behält. Ich zahle meistens mit Karte, weil das schneller ist. Wie machst du das?</p><p><b>Teil 3:</b> Ich schlage ein Buch und einen Blumenstrauß vor. Jeder gibt zehn Euro, und ich kaufe das Geschenk am Freitag. Wie findest du das?</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Ich arbeite von zu Hause am Computer. Das spart Zeit, weil ich nicht fahren muss. Manchmal vermisse ich aber meine Kollegen, deshalb gehe ich einmal pro Woche ins Büro. Ich habe ein Arbeitszimmer in der Wohnung und kann mir die Zeit selbst einteilen. Meine Kinder sind froh, dass ich zu Hause bin. Nur die Nachbarn stören manchmal mit Lärm.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Ich fahre jeden Tag mit dem Rad zur Arbeit, auch im Winter. Das sind nur fünf Kilometer, und ich bin schneller als alle Autofahrer im Stau. Am Anfang war ich unsicher wegen der Autos, aber inzwischen gibt es fast überall einen Radweg. Meine Kollegen finden mich verrückt, aber ich fühle mich fit und muss kein Geld für Benzin ausgeben. Im Winter trage ich warme Handschuhe und eine gute Jacke, dann ist es kein Problem.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Ich nehme den Bus, weil ich kein Auto habe. Die Fahrt dauert vierzig Minuten, aber ich kann lesen oder Musik hören. Ärgerlich ist nur, dass der Bus oft zu spät kommt. Dann muss ich meinem Chef erklären, warum ich schon wieder zu spät bin. Ein Fahrrad wäre mir im Winter zu kalt. Am Wochenende nehme ich manchmal das Rad, aber nur bei gutem Wetter.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Bei mir geht es nur mit dem Auto, denn ich wohne auf dem Land, und der nächste Bahnhof ist zwanzig Kilometer entfernt. Ich nehme aber zwei Kollegen mit, und wir teilen uns die Kosten. Das ist günstig und nett, weil wir uns schon im Auto über die Arbeit unterhalten können. Die Straße ist morgens ziemlich leer, deshalb brauche ich nur etwa dreißig Minuten.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Ich lerne Deutsch im Integrationskurs, jeden Vormittag. Das ist gut, aber die Gruppe ist mit zwanzig Personen zu groß, und ich komme selten dran. Deshalb habe ich zusätzlich eine Lernpartnerin gefunden. Wir treffen uns zweimal in der Woche im Café und sprechen nur Deutsch. Seitdem traue ich mich viel mehr. Im Kurs sind die meisten Leute sehr nett, und wir helfen uns gegenseitig bei den Hausaufgaben.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Geld und Sparen. Herr Weber, Berater der Verbraucherzentrale",
+   "html": "<div class=\"text\"><p>Herr Weber, wie viele Menschen in Deutschland sparen regelmäßig?</p><p>Nach unseren Umfragen legt etwa jeder zweite Haushalt jeden Monat etwas zurück. Das sind rund fünfzig Prozent. Bei jungen Leuten unter dreißig ist der Anteil etwas niedriger, bei den über Fünfzigjährigen deutlich höher.</p><p>Wie viel sollte man denn sparen?</p><p>Als Faustregel gilt: etwa zehn Prozent vom Nettoeinkommen. Wer das nicht schafft, sollte lieber mit fünf Prozent anfangen als gar nicht. Wichtig ist die Regelmäßigkeit, nicht die Höhe.</p><p>Und wofür sollte man sparen?</p><p>Zuerst für eine Notreserve. Sie sollte mindestens drei Monatsgehälter betragen, damit man bei Jobverlust oder einer kaputten Waschmaschine nicht gleich einen Kredit braucht. Erst danach lohnt sich langfristiges Sparen, zum Beispiel für die Rente.</p><p>Welche Versicherungen sind unbedingt nötig?</p><p>Eigentlich nur drei: die Privathaftpflicht, die Berufsunfähigkeitsversicherung und, wenn man Kinder hat, eine Risikolebensversicherung. Die Haftpflicht kostet oft nur sechzig Euro im Jahr und schützt vor sehr hohen Forderungen.</p><p>Welche Versicherungen sind überflüssig?</p><p>Viele Handyversicherungen, Reisegepäckversicherungen und kleine Unfallversicherungen. Sie sind teuer im Verhältnis zum Schutz. Das Geld legt man besser zurück.</p><p>Was halten Sie von Krediten?</p><p>Ein Kredit ist nicht schlecht, wenn man ihn für etwas braucht, das lange hält, zum Beispiel für ein Auto oder eine Wohnung. Für den Urlaub oder neue Möbel würde ich keinen aufnehmen, denn die Zinsen sind hoch, oft über zehn Prozent.</p><p>Viele zahlen heute nur noch mit Karte oder Handy. Ist das gefährlich?</p><p>Nicht gefährlich, aber man verliert leichter den Überblick. Wer bar zahlt, spürt den Betrag stärker. Deshalb empfehle ich, einmal pro Woche in die Banking-App zu schauen.</p><p>Wie finde ich ein gutes Konto?</p><p>Man sollte Gebühren, Geldautomaten und Kundenservice vergleichen. Viele Online-Banken bieten kostenlose Konten an. Wer aber gern persönlich beraten wird, ist bei der Sparkasse vor Ort besser aufgehoben.</p><p>Was raten Sie jungen Leuten zum Berufsstart?</p><p>Früh anfangen, auch mit kleinen Beträgen. Wer mit zwanzig fünfzig Euro im Monat spart, hat mit sechzig deutlich mehr als jemand, der erst mit vierzig beginnt. Der Zinseszins arbeitet für einen.</p><p>Wo kann man sich beraten lassen?</p><p>Bei uns in der Verbraucherzentrale. Eine Erstberatung kostet nur fünfzehn Euro und dauert eine halbe Stunde. Wer wenig Geld hat, bekommt sie sogar kostenlos.</p><p>Gibt es einen Fehler, den Sie immer wieder sehen?</p><p>Ja, den Wunsch nach schnellem Reichtum. Wer hohe Gewinne verspricht, will meistens nur selbst Geld verdienen. Seriöse Anlagen sind langweilig, aber sicher.</p><p>Was ist mit Bitcoin und ähnlichen Anlagen?</p><p>Davon rate ich Anfängern ab. Die Kurse schwanken extrem, und manche haben innerhalb einer Woche die Hälfte ihres Wertes verloren. Wer unbedingt will, sollte nur Geld einsetzen, das er nicht braucht.</p><p>Herr Weber, vielen Dank für das Gespräch.</p><p>Gern geschehen. Wir bieten auch kostenlose Vorträge an. Der nächste ist am Dienstag um neunzehn Uhr im Rathaus.</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Liebe Eltern, am Montag beginnt die Schule wegen der Lehrerkonferenz erst um zehn Uhr. Die Kinder müssen also erst später kommen. Der Unterricht endet wie immer. Die Schule öffnet ab sieben Uhr dreißig den Eingang für Kinder, die früher kommen. Die Mittagsbetreuung findet wie gewohnt statt. Bitte geben Sie Ihrem Kind ein Frühstück mit.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Die Deutsche Bahn informiert: Der Zug nach Hamburg hat zwanzig Minuten Verspätung und fährt von Gleis sieben, nicht von Gleis vier. Bitte achten Sie auf die Anzeigen am Bahnsteig. Reisende nach Berlin steigen bitte in Hannover um. Im Bordbistro gibt es Kaffee und Snacks. Wir wünschen Ihnen eine angenehme Reise.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Und nun die Verkehrsinformationen. Auf der A drei zwischen Köln und Leverkusen ist nach einem Unfall nur eine Spur frei, der Stau ist inzwischen fünf Kilometer lang. Auf der A eins hat sich die Lage dagegen entspannt, dort fließt der Verkehr wieder normal. Fahrer in Richtung Frankfurt sollten schon an der Ausfahrt Leverkusen-Mitte die Autobahn verlassen. Die Polizei bittet alle Autofahrer, ausreichend Abstand zu halten. Aktuelle Informationen gibt es in fünfzehn Minuten wieder.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Liebe Frau Nowak, hier ist Ihre Nachbarin Frau Kern. Ihr Paket war gestern bei mir. Ich bin heute den ganzen Tag zu Hause. Kommen Sie einfach vorbei, wenn Sie Zeit haben. Ich wohne im dritten Stock, links. Ich habe auch einen Zettel für Sie in den Briefkasten geworfen. Bis bald, und viele Grüße.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Sie hören die Ansage der Stadtwerke. Wegen Bauarbeiten ist morgen von neun bis dreizehn Uhr das Wasser in der Kaiserstraße abgestellt. Bitte füllen Sie rechtzeitig Wasser in Eimer oder Flaschen. Ab dreizehn Uhr kommt das Wasser wieder. Wir bitten um Verständnis für die Unannehmlichkeiten. Bei Fragen erreichen Sie uns unter der Nummer null zwei vier eins, eins zwei drei.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich arbeite von zu Hause am Computer. Das spart Zeit, weil ich nicht fahren muss. Manchmal vermisse ich aber meine Kollegen, deshalb gehe ich einmal pro Woche ins Büro. Ich habe ein Arbeitszimmer in der Wohnung und kann mir die Zeit selbst einteilen. Meine Kinder sind froh, dass ich zu Hause bin. Nur die Nachbarn stören manchmal mit Lärm.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich fahre jeden Tag mit dem Rad zur Arbeit, auch im Winter. Das sind nur fünf Kilometer, und ich bin schneller als alle Autofahrer im Stau. Am Anfang war ich unsicher wegen der Autos, aber inzwischen gibt es fast überall einen Radweg. Meine Kollegen finden mich verrückt, aber ich fühle mich fit und muss kein Geld für Benzin ausgeben. Im Winter trage ich warme Handschuhe und eine gute Jacke, dann ist es kein Problem.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich nehme den Bus, weil ich kein Auto habe. Die Fahrt dauert vierzig Minuten, aber ich kann lesen oder Musik hören. Ärgerlich ist nur, dass der Bus oft zu spät kommt. Dann muss ich meinem Chef erklären, warum ich schon wieder zu spät bin. Ein Fahrrad wäre mir im Winter zu kalt. Am Wochenende nehme ich manchmal das Rad, aber nur bei gutem Wetter.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Bei mir geht es nur mit dem Auto, denn ich wohne auf dem Land, und der nächste Bahnhof ist zwanzig Kilometer entfernt. Ich nehme aber zwei Kollegen mit, und wir teilen uns die Kosten. Das ist günstig und nett, weil wir uns schon im Auto über die Arbeit unterhalten können. Die Straße ist morgens ziemlich leer, deshalb brauche ich nur etwa dreißig Minuten.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich lerne Deutsch im Integrationskurs, jeden Vormittag. Das ist gut, aber die Gruppe ist mit zwanzig Personen zu groß, und ich komme selten dran. Deshalb habe ich zusätzlich eine Lernpartnerin gefunden. Wir treffen uns zweimal in der Woche im Café und sprechen nur Deutsch. Seitdem traue ich mich viel mehr. Im Kurs sind die meisten Leute sehr nett, und wir helfen uns gegenseitig bei den Hausaufgaben.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Herr Weber, wie viele Menschen in Deutschland sparen regelmäßig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nach unseren Umfragen legt etwa jeder zweite Haushalt jeden Monat etwas zurück. Das sind rund fünfzig Prozent. Bei jungen Leuten unter dreißig ist der Anteil etwas niedriger, bei den über Fünfzigjährigen deutlich höher.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viel sollte man denn sparen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Als Faustregel gilt: etwa zehn Prozent vom Nettoeinkommen. Wer das nicht schafft, sollte lieber mit fünf Prozent anfangen als gar nicht. Wichtig ist die Regelmäßigkeit, nicht die Höhe.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Und wofür sollte man sparen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zuerst für eine Notreserve. Sie sollte mindestens drei Monatsgehälter betragen, damit man bei Jobverlust oder einer kaputten Waschmaschine nicht gleich einen Kredit braucht. Erst danach lohnt sich langfristiges Sparen, zum Beispiel für die Rente.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Welche Versicherungen sind unbedingt nötig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Eigentlich nur drei: die Privathaftpflicht, die Berufsunfähigkeitsversicherung und, wenn man Kinder hat, eine Risikolebensversicherung. Die Haftpflicht kostet oft nur sechzig Euro im Jahr und schützt vor sehr hohen Forderungen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Welche Versicherungen sind überflüssig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Viele Handyversicherungen, Reisegepäckversicherungen und kleine Unfallversicherungen. Sie sind teuer im Verhältnis zum Schutz. Das Geld legt man besser zurück.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was halten Sie von Krediten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ein Kredit ist nicht schlecht, wenn man ihn für etwas braucht, das lange hält, zum Beispiel für ein Auto oder eine Wohnung. Für den Urlaub oder neue Möbel würde ich keinen aufnehmen, denn die Zinsen sind hoch, oft über zehn Prozent.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Viele zahlen heute nur noch mit Karte oder Handy. Ist das gefährlich?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nicht gefährlich, aber man verliert leichter den Überblick. Wer bar zahlt, spürt den Betrag stärker. Deshalb empfehle ich, einmal pro Woche in die Banking-App zu schauen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie finde ich ein gutes Konto?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Man sollte Gebühren, Geldautomaten und Kundenservice vergleichen. Viele Online-Banken bieten kostenlose Konten an. Wer aber gern persönlich beraten wird, ist bei der Sparkasse vor Ort besser aufgehoben.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was raten Sie jungen Leuten zum Berufsstart?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Früh anfangen, auch mit kleinen Beträgen. Wer mit zwanzig fünfzig Euro im Monat spart, hat mit sechzig deutlich mehr als jemand, der erst mit vierzig beginnt. Der Zinseszins arbeitet für einen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wo kann man sich beraten lassen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Bei uns in der Verbraucherzentrale. Eine Erstberatung kostet nur fünfzehn Euro und dauert eine halbe Stunde. Wer wenig Geld hat, bekommt sie sogar kostenlos.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es einen Fehler, den Sie immer wieder sehen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, den Wunsch nach schnellem Reichtum. Wer hohe Gewinne verspricht, will meistens nur selbst Geld verdienen. Seriöse Anlagen sind langweilig, aber sicher.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist mit Bitcoin und ähnlichen Anlagen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Davon rate ich Anfängern ab. Die Kurse schwanken extrem, und manche haben innerhalb einer Woche die Hälfte ihres Wertes verloren. Wer unbedingt will, sollte nur Geld einsetzen, das er nicht braucht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Herr Weber, vielen Dank für das Gespräch.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen. Wir bieten auch kostenlose Vorträge an. Der nächste ist am Dienstag um neunzehn Uhr im Rathaus.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Herr Weber, wie viele Menschen in Deutschland sparen regelmäßig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nach unseren Umfragen legt etwa jeder zweite Haushalt jeden Monat etwas zurück. Das sind rund fünfzig Prozent. Bei jungen Leuten unter dreißig ist der Anteil etwas niedriger, bei den über Fünfzigjährigen deutlich höher.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viel sollte man denn sparen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Als Faustregel gilt: etwa zehn Prozent vom Nettoeinkommen. Wer das nicht schafft, sollte lieber mit fünf Prozent anfangen als gar nicht. Wichtig ist die Regelmäßigkeit, nicht die Höhe.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Und wofür sollte man sparen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zuerst für eine Notreserve. Sie sollte mindestens drei Monatsgehälter betragen, damit man bei Jobverlust oder einer kaputten Waschmaschine nicht gleich einen Kredit braucht. Erst danach lohnt sich langfristiges Sparen, zum Beispiel für die Rente.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Welche Versicherungen sind unbedingt nötig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Eigentlich nur drei: die Privathaftpflicht, die Berufsunfähigkeitsversicherung und, wenn man Kinder hat, eine Risikolebensversicherung. Die Haftpflicht kostet oft nur sechzig Euro im Jahr und schützt vor sehr hohen Forderungen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Welche Versicherungen sind überflüssig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Viele Handyversicherungen, Reisegepäckversicherungen und kleine Unfallversicherungen. Sie sind teuer im Verhältnis zum Schutz. Das Geld legt man besser zurück.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was halten Sie von Krediten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ein Kredit ist nicht schlecht, wenn man ihn für etwas braucht, das lange hält, zum Beispiel für ein Auto oder eine Wohnung. Für den Urlaub oder neue Möbel würde ich keinen aufnehmen, denn die Zinsen sind hoch, oft über zehn Prozent.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Viele zahlen heute nur noch mit Karte oder Handy. Ist das gefährlich?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nicht gefährlich, aber man verliert leichter den Überblick. Wer bar zahlt, spürt den Betrag stärker. Deshalb empfehle ich, einmal pro Woche in die Banking-App zu schauen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie finde ich ein gutes Konto?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Man sollte Gebühren, Geldautomaten und Kundenservice vergleichen. Viele Online-Banken bieten kostenlose Konten an. Wer aber gern persönlich beraten wird, ist bei der Sparkasse vor Ort besser aufgehoben.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was raten Sie jungen Leuten zum Berufsstart?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Früh anfangen, auch mit kleinen Beträgen. Wer mit zwanzig fünfzig Euro im Monat spart, hat mit sechzig deutlich mehr als jemand, der erst mit vierzig beginnt. Der Zinseszins arbeitet für einen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wo kann man sich beraten lassen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Bei uns in der Verbraucherzentrale. Eine Erstberatung kostet nur fünfzehn Euro und dauert eine halbe Stunde. Wer wenig Geld hat, bekommt sie sogar kostenlos.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es einen Fehler, den Sie immer wieder sehen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, den Wunsch nach schnellem Reichtum. Wer hohe Gewinne verspricht, will meistens nur selbst Geld verdienen. Seriöse Anlagen sind langweilig, aber sicher.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist mit Bitcoin und ähnlichen Anlagen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Davon rate ich Anfängern ab. Die Kurse schwanken extrem, und manche haben innerhalb einer Woche die Hälfte ihres Wertes verloren. Wer unbedingt will, sollte nur Geld einsetzen, das er nicht braucht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Herr Weber, vielen Dank für das Gespräch.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen. Wir bieten auch kostenlose Vorträge an. Der nächste ist am Dienstag um neunzehn Uhr im Rathaus.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Liebe Eltern, am Montag beginnt die Schule wegen der Lehrerkonferenz erst um zehn Uhr. Die Kinder müssen also erst später kommen. Der Unterricht endet wie immer. Die Schule öffnet ab sieben Uhr dreißig den Eingang für Kinder, die früher kommen. Die Mittagsbetreuung findet wie gewohnt statt. Bitte geben Sie Ihrem Kind ein Frühstück mit.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Liebe Eltern, am Montag beginnt die Schule wegen der Lehrerkonferenz erst um zehn Uhr. Die Kinder müssen also erst später kommen. Der Unterricht endet wie immer. Die Schule öffnet ab sieben Uhr dreißig den Eingang für Kinder, die früher kommen. Die Mittagsbetreuung findet wie gewohnt statt. Bitte geben Sie Ihrem Kind ein Frühstück mit.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Die Deutsche Bahn informiert: Der Zug nach Hamburg hat zwanzig Minuten Verspätung und fährt von Gleis sieben, nicht von Gleis vier. Bitte achten Sie auf die Anzeigen am Bahnsteig. Reisende nach Berlin steigen bitte in Hannover um. Im Bordbistro gibt es Kaffee und Snacks. Wir wünschen Ihnen eine angenehme Reise.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Die Deutsche Bahn informiert: Der Zug nach Hamburg hat zwanzig Minuten Verspätung und fährt von Gleis sieben, nicht von Gleis vier. Bitte achten Sie auf die Anzeigen am Bahnsteig. Reisende nach Berlin steigen bitte in Hannover um. Im Bordbistro gibt es Kaffee und Snacks. Wir wünschen Ihnen eine angenehme Reise.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Und nun die Verkehrsinformationen. Auf der A drei zwischen Köln und Leverkusen ist nach einem Unfall nur eine Spur frei, der Stau ist inzwischen fünf Kilometer lang. Auf der A eins hat sich die Lage dagegen entspannt, dort fließt der Verkehr wieder normal. Fahrer in Richtung Frankfurt sollten schon an der Ausfahrt Leverkusen-Mitte die Autobahn verlassen. Die Polizei bittet alle Autofahrer, ausreichend Abstand zu halten. Aktuelle Informationen gibt es in fünfzehn Minuten wieder.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Und nun die Verkehrsinformationen. Auf der A drei zwischen Köln und Leverkusen ist nach einem Unfall nur eine Spur frei, der Stau ist inzwischen fünf Kilometer lang. Auf der A eins hat sich die Lage dagegen entspannt, dort fließt der Verkehr wieder normal. Fahrer in Richtung Frankfurt sollten schon an der Ausfahrt Leverkusen-Mitte die Autobahn verlassen. Die Polizei bittet alle Autofahrer, ausreichend Abstand zu halten. Aktuelle Informationen gibt es in fünfzehn Minuten wieder.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Liebe Frau Nowak, hier ist Ihre Nachbarin Frau Kern. Ihr Paket war gestern bei mir. Ich bin heute den ganzen Tag zu Hause. Kommen Sie einfach vorbei, wenn Sie Zeit haben. Ich wohne im dritten Stock, links. Ich habe auch einen Zettel für Sie in den Briefkasten geworfen. Bis bald, und viele Grüße.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Liebe Frau Nowak, hier ist Ihre Nachbarin Frau Kern. Ihr Paket war gestern bei mir. Ich bin heute den ganzen Tag zu Hause. Kommen Sie einfach vorbei, wenn Sie Zeit haben. Ich wohne im dritten Stock, links. Ich habe auch einen Zettel für Sie in den Briefkasten geworfen. Bis bald, und viele Grüße.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie hören die Ansage der Stadtwerke. Wegen Bauarbeiten ist morgen von neun bis dreizehn Uhr das Wasser in der Kaiserstraße abgestellt. Bitte füllen Sie rechtzeitig Wasser in Eimer oder Flaschen. Ab dreizehn Uhr kommt das Wasser wieder. Wir bitten um Verständnis für die Unannehmlichkeiten. Bei Fragen erreichen Sie uns unter der Nummer null zwei vier eins, eins zwei drei.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie hören die Ansage der Stadtwerke. Wegen Bauarbeiten ist morgen von neun bis dreizehn Uhr das Wasser in der Kaiserstraße abgestellt. Bitte füllen Sie rechtzeitig Wasser in Eimer oder Flaschen. Ab dreizehn Uhr kommt das Wasser wieder. Wir bitten um Verständnis für die Unannehmlichkeiten. Bei Fragen erreichen Sie uns unter der Nummer null zwei vier eins, eins zwei drei.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

@@ -1,0 +1,1203 @@
+{
+ "n": 19,
+ "theme": "Kleidung und Mode",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Essen im Müll – das muss nicht sein Jeder Deutsche wirft im Jahr etwa 78 Kilogramm Lebensmittel weg, und mehr als die Hälfte davon wäre noch essbar gewesen. Eine Verbraucherorganisation rät deshalb, nur mit Einkaufszettel einzukaufen und nicht hungrig in den Supermarkt zu gehen. Auch das Mindesthaltbarkeitsdatum sorgt oft für Verwirrung: Es bedeutet nicht, dass ein Produkt danach verdorben ist.</p><p><b>2</b>&nbsp; Betreff: Ihre Bestellung Nr. 48213 Sehr geehrte Frau Petrović, es tut uns leid, dass Ihre Lieferung am Dienstag nicht vollständig war. Statt der bestellten sechs Eier waren nur vier in der Packung, und die Milch fehlte komplett. Wir haben Ihnen den Betrag von 3,40 Euro bereits gutgeschrieben; er wird bei Ihrer nächsten Bestellung automatisch abgezogen.</p><p><b>3</b>&nbsp; Neu in der Stadt: das Restaurant „Zur Linde“ Seit Samstag hat die Innenstadt ein neues Restaurant. Der Wirt Marco Bianchi, der zuvor zehn Jahre in einer Hotelküche gearbeitet hat, setzt auf regionale Zutaten. Das Gemüse kommt von einem Bauernhof bei der Stadt, das Fleisch von einer Metzgerei im Nachbardorf.</p><p><b>4</b>&nbsp; Betreff: Terminbestätigung Sehr geehrter Herr Okafor, Ihr Termin zur Verlängerung Ihrer Aufenthaltserlaubnis ist für Montag, den 17. März, um 9.20 Uhr in Zimmer 130 vorgesehen. Bitte bringen Sie folgende Unterlagen mit: einen gültigen Pass, ein aktuelles biometrisches Foto, den Mietvertrag und die letzten drei Gehaltsabrechnungen.</p><p><b>5</b>&nbsp; Homeoffice bleibt beliebt Nach der Pandemie arbeiten noch immer viele Beschäftigte zumindest teilweise zu Hause. Laut einer Befragung von 1500 Firmen erlauben sechs von zehn Unternehmen ihren Mitarbeitern, an ein bis zwei Tagen pro Woche von zu Hause zu arbeiten. Die Beschäftigten schätzen vor allem, dass sie Fahrzeit sparen.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Unterlagen für einen Behördentermin<br><b>b</b>&nbsp; Ein neues Restaurant mit regionaler Küche<br><b>c</b>&nbsp; Lebensmittel besser nutzen<br><b>d</b>&nbsp; Rezepte für den Sommer<br><b>e</b>&nbsp; Tipps gegen hohe Preise<br><b>f</b>&nbsp; Neue Supermärkte in der Stadt<br><b>g</b>&nbsp; Entschuldigung für eine unvollständige Lieferung<br><b>h</b>&nbsp; Neue Bürozeiten im Rathaus<br><b>i</b>&nbsp; Arbeiten von zu Hause<br><b>j</b>&nbsp; Einladung zum Vorstellungsgespräch</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "c",
+     "why": "Passt zu „Lebensmittel besser nutzen“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "g",
+     "why": "Passt zu „Entschuldigung für eine unvollständige Lieferung“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "b",
+     "why": "Passt zu „Ein neues Restaurant mit regionaler Küche“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "a",
+     "why": "Passt zu „Unterlagen für einen Behördentermin“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "i",
+     "why": "Passt zu „Arbeiten von zu Hause“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Zweite Chance für alte Kleidung</p><p>In der Aachener Innenstadt gibt es seit zwei Jahren einen Laden, in dem alles gebraucht ist: den Second-Hand-Laden „Fadenreich“. Hinter dem Laden steht Marie Hoffmann, 34, die früher in einer Modefirma gearbeitet hat. „Ich habe dort gesehen, wie viele Kleidungsstücke jedes Jahr im Müll landen, obwohl sie nie getragen wurden“, erzählt sie.</p><p>Das Konzept ist einfach: Kunden bringen Kleidung, die sie nicht mehr tragen, und bekommen dafür Gutscheine. Je besser der Zustand, desto höher der Wert. Ein Pullover bringt zum Beispiel drei Euro, eine gute Jacke bis zu zwanzig Euro. Mit den Gutscheinen können sie andere Kleidung im Laden kaufen. So bleibt die Kleidung im Kreislauf.</p><p>Neben den Kunden arbeiten zwölf Freiwillige im Laden, die Kleidung sortieren, waschen und reparieren. Eine Schneiderin näht außerdem aus alten Stoffen neue Taschen und Mützen. Diese Stücke sind besonders beliebt und oft schon nach wenigen Tagen ausverkauft. Das Geld aus dem Verkauf fließt in ein Projekt, das Kleidung an Familien in Not verteilt.</p><p>Am Anfang war Marie Hoffmann skeptisch, ob die Aachener für gebrauchte Kleidung bereit sind. Doch schon in der ersten Woche kamen über zweihundert Kunden. Die meisten sind zwischen zwanzig und vierzig Jahre alt, aber auch viele Ältere schauen vorbei. „Viele wollen sparen, andere wollen etwas für die Umwelt tun“, sagt sie.</p><p>Natürlich gibt es auch Probleme. Der Laden ist klein, und die Miete in der Innenstadt steigt. Außerdem bringen manche Kunden Kleidung, die kaputt oder verschmutzt ist; die muss dann weggeworfen werden. Deshalb hängt am Eingang eine Liste mit Dingen, die angenommen werden, und Dingen, die nicht angenommen werden.</p><p>Für das nächste Jahr plant Marie Hoffmann einen zweiten Laden in einem Vorort. Außerdem möchte sie Workshops anbieten, in denen man lernt, Knöpfe anzunähen und Löcher zu stopfen. „Ein T-Shirt kann man nicht zweimal neu kaufen, aber man kann es zehnmal tragen“, sagt sie lächelnd. Die Stadt hat bereits angekündigt, das Projekt mit einem kleinen Zuschuss zu unterstützen.</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Warum hat Marie Hoffmann den Laden eröffnet?",
+     "opts": [
+      "Sie wollte besonders teure Kleidung verkaufen.",
+      "Sie hatte gesehen, dass viel ungetragene Kleidung im Müll landet.",
+      "Sie hatte ihre Arbeit in der Modefirma verloren."
+     ],
+     "key": "b",
+     "why": "Viel Kleidung wurde nie getragen."
+    },
+    {
+     "id": "l7",
+     "q": "Wie funktioniert der Laden?",
+     "opts": [
+      "Alle Kleidung im Laden ist kostenlos.",
+      "Kunden tauschen Kleidung gegen Gutscheine.",
+      "Kunden bekommen bei jedem Einkauf Bargeld."
+     ],
+     "key": "b",
+     "why": "Kleidung bringen, Gutscheine bekommen."
+    },
+    {
+     "id": "l8",
+     "q": "Was ist besonders beliebt?",
+     "opts": [
+      "Neue Kleidung von bekannten Designern.",
+      "Gebrauchte Schuhe.",
+      "Taschen und Mützen aus alten Stoffen."
+     ],
+     "key": "c",
+     "why": "Die selbst genähten Stücke sind schnell ausverkauft."
+    },
+    {
+     "id": "l9",
+     "q": "Wer kauft im Laden?",
+     "opts": [
+      "Nur Studenten.",
+      "Vor allem Menschen zwischen zwanzig und vierzig, aber auch Ältere.",
+      "Vor allem Touristen."
+     ],
+     "key": "b",
+     "why": "Die meisten sind 20 bis 40 Jahre alt."
+    },
+    {
+     "id": "l10",
+     "q": "Was plant Marie Hoffmann?",
+     "opts": [
+      "Einen Online-Shop für neue Kleidung.",
+      "Einen zweiten Laden und Workshops.",
+      "Den Laden zu schließen."
+     ],
+     "key": "b",
+     "why": "Zweiter Laden im Vorort und Workshops."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Ernährungsberatung für Diabetiker: Einzelstunden zu 40 Euro, die Kasse übernimmt die Kosten bei ärztlicher Verordnung. Tel. 0172 1818. Wir zeigen Ihnen, wie Sie Ihren Blutzucker durch gesunde Ernährung im Griff behalten. Die Beratung dauert 45 Minuten, Rezepte für zu Hause bekommen Sie mit. Termine nur nach Anmeldung.</p><p><b>b</b>&nbsp; Sprachkurs „Deutsch am Arbeitsplatz“: abends, 80 Stunden, die Kosten übernimmt das Jobcenter bei Anmeldung vor dem 1. März. Beratung in Zimmer 14. Der Kurs findet im Bildungszentrum am Marktplatz statt. Lehrmaterial ist im Preis enthalten.</p><p><b>c</b>&nbsp; Bürohilfe für eine Arztpraxis, Vollzeit, Mo–Fr 8–16 Uhr. Gute Deutschkenntnisse (B2) und Computerkenntnisse nötig. Die Praxis liegt in der Innenstadt, Parkplätze gibt es im Hof. Wir freuen uns auf Ihre Bewerbung. Die Praxis hat drei Ärzte und ein freundliches Team von zehn Mitarbeitern.</p><p><b>d</b>&nbsp; Gesund im Alter: Wanderungen, Gymnastik und Gedächtnistraining für Senioren, jeden Mittwoch im Stadtpark. Kostenlos, ohne Anmeldung, bei jedem Wetter. Treffpunkt ist der große Brunnen am Eingang des Parks. Die Gruppe wird von einer erfahrenen Übungsleiterin betreut. Nach dem Training gibt es Tee und Kaffee im Pavillon.</p><p><b>e</b>&nbsp; Pflegehelfer/in für ein Seniorenheim gesucht, Teilzeit, Wochenenddienste erforderlich. Deutsch auf B1-Niveau wird vorausgesetzt. Einarbeitung ist vorhanden. Das Haus liegt zentral und ist mit dem Bus gut erreichbar. Wir sind ein freundliches Team. Die Bewerbung ist auch telefonisch möglich, Ansprechpartnerin ist die Pflegedienstleitung.</p><p><b>f</b>&nbsp; Reinigungskraft für Büros gesucht, 20 Stunden pro Woche, morgens von 5 bis 9 Uhr. Bezahlung 13 € pro Stunde. Deutschkenntnisse sind nicht erforderlich. Arbeitskleidung und Reinigungsmittel werden gestellt. Die Firma sitzt im Gewerbegebiet Nord.</p><p><b>g</b>&nbsp; Erste-Hilfe-Kurs für Eltern: Was tun bei Fieber, Verbrennungen und Unfällen? Samstag von 9 bis 16 Uhr, 25 Euro, Kinderbetreuung nicht möglich. Der Kurs ist speziell für Eltern von Babys und Kleinkindern. Sie üben an Puppen, zum Beispiel die stabile Seitenlage und die Wiederbelebung. Eine Teilnahmebescheinigung bekommen Sie am Ende.</p><p><b>h</b>&nbsp; Kurierfahrer mit eigenem Auto gesucht, flexible Zeiten, Bezahlung pro Lieferung. Mindestens zwei Jahre Fahrerfahrung erforderlich. Wir sind ein junges Unternehmen und liefern täglich in der ganzen Stadt aus. Das Fahrzeug und die Tankkosten tragen Sie selbst, die Fahrten werden über eine App angezeigt.</p><p><b>i</b>&nbsp; Rückenschule für Berufstätige: montags und donnerstags ab 19 Uhr, Kosten werden von vielen Kassen zu 80 Prozent erstattet. Anmeldung bis zum 15. des Monats. Der Kurs findet in der Sporthalle der Grundschule statt und dauert zehn Wochen. Bitte bringen Sie eine Matte und Hallenschuhe mit. Eine ärztliche Bescheinigung ist nicht nötig.</p><p><b>j</b>&nbsp; Praxis für Physiotherapie, nur mit Rezept. Termine auch am Samstag, Hausbesuche für Patienten über 75 Jahre möglich. Tel. 0211 40 40 40. Wir behandeln Rückenbeschwerden, Verspannungen und Sportverletzungen. Praxisräume im Erdgeschoss, barrierefrei, Parkplätze direkt vor dem Haus.</p><p><b>k</b>&nbsp; Umschulung zum Elektriker: Dauer zwei Jahre, finanziert durch die Arbeitsagentur. Informationsabend am 5. Februar um 18 Uhr. Die Ausbildung findet im Wechsel zwischen Schule und Betrieb statt. Die Teilnahme am Infoabend ist kostenlos.</p><p><b>l</b>&nbsp; Beratung zum Thema Pflege: Wie beantrage ich einen Pflegegrad? Kostenlos und vertraulich, Termine nach Vereinbarung beim Sozialverband. Wir erklären, welche Formulare Sie brauchen, und helfen beim Ausfüllen der Anträge. Die Beratung findet in der Hauptstraße 14 statt, im ersten Stock. Bitte bringen Sie Ausweis und Arztbriefe mit.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Sie haben Zuckerkrankheit und möchten sich zur Ernährung beraten lassen. Sie möchten den Preis nicht selbst bezahlen.",
+     "letters": "abcdefghijklx",
+     "key": "a",
+     "why": "Passt zu Anzeige a."
+    },
+    {
+     "id": "l12",
+     "q": "Ihr Vater (80) kann nicht mehr gut aufstehen und braucht Krankengymnastik, aber er kann die Wohnung kaum verlassen.",
+     "letters": "abcdefghijklx",
+     "key": "j",
+     "why": "Passt zu Anzeige j."
+    },
+    {
+     "id": "l13",
+     "q": "Sie sprechen Deutsch auf B1-Niveau, haben Erfahrung in der Betreuung von Menschen und können am Wochenende arbeiten.",
+     "letters": "abcdefghijklx",
+     "key": "e",
+     "why": "Passt zu Anzeige e."
+    },
+    {
+     "id": "l14",
+     "q": "Sie sprechen kaum Deutsch, haben morgens Zeit und möchten arbeiten.",
+     "letters": "abcdefghijklx",
+     "key": "f",
+     "why": "Passt zu Anzeige f."
+    },
+    {
+     "id": "l15",
+     "q": "Ihre Mutter (68) möchte sich in der Gruppe bewegen und etwas für ihr Gedächtnis tun. Sie darf nichts kosten.",
+     "letters": "abcdefghijklx",
+     "key": "d",
+     "why": "Passt zu Anzeige d."
+    },
+    {
+     "id": "l16",
+     "q": "Sie möchten den Beruf wechseln und eine neue Ausbildung machen, die der Staat bezahlt.",
+     "letters": "abcdefghijklx",
+     "key": "k",
+     "why": "Passt zu Anzeige k."
+    },
+    {
+     "id": "l17",
+     "q": "Sie sind 17 Jahre alt und suchen einen Nebenjob für die Nachmittage.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l18",
+     "q": "Sie suchen eine Schule für einen Sprachkurs im Gesundheitszentrum, damit Sie im Pflegeberuf arbeiten können.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l19",
+     "q": "Sie arbeiten tagsüber und möchten abends Ihr Deutsch für den Beruf verbessern. Sie wollen sich Anfang Februar anmelden.",
+     "letters": "abcdefghijklx",
+     "key": "b",
+     "why": "Passt zu Anzeige b."
+    },
+    {
+     "id": "l20",
+     "q": "Sie haben eine kleine Tochter und möchten lernen, wie man ihr bei einem Unfall richtig hilft. Sie haben nur am Wochenende Zeit.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Liebe Elena,</p><p>am Samstag war ich in der Stadt, um (21) einen neuen Mantel zu kaufen. Mein alter Mantel ist wirklich (22), und der Winter ist bald da. Im ersten Geschäft waren die Preise (23) zu hoch, deshalb bin ich weitergegangen. Im zweiten Laden habe ich einen schönen blauen Mantel (24), der nur neunzig Euro kostet. Die Verkäuferin hat mir geholfen, die richtige Größe zu (25). Leider gab es ihn nicht (26) in Grau. Ich habe deshalb den schwarzen (27). Zu Hause habe ich ihn meinem Mann gezeigt, (28) ihn sofort schön fand. Hast du am Wochenende Zeit, (29) mir einen Kaffee zu trinken? Schreib mir, (30) du Zeit hast. Ich freue mich schon darauf, dir alles in Ruhe zu erzählen, und ich bin gespannt auf deine Neuigkeiten.</p><p>Liebe Grüße<br>Sofia</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "mir",
+      "mich",
+      "ich"
+     ],
+     "key": "a",
+     "why": "sich etwas kaufen: Dativ"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "kaputten",
+      "kaputt",
+      "kaputte"
+     ],
+     "key": "b",
+     "why": "Adjektiv nach „sein“ ohne Endung"
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "viel",
+      "mehr",
+      "sehr"
+     ],
+     "key": "a",
+     "why": "viel zu hoch"
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "finden",
+      "findet",
+      "gefunden"
+     ],
+     "key": "c",
+     "why": "Perfekt: habe … gefunden"
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "fand",
+      "gefunden",
+      "finden"
+     ],
+     "key": "c",
+     "why": "zu + Infinitiv"
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "schon",
+      "mehr",
+      "noch"
+     ],
+     "key": "b",
+     "why": "nicht mehr"
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "genommen",
+      "nimmt",
+      "nehmen"
+     ],
+     "key": "a",
+     "why": "Perfekt: habe … genommen"
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "den",
+      "dem",
+      "der"
+     ],
+     "key": "c",
+     "why": "Relativpronomen, Nominativ"
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "bei",
+      "mit",
+      "von"
+     ],
+     "key": "b",
+     "why": "mit + Dativ"
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "wann",
+      "wenn",
+      "als"
+     ],
+     "key": "a",
+     "why": "indirekte Frage"
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>am 3. März habe ich in Ihrem Online-Shop ein Paar Winterschuhe in Größe 38 (31). Die Lieferung kam pünktlich an, aber leider sind die Schuhe viel zu (32). Auf Ihrer Internetseite steht, dass man Waren innerhalb von vierzehn Tagen (33) kann. Deshalb möchte ich die Schuhe (34) und bitte Sie, mir stattdessen Größe 39 zu (35). Falls Größe 39 nicht (36) ist, möchte ich den Kaufpreis von 89 Euro (37) bekommen. Das Paket schicke ich Ihnen (38) per Post zurück. Die Rücksendekosten (39) Sie laut Ihren Bedingungen. Bitte bestätigen Sie mir kurz den Eingang meiner (40). Meine Kundennummer lautet 90412. Ich bedanke mich schon jetzt für Ihre schnelle Antwort und hoffe, dass wir das Problem bald klären können.</p><p>Mit freundlichen Grüßen<br>Manoj Kumar</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> trotzdem &nbsp;·&nbsp; <b>b</b> jemand &nbsp;·&nbsp; <b>c</b> zurückerstattet &nbsp;·&nbsp; <b>d</b> schicken &nbsp;·&nbsp; <b>e</b> lieferbar &nbsp;·&nbsp; <b>f</b> Mantel &nbsp;·&nbsp; <b>g</b> übernehmen &nbsp;·&nbsp; <b>h</b> bestellt &nbsp;·&nbsp; <b>i</b> zurückschicken &nbsp;·&nbsp; <b>j</b> umtauschen &nbsp;·&nbsp; <b>k</b> morgen &nbsp;·&nbsp; <b>l</b> kaufen &nbsp;·&nbsp; <b>m</b> billig &nbsp;·&nbsp; <b>n</b> Nachricht &nbsp;·&nbsp; <b>o</b> klein</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "h",
+     "why": "Perfekt: habe bestellt"
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "o",
+     "why": "Adjektiv: zu klein"
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "i",
+     "why": "Modalverb: kann zurückschicken"
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "j",
+     "why": "Verb: Schuhe umtauschen"
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "d",
+     "why": "bitten, zu + Infinitiv"
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "e",
+     "why": "Adjektiv: nicht lieferbar"
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "c",
+     "why": "Partizip: zurückerstattet bekommen"
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "k",
+     "why": "Zeitangabe"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "g",
+     "why": "Verb: Kosten übernehmen"
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "n",
+     "why": "Nomen: meiner Nachricht"
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Diese Person bereitet Essen im Voraus zu.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h2",
+     "q": "Diese Person isst manchmal in der Schule.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h3",
+     "q": "Diese Person isst manchmal in der Schule.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person erledigt Behördengänge lieber im Internet.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h5",
+     "q": "Diese Person findet die Mitarbeiter unfreundlich.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Frau Seidel hat die Idee aus einer Geldnot als Studentin entwickelt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "Die Werkstatt hat zwanzig Mitarbeiter.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie hat vier Mitarbeiter."
+    },
+    {
+     "id": "h8",
+     "q": "Jedes Stück aus der Werkstatt ist ein Unikat.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h9",
+     "q": "Ein Mantel kostet etwa neunzig Euro.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Ein Mantel kostet rund zweihundert Euro."
+    },
+    {
+     "id": "h10",
+     "q": "Viele Kleidungsstücke werden nur wenige Male getragen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h11",
+     "q": "Reines Polyester ist besser als Baumwolle.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Baumwolle und Wolle sind meistens besser."
+    },
+    {
+     "id": "h12",
+     "q": "Frau Seidel empfiehlt, Kleidung nicht zu oft und nicht zu heiß zu waschen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h13",
+     "q": "Der Nähkurs findet jeden Samstag statt.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Nur jeden ersten Samstag im Monat."
+    },
+    {
+     "id": "h14",
+     "q": "Immer mehr junge Menschen lassen kaputte Kleidung reparieren.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Die Mode gibt es nur in der Werkstatt zu kaufen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Auch im Internet."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Dresden hatte in diesem Jahr mehr Touristen als im Vorjahr.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h17",
+     "q": "Frischer Fisch riecht sehr stark.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Er riecht nicht stark."
+    },
+    {
+     "id": "h18",
+     "q": "Ein Teil der Stände vom Wochenmarkt ist wegen des Regens in der Markthalle.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h19",
+     "q": "Das Boarding nach Madrid beginnt am Gate B vier.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Am Gate B zwölf."
+    },
+    {
+     "id": "h20",
+     "q": "Wer das Mietauto nach Büroschluss zurückgibt, kann den Schlüssel in den Briefkasten werfen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Freundin/eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Hochzeit – was anziehen?</p><p>Liebe/Lieber …,</p><p>nächsten Monat heiratet meine Cousine, und ich habe noch nichts zum Anziehen! Was ziehst du denn bei einer Hochzeit an? Hast du Lust, am Samstag mit mir in die Stadt zu gehen und etwas zu suchen? Ich weiß nicht, welche Farbe ich nehmen soll. Hast du einen Tipp? Ich möchte höchstens hundert Euro ausgeben. Kennst du vielleicht ein günstiges Geschäft? Schreib mir bitte bald. Liebe Grüße, Nina</p></div>",
+  "points": [
+   "Kleidung bei einer Hochzeit",
+   "Samstag in die Stadt",
+   "Farbe: Tipp",
+   "Günstiges Geschäft"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "anziehen|anzug|kleid|hemd|trage|hose",
+   "samstag|zeit|gern|komme|stadt",
+   "farbe|blau|schwarz|dunkel|rot|tipp",
+   "geschäft|laden|second|günstig|kenne|preis"
+  ],
+  "rg": "du"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Kleidung: neu oder gebraucht?</b></p><div class=\"text\"><p><b>Text A</b> · Lisa Kern, 29, Grafikerin</p><p>„Ich kaufe fast nur noch Second-Hand-Kleidung. Das ist günstig, und die Stücke sind oft einzigartig. Außerdem finde ich es schlimm, wie viel Kleidung weggeworfen wird. Auf Flohmärkten oder in Online-Börsen finde ich Markenkleidung für ein Viertel des Preises.“</p></div><div class=\"text\"><p><b>Text B</b> · Ralf Becker, 50, Verkäufer</p><p>„Ich trage nur neue Kleidung. Ich möchte sicher sein, dass sie sauber ist und gut passt. Außerdem kaufe ich lieber weniger, dafür gute Qualität, die zehn Jahre hält. Gebrauchte Sachen sind mir unangenehm, und die Suche nach passender Größe dauert viel zu lange.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie planen gemeinsam einen Kleidertauschtag</b> in Ihrer Hausgemeinschaft. Besprechen Sie: Wann und wo? · Welche Kleidung? · Wer organisiert was? · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Liebe Nina, danke für deine Nachricht! Bei einer Hochzeit ziehe ich meistens einen dunklen Anzug und ein helles Hemd an. Am Samstag komme ich gern mit in die Stadt, ab zehn Uhr habe ich Zeit. Als Farbe würde ich Dunkelblau empfehlen, das passt fast immer. Ich kenne außerdem ein günstiges Second-Hand-Geschäft in der Südstadt, dort findest du sicher etwas unter hundert Euro. Bis Samstag, liebe Grüße, Manoj</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Frau Kern kauft fast nur gebrauchte Kleidung, weil das günstig ist. Ich kaufe meistens neue Kleidung, aber ich finde Second-Hand-Läden interessant. Was machst du?</p><p><b>Teil 3:</b> Ich schlage den ersten Samstag im Monat vor, weil dann viele Nachbarn Zeit haben. Wir können im Hof tauschen. Ich mache ein Plakat, und du fragst die Nachbarn.</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Ich koche jeden Abend frisch, auch wenn ich müde bin. Fertiggerichte schmecken mir nicht, und ich weiß gern, was in meinem Essen ist. Am Wochenende koche ich oft für die ganze Woche vor und friere Portionen ein. Das spart Zeit und Geld, und ich esse gesünder. Dadurch bleibt mir unter der Woche mehr Zeit für meine Familie.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Bei uns ist das Frühstück die wichtigste Mahlzeit. Wir setzen uns alle zusammen, meine Frau, die Kinder und ich. Abends sind wir selten komplett, weil ich oft lange arbeite. Das gemeinsame Frühstück ist die einzige Zeit, in der wir ohne Handy miteinander sprechen. Samstags gibt es bei uns dazu frische Brötchen vom Bäcker an der Ecke.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Ich esse oft auswärts, meistens in der Kantine oder beim Imbiss. Kochen macht mir keinen Spaß, und für eine Person lohnt es sich kaum. Ich weiß, dass das nicht besonders gesund ist, deshalb nehme ich mir vor, öfter Salat zu essen. Aber meistens bleibt es beim Vorsatz. Am Wochenende bestelle ich auch gern etwas, das spart den Abwasch.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Am Anfang hatte ich Angst vor den Ämtern, weil die Formulare so kompliziert sind. Aber inzwischen finde ich vieles online einfacher, zum Beispiel die Ummeldung. Ich muss nicht mehr stundenlang warten. Wenn ich etwas nicht verstehe, rufe ich einfach die Hotline an, und die Mitarbeiter erklären es mir geduldig. Die Online-Formulare sind außerdem rund um die Uhr erreichbar, auch am Wochenende.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Ich finde die Mitarbeiter meistens freundlich, aber die Öffnungszeiten sind ein Problem. Ich arbeite von acht bis siebzehn Uhr, und die Ämter schließen oft schon um fünfzehn Uhr. Deshalb muss ich mir jedes Mal Urlaub nehmen. Ich wünsche mir, dass es auch am Abend Termine gibt. Meine Kollegen haben dasselbe Problem, und wir reden oft darüber.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Mode und Nachhaltigkeit. Frau Seidel, Modedesignerin",
+   "html": "<div class=\"text\"><p>Frau Seidel, Sie machen Mode aus alten Stoffen. Wie sind Sie darauf gekommen?</p><p>Aus einer Not heraus. Als Studentin hatte ich kein Geld für Stoffe und habe meine Kleidung aus alten Hemden und Vorhängen genäht. Meine Kommilitonen fragten, wo ich sie gekauft habe. So fing alles an.</p><p>Und wie arbeiten Sie heute?</p><p>Mit vier Mitarbeitern in einer kleinen Werkstatt. Wir kaufen Altkleider bei Sammelstellen und Second-Hand-Läden und schneiden sie in neue Teile. Jedes Stück ist ein Unikat.</p><p>Was kostet so ein Stück?</p><p>Eine Hose kostet bei uns etwa neunzig Euro, ein Mantel rund zweihundert. Das klingt teuer, ist aber fair: Wir bezahlen unsere Mitarbeiter gut und arbeiten viel von Hand.</p><p>Warum ist schnelle Mode ein Problem?</p><p>Weil für ein einziges T-Shirt zweitausendsiebenhundert Liter Wasser gebraucht werden. Außerdem werden viele Kleidungsstücke nur drei- oder viermal getragen und landen dann im Müll. In Deutschland sind das rund eine Million Tonnen pro Jahr.</p><p>Was kann jeder Einzelne tun?</p><p>Weniger kaufen, aber besser. Ich rate immer: Vor dem Kauf überlegen, ob man das Teil wirklich dreißigmal tragen wird. Und gebrauchte Kleidung kaufen, das ist oft sehr günstig.</p><p>Wie erkennt man gute Qualität?</p><p>An den Nähten und am Stoff. Wenn die Nähte gerade sind und der Stoff dicht ist, hält ein Kleidungsstück lange. Ein Blick auf das Etikett hilft auch: Baumwolle und Wolle sind meistens besser als reines Polyester.</p><p>Wie pflegt man Kleidung richtig?</p><p>Weniger waschen, nicht zu heiß und ohne Trockner. Viele Pullover kann man einfach lüften. Jede Wäsche ist ein bisschen Verschleiß.</p><p>Gibt es Trends bei Ihren Kunden?</p><p>Ja, immer mehr junge Leute fragen nach Reparaturen. Früher haben sie neue Hosen gekauft, wenn eine Naht kaputt war. Heute bringen sie die Hose zu uns. Das freut mich sehr.</p><p>Bieten Sie auch Kurse an?</p><p>Ja, jeden ersten Samstag im Monat gibt es einen Nähkurs für Anfänger. Er dauert drei Stunden und kostet zwanzig Euro. Die Nähmaschinen stellen wir zur Verfügung.</p><p>Was ist Ihr größter Erfolg bisher?</p><p>Eine Kollektion aus alten Fahnen, die ein Theater gekauft hat. Die Kostüme waren drei Monate lang in einer Aufführung zu sehen. Das hat uns viel Aufmerksamkeit gebracht.</p><p>Wo kann man Ihre Mode kaufen?</p><p>In unserer Werkstatt in der Südstadt und seit diesem Jahr auch im Internet. Der Online-Shop läuft noch nicht perfekt, aber wir arbeiten daran.</p><p>Wie wichtig sind Zertifikate für Mode?</p><p>Sie helfen, aber sie sind nicht alles. Siegel wie GOTS garantieren zum Beispiel Bio-Baumwolle. Trotzdem lohnt sich ein Blick auf die Firma selbst: Wo wird produziert, und wie werden die Menschen bezahlt?</p><p>Vielen Dank, Frau Seidel.</p><p>Gern. Wer neugierig ist, kann uns jederzeit in der Werkstatt besuchen, auch ohne etwas zu kaufen.</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Die Stadt Dresden verzeichnet in diesem Jahr einen Besucherrekord. Von Januar bis August kamen über zwei Millionen Touristen, zehn Prozent mehr als im Vorjahr. Die meisten Gäste kamen aus dem Inland, danach folgen Besucher aus den Niederlanden und den USA. Hotels melden vor allem am Wochenende volle Häuser. Die Stadt will deshalb mehr Busse zu den großen Sehenswürdigkeiten einsetzen. Auch die Zahl der Stadtführungen soll im nächsten Jahr steigen.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Eine Verbraucherinformation: Vor dem Kauf von Fisch sollte man auf die Augen achten. Sie sollten klar und glänzend sein. Frischer Fisch riecht außerdem nicht stark. Tiefgekühlten Fisch darf man nach dem Auftauen nicht noch einmal einfrieren, weil sich sonst Bakterien bilden. Beim Einkauf lohnt sich außerdem ein Blick auf das Datum auf der Verpackung. Fragen Sie im Zweifel an der Fischtheke nach.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Heute ist Wochenmarkt auf dem Marktplatz. Von sieben bis vierzehn Uhr bieten rund dreißig Händler Obst, Gemüse, Käse und Brot an. Wegen des Regens ist ein Teil der Stände in die Markthalle verlegt worden. Der Eingang zur Halle befindet sich in der Kirchgasse. Neben Obst und Gemüse gibt es heute auch frischen Honig und selbst gebackenes Brot. Kinder bekommen am Stand der Bäckerei einen Keks geschenkt.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Achtung, eine Durchsage für alle Fluggäste des Fluges nach Madrid. Das Gate hat sich geändert. Bitte gehen Sie nicht zum Gate B vier, sondern zum Gate B zwölf. Das Boarding beginnt in zwanzig Minuten. Bitte halten Sie Bordkarte und Ausweis bereit. Wir bitten Sie, Ihr Handgepäck nicht unbeaufsichtigt zu lassen. Familien mit kleinen Kindern können als Erste einsteigen. Vielen Dank für Ihr Verständnis.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Sie sind verbunden mit dem Mietwagen-Service Drive. Unsere Büros sind täglich von acht bis zwanzig Uhr geöffnet. Wenn Sie ein Auto reservieren möchten, drücken Sie die Eins. Bei einer Panne drücken Sie die Zwei. Wenn Sie Ihr Auto außerhalb der Öffnungszeiten zurückgeben möchten, werfen Sie den Schlüssel in den Briefkasten am Eingang. Bitte tanken Sie das Fahrzeug vor der Rückgabe voll. Eine Mitarbeiterin prüft das Auto am nächsten Morgen. Wir wünschen Ihnen eine gute Fahrt.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich koche jeden Abend frisch, auch wenn ich müde bin. Fertiggerichte schmecken mir nicht, und ich weiß gern, was in meinem Essen ist. Am Wochenende koche ich oft für die ganze Woche vor und friere Portionen ein. Das spart Zeit und Geld, und ich esse gesünder. Dadurch bleibt mir unter der Woche mehr Zeit für meine Familie.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Bei uns ist das Frühstück die wichtigste Mahlzeit. Wir setzen uns alle zusammen, meine Frau, die Kinder und ich. Abends sind wir selten komplett, weil ich oft lange arbeite. Das gemeinsame Frühstück ist die einzige Zeit, in der wir ohne Handy miteinander sprechen. Samstags gibt es bei uns dazu frische Brötchen vom Bäcker an der Ecke.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich esse oft auswärts, meistens in der Kantine oder beim Imbiss. Kochen macht mir keinen Spaß, und für eine Person lohnt es sich kaum. Ich weiß, dass das nicht besonders gesund ist, deshalb nehme ich mir vor, öfter Salat zu essen. Aber meistens bleibt es beim Vorsatz. Am Wochenende bestelle ich auch gern etwas, das spart den Abwasch.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Am Anfang hatte ich Angst vor den Ämtern, weil die Formulare so kompliziert sind. Aber inzwischen finde ich vieles online einfacher, zum Beispiel die Ummeldung. Ich muss nicht mehr stundenlang warten. Wenn ich etwas nicht verstehe, rufe ich einfach die Hotline an, und die Mitarbeiter erklären es mir geduldig. Die Online-Formulare sind außerdem rund um die Uhr erreichbar, auch am Wochenende.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich finde die Mitarbeiter meistens freundlich, aber die Öffnungszeiten sind ein Problem. Ich arbeite von acht bis siebzehn Uhr, und die Ämter schließen oft schon um fünfzehn Uhr. Deshalb muss ich mir jedes Mal Urlaub nehmen. Ich wünsche mir, dass es auch am Abend Termine gibt. Meine Kollegen haben dasselbe Problem, und wir reden oft darüber.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Seidel, Sie machen Mode aus alten Stoffen. Wie sind Sie darauf gekommen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Aus einer Not heraus. Als Studentin hatte ich kein Geld für Stoffe und habe meine Kleidung aus alten Hemden und Vorhängen genäht. Meine Kommilitonen fragten, wo ich sie gekauft habe. So fing alles an.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Und wie arbeiten Sie heute?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mit vier Mitarbeitern in einer kleinen Werkstatt. Wir kaufen Altkleider bei Sammelstellen und Second-Hand-Läden und schneiden sie in neue Teile. Jedes Stück ist ein Unikat.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet so ein Stück?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Eine Hose kostet bei uns etwa neunzig Euro, ein Mantel rund zweihundert. Das klingt teuer, ist aber fair: Wir bezahlen unsere Mitarbeiter gut und arbeiten viel von Hand.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Warum ist schnelle Mode ein Problem?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weil für ein einziges T-Shirt zweitausendsiebenhundert Liter Wasser gebraucht werden. Außerdem werden viele Kleidungsstücke nur drei- oder viermal getragen und landen dann im Müll. In Deutschland sind das rund eine Million Tonnen pro Jahr.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kann jeder Einzelne tun?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weniger kaufen, aber besser. Ich rate immer: Vor dem Kauf überlegen, ob man das Teil wirklich dreißigmal tragen wird. Und gebrauchte Kleidung kaufen, das ist oft sehr günstig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie erkennt man gute Qualität?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "An den Nähten und am Stoff. Wenn die Nähte gerade sind und der Stoff dicht ist, hält ein Kleidungsstück lange. Ein Blick auf das Etikett hilft auch: Baumwolle und Wolle sind meistens besser als reines Polyester.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie pflegt man Kleidung richtig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weniger waschen, nicht zu heiß und ohne Trockner. Viele Pullover kann man einfach lüften. Jede Wäsche ist ein bisschen Verschleiß.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es Trends bei Ihren Kunden?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, immer mehr junge Leute fragen nach Reparaturen. Früher haben sie neue Hosen gekauft, wenn eine Naht kaputt war. Heute bringen sie die Hose zu uns. Das freut mich sehr.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Bieten Sie auch Kurse an?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, jeden ersten Samstag im Monat gibt es einen Nähkurs für Anfänger. Er dauert drei Stunden und kostet zwanzig Euro. Die Nähmaschinen stellen wir zur Verfügung.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist Ihr größter Erfolg bisher?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Eine Kollektion aus alten Fahnen, die ein Theater gekauft hat. Die Kostüme waren drei Monate lang in einer Aufführung zu sehen. Das hat uns viel Aufmerksamkeit gebracht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wo kann man Ihre Mode kaufen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "In unserer Werkstatt in der Südstadt und seit diesem Jahr auch im Internet. Der Online-Shop läuft noch nicht perfekt, aber wir arbeiten daran.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie wichtig sind Zertifikate für Mode?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie helfen, aber sie sind nicht alles. Siegel wie GOTS garantieren zum Beispiel Bio-Baumwolle. Trotzdem lohnt sich ein Blick auf die Firma selbst: Wo wird produziert, und wie werden die Menschen bezahlt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Seidel.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern. Wer neugierig ist, kann uns jederzeit in der Werkstatt besuchen, auch ohne etwas zu kaufen.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Seidel, Sie machen Mode aus alten Stoffen. Wie sind Sie darauf gekommen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Aus einer Not heraus. Als Studentin hatte ich kein Geld für Stoffe und habe meine Kleidung aus alten Hemden und Vorhängen genäht. Meine Kommilitonen fragten, wo ich sie gekauft habe. So fing alles an.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Und wie arbeiten Sie heute?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mit vier Mitarbeitern in einer kleinen Werkstatt. Wir kaufen Altkleider bei Sammelstellen und Second-Hand-Läden und schneiden sie in neue Teile. Jedes Stück ist ein Unikat.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet so ein Stück?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Eine Hose kostet bei uns etwa neunzig Euro, ein Mantel rund zweihundert. Das klingt teuer, ist aber fair: Wir bezahlen unsere Mitarbeiter gut und arbeiten viel von Hand.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Warum ist schnelle Mode ein Problem?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weil für ein einziges T-Shirt zweitausendsiebenhundert Liter Wasser gebraucht werden. Außerdem werden viele Kleidungsstücke nur drei- oder viermal getragen und landen dann im Müll. In Deutschland sind das rund eine Million Tonnen pro Jahr.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kann jeder Einzelne tun?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weniger kaufen, aber besser. Ich rate immer: Vor dem Kauf überlegen, ob man das Teil wirklich dreißigmal tragen wird. Und gebrauchte Kleidung kaufen, das ist oft sehr günstig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie erkennt man gute Qualität?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "An den Nähten und am Stoff. Wenn die Nähte gerade sind und der Stoff dicht ist, hält ein Kleidungsstück lange. Ein Blick auf das Etikett hilft auch: Baumwolle und Wolle sind meistens besser als reines Polyester.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie pflegt man Kleidung richtig?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weniger waschen, nicht zu heiß und ohne Trockner. Viele Pullover kann man einfach lüften. Jede Wäsche ist ein bisschen Verschleiß.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es Trends bei Ihren Kunden?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, immer mehr junge Leute fragen nach Reparaturen. Früher haben sie neue Hosen gekauft, wenn eine Naht kaputt war. Heute bringen sie die Hose zu uns. Das freut mich sehr.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Bieten Sie auch Kurse an?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, jeden ersten Samstag im Monat gibt es einen Nähkurs für Anfänger. Er dauert drei Stunden und kostet zwanzig Euro. Die Nähmaschinen stellen wir zur Verfügung.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist Ihr größter Erfolg bisher?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Eine Kollektion aus alten Fahnen, die ein Theater gekauft hat. Die Kostüme waren drei Monate lang in einer Aufführung zu sehen. Das hat uns viel Aufmerksamkeit gebracht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wo kann man Ihre Mode kaufen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "In unserer Werkstatt in der Südstadt und seit diesem Jahr auch im Internet. Der Online-Shop läuft noch nicht perfekt, aber wir arbeiten daran.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie wichtig sind Zertifikate für Mode?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie helfen, aber sie sind nicht alles. Siegel wie GOTS garantieren zum Beispiel Bio-Baumwolle. Trotzdem lohnt sich ein Blick auf die Firma selbst: Wo wird produziert, und wie werden die Menschen bezahlt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Seidel.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern. Wer neugierig ist, kann uns jederzeit in der Werkstatt besuchen, auch ohne etwas zu kaufen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die Stadt Dresden verzeichnet in diesem Jahr einen Besucherrekord. Von Januar bis August kamen über zwei Millionen Touristen, zehn Prozent mehr als im Vorjahr. Die meisten Gäste kamen aus dem Inland, danach folgen Besucher aus den Niederlanden und den USA. Hotels melden vor allem am Wochenende volle Häuser. Die Stadt will deshalb mehr Busse zu den großen Sehenswürdigkeiten einsetzen. Auch die Zahl der Stadtführungen soll im nächsten Jahr steigen.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die Stadt Dresden verzeichnet in diesem Jahr einen Besucherrekord. Von Januar bis August kamen über zwei Millionen Touristen, zehn Prozent mehr als im Vorjahr. Die meisten Gäste kamen aus dem Inland, danach folgen Besucher aus den Niederlanden und den USA. Hotels melden vor allem am Wochenende volle Häuser. Die Stadt will deshalb mehr Busse zu den großen Sehenswürdigkeiten einsetzen. Auch die Zahl der Stadtführungen soll im nächsten Jahr steigen.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Eine Verbraucherinformation: Vor dem Kauf von Fisch sollte man auf die Augen achten. Sie sollten klar und glänzend sein. Frischer Fisch riecht außerdem nicht stark. Tiefgekühlten Fisch darf man nach dem Auftauen nicht noch einmal einfrieren, weil sich sonst Bakterien bilden. Beim Einkauf lohnt sich außerdem ein Blick auf das Datum auf der Verpackung. Fragen Sie im Zweifel an der Fischtheke nach.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Eine Verbraucherinformation: Vor dem Kauf von Fisch sollte man auf die Augen achten. Sie sollten klar und glänzend sein. Frischer Fisch riecht außerdem nicht stark. Tiefgekühlten Fisch darf man nach dem Auftauen nicht noch einmal einfrieren, weil sich sonst Bakterien bilden. Beim Einkauf lohnt sich außerdem ein Blick auf das Datum auf der Verpackung. Fragen Sie im Zweifel an der Fischtheke nach.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Heute ist Wochenmarkt auf dem Marktplatz. Von sieben bis vierzehn Uhr bieten rund dreißig Händler Obst, Gemüse, Käse und Brot an. Wegen des Regens ist ein Teil der Stände in die Markthalle verlegt worden. Der Eingang zur Halle befindet sich in der Kirchgasse. Neben Obst und Gemüse gibt es heute auch frischen Honig und selbst gebackenes Brot. Kinder bekommen am Stand der Bäckerei einen Keks geschenkt.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Heute ist Wochenmarkt auf dem Marktplatz. Von sieben bis vierzehn Uhr bieten rund dreißig Händler Obst, Gemüse, Käse und Brot an. Wegen des Regens ist ein Teil der Stände in die Markthalle verlegt worden. Der Eingang zur Halle befindet sich in der Kirchgasse. Neben Obst und Gemüse gibt es heute auch frischen Honig und selbst gebackenes Brot. Kinder bekommen am Stand der Bäckerei einen Keks geschenkt.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Achtung, eine Durchsage für alle Fluggäste des Fluges nach Madrid. Das Gate hat sich geändert. Bitte gehen Sie nicht zum Gate B vier, sondern zum Gate B zwölf. Das Boarding beginnt in zwanzig Minuten. Bitte halten Sie Bordkarte und Ausweis bereit. Wir bitten Sie, Ihr Handgepäck nicht unbeaufsichtigt zu lassen. Familien mit kleinen Kindern können als Erste einsteigen. Vielen Dank für Ihr Verständnis.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Achtung, eine Durchsage für alle Fluggäste des Fluges nach Madrid. Das Gate hat sich geändert. Bitte gehen Sie nicht zum Gate B vier, sondern zum Gate B zwölf. Das Boarding beginnt in zwanzig Minuten. Bitte halten Sie Bordkarte und Ausweis bereit. Wir bitten Sie, Ihr Handgepäck nicht unbeaufsichtigt zu lassen. Familien mit kleinen Kindern können als Erste einsteigen. Vielen Dank für Ihr Verständnis.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie sind verbunden mit dem Mietwagen-Service Drive. Unsere Büros sind täglich von acht bis zwanzig Uhr geöffnet. Wenn Sie ein Auto reservieren möchten, drücken Sie die Eins. Bei einer Panne drücken Sie die Zwei. Wenn Sie Ihr Auto außerhalb der Öffnungszeiten zurückgeben möchten, werfen Sie den Schlüssel in den Briefkasten am Eingang. Bitte tanken Sie das Fahrzeug vor der Rückgabe voll. Eine Mitarbeiterin prüft das Auto am nächsten Morgen. Wir wünschen Ihnen eine gute Fahrt.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie sind verbunden mit dem Mietwagen-Service Drive. Unsere Büros sind täglich von acht bis zwanzig Uhr geöffnet. Wenn Sie ein Auto reservieren möchten, drücken Sie die Eins. Bei einer Panne drücken Sie die Zwei. Wenn Sie Ihr Auto außerhalb der Öffnungszeiten zurückgeben möchten, werfen Sie den Schlüssel in den Briefkasten am Eingang. Bitte tanken Sie das Fahrzeug vor der Rückgabe voll. Eine Mitarbeiterin prüft das Auto am nächsten Morgen. Wir wünschen Ihnen eine gute Fahrt.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

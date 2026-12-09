@@ -1,0 +1,1203 @@
+{
+ "n": 18,
+ "theme": "Sport und Fitness",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Mehr Menschen drücken wieder die Schulbank Die Volkshochschulen im Land verzeichnen im vergangenen Jahr acht Prozent mehr Anmeldungen als im Jahr davor. Besonders gefragt waren Sprach- und Integrationskurse, aber auch Kurse zur beruflichen Weiterbildung.</p><p><b>2</b>&nbsp; Betreff: Änderung Ihres Kurstermins Sehr geehrter Herr Yilmaz, leider müssen wir den Beginn Ihres Kurses „Excel für Einsteiger“ ändern, da der Dozent erkrankt ist. Der Kurs startet nicht wie angekündigt am Dienstag, dem 4. März, sondern erst am Dienstag, dem 11. März, und findet weiterhin um 18.30 Uhr in Raum 3 statt.</p><p><b>3</b>&nbsp; Betreff: Ihre Reklamation Sehr geehrter Herr Kovač, vielen Dank für Ihre Nachricht vom 3. August. Wir bedauern, dass die Klimaanlage in Ihrem Zimmer nicht funktioniert hat. Leider wurde sie erst einen Tag nach Ihrer Abreise repariert. Als Entschädigung erstatten wir Ihnen 20 Prozent des Zimmerpreises, das sind 84 Euro. Der Betrag wird innerhalb von zwei Wochen auf Ihr Konto überwiesen.</p><p><b>4</b>&nbsp; Weniger Flüge, mehr Bahnreisen Immer mehr Urlauber verzichten auf das Flugzeug. Eine Umfrage unter 2000 Reisenden zeigt: 38 Prozent haben im vergangenen Jahr eine Fernreise mit dem Zug gemacht, im Jahr davor waren es nur 29 Prozent. Als wichtigsten Grund nennen die Befragten den Klimaschutz, gefolgt vom Wunsch, entspannter anzukommen. Viele Familien sehen dagegen in den hohen Preisen für Familientickets ein Problem.</p><p><b>5</b>&nbsp; Liebe Reisegäste, für Ihre Busreise nach Prag am 14. Juni gibt es eine Änderung: Die Abfahrt verschiebt sich von 6.30 Uhr auf 7.15 Uhr, weil auf der Autobahn eine Baustelle ist. Bitte seien Sie trotzdem 20 Minuten vor der Abfahrt am Busbahnhof, da das Gepäck kontrolliert wird. Pro Person ist ein Koffer bis 20 Kilogramm erlaubt, dazu ein Handgepäck.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Hotel sucht Personal<br><b>b</b>&nbsp; Busfahrer streiken<br><b>c</b>&nbsp; Neue Abfahrtszeit für die Reise<br><b>d</b>&nbsp; Immer mehr Menschen reisen mit dem Zug<br><b>e</b>&nbsp; Mehr Anmeldungen bei Weiterbildung<br><b>f</b>&nbsp; Neue Sprachkurse im Herbst<br><b>g</b>&nbsp; Tipps für Ihren Urlaub im Süden<br><b>h</b>&nbsp; Geld zurück nach einer Beschwerde<br><b>i</b>&nbsp; Kurs beginnt eine Woche später<br><b>j</b>&nbsp; Billigflüge im Sommer</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "e",
+     "why": "Passt zu „Mehr Anmeldungen bei Weiterbildung“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "i",
+     "why": "Passt zu „Kurs beginnt eine Woche später“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "h",
+     "why": "Passt zu „Geld zurück nach einer Beschwerde“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "d",
+     "why": "Passt zu „Immer mehr Menschen reisen mit dem Zug“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "c",
+     "why": "Passt zu „Neue Abfahrtszeit für die Reise“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Der erste Kilometer war der schwerste</p><p>Katrin Albrecht, 43, arbeitet als Buchhalterin in Aachen. Vor zwei Jahren konnte sie nicht einmal zehn Minuten am Stück laufen. „Ich bin die Treppe zum Büro im dritten Stock hochgegangen und war danach völlig außer Atem“, erzählt sie. Das war der Moment, in dem sie beschloss, etwas zu ändern.</p><p>Ihr Hausarzt riet ihr, langsam zu beginnen. Katrin kaufte sich einfache Laufschuhe für 70 Euro und lief dreimal pro Woche zwanzig Minuten, abwechselnd eine Minute laufen und zwei Minuten gehen. Nach vier Wochen konnte sie schon fünf Minuten ohne Pause laufen. Das motivierte sie.</p><p>Allein zu laufen fiel ihr allerdings schwer. Besonders an kalten Tagen fand sie immer eine Ausrede. Eine Kollegin erzählte ihr dann von einer Laufgruppe für Anfänger, die sich dienstags und samstags im Stadtpark trifft. Dort lief Katrin zum ersten Mal mit anderen Menschen, die genauso langsam waren wie sie. „Das hat alles verändert“, sagt sie.</p><p>Heute läuft sie fünf Kilometer in unter dreißig Minuten und hat im Frühjahr beim Stadtlauf mitgemacht. Sie war zwar nicht schnell, aber stolz auf ihre Zeit. Auch ihr Ruhepuls ist gesunken, und sie schläft besser. Ihr Arzt ist begeistert: Er sagt, sie habe nun die Werte einer Dreißigjährigen.</p><p>Der Verein, der die Laufgruppe organisiert, hat inzwischen siebzig Mitglieder. Der Jahresbeitrag beträgt 48 Euro, Anfänger dürfen die ersten drei Termine kostenlos mitlaufen. Für Kinder und Jugendliche gibt es eine eigene Gruppe am Mittwochnachmittag. Die Trainer betonen, dass niemand Angst haben muss, zu langsam zu sein: Das Tempo richtet sich immer nach dem Schwächsten.</p><p>Auch die Ernährung hat Katrin etwas umgestellt. Sie isst mehr Gemüse und trinkt kaum noch Limonade, aber auf ihre Schokolade nach dem Lauf will sie nicht verzichten. „Wer sich alles verbietet, hält es nicht lange durch“, sagt sie.</p><p>Katrins Tipp für Anfänger: „Setzt euch kleine Ziele und sucht euch jemanden, der mitläuft. Das ist besser als jeder Trainingsplan.“</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Warum wollte Katrin Albrecht etwas ändern?",
+     "opts": [
+      "Sie war nach einer Treppe völlig außer Atem.",
+      "Ihr Arzt hatte ihr dringend Sport verordnet.",
+      "Ihre Kollegin hatte sie dazu überredet."
+     ],
+     "key": "a",
+     "why": "Sie war außer Atem."
+    },
+    {
+     "id": "l7",
+     "q": "Wie begann sie mit dem Laufen?",
+     "opts": [
+      "Mit kurzen Wechseln zwischen Laufen und Gehen.",
+      "Mit täglich einer Stunde Dauerlauf.",
+      "Mit einem Trainer im Fitnessstudio."
+     ],
+     "key": "a",
+     "why": "Eine Minute laufen, zwei gehen."
+    },
+    {
+     "id": "l8",
+     "q": "Was half Katrin, nicht aufzugeben?",
+     "opts": [
+      "Ein Trainingsplan aus dem Internet.",
+      "Ein teures Paar Laufschuhe.",
+      "Die Laufgruppe im Stadtpark."
+     ],
+     "key": "c",
+     "why": "Sie lief mit anderen."
+    },
+    {
+     "id": "l9",
+     "q": "Was sagt der Text über den Stadtlauf?",
+     "opts": [
+      "Katrin hat ihn gewonnen.",
+      "Katrin war nicht schnell, aber stolz.",
+      "Katrin musste aufgeben."
+     ],
+     "key": "b",
+     "why": "Sie war stolz auf ihre Zeit."
+    },
+    {
+     "id": "l10",
+     "q": "Was gilt im Verein?",
+     "opts": [
+      "Anfänger können dreimal kostenlos mitmachen.",
+      "Das Tempo bestimmen die schnellsten Läufer.",
+      "Kinder dürfen nicht mitlaufen."
+     ],
+     "key": "a",
+     "why": "Die ersten drei Termine sind frei."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Kochkurs für Anfänger: einfache, gesunde Gerichte. Freitags um 18 Uhr, 25 € pro Abend, Zutaten inklusive. Kleine Gruppe mit höchstens acht Personen. Bitte bringen Sie eine Schürze mit. Rezepte erhalten Sie zum Mitnehmen.</p><p><b>b</b>&nbsp; Campingplatz Waldsee: Zelt oder Wohnwagen ab 18 € pro Nacht, Duschen und kleiner Laden. Geöffnet von Mai bis September. Der Platz liegt direkt am Waldrand, Grillplätze sind vorhanden. Bitte beachten Sie die Ruhezeiten.</p><p><b>c</b>&nbsp; Biobäckerei Korn: Brot ohne Zusatzstoffe, auf Vorbestellung auch glutenfrei. Montag bis Freitag 6–18 Uhr, Samstag bis 12 Uhr. Sonntag geschlossen. Unser Brot wird täglich frisch gebacken. Kaffee gibt es zum Mitnehmen.</p><p><b>d</b>&nbsp; Backkurs für Kinder: Plätzchen und Kuchen. In den Ferien dienstags um 15 Uhr, 10 € pro Kind. Anmeldung bis drei Tage vorher im Kursbüro. Die Kinder bekommen alle Zutaten gestellt. Eltern können draußen warten.</p><p><b>e</b>&nbsp; Café Sonnenschein sucht eine Aushilfe für den Service an Wochenenden. Erfahrung ist nicht nötig, wir bezahlen 12,50 € pro Stunde. Bewerbung bitte persönlich vor Ort. Wir sind ein kleines, freundliches Team. Arbeitskleidung wird gestellt.</p><p><b>f</b>&nbsp; Jugendherberge Am Fluss: Mehrbettzimmer ab 22 €, auch Familienzimmer. Einzelgäste über 27 Jahre zahlen einen Zuschlag von 5 €. Frühstück 5 € extra. Die Herberge liegt zehn Minuten zu Fuß vom Bahnhof entfernt. Bettwäsche kann für 3 € gemietet werden.</p><p><b>g</b>&nbsp; Ferienwohnung an der Ostsee, 2 Zimmer, Balkon, 60 € pro Nacht. Hunde sind erlaubt. Der Mindestaufenthalt beträgt 5 Nächte. Tel. 04321 5566 Die Wohnung liegt zehn Minuten vom Strand entfernt, Bettwäsche und Handtücher sind vorhanden.</p><p><b>h</b>&nbsp; Stadtführung auf Deutsch und Englisch jeden Sonntag um 11 Uhr, 10 € pro Person, Dauer zwei Stunden. Treffpunkt am Marktbrunnen, eine Anmeldung ist nicht nötig. Bitte tragen Sie bequeme Schuhe. Bei Regen findet die Führung trotzdem statt.</p><p><b>i</b>&nbsp; Radverleih am Bahnhof: Tagesmiete 12 €, E-Bikes 25 €. Kinderräder und Kinderanhänger sind vorhanden. Täglich von 9 bis 18 Uhr, Reservierung online. Helme gibt es kostenlos dazu. Gruppen ab zehn Personen erhalten einen Rabatt.</p><p><b>j</b>&nbsp; Wochenmarkt am Rathausplatz: Obst, Gemüse, Käse und Brot direkt vom Bauern, dienstags und samstags von 7 bis 13 Uhr. Kartenzahlung ist nicht überall möglich. Parkplätze finden Sie hinter dem Rathaus. Hunde sind auf dem Markt nicht erlaubt.</p><p><b>k</b>&nbsp; Restaurant Zur Linde: Mittagstisch von Montag bis Freitag, 11.30–14 Uhr. Hauptgericht mit Suppe 8,90 €. Eine Reservierung ist ab sechs Personen nötig. Das Restaurant liegt in der Innenstadt, ein Parkhaus ist in der Nähe. Vegetarische Gerichte gibt es täglich.</p><p><b>l</b>&nbsp; Supermarkt Frischmarkt: Obst und Gemüse montags bis freitags ab 18 Uhr 20 % günstiger. Eigene Taschen sind erwünscht. Das Angebot gilt nur in der Filiale am Bahnhof. Bio-Ware ist ausgenommen. Tüten für Obst und Gemüse gibt es an der Kasse nicht kostenlos.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Sie sind 35 Jahre alt und reisen mit Frau und zwei Kindern. Sie suchen ein Zimmer für alle vier, möglichst günstig.",
+     "letters": "abcdefghijklx",
+     "key": "f",
+     "why": "Passt zu Anzeige f."
+    },
+    {
+     "id": "l12",
+     "q": "Ihr Sohn ist 7 Jahre alt und möchte in den Ferien Kuchen backen lernen.",
+     "letters": "abcdefghijklx",
+     "key": "d",
+     "why": "Passt zu Anzeige d."
+    },
+    {
+     "id": "l13",
+     "q": "Sie reisen mit Ihrem Hund und möchten mindestens eine Woche an der Ostsee bleiben.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    },
+    {
+     "id": "l14",
+     "q": "Sie müssen glutenfrei essen und suchen frisches Brot.",
+     "letters": "abcdefghijklx",
+     "key": "c",
+     "why": "Passt zu Anzeige c."
+    },
+    {
+     "id": "l15",
+     "q": "Sie sind zu dritt mit einem Zelt unterwegs und möchten im Oktober ein paar Tage am See verbringen.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l16",
+     "q": "Sie möchten mit acht Kollegen günstig zu Mittag essen und sicher einen Tisch haben.",
+     "letters": "abcdefghijklx",
+     "key": "k",
+     "why": "Passt zu Anzeige k."
+    },
+    {
+     "id": "l17",
+     "q": "Sie suchen einen Nebenjob am Wochenende und haben noch nie in einem Restaurant gearbeitet.",
+     "letters": "abcdefghijklx",
+     "key": "e",
+     "why": "Passt zu Anzeige e."
+    },
+    {
+     "id": "l18",
+     "q": "Sie möchten mit Ihrer Familie einen Ausflug mit Fahrrädern machen. Ihr Sohn ist vier Jahre alt.",
+     "letters": "abcdefghijklx",
+     "key": "i",
+     "why": "Passt zu Anzeige i."
+    },
+    {
+     "id": "l19",
+     "q": "Sie möchten abends nach 19 Uhr Pizza im Wert von 12 Euro bestellen, aber keine Lieferkosten bezahlen.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l20",
+     "q": "Sie möchten die Stadt mit einem Führer kennenlernen und haben nur am Wochenende Zeit.",
+     "letters": "abcdefghijklx",
+     "key": "h",
+     "why": "Passt zu Anzeige h."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Liebe Julia,</p><p>danke für deine Einladung! Wie geht es dir und deiner Familie? Ich hoffe, ihr seid alle gesund. Du hast mich gefragt, (21) ich am Samstag mit zum Fußballspiel komme. Leider kann ich nicht, (22) ich schon etwas anderes vorhabe. Ich fange nämlich nächste Woche mit einem Yogakurs (23). Die Idee hatte meine Nachbarin, (24) ich schon lange befreundet bin. Wir gehen (25) hin, und das macht mir Mut. Im Fitnessstudio (26) ich bisher nie, ich finde die Geräte zu kompliziert. Beim Yoga (27) man nur eine Matte. Wenn es mir gefällt, melde ich (28) auch für den Kurs im Herbst an. Vielleicht (29) du Lust mitzukommen? Der erste Termin ist (30), du musst nur bequeme Kleidung mitbringen.</p><p>Viele Grüße<br>Nadine</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "ob",
+      "wenn",
+      "dass"
+     ],
+     "key": "a",
+     "why": "indirekte Frage"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "obwohl",
+      "denn",
+      "weil"
+     ],
+     "key": "c",
+     "why": "Grund; Verb am Ende"
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "auf",
+      "an",
+      "ein"
+     ],
+     "key": "b",
+     "why": "anfangen: trennbares Verb"
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "mit der",
+      "der",
+      "die"
+     ],
+     "key": "a",
+     "why": "mit + Dativ feminin"
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "selten",
+      "selbst",
+      "zusammen"
+     ],
+     "key": "c",
+     "why": "gemeinsam"
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "war",
+      "wäre",
+      "bin"
+     ],
+     "key": "a",
+     "why": "Präteritum von sein"
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "brauchen",
+      "braucht",
+      "brauche"
+     ],
+     "key": "b",
+     "why": "man + 3. Person Singular"
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "mich",
+      "mir",
+      "dich"
+     ],
+     "key": "a",
+     "why": "sich anmelden: reflexiv"
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "habe",
+      "haben",
+      "hast"
+     ],
+     "key": "c",
+     "why": "du + hast"
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "gratis",
+      "lang",
+      "schwer"
+     ],
+     "key": "a",
+     "why": "kostenlos"
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>ich habe auf Ihrer Internetseite gelesen, dass Sie im Januar einen neuen Schwimmkurs für Erwachsene (31). Ich möchte mich gern dafür (32). Ich kann leider noch nicht richtig schwimmen und möchte das endlich (33). Ich habe gelesen, dass der Kurs zehn Wochen dauert und 90 Euro (34). Ist der Eintritt in das Schwimmbad im Preis (35)? Der erste (36) soll am 8. Januar stattfinden. Außerdem wüsste ich gern, ob ich eine (37) vom Arzt brauche. Meine Tochter möchte (38) mitkommen, sie ist neun Jahre alt. Gibt es (39) Kurse für Kinder? Bitte schicken Sie mir ein (40) zu. Ich wohne in der Gartenstraße 12 in Aachen. Vielen Dank im Voraus für Ihre Hilfe.</p><p>Mit freundlichen Grüßen<br>Manoj Kumar</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> Wasser &nbsp;·&nbsp; <b>b</b> enthalten &nbsp;·&nbsp; <b>c</b> kaufen &nbsp;·&nbsp; <b>d</b> Termin &nbsp;·&nbsp; <b>e</b> anbieten &nbsp;·&nbsp; <b>f</b> auch &nbsp;·&nbsp; <b>g</b> trotzdem &nbsp;·&nbsp; <b>h</b> kostet &nbsp;·&nbsp; <b>i</b> lernen &nbsp;·&nbsp; <b>j</b> gern &nbsp;·&nbsp; <b>k</b> Bescheinigung &nbsp;·&nbsp; <b>l</b> Anmeldeformular &nbsp;·&nbsp; <b>m</b> anmelden &nbsp;·&nbsp; <b>n</b> spät &nbsp;·&nbsp; <b>o</b> Hund</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "e",
+     "why": "Verb: einen Kurs anbieten"
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "m",
+     "why": "sich anmelden"
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "i",
+     "why": "Verb: schwimmen lernen"
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "h",
+     "why": "Verb: kosten"
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "b",
+     "why": "im Preis enthalten sein"
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "d",
+     "why": "Nomen: erster Termin"
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "k",
+     "why": "Nomen: vom Arzt"
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "j",
+     "why": "möchte gern mitkommen"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "f",
+     "why": "auch = außerdem"
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "l",
+     "why": "Nomen: ein Formular"
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Diese Person lernt hauptsächlich im Zug auf dem Weg zur Arbeit.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h2",
+     "q": "Diese Person lernt hauptsächlich im Zug auf dem Weg zur Arbeit.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h3",
+     "q": "Diese Person fährt immer an denselben Ort.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person findet Strandurlaub schön, aber zu teuer.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h5",
+     "q": "Diese Person mag es, aktiv in der Natur zu sein.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Der Lauftreff wurde von Kollegen einer Firma gegründet.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "Die meisten Läufer sind Männer.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Etwa zwei Drittel sind Frauen."
+    },
+    {
+     "id": "h8",
+     "q": "Der Lauftreff trifft sich zweimal pro Woche.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h9",
+     "q": "Für den Einstieg braucht man teure Spezialausrüstung.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Gute Laufschuhe reichen."
+    },
+    {
+     "id": "h10",
+     "q": "Beim ersten Training läuft man abwechselnd langsam und geht.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h11",
+     "q": "Die Mitgliedschaft kostet 84 Euro im Jahr.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie kostet 48 Euro."
+    },
+    {
+     "id": "h12",
+     "q": "Verletzungen entstehen meistens, weil Anfänger zu schnell zu viel wollen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h13",
+     "q": "Bei Regen findet das Training nie statt.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Nur bei Gewitter oder Glatteis fällt es aus."
+    },
+    {
+     "id": "h14",
+     "q": "Beim Stadtlauf sind alle vierzig Läufer des Vereins angekommen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Der Verein hat schon eine eigene Umkleide mit Duschen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das wünscht er sich noch."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Heute regnet es im ganzen Land den ganzen Tag.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Im Süden ist es vormittags freundlich."
+    },
+    {
+     "id": "h17",
+     "q": "Beim Bildungsquiz kann man einen Gutschein für einen Sprachkurs gewinnen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h18",
+     "q": "Morgen endet der Unterricht in der Stadt schon um zwölf Uhr.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h19",
+     "q": "Der Deutschkurs am Dienstag beginnt eine Stunde später.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Er beginnt dreißig Minuten später."
+    },
+    {
+     "id": "h20",
+     "q": "Die Kinder der Grundschule können am Freitag in der Schule betreut werden.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Firma (sie)",
+  "situation": "<p><b>Sie haben eine E-Mail bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Einladung zum Probetraining</p><p>Sehr geehrte Interessentin, sehr geehrter Interessent,</p><p>vielen Dank für Ihr Interesse am Lauftreff Aachen. Gern laden wir Sie zu einem kostenlosen Probetraining am Dienstag um 18 Uhr im Stadtpark ein. Bitte teilen Sie uns mit, ob Ihnen der Termin passt. Haben Sie schon Laufschuhe, oder brauchen Sie Tipps zur Ausrüstung? Wie viel Erfahrung haben Sie? Und möchten Sie jemanden mitbringen, zum Beispiel eine Freundin oder einen Freund? Mit sportlichen Grüßen, Lauftreff Aachen, Herr Brandt</p></div>",
+  "points": [
+   "Termin am Dienstag",
+   "Laufschuhe/Ausrüstung",
+   "Erfahrung",
+   "Begleitung"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "dienstag|termin|passt|komme|18|gern",
+   "schuh|ausrüstung|habe|brauche|tipps",
+   "erfahrung|anfänger|laufe|noch nie|jahr|monat",
+   "mitbringen|begleit|freund|frau|kollege|allein"
+  ],
+  "rg": "sie"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Sport: allein oder in der Gruppe?</b></p><div class=\"text\"><p><b>Text A</b> · Tina Lorenz, 33, Lehrerin</p><p>„Ich mache Sport nur in der Gruppe. Allein finde ich zu schnell eine Ausrede, besonders im Winter. In meiner Volleyballgruppe treffe ich Freunde, wir lachen viel, und das Training macht Spaß. Wenn ich nicht komme, fragt jemand nach. Das motiviert mich enorm.“</p></div><div class=\"text\"><p><b>Text B</b> · Oliver Franke, 45, Taxifahrer</p><p>„Ich arbeite unregelmäßig, deshalb kann ich keine festen Termine haben. Ich laufe oder gehe schwimmen, wann ich Zeit habe, meistens früh am Morgen. Allein bin ich flexibel und kann mein eigenes Tempo wählen. Gruppen sind mir zu laut.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie planen gemeinsam einen Sporttag</b> für Ihre Deutschkursgruppe. Besprechen Sie: Welche Sportarten? · Wann und wo? · Wer organisiert was? · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Sehr geehrter Herr Brandt, vielen Dank für Ihre Einladung. Der Termin am Dienstag um 18 Uhr passt mir gut, ich komme gern. Laufschuhe habe ich schon, aber ich wäre für Tipps zur passenden Kleidung dankbar. Ich bin Anfänger, ich laufe erst seit zwei Monaten. Ich möchte gern meine Frau mitbringen, wenn das möglich ist. Mit freundlichen Grüßen, Manoj Kumar</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Frau Lorenz macht nur in der Gruppe Sport, weil sie dann motiviert bleibt. Ich laufe lieber allein, aber manchmal mit meiner Frau. Wie ist das bei dir?</p><p><b>Teil 3:</b> Ich schlage einen Samstag im Mai vor, weil dann das Wetter gut ist. Wir können Fußball und Volleyball im Park spielen. Ich frage die Lehrerin, du bringst Getränke mit.</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Ich habe wenig Zeit, weil ich zwei Kinder habe. Deshalb lerne ich mit einer App, meistens abends, wenn die Kinder schlafen. Das Tolle ist, dass ich es überall machen kann, sogar im Bus. Ich glaube aber, dass ich einen Kurs brauche, wenn ich die Prüfung bestehen will. Manchmal höre ich auch Lieder auf Deutsch, aber ich verstehe nicht alle Wörter.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Bei mir hat alles mit der Arbeit angefangen. Ich arbeite in einer Bäckerei, und die Kunden sprechen den ganzen Tag mit mir. Am Anfang habe ich nur die Hälfte verstanden, jetzt geht es schon besser. Fernsehen hilft mir auch, besonders Nachrichten mit Untertiteln. Grammatik finde ich allerdings schwer. Jeden Tag lerne ich fünf neue Wörter, die schreibe ich auf kleine Zettel und hänge sie in der Küche auf.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Ich brauche im Urlaub Ruhe. Wir fahren jedes Jahr an dieselbe kleine Bucht in Kroatien, mieten dort ein Haus und machen nichts. Kein Programm, keine Ausflüge. Nur lesen, schwimmen und abends gut essen. Für mich ist das die beste Erholung, auch wenn meine Freunde sagen, dass das langweilig ist. Abends sitzen wir oft am Wasser und schauen den Booten zu, das reicht mir völlig.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Ich liebe Städtereisen. Wir fahren zweimal im Jahr für ein langes Wochenende in eine europäische Stadt, zuletzt nach Lissabon. Ich besichtige Museen und probiere in kleinen Restaurants die lokale Küche. Ein Strandurlaub wäre mir nach drei Tagen zu langweilig. Am liebsten gehe ich außerdem auf Märkte, dort findet man immer etwas Besonderes.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Mein Mann und ich sind Wanderer. Wir übernachten in Berghütten und gehen jeden Tag sechs bis sieben Stunden. Es ist anstrengend, aber abends fühlt man sich richtig gut. Das Schönste ist die Natur und dass man unterwegs nette Leute kennenlernt, die dasselbe Hobby haben. Unsere Fotos schauen wir uns danach noch monatelang gemeinsam an.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Laufen im Verein. Herr Brandt, Trainer des Lauftreffs",
+   "html": "<div class=\"text\"><p>Herr Brandt, Ihren Lauftreff gibt es seit zehn Jahren. Wie hat alles angefangen?</p><p>Mit sechs Leuten im Stadtpark. Wir waren alle keine Sportler, sondern Kollegen aus einer Firma, die gemeinsam abnehmen wollten. Heute sind wir siebzig Mitglieder.</p><p>Wer kommt denn zu Ihnen?</p><p>Alle Altersgruppen. Die jüngste Läuferin ist elf, der älteste Läufer ist einundsiebzig. Etwa zwei Drittel sind Frauen, was mich anfangs überrascht hat.</p><p>Wie oft trainieren Sie?</p><p>Zweimal pro Woche in der Gruppe, dienstags um achtzehn Uhr und samstags um neun. Wer will, kann zusätzlich allein laufen. Zweimal pro Woche reicht aber für den Anfang völlig.</p><p>Was brauche ich für den Einstieg?</p><p>Gute Laufschuhe, mehr nicht. Die sollten gut passen, aber sie müssen nicht teuer sein. Siebzig bis hundert Euro reichen. Alles andere, wie Uhr oder Pulsmesser, ist zusätzlich.</p><p>Was passiert beim ersten Training?</p><p>Wir laufen zusammen zehn Minuten sehr langsam und gehen dann fünf Minuten. Das wiederholen wir dreimal. Niemand muss am Anfang mehr als eine halbe Stunde laufen, auch wenn er sich fit fühlt.</p><p>Was kostet die Mitgliedschaft?</p><p>Achtundvierzig Euro im Jahr. Die ersten drei Trainingstermine sind kostenlos. Danach entscheidet man, ob man bleibt. Familien bekommen einen Rabatt.</p><p>Gibt es auch Verletzungen?</p><p>Selten, aber ja. Meistens entstehen sie, weil Anfänger zu schnell zu viel wollen. Deshalb sagen wir immer: lieber langsamer und länger. Bei Schmerzen im Knie sollte man zum Arzt gehen.</p><p>Was ist mit schlechtem Wetter?</p><p>Wir laufen bei fast jedem Wetter, nur bei Gewitter oder Glatteis bleiben wir zu Hause. Im Winter tragen wir Stirnlampen und reflektierende Westen. Das sieht lustig aus, ist aber wichtig.</p><p>Wie motivieren Sie die Gruppe?</p><p>Wir feiern kleine Erfolge. Wer zum ersten Mal fünf Kilometer schafft, bekommt eine Medaille aus Schokolade. Dazu gibt es nach dem Lauf einen Tee für alle.</p><p>Machen Sie auch bei Wettkämpfen mit?</p><p>Ja, einmal im Jahr beim Stadtlauf. Im letzten Jahr sind vierzig von uns mitgelaufen, und alle sind angekommen. Gewinnen ist nicht unser Ziel, das Dabeisein zählt.</p><p>Was wünschen Sie sich für den Verein?</p><p>Einen Raum mit Duschen. Im Moment treffen wir uns im Park und gehen danach nach Hause. Die Stadt prüft gerade, ob wir die Umkleide im Freibad benutzen dürfen.</p><p>Wie wichtig ist die Ernährung?</p><p>Sehr wichtig, aber man muss es nicht übertreiben. Ein normales Frühstück vor dem Lauf und viel Wasser reichen den meisten. Ich sage immer: Wer abnehmen will, soll vor allem auf Süßigkeiten und Limonade verzichten.</p><p>Vielen Dank, Herr Brandt.</p><p>Gern. Wer neugierig ist, kommt einfach am Dienstag um achtzehn Uhr zum Stadtpark, Eingang Nord.</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Das Wetter heute: Im Norden regnet es den ganzen Vormittag, im Süden ist es freundlich bei bis zu zwanzig Grad. Nachmittags erreicht der Regen auch den Süden. Wer heute noch mit dem Rad zur Schule oder zur Arbeit fährt, sollte eine Regenjacke mitnehmen. Am Abend bleibt es meist trocken, nur in den Bergen sind einzelne Schauer möglich. Am Wochenende wird es wieder wärmer.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Hier ist unser Bildungsquiz. Heute fragen wir: Welcher Fluss fließt durch Köln? Rufen Sie an, und mit etwas Glück gewinnen Sie einen Gutschein für einen Sprachkurs im Wert von dreihundert Euro. Der Gutschein gilt zwölf Monate lang für alle Sprachen an der Volkshochschule. Das Quiz läuft noch bis Freitag, und die Gewinner werden am Montag im Radio bekannt gegeben. Viel Glück allen Teilnehmern!</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Das Schulamt informiert: Wegen der Hitze endet der Unterricht an allen Schulen der Stadt morgen schon um zwölf Uhr. Die Schulbusse fahren entsprechend früher. Für Kinder, deren Eltern arbeiten, gibt es bis sechzehn Uhr eine Betreuung. Am Nachmittag fahren die Busse wieder nach dem normalen Plan. Eltern sollten ihre Kinder trotzdem rechtzeitig informieren.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Guten Tag, hier ist die Volkshochschule. Ihr Deutschkurs am Dienstagabend beginnt nicht wie geplant um achtzehn Uhr, sondern erst um achtzehn Uhr dreißig, weil die Lehrerin im Stau steht. Der Kurs endet wie immer um einundzwanzig Uhr. Bitte warten Sie in Raum zwölf. Falls Sie sich verspäten, rufen Sie bitte vorher im Sekretariat an. Vielen Dank für Ihr Verständnis, und bis später.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Liebe Eltern, hier ist die Grundschule Sonnenberg. Wegen einer Fortbildung der Lehrer fällt am Freitag der Unterricht aus. Die Kinder können aber von acht bis dreizehn Uhr in der Schule betreut werden. Wenn Sie das möchten, melden Sie Ihr Kind bitte bis Mittwoch im Sekretariat an. Bei Fragen erreichen Sie das Sekretariat täglich von sieben bis zwölf Uhr. Das Mittagessen für die betreuten Kinder wird von der Schule bezahlt.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich habe wenig Zeit, weil ich zwei Kinder habe. Deshalb lerne ich mit einer App, meistens abends, wenn die Kinder schlafen. Das Tolle ist, dass ich es überall machen kann, sogar im Bus. Ich glaube aber, dass ich einen Kurs brauche, wenn ich die Prüfung bestehen will. Manchmal höre ich auch Lieder auf Deutsch, aber ich verstehe nicht alle Wörter.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Bei mir hat alles mit der Arbeit angefangen. Ich arbeite in einer Bäckerei, und die Kunden sprechen den ganzen Tag mit mir. Am Anfang habe ich nur die Hälfte verstanden, jetzt geht es schon besser. Fernsehen hilft mir auch, besonders Nachrichten mit Untertiteln. Grammatik finde ich allerdings schwer. Jeden Tag lerne ich fünf neue Wörter, die schreibe ich auf kleine Zettel und hänge sie in der Küche auf.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich brauche im Urlaub Ruhe. Wir fahren jedes Jahr an dieselbe kleine Bucht in Kroatien, mieten dort ein Haus und machen nichts. Kein Programm, keine Ausflüge. Nur lesen, schwimmen und abends gut essen. Für mich ist das die beste Erholung, auch wenn meine Freunde sagen, dass das langweilig ist. Abends sitzen wir oft am Wasser und schauen den Booten zu, das reicht mir völlig.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ich liebe Städtereisen. Wir fahren zweimal im Jahr für ein langes Wochenende in eine europäische Stadt, zuletzt nach Lissabon. Ich besichtige Museen und probiere in kleinen Restaurants die lokale Küche. Ein Strandurlaub wäre mir nach drei Tagen zu langweilig. Am liebsten gehe ich außerdem auf Märkte, dort findet man immer etwas Besonderes.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Mein Mann und ich sind Wanderer. Wir übernachten in Berghütten und gehen jeden Tag sechs bis sieben Stunden. Es ist anstrengend, aber abends fühlt man sich richtig gut. Das Schönste ist die Natur und dass man unterwegs nette Leute kennenlernt, die dasselbe Hobby haben. Unsere Fotos schauen wir uns danach noch monatelang gemeinsam an.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Herr Brandt, Ihren Lauftreff gibt es seit zehn Jahren. Wie hat alles angefangen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mit sechs Leuten im Stadtpark. Wir waren alle keine Sportler, sondern Kollegen aus einer Firma, die gemeinsam abnehmen wollten. Heute sind wir siebzig Mitglieder.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wer kommt denn zu Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Alle Altersgruppen. Die jüngste Läuferin ist elf, der älteste Läufer ist einundsiebzig. Etwa zwei Drittel sind Frauen, was mich anfangs überrascht hat.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie oft trainieren Sie?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zweimal pro Woche in der Gruppe, dienstags um achtzehn Uhr und samstags um neun. Wer will, kann zusätzlich allein laufen. Zweimal pro Woche reicht aber für den Anfang völlig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was brauche ich für den Einstieg?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gute Laufschuhe, mehr nicht. Die sollten gut passen, aber sie müssen nicht teuer sein. Siebzig bis hundert Euro reichen. Alles andere, wie Uhr oder Pulsmesser, ist zusätzlich.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was passiert beim ersten Training?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir laufen zusammen zehn Minuten sehr langsam und gehen dann fünf Minuten. Das wiederholen wir dreimal. Niemand muss am Anfang mehr als eine halbe Stunde laufen, auch wenn er sich fit fühlt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet die Mitgliedschaft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Achtundvierzig Euro im Jahr. Die ersten drei Trainingstermine sind kostenlos. Danach entscheidet man, ob man bleibt. Familien bekommen einen Rabatt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es auch Verletzungen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Selten, aber ja. Meistens entstehen sie, weil Anfänger zu schnell zu viel wollen. Deshalb sagen wir immer: lieber langsamer und länger. Bei Schmerzen im Knie sollte man zum Arzt gehen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist mit schlechtem Wetter?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir laufen bei fast jedem Wetter, nur bei Gewitter oder Glatteis bleiben wir zu Hause. Im Winter tragen wir Stirnlampen und reflektierende Westen. Das sieht lustig aus, ist aber wichtig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie motivieren Sie die Gruppe?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir feiern kleine Erfolge. Wer zum ersten Mal fünf Kilometer schafft, bekommt eine Medaille aus Schokolade. Dazu gibt es nach dem Lauf einen Tee für alle.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Machen Sie auch bei Wettkämpfen mit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, einmal im Jahr beim Stadtlauf. Im letzten Jahr sind vierzig von uns mitgelaufen, und alle sind angekommen. Gewinnen ist nicht unser Ziel, das Dabeisein zählt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wünschen Sie sich für den Verein?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Einen Raum mit Duschen. Im Moment treffen wir uns im Park und gehen danach nach Hause. Die Stadt prüft gerade, ob wir die Umkleide im Freibad benutzen dürfen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie wichtig ist die Ernährung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr wichtig, aber man muss es nicht übertreiben. Ein normales Frühstück vor dem Lauf und viel Wasser reichen den meisten. Ich sage immer: Wer abnehmen will, soll vor allem auf Süßigkeiten und Limonade verzichten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Herr Brandt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern. Wer neugierig ist, kommt einfach am Dienstag um achtzehn Uhr zum Stadtpark, Eingang Nord.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Herr Brandt, Ihren Lauftreff gibt es seit zehn Jahren. Wie hat alles angefangen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mit sechs Leuten im Stadtpark. Wir waren alle keine Sportler, sondern Kollegen aus einer Firma, die gemeinsam abnehmen wollten. Heute sind wir siebzig Mitglieder.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wer kommt denn zu Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Alle Altersgruppen. Die jüngste Läuferin ist elf, der älteste Läufer ist einundsiebzig. Etwa zwei Drittel sind Frauen, was mich anfangs überrascht hat.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie oft trainieren Sie?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zweimal pro Woche in der Gruppe, dienstags um achtzehn Uhr und samstags um neun. Wer will, kann zusätzlich allein laufen. Zweimal pro Woche reicht aber für den Anfang völlig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was brauche ich für den Einstieg?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gute Laufschuhe, mehr nicht. Die sollten gut passen, aber sie müssen nicht teuer sein. Siebzig bis hundert Euro reichen. Alles andere, wie Uhr oder Pulsmesser, ist zusätzlich.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was passiert beim ersten Training?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir laufen zusammen zehn Minuten sehr langsam und gehen dann fünf Minuten. Das wiederholen wir dreimal. Niemand muss am Anfang mehr als eine halbe Stunde laufen, auch wenn er sich fit fühlt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet die Mitgliedschaft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Achtundvierzig Euro im Jahr. Die ersten drei Trainingstermine sind kostenlos. Danach entscheidet man, ob man bleibt. Familien bekommen einen Rabatt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es auch Verletzungen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Selten, aber ja. Meistens entstehen sie, weil Anfänger zu schnell zu viel wollen. Deshalb sagen wir immer: lieber langsamer und länger. Bei Schmerzen im Knie sollte man zum Arzt gehen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist mit schlechtem Wetter?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir laufen bei fast jedem Wetter, nur bei Gewitter oder Glatteis bleiben wir zu Hause. Im Winter tragen wir Stirnlampen und reflektierende Westen. Das sieht lustig aus, ist aber wichtig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie motivieren Sie die Gruppe?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir feiern kleine Erfolge. Wer zum ersten Mal fünf Kilometer schafft, bekommt eine Medaille aus Schokolade. Dazu gibt es nach dem Lauf einen Tee für alle.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Machen Sie auch bei Wettkämpfen mit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, einmal im Jahr beim Stadtlauf. Im letzten Jahr sind vierzig von uns mitgelaufen, und alle sind angekommen. Gewinnen ist nicht unser Ziel, das Dabeisein zählt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wünschen Sie sich für den Verein?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Einen Raum mit Duschen. Im Moment treffen wir uns im Park und gehen danach nach Hause. Die Stadt prüft gerade, ob wir die Umkleide im Freibad benutzen dürfen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie wichtig ist die Ernährung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr wichtig, aber man muss es nicht übertreiben. Ein normales Frühstück vor dem Lauf und viel Wasser reichen den meisten. Ich sage immer: Wer abnehmen will, soll vor allem auf Süßigkeiten und Limonade verzichten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Herr Brandt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern. Wer neugierig ist, kommt einfach am Dienstag um achtzehn Uhr zum Stadtpark, Eingang Nord.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das Wetter heute: Im Norden regnet es den ganzen Vormittag, im Süden ist es freundlich bei bis zu zwanzig Grad. Nachmittags erreicht der Regen auch den Süden. Wer heute noch mit dem Rad zur Schule oder zur Arbeit fährt, sollte eine Regenjacke mitnehmen. Am Abend bleibt es meist trocken, nur in den Bergen sind einzelne Schauer möglich. Am Wochenende wird es wieder wärmer.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das Wetter heute: Im Norden regnet es den ganzen Vormittag, im Süden ist es freundlich bei bis zu zwanzig Grad. Nachmittags erreicht der Regen auch den Süden. Wer heute noch mit dem Rad zur Schule oder zur Arbeit fährt, sollte eine Regenjacke mitnehmen. Am Abend bleibt es meist trocken, nur in den Bergen sind einzelne Schauer möglich. Am Wochenende wird es wieder wärmer.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Hier ist unser Bildungsquiz. Heute fragen wir: Welcher Fluss fließt durch Köln? Rufen Sie an, und mit etwas Glück gewinnen Sie einen Gutschein für einen Sprachkurs im Wert von dreihundert Euro. Der Gutschein gilt zwölf Monate lang für alle Sprachen an der Volkshochschule. Das Quiz läuft noch bis Freitag, und die Gewinner werden am Montag im Radio bekannt gegeben. Viel Glück allen Teilnehmern!",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Hier ist unser Bildungsquiz. Heute fragen wir: Welcher Fluss fließt durch Köln? Rufen Sie an, und mit etwas Glück gewinnen Sie einen Gutschein für einen Sprachkurs im Wert von dreihundert Euro. Der Gutschein gilt zwölf Monate lang für alle Sprachen an der Volkshochschule. Das Quiz läuft noch bis Freitag, und die Gewinner werden am Montag im Radio bekannt gegeben. Viel Glück allen Teilnehmern!",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das Schulamt informiert: Wegen der Hitze endet der Unterricht an allen Schulen der Stadt morgen schon um zwölf Uhr. Die Schulbusse fahren entsprechend früher. Für Kinder, deren Eltern arbeiten, gibt es bis sechzehn Uhr eine Betreuung. Am Nachmittag fahren die Busse wieder nach dem normalen Plan. Eltern sollten ihre Kinder trotzdem rechtzeitig informieren.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das Schulamt informiert: Wegen der Hitze endet der Unterricht an allen Schulen der Stadt morgen schon um zwölf Uhr. Die Schulbusse fahren entsprechend früher. Für Kinder, deren Eltern arbeiten, gibt es bis sechzehn Uhr eine Betreuung. Am Nachmittag fahren die Busse wieder nach dem normalen Plan. Eltern sollten ihre Kinder trotzdem rechtzeitig informieren.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Guten Tag, hier ist die Volkshochschule. Ihr Deutschkurs am Dienstagabend beginnt nicht wie geplant um achtzehn Uhr, sondern erst um achtzehn Uhr dreißig, weil die Lehrerin im Stau steht. Der Kurs endet wie immer um einundzwanzig Uhr. Bitte warten Sie in Raum zwölf. Falls Sie sich verspäten, rufen Sie bitte vorher im Sekretariat an. Vielen Dank für Ihr Verständnis, und bis später.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Guten Tag, hier ist die Volkshochschule. Ihr Deutschkurs am Dienstagabend beginnt nicht wie geplant um achtzehn Uhr, sondern erst um achtzehn Uhr dreißig, weil die Lehrerin im Stau steht. Der Kurs endet wie immer um einundzwanzig Uhr. Bitte warten Sie in Raum zwölf. Falls Sie sich verspäten, rufen Sie bitte vorher im Sekretariat an. Vielen Dank für Ihr Verständnis, und bis später.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Liebe Eltern, hier ist die Grundschule Sonnenberg. Wegen einer Fortbildung der Lehrer fällt am Freitag der Unterricht aus. Die Kinder können aber von acht bis dreizehn Uhr in der Schule betreut werden. Wenn Sie das möchten, melden Sie Ihr Kind bitte bis Mittwoch im Sekretariat an. Bei Fragen erreichen Sie das Sekretariat täglich von sieben bis zwölf Uhr. Das Mittagessen für die betreuten Kinder wird von der Schule bezahlt.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Liebe Eltern, hier ist die Grundschule Sonnenberg. Wegen einer Fortbildung der Lehrer fällt am Freitag der Unterricht aus. Die Kinder können aber von acht bis dreizehn Uhr in der Schule betreut werden. Wenn Sie das möchten, melden Sie Ihr Kind bitte bis Mittwoch im Sekretariat an. Bei Fragen erreichen Sie das Sekretariat täglich von sieben bis zwölf Uhr. Das Mittagessen für die betreuten Kinder wird von der Schule bezahlt.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}
