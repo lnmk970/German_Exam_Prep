@@ -47,7 +47,7 @@
   {
    "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
    "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
-   "left": "<div class=\"text\"><p>Zurück an den Absender</p><p>Elena Marx, 34, wollte nur ein Paar Winterstiefel kaufen. Sie bestellte im Internet in zwei Größen, weil sie nicht wusste, welche passt. Beide Päckchen kamen schon am nächsten Tag an. Die Stiefel in Größe 39 waren perfekt, die anderen schickte sie zurück. So wie sie machen es viele Deutsche.</p><p>Jedes Jahr werden in Deutschland mehr als zweihundert Millionen Pakete zurückgeschickt. Bei Kleidung und Schuhen ist es sogar fast jede dritte Bestellung. Für die Händler ist das teuer, denn jede Rücksendung kostet im Durchschnitt etwa zehn Euro. Einige Geschäfte verlangen deshalb inzwischen eine kleine Gebühr.</p><p>Für Kunden gilt in Deutschland ein Widerrufsrecht von vierzehn Tagen. Wer online bestellt, kann die Ware ohne Angabe von Gründen zurückschicken. Die Frist beginnt, wenn man das Paket erhalten hat. Wichtig ist, den Widerruf schriftlich, zum Beispiel per E-Mail, zu erklären und das Paket rechtzeitig abzuschicken.</p><p>Anders ist es bei Mängeln. Wenn ein Gerät defekt ist, hat man zwei Jahre Garantie. Hier muss der Händler das Gerät reparieren, austauschen oder das Geld zurückgeben. Die Verbraucherzentrale rät, immer den Kassenbon oder die Rechnung aufzubewahren, denn ohne diesen Beleg wird es schwierig.</p><p>Umweltschützer sehen die vielen Rücksendungen kritisch. Die Pakete fahren oft hunderte Kilometer, und manche zurückgeschickte Ware wird nicht mehr verkauft, sondern weggeworfen. Eine Studie zeigt, dass sich viele Kunden darüber nicht im Klaren sind. Besser sei es, Größen vorher genau zu prüfen und Bewertungen zu lesen.</p><p>Elena Marx hat ihre Lehre gezogen. „Ich bestelle nur noch eine Größe und lese vorher, was andere Kunden schreiben“, sagt sie. Die Stiefel trägt sie inzwischen jeden Tag. Ihre alten Schuhe hat sie in die Kleidersammlung gegeben.</p></div>",
+   "left": "<div class=\"text\"><p>Zurück an den Absender</p><p>Elena Marx, 34, wollte nur ein Paar Winterstiefel kaufen. Sie bestellte im Internet in zwei Größen, weil sie nicht wusste, welche passt. Beide Päckchen kamen schon am nächsten Tag an. Die Stiefel in Größe 39 waren perfekt, die anderen schickte sie zurück. So wie sie machen es viele Deutsche.</p><p>Jedes Jahr werden in Deutschland mehr als zweihundert Millionen Pakete zurückgeschickt. Bei Kleidung und Schuhen ist es sogar fast jede dritte Bestellung. Für die Händler ist das teuer, denn jede Rücksendung kostet im Durchschnitt etwa zehn Euro. Einige Geschäfte verlangen deshalb inzwischen eine kleine Gebühr.</p><p>Für Kunden gilt in Deutschland ein Widerrufsrecht von vierzehn Tagen. Wer online bestellt, kann die Ware ohne Angabe von Gründen zurückschicken. Die Frist beginnt, wenn man das Paket erhalten hat. Wichtig ist, den Widerruf schriftlich, zum Beispiel per E-Mail, zu erklären und das Paket rechtzeitig abzuschicken.</p><p>Anders ist es bei Mängeln. Wenn ein Gerät defekt ist, hat man zwei Jahre Garantie. Hier muss der Händler das Gerät reparieren, austauschen oder das Geld zurückgeben. Die Verbraucherzentrale rät, immer den Kassenbon oder die Rechnung aufzubewahren, denn ohne diesen Beleg wird es schwierig.</p><p>Umweltschützer sehen die vielen Rücksendungen kritisch. Die Pakete fahren oft hunderte Kilometer, und manche zurückgeschickte Ware wird nicht mehr verkauft, sondern weggeworfen. Eine Studie zeigt, dass sich viele Kunden darüber nicht im Klaren sind. Besser sei es, Größen vorher genau zu prüfen und Bewertungen zu lesen.</p><p>Viele Kunden wissen nicht, dass sie auch bei Lieferproblemen Rechte haben. Wenn die Ware später kommt als zugesagt, kann man dem Händler eine Frist setzen und danach vom Kauf zurücktreten. Bei Lieferungen ins Ausland können außerdem Zollgebühren anfallen, die der Kunde zahlen muss. Seriöse Händler nennen diese Kosten schon im Voraus.</p><p>Zahlungsarten spielen ebenfalls eine Rolle. Beim Kauf auf Rechnung bezahlt man erst nach dem Erhalt der Ware, was sicherer ist als Vorkasse. Wer mit Kreditkarte zahlt, kann bei Betrug oft eine Rückbuchung verlangen. Die Verbraucherzentrale rät, bei unbekannten Shops lieber auf Rechnung oder über einen anerkannten Zahlungsdienst zu bezahlen.</p><p>Elena Marx hat ihre Lehre gezogen. „Ich bestelle nur noch eine Größe und lese vorher, was andere Kunden schreiben“, sagt sie. Die Stiefel trägt sie inzwischen jeden Tag. Ihre alten Schuhe hat sie in die Kleidersammlung gegeben.</p></div>",
    "items": [
     {
      "id": "l6",
@@ -186,7 +186,7 @@
   {
    "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
    "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
-   "left": "<div class=\"text\"><p>Liebe Sabine,</p><p>du hast mich nach meinem neuen Handy gefragt. Leider ist die Geschichte nicht schön. Ich habe es vor zwei Wochen im Internet (21), und es ist auch schnell angekommen. Aber der Bildschirm (22) schon einen Kratzer, als ich das Paket geöffnet habe. Ich habe sofort eine E-Mail an den Händler (23), (24) ich mein Geld zurückhaben wollte. Zuerst hat niemand (25). Nach einer Woche kam endlich eine Antwort: Ich soll das Gerät zurückschicken, (26) bekomme ich ein neues. Das Paket muss ich nicht (27), den Versand übernimmt der Händler. Ich habe es gestern zur Post gebracht und warte jetzt (28) das neue Gerät. Hoffentlich klappt es (29) Mal besser. Wenn du Interesse hast, kann ich dir den Namen des Händlers (30).</p><p>Bis bald<br>Mara</p></div>",
+   "left": "<div class=\"text\"><p>Liebe Sabine,</p><p>du hast mich nach meinem neuen Handy gefragt. Leider ist die Geschichte nicht schön. Ich habe es vor zwei Wochen im Internet (21), und es ist auch schnell angekommen. Aber der Bildschirm (22) schon einen Kratzer, als ich das Paket geöffnet habe. Ich habe sofort eine E-Mail an den Händler (23), (24) ich mein Geld zurückhaben wollte. Zuerst hat niemand (25). Nach einer Woche kam endlich eine Antwort: Ich soll das Gerät zurückschicken, (26) bekomme ich ein neues. Das Paket muss ich nicht (27), den Versand übernimmt der Händler. Ich habe es gestern zur Post gebracht und warte jetzt (28) das neue Gerät. Hoffentlich klappt es (29) Mal besser. Ehrlich gesagt hat mich das Ganze viel Zeit und Nerven gekostet, und ich werde in Zukunft bei so teuren Sachen lieber im Laden kaufen, wo ich alles gleich prüfen kann. Wenn du Interesse hast, kann ich dir den Namen des Händlers (30).</p><p>Bis bald<br>Mara</p></div>",
    "items": [
     {
      "id": "s1",
@@ -303,7 +303,7 @@
   {
    "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
    "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
-   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>am 3. März habe ich bei Ihnen eine (31) zum Preis von 89 Euro (32). Das Paket ist nach vier Tagen (33). Leider funktioniert das Gerät nicht richtig, denn das Wasser wird nicht (34). Ich habe es schon mehrmals neu gestartet und die Anleitung (35), aber das Problem bleibt. Deshalb möchte ich das Gerät (36) und bitte Sie, mir ein neues zu schicken. Die (37) und ein Foto vom Display finden Sie im Anhang. Ich bitte Sie, mir innerhalb von zehn Tagen zu (38). Falls ein Austausch nicht möglich ist, möchte ich das Geld (39) haben. Ich danke Ihnen im Voraus für Ihre (40).</p><p>Mit freundlichen Grüßen<br>Peter Kuhn</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> angekommen &nbsp;·&nbsp; <b>b</b> reklamieren &nbsp;·&nbsp; <b>c</b> gelesen &nbsp;·&nbsp; <b>d</b> wollte &nbsp;·&nbsp; <b>e</b> Rechnung &nbsp;·&nbsp; <b>f</b> antworten &nbsp;·&nbsp; <b>g</b> bestellt &nbsp;·&nbsp; <b>h</b> Kaffeemaschine &nbsp;·&nbsp; <b>i</b> Hilfe &nbsp;·&nbsp; <b>j</b> Mühe &nbsp;·&nbsp; <b>k</b> bald &nbsp;·&nbsp; <b>l</b> zurück &nbsp;·&nbsp; <b>m</b> heiß &nbsp;·&nbsp; <b>n</b> sondern &nbsp;·&nbsp; <b>o</b> über</div>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>am 3. März habe ich bei Ihnen eine (31) zum Preis von 89 Euro (32). Das Paket ist nach vier Tagen (33). Leider funktioniert das Gerät nicht richtig, denn das Wasser wird nicht (34). Ich habe es schon mehrmals neu gestartet und die Anleitung (35), aber das Problem bleibt. Deshalb möchte ich das Gerät (36) und bitte Sie, mir ein neues zu schicken. Die (37) und ein Foto vom Display finden Sie im Anhang. Ich bitte Sie, mir innerhalb von zehn Tagen zu (38). Falls ein Austausch nicht möglich ist, möchte ich das Geld (39) haben. Ich habe das Gerät noch nicht lange benutzt, nur zweimal zum Testen, und es steht seitdem unbenutzt in der Küche. Die Originalverpackung habe ich aufbewahrt. Falls Sie das Gerät abholen lassen möchten, bin ich an Werktagen ab siebzehn Uhr zu Hause. Ich danke Ihnen im Voraus für Ihre (40).</p><p>Mit freundlichen Grüßen<br>Peter Kuhn</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> angekommen &nbsp;·&nbsp; <b>b</b> reklamieren &nbsp;·&nbsp; <b>c</b> gelesen &nbsp;·&nbsp; <b>d</b> wollte &nbsp;·&nbsp; <b>e</b> Rechnung &nbsp;·&nbsp; <b>f</b> antworten &nbsp;·&nbsp; <b>g</b> bestellt &nbsp;·&nbsp; <b>h</b> Kaffeemaschine &nbsp;·&nbsp; <b>i</b> Hilfe &nbsp;·&nbsp; <b>j</b> Mühe &nbsp;·&nbsp; <b>k</b> bald &nbsp;·&nbsp; <b>l</b> zurück &nbsp;·&nbsp; <b>m</b> heiß &nbsp;·&nbsp; <b>n</b> sondern &nbsp;·&nbsp; <b>o</b> über</div>",
    "items": [
     {
      "id": "s11",
@@ -612,7 +612,7 @@
   },
   {
    "title": "Hören Teil 2 · Reklamation und Rückgabe. Frau Dietrich von der Verbraucherzentrale",
-   "html": "<div class=\"text\"><p>Frau Dietrich, wie viele Beschwerden bekommen Sie pro Jahr?</p><p>Das sind mehrere tausend, und die Zahl steigt seit Jahren. Vor allem Probleme mit Online-Bestellungen nehmen zu, zum Beispiel falsche Ware, späte Lieferung oder defekte Geräte.</p><p>Was raten Sie, wenn die Ware beschädigt ankommt?</p><p>Als Erstes sollte man ein Foto machen und den Schaden dokumentieren. Dann schreibt man dem Händler eine E-Mail, am besten mit einer Frist von zwei Wochen. Den Beleg sollte man immer aufbewahren.</p><p>Wie lange hat man ein Rückgaberecht?</p><p>Bei Käufen im Internet vierzehn Tage, ab dem Erhalt der Ware. Bei einem Kauf im Geschäft gibt es kein gesetzliches Rückgaberecht. Viele Läden bieten es aber freiwillig an, zum Beispiel für dreißig Tage.</p><p>Wer bezahlt das Rückporto?</p><p>Das hängt vom Händler ab. Viele Geschäfte übernehmen die Kosten, manche verlangen aber, dass der Kunde sie trägt. Das muss vorher in den Geschäftsbedingungen stehen. Bei Mängeln muss immer der Händler zahlen.</p><p>Und wenn der Händler nicht antwortet?</p><p>Dann kann man ein zweites Schreiben schicken, diesmal per Einschreiben. Wenn das auch nichts hilft, können wir helfen. Wir schreiben dem Händler, und in den meisten Fällen kommt dann doch eine Lösung.</p><p>Wie lange gilt die Garantie?</p><p>Zwei Jahre ab dem Kauf. In den ersten zwölf Monaten muss der Händler beweisen, dass der Fehler nicht schon beim Kauf da war. Danach kehrt sich das um, und der Kunde muss es nachweisen. Das ist oft schwierig.</p><p>Gibt es Dinge, die man nicht zurückgeben kann?</p><p>Ja, zum Beispiel Lebensmittel, die schnell verderben, und Ware, die extra für Sie gemacht wurde. Auch bei geöffneter Software oder Hygieneartikeln gibt es Ausnahmen. Das steht aber meistens in den Bedingungen.</p><p>Was kostet Ihre Beratung?</p><p>Eine kurze Auskunft am Telefon kostet nichts. Bei einer ausführlichen Beratung oder wenn wir einen Brief schreiben, zahlt man eine kleine Gebühr von etwa zwanzig Euro. Mitglieder bekommen die Hilfe günstiger.</p><p>Wann sollte man einen Anwalt nehmen?</p><p>Erst, wenn es um viel Geld geht, zum Beispiel bei einem Auto oder einem Möbelkauf. Bei kleinen Beträgen lohnt sich das nicht, weil der Anwalt oft mehr kostet als die Ware. Wir können dann auch vermitteln.</p><p>Haben Sie einen Tipp für Online-Käufer?</p><p>Immer die Bewertungen lesen, die Geschäftsbedingungen prüfen und per Rechnung oder Lastschrift bezahlen. Dann hat man mehr Schutz. Außerdem sollte man bei sehr günstigen Angeboten vorsichtig sein.</p><p>Was passiert, wenn man betrogen wurde?</p><p>Dann sollte man sofort die Bank informieren und Anzeige bei der Polizei erstatten. Wir helfen, die Beweise zu sammeln. Je schneller man handelt, desto größer ist die Chance, das Geld zurückzubekommen.</p><p>Vielen Dank, Frau Dietrich.</p><p>Gern geschehen. Wir sind täglich von zehn bis sechzehn Uhr erreichbar.</p></div>"
+   "html": "<div class=\"text\"><p>Frau Dietrich, wie viele Beschwerden bekommen Sie pro Jahr?</p><p>Das sind mehrere tausend, und die Zahl steigt seit Jahren. Vor allem Probleme mit Online-Bestellungen nehmen zu, zum Beispiel falsche Ware, späte Lieferung oder defekte Geräte.</p><p>Was raten Sie, wenn die Ware beschädigt ankommt?</p><p>Als Erstes sollte man ein Foto machen und den Schaden dokumentieren. Dann schreibt man dem Händler eine E-Mail, am besten mit einer Frist von zwei Wochen. Den Beleg sollte man immer aufbewahren.</p><p>Wie lange hat man ein Rückgaberecht?</p><p>Bei Käufen im Internet vierzehn Tage, ab dem Erhalt der Ware. Bei einem Kauf im Geschäft gibt es kein gesetzliches Rückgaberecht. Viele Läden bieten es aber freiwillig an, zum Beispiel für dreißig Tage.</p><p>Wer bezahlt das Rückporto?</p><p>Das hängt vom Händler ab. Viele Geschäfte übernehmen die Kosten, manche verlangen aber, dass der Kunde sie trägt. Das muss vorher in den Geschäftsbedingungen stehen. Bei Mängeln muss immer der Händler zahlen.</p><p>Und wenn der Händler nicht antwortet?</p><p>Dann kann man ein zweites Schreiben schicken, diesmal per Einschreiben. Wenn das auch nichts hilft, können wir helfen. Wir schreiben dem Händler, und in den meisten Fällen kommt dann doch eine Lösung.</p><p>Wie lange gilt die Garantie?</p><p>Zwei Jahre ab dem Kauf. In den ersten zwölf Monaten muss der Händler beweisen, dass der Fehler nicht schon beim Kauf da war. Danach kehrt sich das um, und der Kunde muss es nachweisen. Das ist oft schwierig.</p><p>Gibt es Dinge, die man nicht zurückgeben kann?</p><p>Ja, zum Beispiel Lebensmittel, die schnell verderben, und Ware, die extra für Sie gemacht wurde. Auch bei geöffneter Software oder Hygieneartikeln gibt es Ausnahmen. Das steht aber meistens in den Bedingungen.</p><p>Was kostet Ihre Beratung?</p><p>Eine kurze Auskunft am Telefon kostet nichts. Bei einer ausführlichen Beratung oder wenn wir einen Brief schreiben, zahlt man eine kleine Gebühr von etwa zwanzig Euro. Mitglieder bekommen die Hilfe günstiger.</p><p>Wann sollte man einen Anwalt nehmen?</p><p>Erst, wenn es um viel Geld geht, zum Beispiel bei einem Auto oder einem Möbelkauf. Bei kleinen Beträgen lohnt sich das nicht, weil der Anwalt oft mehr kostet als die Ware. Wir können dann auch vermitteln.</p><p>Haben Sie einen Tipp für Online-Käufer?</p><p>Immer die Bewertungen lesen, die Geschäftsbedingungen prüfen und per Rechnung oder Lastschrift bezahlen. Dann hat man mehr Schutz. Außerdem sollte man bei sehr günstigen Angeboten vorsichtig sein.</p><p>Was passiert, wenn man betrogen wurde?</p><p>Dann sollte man sofort die Bank informieren und Anzeige bei der Polizei erstatten. Wir helfen, die Beweise zu sammeln. Je schneller man handelt, desto größer ist die Chance, das Geld zurückzubekommen.</p><p>Wann lohnt sich eine Rechtsschutzversicherung?</p><p>Nur in wenigen Fällen. Wer häufig mit Händlern oder Vermietern streitet, kann sie in Betracht ziehen. Für kleine Streitigkeiten ist sie meistens nicht nötig, weil man dort mit einem klaren Brief und der Hilfe einer Beratungsstelle schon viel erreicht.</p><p>Wie erkennt man seriöse Online-Shops?</p><p>Sie haben ein vollständiges Impressum mit Adresse und Telefonnummer, klare Rückgabebedingungen und Zahlungsmethoden, die Sicherheit bieten. Gütesiegel können helfen, sollten aber geprüft werden, denn manche sind gefälscht. Auch Bewertungen aus mehreren Quellen sind sinnvoll.</p><p>Was tun, wenn der Händler pleitegeht?</p><p>Dann hat man als Kunde leider oft das Nachsehen, vor allem bei Vorkasse. Man sollte die Forderung beim Insolvenzverwalter anmelden. Wer mit Kreditkarte bezahlt hat, kann bei der Bank nach einer Rückbuchung fragen. Das ist ein Grund mehr, nur auf Rechnung zu kaufen.</p><p>Vielen Dank, Frau Dietrich.</p><p>Gern geschehen. Wir sind täglich von zehn bis sechzehn Uhr erreichbar.</p></div>"
   },
   {
    "title": "Hören Teil 3",
@@ -865,6 +865,42 @@
   },
   {
    "v": "de-DE-KillianNeural",
+   "t": "Wann lohnt sich eine Rechtsschutzversicherung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nur in wenigen Fällen. Wer häufig mit Händlern oder Vermietern streitet, kann sie in Betracht ziehen. Für kleine Streitigkeiten ist sie meistens nicht nötig, weil man dort mit einem klaren Brief und der Hilfe einer Beratungsstelle schon viel erreicht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie erkennt man seriöse Online-Shops?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie haben ein vollständiges Impressum mit Adresse und Telefonnummer, klare Rückgabebedingungen und Zahlungsmethoden, die Sicherheit bieten. Gütesiegel können helfen, sollten aber geprüft werden, denn manche sind gefälscht. Auch Bewertungen aus mehreren Quellen sind sinnvoll.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was tun, wenn der Händler pleitegeht?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dann hat man als Kunde leider oft das Nachsehen, vor allem bei Vorkasse. Man sollte die Forderung beim Insolvenzverwalter anmelden. Wer mit Kreditkarte bezahlt hat, kann bei der Bank nach einer Rückbuchung fragen. Das ist ein Grund mehr, nur auf Rechnung zu kaufen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
    "t": "Vielen Dank, Frau Dietrich.",
    "p": 0.6,
    "r": "-8%"
@@ -1010,6 +1046,42 @@
   {
    "v": "de-DE-KatjaNeural",
    "t": "Dann sollte man sofort die Bank informieren und Anzeige bei der Polizei erstatten. Wir helfen, die Beweise zu sammeln. Je schneller man handelt, desto größer ist die Chance, das Geld zurückzubekommen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wann lohnt sich eine Rechtsschutzversicherung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nur in wenigen Fällen. Wer häufig mit Händlern oder Vermietern streitet, kann sie in Betracht ziehen. Für kleine Streitigkeiten ist sie meistens nicht nötig, weil man dort mit einem klaren Brief und der Hilfe einer Beratungsstelle schon viel erreicht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie erkennt man seriöse Online-Shops?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie haben ein vollständiges Impressum mit Adresse und Telefonnummer, klare Rückgabebedingungen und Zahlungsmethoden, die Sicherheit bieten. Gütesiegel können helfen, sollten aber geprüft werden, denn manche sind gefälscht. Auch Bewertungen aus mehreren Quellen sind sinnvoll.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was tun, wenn der Händler pleitegeht?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dann hat man als Kunde leider oft das Nachsehen, vor allem bei Vorkasse. Man sollte die Forderung beim Insolvenzverwalter anmelden. Wer mit Kreditkarte bezahlt hat, kann bei der Bank nach einer Rückbuchung fragen. Das ist ein Grund mehr, nur auf Rechnung zu kaufen.",
    "p": 0.6,
    "r": "-8%"
   },

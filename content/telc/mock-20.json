@@ -47,7 +47,7 @@
   {
    "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
    "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
-   "left": "<div class=\"text\"><p>Wenn die Stadt zum Backofen wird</p><p>An heißen Sommertagen kann es in der Innenstadt bis zu zehn Grad wärmer sein als auf dem Land. Der Grund: Asphalt und Beton speichern die Wärme tagsüber und geben sie in der Nacht nur langsam ab. Besonders alte Menschen und Kleinkinder leiden darunter, weil der Körper nachts nicht abkühlen kann.</p><p>Die Stadt Aachen hat deshalb vor drei Jahren ein Programm gestartet, das den Namen „Kühle Quartiere“ trägt. Leiterin Birgit Klein, 47, erklärt: „Wir wollen die Temperatur in den heißesten Straßen um mindestens zwei Grad senken.“ Das klingt wenig, macht aber für viele Menschen einen großen Unterschied.</p><p>Die wichtigste Maßnahme sind Bäume. Bis zum Ende des Jahres sollen fünfhundert neue Bäume gepflanzt werden, vor allem entlang breiter Straßen und auf großen Plätzen. Ein ausgewachsener Baum kann an einem Sommertag so viel Kühlung bringen wie zehn Klimaanlagen. Allerdings dauert es etwa zwanzig Jahre, bis die Bäume groß genug sind.</p><p>Deshalb gibt es auch schnellere Lösungen. An mehreren Haltestellen stehen jetzt Sonnensegel, auf dem Marktplatz wurden Trinkbrunnen aufgestellt, und einige Straßen werden mit hellem Material belegt, das weniger Wärme aufnimmt. Auf Dächern entstehen außerdem begrünte Flächen, die Hausbesitzer mit bis zu fünfzig Prozent der Kosten von der Stadt gefördert bekommen.</p><p>Auch die Bürger sind gefragt. Wer einen Vorgarten hat, soll Rasen oder Kies durch Büsche und Blumen ersetzen. Die Stadt bietet kostenlose Beratung und verschenkt jedes Frühjahr tausend Pflanzen. „Wir wissen, dass nicht jeder einen Garten hat“, sagt Birgit Klein, „deshalb helfen schon Balkonkästen mit Pflanzen.“</p><p>Kritiker meinen, dass die Maßnahmen zu langsam wirken und das Programm mit zwei Millionen Euro pro Jahr zu teuer ist. Birgit Klein widerspricht: „Nichts tun würde langfristig mehr kosten.“ Sie hofft, dass bis zum nächsten Sommer die ersten Straßen spürbar kühler sind.</p></div>",
+   "left": "<div class=\"text\"><p>Wenn die Stadt zum Backofen wird</p><p>An heißen Sommertagen kann es in der Innenstadt bis zu zehn Grad wärmer sein als auf dem Land. Der Grund: Asphalt und Beton speichern die Wärme tagsüber und geben sie in der Nacht nur langsam ab. Besonders alte Menschen und Kleinkinder leiden darunter, weil der Körper nachts nicht abkühlen kann.</p><p>Die Stadt Aachen hat deshalb vor drei Jahren ein Programm gestartet, das den Namen „Kühle Quartiere“ trägt. Leiterin Birgit Klein, 47, erklärt: „Wir wollen die Temperatur in den heißesten Straßen um mindestens zwei Grad senken.“ Das klingt wenig, macht aber für viele Menschen einen großen Unterschied.</p><p>Die wichtigste Maßnahme sind Bäume. Bis zum Ende des Jahres sollen fünfhundert neue Bäume gepflanzt werden, vor allem entlang breiter Straßen und auf großen Plätzen. Ein ausgewachsener Baum kann an einem Sommertag so viel Kühlung bringen wie zehn Klimaanlagen. Allerdings dauert es etwa zwanzig Jahre, bis die Bäume groß genug sind.</p><p>Deshalb gibt es auch schnellere Lösungen. An mehreren Haltestellen stehen jetzt Sonnensegel, auf dem Marktplatz wurden Trinkbrunnen aufgestellt, und einige Straßen werden mit hellem Material belegt, das weniger Wärme aufnimmt. Auf Dächern entstehen außerdem begrünte Flächen, die Hausbesitzer mit bis zu fünfzig Prozent der Kosten von der Stadt gefördert bekommen.</p><p>Auch die Bürger sind gefragt. Wer einen Vorgarten hat, soll Rasen oder Kies durch Büsche und Blumen ersetzen. Die Stadt bietet kostenlose Beratung und verschenkt jedes Frühjahr tausend Pflanzen. „Wir wissen, dass nicht jeder einen Garten hat“, sagt Birgit Klein, „deshalb helfen schon Balkonkästen mit Pflanzen.“</p><p>Doch nicht nur die Hitze macht der Stadt zu schaffen. Starkregen führt immer häufiger dazu, dass Straßen überflutet werden, weil die Kanäle das Wasser nicht schnell genug aufnehmen. Deshalb plant Aachen auf Spielplätzen und Parkplätzen Flächen, die bei Regen Wasser speichern und es langsam wieder abgeben.</p><p>Bei Hitze empfiehlt die Stadt außerdem einfache Verhaltensregeln: viel trinken, die Wohnung nachts lüften und tagsüber die Rollläden schließen. Wer allein lebt und sich Sorgen macht, kann einen Anruf bei einer Telefonkette bestellen, bei der Ehrenamtliche regelmäßig nach älteren Menschen fragen.</p><p>Kritiker meinen, dass die Maßnahmen zu langsam wirken und das Programm mit zwei Millionen Euro pro Jahr zu teuer ist. Birgit Klein widerspricht: „Nichts tun würde langfristig mehr kosten.“ Sie hofft, dass bis zum nächsten Sommer die ersten Straßen spürbar kühler sind.</p></div>",
    "items": [
     {
      "id": "l6",
@@ -186,7 +186,7 @@
   {
    "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
    "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
-   "left": "<div class=\"text\"><p>Lieber Paul,</p><p>wir sind schon seit drei Tagen (21) der Nordsee, und ich möchte dir kurz schreiben. Das Wetter ist hier ganz anders, (22) wir gedacht haben. Gestern hat es den ganzen Tag (23), und es war so kalt, dass wir Pullover anziehen mussten. Heute scheint endlich die Sonne, (24) wir einen langen Strandspaziergang machen konnten. Das Wasser ist leider noch zu (25), um zu schwimmen. Meine Frau, (26)  sonst immer friert, hat sich überraschenderweise nicht beschwert. Wir haben viele Muscheln (27) und werden daraus für dich eine kleine Kette machen. Morgen wollen wir eine Fähre zur Insel (28). Wie ist das Wetter bei (29) zu Hause? Ich hoffe, du hast (30) Regen. Schreib mir bald, ich bin gespannt auf deine Neuigkeiten.</p><p>Viele Grüße<br>Lena</p></div>",
+   "left": "<div class=\"text\"><p>Lieber Paul,</p><p>wir sind schon seit drei Tagen (21) der Nordsee, und ich möchte dir kurz schreiben. Das Wetter ist hier ganz anders, (22) wir gedacht haben. Gestern hat es den ganzen Tag (23), und es war so kalt, dass wir Pullover anziehen mussten. Heute scheint endlich die Sonne, (24) wir einen langen Strandspaziergang machen konnten. Das Wasser ist leider noch zu (25), um zu schwimmen. Meine Frau, (26)  sonst immer friert, hat sich überraschenderweise nicht beschwert. Wir haben viele Muscheln (27) und werden daraus für dich eine kleine Kette machen. Morgen wollen wir eine Fähre zur Insel (28). Wie ist das Wetter bei (29) zu Hause? Ich hoffe, du hast (30) Regen. Heute Abend wollen wir am Strand spazieren gehen, wenn es nicht mehr regnet, und vielleicht grillen wir danach noch bei den Nachbarn, die uns schon eingeladen haben. Schreib mir bald, ich bin gespannt auf deine Neuigkeiten.</p><p>Viele Grüße<br>Lena</p></div>",
    "items": [
     {
      "id": "s1",
@@ -303,7 +303,7 @@
   {
    "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
    "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
-   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>wir hatten bei Ihnen eine Reise nach Mallorca vom 12. bis zum 19. August (31). Wegen eines schweren Unwetters wurde der Flug leider (32). Ihre Mitarbeiterin hat uns am Telefon gesagt, dass wir erst zwei Tage später (33) können. Das war für uns sehr ärgerlich, denn wir hatten bereits Urlaub (34) und das Hotel für die gesamte Zeit bezahlt. Deshalb bitten wir Sie, uns einen Teil des Reisepreises (35). Außerdem möchten wir wissen, ob die Reiserücktrittsversicherung die (36) übernimmt. Wir erwarten eine Antwort innerhalb von vierzehn Tagen, (37) werden wir uns an die Verbraucherzentrale wenden. Die Buchungsnummer (38) 4711. Ich bedanke (39) schon jetzt für Ihre Hilfe. Bitte teilen Sie uns mit, welche (40) Sie noch benötigen. Wir sind unter der Nummer 0176 555 4321 jederzeit erreichbar.</p><p>Mit freundlichen Grüßen<br>Familie Kumar</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> Kosten &nbsp;·&nbsp; <b>b</b> Unterlagen &nbsp;·&nbsp; <b>c</b> regnen &nbsp;·&nbsp; <b>d</b> genommen &nbsp;·&nbsp; <b>e</b> andernfalls &nbsp;·&nbsp; <b>f</b> freundlich &nbsp;·&nbsp; <b>g</b> Sommer &nbsp;·&nbsp; <b>h</b> zurückzuzahlen &nbsp;·&nbsp; <b>i</b> morgen &nbsp;·&nbsp; <b>j</b> mich &nbsp;·&nbsp; <b>k</b> kaufen &nbsp;·&nbsp; <b>l</b> fliegen &nbsp;·&nbsp; <b>m</b> lautet &nbsp;·&nbsp; <b>n</b> gebucht &nbsp;·&nbsp; <b>o</b> annulliert</div>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>wir hatten bei Ihnen eine Reise nach Mallorca vom 12. bis zum 19. August (31). Wegen eines schweren Unwetters wurde der Flug leider (32). Ihre Mitarbeiterin hat uns am Telefon gesagt, dass wir erst zwei Tage später (33) können. Das war für uns sehr ärgerlich, denn wir hatten bereits Urlaub (34) und das Hotel für die gesamte Zeit bezahlt. Deshalb bitten wir Sie, uns einen Teil des Reisepreises (35). Außerdem möchten wir wissen, ob die Reiserücktrittsversicherung die (36) übernimmt. Wir erwarten eine Antwort innerhalb von vierzehn Tagen, (37) werden wir uns an die Verbraucherzentrale wenden. Die Buchungsnummer (38) 4711. Ich bedanke (39) schon jetzt für Ihre Hilfe. Bitte teilen Sie uns mit, welche (40) Sie noch benötigen. Wir haben für die Reise insgesamt 1.480 Euro bezahlt und möchten das Geld nun zurückhaben. Eine Umbuchung auf einen anderen Termin kommt für uns leider nicht infrage, da unser Urlaub nur in diesem Zeitraum möglich war und wir danach wieder arbeiten müssen. Wir sind unter der Nummer 0176 555 4321 jederzeit erreichbar.</p><p>Mit freundlichen Grüßen<br>Familie Kumar</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> Kosten &nbsp;·&nbsp; <b>b</b> Unterlagen &nbsp;·&nbsp; <b>c</b> regnen &nbsp;·&nbsp; <b>d</b> genommen &nbsp;·&nbsp; <b>e</b> andernfalls &nbsp;·&nbsp; <b>f</b> freundlich &nbsp;·&nbsp; <b>g</b> Sommer &nbsp;·&nbsp; <b>h</b> zurückzuzahlen &nbsp;·&nbsp; <b>i</b> morgen &nbsp;·&nbsp; <b>j</b> mich &nbsp;·&nbsp; <b>k</b> kaufen &nbsp;·&nbsp; <b>l</b> fliegen &nbsp;·&nbsp; <b>m</b> lautet &nbsp;·&nbsp; <b>n</b> gebucht &nbsp;·&nbsp; <b>o</b> annulliert</div>",
    "items": [
     {
      "id": "s11",
@@ -612,7 +612,7 @@
   },
   {
    "title": "Hören Teil 2 · Klimawandel im Alltag. Herr Dr. Neumann, Meteorologe",
-   "html": "<div class=\"text\"><p>Herr Neumann, viele sagen, die Sommer werden heißer. Stimmt das?</p><p>Ja, und die Daten sind eindeutig. Seit 1990 ist die Durchschnittstemperatur in Deutschland um etwa zwei Grad gestiegen. Die zehn wärmsten Jahre seit Beginn der Messungen liegen alle in den letzten zwei Jahrzehnten.</p><p>Was bedeutet das konkret für unser Wetter?</p><p>Mehr Hitzetage, mehr Starkregen und mildere Winter. Früher hatte Aachen etwa zehn Hitzetage pro Jahr, heute sind es manchmal über zwanzig. Schnee gibt es im Flachland nur noch selten.</p><p>Warum regnet es heute oft so stark?</p><p>Warme Luft kann mehr Wasser aufnehmen. Wenn sie abkühlt, fällt der Regen in kurzer Zeit. Das führt zu Überschwemmungen, weil die Kanalisation das Wasser nicht schnell genug ableitet.</p><p>Was können Städte dagegen tun?</p><p>Mehr Grün und mehr Flächen, auf denen Regenwasser versickern kann. Man nennt das Schwammstadt. Parks, Dachbegrünungen und durchlässige Parkplätze helfen sehr. Außerdem braucht man größere Auffangbecken.</p><p>Ist jede Hitzewelle eine Folge des Klimawandels?</p><p>Nicht jede einzelne, aber ihre Häufigkeit schon. Man kann das mit einem Würfel vergleichen: Der Klimawandel sorgt dafür, dass häufiger eine Sechs fällt.</p><p>Wie gefährlich ist Hitze für den Menschen?</p><p>Sehr, besonders für ältere Menschen und Kinder. Im Sommer des vergangenen Jahres starben in Deutschland nach Schätzungen rund dreitausend Menschen an den Folgen der Hitze. Deshalb gibt es jetzt Hitzewarnungen vom Wetterdienst.</p><p>Was rät der Wetterdienst bei Hitze?</p><p>Viel trinken, mittags im Schatten bleiben, Fenster nachts öffnen und tagsüber schließen. Wichtig ist auch, nach Nachbarn zu sehen, die allein leben.</p><p>Und der Winter? Werden die Winter wirklich milder?</p><p>Ja, aber nicht überall gleich. In den Bergen gibt es noch Schnee, doch die Skisaison wird kürzer. In der Eifel liegt heute nur noch halb so oft Schnee wie vor fünfzig Jahren.</p><p>Wie sicher sind eigentlich Wettervorhersagen?</p><p>Für drei Tage sind sie sehr gut, über neunzig Prozent. Für zehn Tage sinkt die Genauigkeit auf etwa fünfzig Prozent. Eine genaue Vorhersage für einen Monat ist nicht möglich.</p><p>Was kann jeder persönlich tun?</p><p>Weniger Energie verbrauchen, mit dem Rad oder dem Bus fahren und weniger Fleisch essen. Jede kleine Änderung hilft, aber es braucht auch Entscheidungen der Politik und der Wirtschaft.</p><p>Sind Sie optimistisch?</p><p>Vorsichtig. Es gibt gute Nachrichten, zum Beispiel wächst die Zahl der Solaranlagen sehr schnell. Aber wir müssen schneller werden, sonst werden die Folgen teuer.</p><p>Sprechen Sie auch mit Schulklassen über das Thema?</p><p>Sehr gern, etwa zehnmal im Jahr. Die Kinder stellen oft die besten Fragen, zum Beispiel, ob es in Zukunft im Winter noch Schlittenfahren gibt. Das bringt mich manchmal zum Nachdenken.</p><p>Vielen Dank, Herr Neumann.</p><p>Sehr gern. Auf unserer Internetseite gibt es täglich eine neue Vorhersage und viele Tipps für den Alltag.</p></div>"
+   "html": "<div class=\"text\"><p>Herr Neumann, viele sagen, die Sommer werden heißer. Stimmt das?</p><p>Ja, und die Daten sind eindeutig. Seit 1990 ist die Durchschnittstemperatur in Deutschland um etwa zwei Grad gestiegen. Die zehn wärmsten Jahre seit Beginn der Messungen liegen alle in den letzten zwei Jahrzehnten.</p><p>Was bedeutet das konkret für unser Wetter?</p><p>Mehr Hitzetage, mehr Starkregen und mildere Winter. Früher hatte Aachen etwa zehn Hitzetage pro Jahr, heute sind es manchmal über zwanzig. Schnee gibt es im Flachland nur noch selten.</p><p>Warum regnet es heute oft so stark?</p><p>Warme Luft kann mehr Wasser aufnehmen. Wenn sie abkühlt, fällt der Regen in kurzer Zeit. Das führt zu Überschwemmungen, weil die Kanalisation das Wasser nicht schnell genug ableitet.</p><p>Was können Städte dagegen tun?</p><p>Mehr Grün und mehr Flächen, auf denen Regenwasser versickern kann. Man nennt das Schwammstadt. Parks, Dachbegrünungen und durchlässige Parkplätze helfen sehr. Außerdem braucht man größere Auffangbecken.</p><p>Ist jede Hitzewelle eine Folge des Klimawandels?</p><p>Nicht jede einzelne, aber ihre Häufigkeit schon. Man kann das mit einem Würfel vergleichen: Der Klimawandel sorgt dafür, dass häufiger eine Sechs fällt.</p><p>Wie gefährlich ist Hitze für den Menschen?</p><p>Sehr, besonders für ältere Menschen und Kinder. Im Sommer des vergangenen Jahres starben in Deutschland nach Schätzungen rund dreitausend Menschen an den Folgen der Hitze. Deshalb gibt es jetzt Hitzewarnungen vom Wetterdienst.</p><p>Was rät der Wetterdienst bei Hitze?</p><p>Viel trinken, mittags im Schatten bleiben, Fenster nachts öffnen und tagsüber schließen. Wichtig ist auch, nach Nachbarn zu sehen, die allein leben.</p><p>Und der Winter? Werden die Winter wirklich milder?</p><p>Ja, aber nicht überall gleich. In den Bergen gibt es noch Schnee, doch die Skisaison wird kürzer. In der Eifel liegt heute nur noch halb so oft Schnee wie vor fünfzig Jahren.</p><p>Wie sicher sind eigentlich Wettervorhersagen?</p><p>Für drei Tage sind sie sehr gut, über neunzig Prozent. Für zehn Tage sinkt die Genauigkeit auf etwa fünfzig Prozent. Eine genaue Vorhersage für einen Monat ist nicht möglich.</p><p>Was kann jeder persönlich tun?</p><p>Weniger Energie verbrauchen, mit dem Rad oder dem Bus fahren und weniger Fleisch essen. Jede kleine Änderung hilft, aber es braucht auch Entscheidungen der Politik und der Wirtschaft.</p><p>Sind Sie optimistisch?</p><p>Vorsichtig. Es gibt gute Nachrichten, zum Beispiel wächst die Zahl der Solaranlagen sehr schnell. Aber wir müssen schneller werden, sonst werden die Folgen teuer.</p><p>Sprechen Sie auch mit Schulklassen über das Thema?</p><p>Sehr gern, etwa zehnmal im Jahr. Die Kinder stellen oft die besten Fragen, zum Beispiel, ob es in Zukunft im Winter noch Schlittenfahren gibt. Das bringt mich manchmal zum Nachdenken.</p><p>Wie sicher sind die Wettervorhersagen?</p><p>Für zwei bis drei Tage sind sie heute sehr zuverlässig, etwa neunzig Prozent der Vorhersagen stimmen. Für eine Woche sinkt die Trefferquote, und ab zehn Tagen sind es eher Trends. Gewitter bleiben schwer vorherzusagen.</p><p>Was bedeutet der Klimawandel für Deutschland?</p><p>Wir erleben heißere Sommer, mildere Winter und häufiger Starkregen. Die Durchschnittstemperatur ist seit Beginn der Messungen um etwa anderthalb Grad gestiegen. Das klingt wenig, hat aber große Folgen für Landwirtschaft, Wälder und Städte.</p><p>Was kann jeder Einzelne tun?</p><p>Weniger Energie verbrauchen, öfter mit dem Rad oder dem Zug fahren und weniger Fleisch essen. Das reicht allein nicht, aber viele kleine Schritte zusammen machen einen Unterschied. Außerdem sollte man mit Freunden darüber sprechen.</p><p>Vielen Dank, Herr Neumann.</p><p>Sehr gern. Auf unserer Internetseite gibt es täglich eine neue Vorhersage und viele Tipps für den Alltag.</p></div>"
   },
   {
    "title": "Hören Teil 3",
@@ -877,6 +877,42 @@
   },
   {
    "v": "de-DE-KillianNeural",
+   "t": "Wie sicher sind die Wettervorhersagen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Für zwei bis drei Tage sind sie heute sehr zuverlässig, etwa neunzig Prozent der Vorhersagen stimmen. Für eine Woche sinkt die Trefferquote, und ab zehn Tagen sind es eher Trends. Gewitter bleiben schwer vorherzusagen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was bedeutet der Klimawandel für Deutschland?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir erleben heißere Sommer, mildere Winter und häufiger Starkregen. Die Durchschnittstemperatur ist seit Beginn der Messungen um etwa anderthalb Grad gestiegen. Das klingt wenig, hat aber große Folgen für Landwirtschaft, Wälder und Städte.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kann jeder Einzelne tun?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weniger Energie verbrauchen, öfter mit dem Rad oder dem Zug fahren und weniger Fleisch essen. Das reicht allein nicht, aber viele kleine Schritte zusammen machen einen Unterschied. Außerdem sollte man mit Freunden darüber sprechen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
    "t": "Vielen Dank, Herr Neumann.",
    "p": 0.6,
    "r": "-8%"
@@ -1034,6 +1070,42 @@
   {
    "v": "de-DE-KatjaNeural",
    "t": "Sehr gern, etwa zehnmal im Jahr. Die Kinder stellen oft die besten Fragen, zum Beispiel, ob es in Zukunft im Winter noch Schlittenfahren gibt. Das bringt mich manchmal zum Nachdenken.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie sicher sind die Wettervorhersagen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Für zwei bis drei Tage sind sie heute sehr zuverlässig, etwa neunzig Prozent der Vorhersagen stimmen. Für eine Woche sinkt die Trefferquote, und ab zehn Tagen sind es eher Trends. Gewitter bleiben schwer vorherzusagen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was bedeutet der Klimawandel für Deutschland?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir erleben heißere Sommer, mildere Winter und häufiger Starkregen. Die Durchschnittstemperatur ist seit Beginn der Messungen um etwa anderthalb Grad gestiegen. Das klingt wenig, hat aber große Folgen für Landwirtschaft, Wälder und Städte.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kann jeder Einzelne tun?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weniger Energie verbrauchen, öfter mit dem Rad oder dem Zug fahren und weniger Fleisch essen. Das reicht allein nicht, aber viele kleine Schritte zusammen machen einen Unterschied. Außerdem sollte man mit Freunden darüber sprechen.",
    "p": 0.6,
    "r": "-8%"
   },

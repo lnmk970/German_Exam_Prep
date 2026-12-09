@@ -47,7 +47,7 @@
   {
    "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
    "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
-   "left": "<div class=\"text\"><p>Zeit schenken</p><p>Hannelore Brandt, 76, wohnt seit dem Tod ihres Mannes allein in einer Wohnung im zweiten Stock. Ihre beiden Kinder leben in München und Hamburg und rufen jeden Sonntag an. Die Woche dazwischen war für sie lange sehr still. „Manchmal habe ich drei Tage mit niemandem gesprochen“, sagt sie.</p><p>Das änderte sich, als eine Nachbarin ihr vom Besuchsdienst der Kirchengemeinde erzählte. Seit zwei Jahren kommt nun jeden Dienstagnachmittag Lukas Meier, 24, Student der Sozialen Arbeit. Er bringt ein Brettspiel oder Kuchen mit, hört zu und hilft bei kleinen Dingen, zum Beispiel beim Einkaufen oder beim Ausfüllen von Formularen.</p><p>Den Dienst gibt es in Aachen seit zwölf Jahren. Er wird von einer Sozialarbeiterin geleitet und hat zurzeit vierzig Freiwillige, die etwa sechzig Senioren besuchen. Wer mitmachen möchte, bekommt zuerst eine Schulung von zwei Abenden und besucht dann gemeinsam mit einem erfahrenen Helfer eine Person. Erst danach entscheidet man, ob man weitermachen möchte.</p><p>Wichtig ist den Organisatoren, dass die Besuche regelmäßig stattfinden. „Für ältere Menschen ist Verlässlichkeit das Wichtigste“, erklärt die Leiterin, Frau Kaminski. „Wer weiß, dass am Dienstag jemand kommt, hat etwas, auf das er sich freuen kann.“ Deshalb vermittelt der Dienst nur Freiwillige, die sich mindestens ein Jahr verpflichten.</p><p>Die Kosten sind gering. Der Besuchsdienst erhält einen Zuschuss von der Stadt und Spenden von Bürgern. Für die Senioren sind die Besuche kostenlos. Die Freiwilligen bekommen ihre Fahrtkosten erstattet und einmal im Jahr eine Einladung zu einem gemeinsamen Ausflug.</p><p>Für Hannelore Brandt sind die Dienstage zum festen Punkt der Woche geworden. Sie hat sogar angefangen, aus Lukas’ Besuchen Geschichten zu schreiben, die sie ihren Enkelkindern schickt. „Er ist wie ein Enkel für mich“, sagt sie lächelnd. Ihre Kinder sind dankbar, dass die Mutter jetzt nicht mehr so allein ist.</p></div>",
+   "left": "<div class=\"text\"><p>Zeit schenken</p><p>Hannelore Brandt, 76, wohnt seit dem Tod ihres Mannes allein in einer Wohnung im zweiten Stock. Ihre beiden Kinder leben in München und Hamburg und rufen jeden Sonntag an. Die Woche dazwischen war für sie lange sehr still. „Manchmal habe ich drei Tage mit niemandem gesprochen“, sagt sie.</p><p>Das änderte sich, als eine Nachbarin ihr vom Besuchsdienst der Kirchengemeinde erzählte. Seit zwei Jahren kommt nun jeden Dienstagnachmittag Lukas Meier, 24, Student der Sozialen Arbeit. Er bringt ein Brettspiel oder Kuchen mit, hört zu und hilft bei kleinen Dingen, zum Beispiel beim Einkaufen oder beim Ausfüllen von Formularen.</p><p>Den Dienst gibt es in Aachen seit zwölf Jahren. Er wird von einer Sozialarbeiterin geleitet und hat zurzeit vierzig Freiwillige, die etwa sechzig Senioren besuchen. Wer mitmachen möchte, bekommt zuerst eine Schulung von zwei Abenden und besucht dann gemeinsam mit einem erfahrenen Helfer eine Person. Erst danach entscheidet man, ob man weitermachen möchte.</p><p>Wichtig ist den Organisatoren, dass die Besuche regelmäßig stattfinden. „Für ältere Menschen ist Verlässlichkeit das Wichtigste“, erklärt die Leiterin, Frau Kaminski. „Wer weiß, dass am Dienstag jemand kommt, hat etwas, auf das er sich freuen kann.“ Deshalb vermittelt der Dienst nur Freiwillige, die sich mindestens ein Jahr verpflichten.</p><p>Die Kosten sind gering. Der Besuchsdienst erhält einen Zuschuss von der Stadt und Spenden von Bürgern. Für die Senioren sind die Besuche kostenlos. Die Freiwilligen bekommen ihre Fahrtkosten erstattet und einmal im Jahr eine Einladung zu einem gemeinsamen Ausflug.</p><p>Die Arbeit hat aber auch ihre Grenzen. Die Freiwilligen sind keine Pfleger und dürfen keine medizinischen Aufgaben übernehmen. Wenn sie merken, dass es einem Senior schlechter geht, informieren sie die Leiterin, die dann Angehörige, den Hausarzt oder einen Pflegedienst anruft. Diese Regeln sind in der Schulung genau erklärt worden.</p><p>Immer mehr ältere Menschen leben allein, weil ihre Kinder weit entfernt wohnen. Nach Schätzungen der Stadt sind in Aachen etwa zehntausend Menschen über siebzig Jahre alt und haben kaum Kontakt zu anderen. Der Besuchsdienst möchte deshalb in den nächsten Jahren auf hundert Freiwillige wachsen und auch am Wochenende Besuche anbieten.</p><p>Für Hannelore Brandt sind die Dienstage zum festen Punkt der Woche geworden. Sie hat sogar angefangen, aus Lukas’ Besuchen Geschichten zu schreiben, die sie ihren Enkelkindern schickt. „Er ist wie ein Enkel für mich“, sagt sie lächelnd. Ihre Kinder sind dankbar, dass die Mutter jetzt nicht mehr so allein ist.</p></div>",
    "items": [
     {
      "id": "l6",
@@ -186,7 +186,7 @@
   {
    "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
    "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
-   "left": "<div class=\"text\"><p>Liebe Karin,</p><p>wie geht es dir? Bei mir ist in den letzten Wochen viel passiert. Meine Oma, (21) jetzt 84 ist, wohnt seit Mai in einem Seniorenheim. Am Anfang war sie darüber gar nicht glücklich, (22) sie ihre Wohnung vermisst hat. Inzwischen hat sie sich (23) alles gewöhnt und findet die Pflegerinnen sehr nett. Jeden Mittwoch besuche ich sie und (24) ihr frischen Kuchen mit. Ihr Zimmer ist klein, aber sie hat (25) Lieblingssessel mitgenommen. Wenn ich komme, spielen wir Karten, (26) wir gehen eine Runde im Garten spazieren. Letzte Woche hat sie mir (27), wie sie als junges Mädchen in Köln gewohnt hat. Ich würde gern mal mit dir (28) sprechen, denn du kennst dich ja mit alten Menschen aus. Ich fahre am Samstag (29) ihr, möchtest du mitkommen? Ich bin sicher, dass sich meine Oma sehr (30) wird.</p><p>Liebe Grüße<br>Mia</p></div>",
+   "left": "<div class=\"text\"><p>Liebe Karin,</p><p>wie geht es dir? Bei mir ist in den letzten Wochen viel passiert. Meine Oma, (21) jetzt 84 ist, wohnt seit Mai in einem Seniorenheim. Am Anfang war sie darüber gar nicht glücklich, (22) sie ihre Wohnung vermisst hat. Inzwischen hat sie sich (23) alles gewöhnt und findet die Pflegerinnen sehr nett. Jeden Mittwoch besuche ich sie und (24) ihr frischen Kuchen mit. Ihr Zimmer ist klein, aber sie hat (25) Lieblingssessel mitgenommen. Wenn ich komme, spielen wir Karten, (26) wir gehen eine Runde im Garten spazieren. Letzte Woche hat sie mir (27), wie sie als junges Mädchen in Köln gewohnt hat. Ich würde gern mal mit dir (28) sprechen, denn du kennst dich ja mit alten Menschen aus. Ich habe auch schon überlegt, ob ich meine Oma bald einmal für ein Wochenende zu uns einlade, damit sie ein bisschen andere Gesichter sieht und wir gemeinsam kochen können. Ich fahre am Samstag (29) ihr, möchtest du mitkommen? Ich bin sicher, dass sich meine Oma sehr (30) wird.</p><p>Liebe Grüße<br>Mia</p></div>",
    "items": [
     {
      "id": "s1",
@@ -303,7 +303,7 @@
   {
    "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
    "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
-   "left": "<div class=\"text\"><p>Sehr geehrte Frau Klein,</p><p>in meiner Wohnung im dritten Stock, Nummer 12, funktioniert die Heizung im Schlafzimmer seit zwei Wochen nicht mehr. Ich habe schon mehrmals bei Ihrem Hausmeister (31), aber leider ist bisher niemand (32). Die Wohnung ist inzwischen so (33), dass mein Kind schon eine Erkältung hat. Deshalb bitte ich Sie, möglichst schnell einen Handwerker zu (34). Ich bin täglich ab 16 Uhr zu Hause und (35). Falls das Problem nicht bis Ende der Woche gelöst ist, werde ich die Miete (36). Das ist mein gutes Recht, denn laut Mietvertrag muss die Wohnung (37) sein. Ich hoffe, dass wir die Sache ohne (38) klären können. Bitte rufen Sie mich (39), sobald Sie einen Termin haben. Vielen Dank für Ihr (40).</p><p>Mit freundlichen Grüßen<br>Maria Lopez</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> heiß &nbsp;·&nbsp; <b>b</b> gestern &nbsp;·&nbsp; <b>c</b> schicken &nbsp;·&nbsp; <b>d</b> mindern &nbsp;·&nbsp; <b>e</b> ruft &nbsp;·&nbsp; <b>f</b> erreichbar &nbsp;·&nbsp; <b>g</b> Fenster &nbsp;·&nbsp; <b>h</b> kalt &nbsp;·&nbsp; <b>i</b> zurück &nbsp;·&nbsp; <b>j</b> gekommen &nbsp;·&nbsp; <b>k</b> sondern &nbsp;·&nbsp; <b>l</b> Verständnis &nbsp;·&nbsp; <b>m</b> beheizbar &nbsp;·&nbsp; <b>n</b> Streit &nbsp;·&nbsp; <b>o</b> angerufen</div>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Frau Klein,</p><p>in meiner Wohnung im dritten Stock, Nummer 12, funktioniert die Heizung im Schlafzimmer seit zwei Wochen nicht mehr. Ich habe schon mehrmals bei Ihrem Hausmeister (31), aber leider ist bisher niemand (32). Die Wohnung ist inzwischen so (33), dass mein Kind schon eine Erkältung hat. Deshalb bitte ich Sie, möglichst schnell einen Handwerker zu (34). Ich bin täglich ab 16 Uhr zu Hause und (35). Falls das Problem nicht bis Ende der Woche gelöst ist, werde ich die Miete (36). Das ist mein gutes Recht, denn laut Mietvertrag muss die Wohnung (37) sein. Ich hoffe, dass wir die Sache ohne (38) klären können. Bitte rufen Sie mich (39), sobald Sie einen Termin haben. Ich möchte Sie außerdem darauf hinweisen, dass die Heizung in der Küche ebenfalls nur schwach warm wird. Das Thermostat habe ich schon überprüft, und es sieht in Ordnung aus. Vermutlich liegt das Problem an der Leitung oder an der Anlage im Keller. Vielen Dank für Ihr (40).</p><p>Mit freundlichen Grüßen<br>Maria Lopez</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> heiß &nbsp;·&nbsp; <b>b</b> gestern &nbsp;·&nbsp; <b>c</b> schicken &nbsp;·&nbsp; <b>d</b> mindern &nbsp;·&nbsp; <b>e</b> ruft &nbsp;·&nbsp; <b>f</b> erreichbar &nbsp;·&nbsp; <b>g</b> Fenster &nbsp;·&nbsp; <b>h</b> kalt &nbsp;·&nbsp; <b>i</b> zurück &nbsp;·&nbsp; <b>j</b> gekommen &nbsp;·&nbsp; <b>k</b> sondern &nbsp;·&nbsp; <b>l</b> Verständnis &nbsp;·&nbsp; <b>m</b> beheizbar &nbsp;·&nbsp; <b>n</b> Streit &nbsp;·&nbsp; <b>o</b> angerufen</div>",
    "items": [
     {
      "id": "s11",
@@ -612,7 +612,7 @@
   },
   {
    "title": "Hören Teil 2 · Besuchsdienst für Senioren. Frau Kaminski, Leiterin",
-   "html": "<div class=\"text\"><p>Frau Kaminski, wie lange gibt es den Besuchsdienst schon?</p><p>Seit zwölf Jahren. Angefangen haben wir mit fünf Freiwilligen und zehn Senioren. Heute besuchen vierzig Helfer rund sechzig ältere Menschen in der ganzen Stadt.</p><p>Wer sind die Freiwilligen?</p><p>Ganz unterschiedliche Leute: Studenten, Berufstätige und viele Rentner. Das Durchschnittsalter liegt bei etwa fünfzig. Etwa drei Viertel sind Frauen, aber wir würden uns mehr Männer wünschen.</p><p>Wie kommen die Senioren zu Ihnen?</p><p>Meistens über Nachbarn, Ärzte oder Kinder, die weit weg wohnen. Manche rufen auch selbst an. Wir machen dann zuerst einen Besuch zu Hause und fragen, was gewünscht ist.</p><p>Was wünschen sich die Senioren am meisten?</p><p>Gespräche. Fast alle sagen, dass ihnen jemand zum Reden fehlt. Praktische Hilfe wie Einkaufen kommt erst an zweiter Stelle. Viele möchten auch einfach wieder einmal Kaffee mit jemandem trinken.</p><p>Wie oft kommen die Besucher?</p><p>Einmal pro Woche für etwa zwei Stunden, immer am gleichen Tag und zur gleichen Zeit. Das ist uns wichtig. Wer nicht kommen kann, ruft vorher an oder schickt eine Vertretung.</p><p>Was lernt man in der Schulung?</p><p>Zwei Abende mit je drei Stunden. Dort lernen die Freiwilligen, wie man zuhört, wie man mit Demenz umgeht und was man tut, wenn jemand gestürzt ist. Danach besuchen sie gemeinsam mit uns zum ersten Mal einen Senior.</p><p>Kostet das die Senioren etwas?</p><p>Nein, alles ist kostenlos. Wir werden von der Stadt und von Spendern bezahlt. Pro Jahr brauchen wir etwa dreißigtausend Euro, hauptsächlich für die Schulungen und die Fahrtkosten.</p><p>Gibt es auch schwierige Situationen?</p><p>Ja, natürlich. Manchmal stirbt ein Senior, und das ist für die Helfer sehr traurig. Dafür bieten wir regelmäßige Gesprächsrunden an. Auch wenn ein Senior sehr anspruchsvoll ist, sprechen wir offen darüber.</p><p>Was gibt Ihnen selbst am meisten bei dieser Arbeit?</p><p>Wenn ich sehe, wie jemand durch einen Besuch auflebt. Eine Dame, die fast nicht mehr gesprochen hat, erzählt heute jede Woche Geschichten aus ihrem Leben. Das sind die schönsten Momente.</p><p>Wie kann man mitmachen?</p><p>Am einfachsten über unsere Internetseite oder telefonisch. Wir laden zu einem Kennenlerngespräch ein. Der nächste Kurs beginnt im Oktober. Wer neugierig ist, kann auch einfach einen Nachmittag mitkommen.</p><p>Haben Sie noch einen Wunsch?</p><p>Dass noch mehr junge Menschen mitmachen. Für sie ist es eine tolle Erfahrung, und für die Senioren sind sie oft die schönste Abwechslung. Außerdem würden wir gern einen eigenen Raum für Treffen haben.</p><p>Vielen Dank, Frau Kaminski.</p><p>Gern geschehen. Wir freuen uns über jede Anfrage.</p></div>"
+   "html": "<div class=\"text\"><p>Frau Kaminski, wie lange gibt es den Besuchsdienst schon?</p><p>Seit zwölf Jahren. Angefangen haben wir mit fünf Freiwilligen und zehn Senioren. Heute besuchen vierzig Helfer rund sechzig ältere Menschen in der ganzen Stadt.</p><p>Wer sind die Freiwilligen?</p><p>Ganz unterschiedliche Leute: Studenten, Berufstätige und viele Rentner. Das Durchschnittsalter liegt bei etwa fünfzig. Etwa drei Viertel sind Frauen, aber wir würden uns mehr Männer wünschen.</p><p>Wie kommen die Senioren zu Ihnen?</p><p>Meistens über Nachbarn, Ärzte oder Kinder, die weit weg wohnen. Manche rufen auch selbst an. Wir machen dann zuerst einen Besuch zu Hause und fragen, was gewünscht ist.</p><p>Was wünschen sich die Senioren am meisten?</p><p>Gespräche. Fast alle sagen, dass ihnen jemand zum Reden fehlt. Praktische Hilfe wie Einkaufen kommt erst an zweiter Stelle. Viele möchten auch einfach wieder einmal Kaffee mit jemandem trinken.</p><p>Wie oft kommen die Besucher?</p><p>Einmal pro Woche für etwa zwei Stunden, immer am gleichen Tag und zur gleichen Zeit. Das ist uns wichtig. Wer nicht kommen kann, ruft vorher an oder schickt eine Vertretung.</p><p>Was lernt man in der Schulung?</p><p>Zwei Abende mit je drei Stunden. Dort lernen die Freiwilligen, wie man zuhört, wie man mit Demenz umgeht und was man tut, wenn jemand gestürzt ist. Danach besuchen sie gemeinsam mit uns zum ersten Mal einen Senior.</p><p>Kostet das die Senioren etwas?</p><p>Nein, alles ist kostenlos. Wir werden von der Stadt und von Spendern bezahlt. Pro Jahr brauchen wir etwa dreißigtausend Euro, hauptsächlich für die Schulungen und die Fahrtkosten.</p><p>Gibt es auch schwierige Situationen?</p><p>Ja, natürlich. Manchmal stirbt ein Senior, und das ist für die Helfer sehr traurig. Dafür bieten wir regelmäßige Gesprächsrunden an. Auch wenn ein Senior sehr anspruchsvoll ist, sprechen wir offen darüber.</p><p>Was gibt Ihnen selbst am meisten bei dieser Arbeit?</p><p>Wenn ich sehe, wie jemand durch einen Besuch auflebt. Eine Dame, die fast nicht mehr gesprochen hat, erzählt heute jede Woche Geschichten aus ihrem Leben. Das sind die schönsten Momente.</p><p>Wie kann man mitmachen?</p><p>Am einfachsten über unsere Internetseite oder telefonisch. Wir laden zu einem Kennenlerngespräch ein. Der nächste Kurs beginnt im Oktober. Wer neugierig ist, kann auch einfach einen Nachmittag mitkommen.</p><p>Haben Sie noch einen Wunsch?</p><p>Dass noch mehr junge Menschen mitmachen. Für sie ist es eine tolle Erfahrung, und für die Senioren sind sie oft die schönste Abwechslung. Außerdem würden wir gern einen eigenen Raum für Treffen haben.</p><p>Wie reagieren die Familien der Senioren?</p><p>Die meisten sind sehr dankbar. Viele Kinder haben ein schlechtes Gewissen, weil sie weit weg wohnen, und sind froh, dass sich jemand um ihre Eltern kümmert. Einige rufen uns auch an, um Rückmeldungen zu geben oder sich zu bedanken.</p><p>Was ist, wenn die Chemie zwischen Besucher und Senior nicht stimmt?</p><p>Das passiert manchmal, und das ist in Ordnung. Dann sprechen wir mit beiden und suchen einen anderen Besucher. Wir wollen, dass sich beide wohlfühlen, denn nur dann entsteht eine Beziehung, die wirklich trägt.</p><p>Gibt es auch gemeinsame Aktivitäten?</p><p>Ja, wir organisieren alle zwei Monate einen Ausflug oder einen Nachmittag mit Kaffee und Kuchen. Dabei lernen sich Senioren und Freiwillige aus verschiedenen Stadtteilen kennen. Das ist für viele das Highlight des Jahres.</p><p>Vielen Dank, Frau Kaminski.</p><p>Gern geschehen. Wir freuen uns über jede Anfrage.</p></div>"
   },
   {
    "title": "Hören Teil 3",
@@ -865,6 +865,42 @@
   },
   {
    "v": "de-DE-KillianNeural",
+   "t": "Wie reagieren die Familien der Senioren?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die meisten sind sehr dankbar. Viele Kinder haben ein schlechtes Gewissen, weil sie weit weg wohnen, und sind froh, dass sich jemand um ihre Eltern kümmert. Einige rufen uns auch an, um Rückmeldungen zu geben oder sich zu bedanken.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist, wenn die Chemie zwischen Besucher und Senior nicht stimmt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das passiert manchmal, und das ist in Ordnung. Dann sprechen wir mit beiden und suchen einen anderen Besucher. Wir wollen, dass sich beide wohlfühlen, denn nur dann entsteht eine Beziehung, die wirklich trägt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es auch gemeinsame Aktivitäten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, wir organisieren alle zwei Monate einen Ausflug oder einen Nachmittag mit Kaffee und Kuchen. Dabei lernen sich Senioren und Freiwillige aus verschiedenen Stadtteilen kennen. Das ist für viele das Highlight des Jahres.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
    "t": "Vielen Dank, Frau Kaminski.",
    "p": 0.6,
    "r": "-8%"
@@ -1010,6 +1046,42 @@
   {
    "v": "de-DE-KatjaNeural",
    "t": "Dass noch mehr junge Menschen mitmachen. Für sie ist es eine tolle Erfahrung, und für die Senioren sind sie oft die schönste Abwechslung. Außerdem würden wir gern einen eigenen Raum für Treffen haben.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie reagieren die Familien der Senioren?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die meisten sind sehr dankbar. Viele Kinder haben ein schlechtes Gewissen, weil sie weit weg wohnen, und sind froh, dass sich jemand um ihre Eltern kümmert. Einige rufen uns auch an, um Rückmeldungen zu geben oder sich zu bedanken.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist, wenn die Chemie zwischen Besucher und Senior nicht stimmt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das passiert manchmal, und das ist in Ordnung. Dann sprechen wir mit beiden und suchen einen anderen Besucher. Wir wollen, dass sich beide wohlfühlen, denn nur dann entsteht eine Beziehung, die wirklich trägt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es auch gemeinsame Aktivitäten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, wir organisieren alle zwei Monate einen Ausflug oder einen Nachmittag mit Kaffee und Kuchen. Dabei lernen sich Senioren und Freiwillige aus verschiedenen Stadtteilen kennen. Das ist für viele das Highlight des Jahres.",
    "p": 0.6,
    "r": "-8%"
   },

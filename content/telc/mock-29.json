@@ -47,7 +47,7 @@
   {
    "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
    "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
-   "left": "<div class=\"text\"><p>Gute Nachbarn, gute Nacht</p><p>Dass sich in Mehrfamilienhäusern manchmal Konflikte ergeben, ist normal. Nach einer Umfrage der Verbraucherzentrale hat fast jeder zweite Mieter in Deutschland schon einmal Ärger mit einem Nachbarn gehabt. Meistens geht es um Lärm, Müll oder Kinder im Treppenhaus.</p><p>Besonders streng sind die Ruhezeiten. In den meisten Häusern gilt von 22 bis 6 Uhr Nachtruhe, außerdem mittags von 13 bis 15 Uhr. Sonntags und an Feiertagen sollte man ganz auf lautes Arbeiten wie Bohren oder Rasenmähen verzichten. Wer die Regeln missachtet, muss im schlimmsten Fall mit einer Abmahnung rechnen.</p><p>Vieles lässt sich aber vermeiden, wenn man miteinander spricht. Familie Özdemir hat das ausprobiert. Als ihr Sohn Schlagzeug lernen wollte, ging sie zu allen Nachbarn und bat um Verständnis. Gemeinsam vereinbarten sie feste Übungszeiten, am Dienstag und Donnerstag zwischen 16 und 17 Uhr. Seitdem gibt es keine Beschwerden mehr.</p><p>Eine Mieterin aus dem dritten Stock hat einen anderen Weg gewählt. Sie hängte im Treppenhaus einen Zettel auf, auf dem sie ihre Nachbarn zu einem Kaffee einlud. Etwa zwanzig Personen kamen, und seitdem trifft man sich einmal im Monat im Hof. „Wir kennen uns nun endlich“, sagt sie.</p><p>Wenn ein Konflikt nicht zu lösen ist, empfiehlt der Mieterbund, zuerst einen Brief an den Nachbarn zu schreiben und ihn freundlich um Änderung zu bitten. Hilft das nicht, kann man die Hausverwaltung oder den Vermieter informieren. Ein Gerichtsverfahren sollte nur die letzte Lösung sein.</p><p>Wichtig ist auch das Miteinander im Alltag. Wer morgens grüßt, bei Reisen die Blumen gießen lässt oder Pakete annimmt, schafft Vertrauen. „Dann sind die meisten Nachbarn auch bereit, bei kleinen Problemen ein Auge zuzudrücken“, so ein Sprecher des Mieterbundes.</p></div>",
+   "left": "<div class=\"text\"><p>Gute Nachbarn, gute Nacht</p><p>Dass sich in Mehrfamilienhäusern manchmal Konflikte ergeben, ist normal. Nach einer Umfrage der Verbraucherzentrale hat fast jeder zweite Mieter in Deutschland schon einmal Ärger mit einem Nachbarn gehabt. Meistens geht es um Lärm, Müll oder Kinder im Treppenhaus.</p><p>Besonders streng sind die Ruhezeiten. In den meisten Häusern gilt von 22 bis 6 Uhr Nachtruhe, außerdem mittags von 13 bis 15 Uhr. Sonntags und an Feiertagen sollte man ganz auf lautes Arbeiten wie Bohren oder Rasenmähen verzichten. Wer die Regeln missachtet, muss im schlimmsten Fall mit einer Abmahnung rechnen.</p><p>Vieles lässt sich aber vermeiden, wenn man miteinander spricht. Familie Özdemir hat das ausprobiert. Als ihr Sohn Schlagzeug lernen wollte, ging sie zu allen Nachbarn und bat um Verständnis. Gemeinsam vereinbarten sie feste Übungszeiten, am Dienstag und Donnerstag zwischen 16 und 17 Uhr. Seitdem gibt es keine Beschwerden mehr.</p><p>Eine Mieterin aus dem dritten Stock hat einen anderen Weg gewählt. Sie hängte im Treppenhaus einen Zettel auf, auf dem sie ihre Nachbarn zu einem Kaffee einlud. Etwa zwanzig Personen kamen, und seitdem trifft man sich einmal im Monat im Hof. „Wir kennen uns nun endlich“, sagt sie.</p><p>Wenn ein Konflikt nicht zu lösen ist, empfiehlt der Mieterbund, zuerst einen Brief an den Nachbarn zu schreiben und ihn freundlich um Änderung zu bitten. Hilft das nicht, kann man die Hausverwaltung oder den Vermieter informieren. Ein Gerichtsverfahren sollte nur die letzte Lösung sein.</p><p>Bei längeren Konflikten hilft manchmal ein Mediator. Das ist eine neutrale Person, die beiden Seiten zuhört und gemeinsam nach einer Lösung sucht. Viele Städte bieten solche Gespräche kostenlos an. Die Erfahrung zeigt, dass Streit, der in einem solchen Gespräch beendet wird, deutlich seltener wieder aufkommt als nach einem Brief vom Anwalt.</p><p>Auch neue Medien verändern das Zusammenleben im Haus. In vielen Häusern gibt es inzwischen eine Chatgruppe, in der Nachbarn Fragen stellen, Pakete melden oder Hilfe anbieten. Das funktioniert gut, solange alle freundlich bleiben. Wer eine Beschwerde hat, sollte sie lieber persönlich oder in einem Brief äußern als im Chat.</p><p>Wichtig ist auch das Miteinander im Alltag. Wer morgens grüßt, bei Reisen die Blumen gießen lässt oder Pakete annimmt, schafft Vertrauen. „Dann sind die meisten Nachbarn auch bereit, bei kleinen Problemen ein Auge zuzudrücken“, so ein Sprecher des Mieterbundes.</p></div>",
    "items": [
     {
      "id": "l6",
@@ -109,74 +109,74 @@
   {
    "title": "Lesen · Teil 3: Anzeigen zuordnen",
    "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
-   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Gitarrenunterricht für Kinder und Erwachsene an der Musikschule Klang. Sie müssen keine Noten kennen, wir beginnen bei null. Einzel- oder Gruppenunterricht, nachmittags und abends. Die erste Stunde ist kostenlos, danach kostet die Stunde 18 €. Informationen unter Tel. 0241 112233.</p><p><b>b</b>&nbsp; Möbel günstig! Sofa, Tisch, 2 Betten, gebraucht, nur heute und morgen abzuholen. Preise Verhandlungssache. Tel. 0151 8888. Die Möbel sind gut erhalten und stammen aus einem Nichtraucherhaushalt. Abholung nur mit eigenem Transporter, keine Lieferung. Bitte melden Sie sich vorher telefonisch.</p><p><b>c</b>&nbsp; Frühstücksbuffet im Café Lena: jeden Sonntag von 9 bis 13 Uhr. Brötchen, Käse, Wurst, Obst und frischer Kaffee, so viel Sie möchten. Der Preis beträgt 12 € pro Person. Kinder bis 6 Jahre essen gratis, für größere Kinder zahlen Sie 6 €. Tischreservierung unter Tel. 0241 998822.</p><p><b>d</b>&nbsp; Zimmer in Wohngemeinschaft: 14 m², möbliert, 320 Euro warm. Zwei Mitbewohner, beide berufstätig. Frei ab 1. des Monats. Katzen nicht erwünscht. Die Küche und ein großes Bad werden gemeinsam genutzt. Die Wohnung liegt im dritten Stock, nahe der Straßenbahn. Bitte nur Anrufe nach 18 Uhr.</p><p><b>e</b>&nbsp; Mieterverein Nordstadt: Beratung bei Streit mit dem Vermieter, Mieterhöhungen und Nebenkostenabrechnungen. Beitrag 7 Euro pro Monat. Unsere Juristen beraten Sie dienstags und donnerstags von 16 bis 19 Uhr. Die erste Beratung für neue Mitglieder ist kostenlos. Bitte bringen Sie alle Unterlagen mit.</p><p><b>f</b>&nbsp; Studentenwohnheim: Einzelzimmer, 220 Euro warm, Internet inklusive. Nur für Studierende, Bewerbung online mit Immatrikulationsbescheinigung. Die Zimmer haben ein eigenes Bad, Gemeinschaftsküchen gibt es auf jedem Stockwerk. Die Bushaltestelle zur Uni ist direkt vor dem Haus. Kaution 200 Euro.</p><p><b>g</b>&nbsp; Putzhilfe gesucht! Wir sind eine vierköpfige Familie in Aachen-Nord und suchen eine zuverlässige Hilfe für unser Haus. Zweimal pro Woche, jeweils drei Stunden am Vormittag. Wir zahlen 12 € pro Stunde. Putzmittel sind vorhanden. Bitte melden Sie sich unter Tel. 0170 998811.</p><p><b>h</b>&nbsp; Elternabend zum Thema Medien: Wie viel Handy ist gut für Kinder? Eine Medienpädagogin gibt Tipps für den Alltag und beantwortet Ihre Fragen. Wir laden alle Eltern herzlich ein. Dienstag, 19 Uhr, Grundschule am Park, Raum 3. Der Eintritt ist frei, eine Anmeldung ist nicht nötig.</p><p><b>i</b>&nbsp; Fahrgemeinschaft Aachen–Köln: Ich fahre jeden Morgen um 7 Uhr von Aachen nach Köln und am Nachmittag gegen 17 Uhr zurück. Im Auto sind noch drei Plätze frei. Wer mitfahren möchte, zahlt nur 5 € pro Fahrt und spart so Geld und Nerven. Tel. 0160 556677</p><p><b>j</b>&nbsp; Verkaufe wegen Umzug ein gut erhaltenes Sofa: grau, 3-Sitzer, drei Jahre alt, aus einem Nichtraucherhaushalt. Der Preis beträgt nur 120 €. Das Sofa kann nicht geliefert werden, es ist nur Abholung möglich, am besten abends nach 18 Uhr. Tel. 0152 667788</p><p><b>k</b>&nbsp; Wir reparieren Ihr Handy in 30 Minuten! Display kaputt, Akku leer oder Wasserschaden? Kommen Sie einfach vorbei, ein Termin ist nicht nötig. Geöffnet Mo–Fr 10–18 Uhr, auch in der Mittagszeit. Handy-Doktor, Hauptstraße 5, direkt neben der Bäckerei.</p><p><b>l</b>&nbsp; Umzugsservice Günther: Mit Fahrer, Möbelpacker und Transporter ab 180 Euro. Kostenlose Besichtigung vor Angebot. Auch am Wochenende. Wir verkaufen außerdem Kartons und Verpackungsmaterial. Unsere Mitarbeiter sind versichert. Bitte rufen Sie mindestens drei Tage vorher an.</p></div>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Tanzschule Rhythmus: Anfängerkurse für Paare, Standard und Latein, dienstags um 19.30 Uhr. Zehn Abende für 120 Euro pro Paar. Keine Vorkenntnisse nötig, bequeme Schuhe genügen. Zum Abschluss feiern wir einen Tanzabend mit Familien. Anmeldung: Tel. 0241 83 25 17.</p><p><b>b</b>&nbsp; Steuerberatung Kramer: Hilfe bei der Steuererklärung für Angestellte, Rentner und Studenten. Erstgespräch 30 Minuten kostenlos, danach ab 80 Euro. Sprechzeiten montags bis donnerstags von 14 bis 18 Uhr. Bringen Sie bitte Ihre Unterlagen mit. Tel. 0241 38 52 64.</p><p><b>c</b>&nbsp; Fahrradwerkstatt Speiche: Wir reparieren alle Marken, auch E-Bikes. Kleine Reparaturen sofort, Inspektion in zwei Tagen. Gebrauchte Räder ab 120 Euro mit Garantie. Montag bis Samstag von 9 bis 18 Uhr geöffnet. Tel. 0241 77 08 33, keine Anmeldung nötig.</p><p><b>d</b>&nbsp; Hausaufgabenhilfe im Jugendzentrum: Kostenlos für Schüler der Klassen 3 bis 8, montags und mittwochs von 15 bis 17 Uhr. Ehrenamtliche Helfer unterstützen bei Deutsch, Mathe und Englisch. Anmeldung bitte telefonisch unter 0241 48 76 31, bei Frau Wagner.</p><p><b>e</b>&nbsp; Schwimmbad Aquarius: Anfängerkurs für Erwachsene, 8 Termine am Samstagmorgen, 90 Euro. Auch Wassergymnastik für Senioren dienstags um 10 Uhr. Die Bademeister sprechen Deutsch und Englisch. Schwimmbrille bitte mitbringen. Anmeldung an der Kasse oder unter 0241 17 36 08.</p><p><b>f</b>&nbsp; Wohnung zu vermieten: 3 Zimmer, 78 qm, 2. Stock, Balkon, ruhige Lage. Miete 780 Euro warm, Kaution zwei Monatsmieten. Haustiere nach Absprache, Garage extra. Frei ab 1. Februar. Besichtigung nach Terminabsprache unter Tel. 0241 55 62 91.</p><p><b>g</b>&nbsp; Tierheim Aachen sucht Helfer: Gassigehen mit Hunden, Füttern und Spielen mit Katzen. Mindestens zwei Stunden pro Woche, ab 16 Jahren. Eine Einführung bekommen Sie bei uns. Kleine Aufwandsentschädigung möglich. Kommen Sie einfach vorbei, täglich von 10 bis 16 Uhr.</p><p><b>h</b>&nbsp; Musikschule Klangfarbe: Unterricht für Gitarre, Klavier und Geige, für Kinder und Erwachsene. Probestunde 15 Euro. Instrumente können gemietet werden. Wir bereiten auch auf Prüfungen und Auftritte vor. Termine nachmittags und abends. Tel. 0241 29 40 03.</p><p><b>i</b>&nbsp; Gartenservice Grün: Rasenmähen, Hecken schneiden und Beete pflegen. Wir arbeiten zuverlässig und mit eigenem Gerät, ab 30 Euro pro Stunde. Auch Baumpflege und Entsorgung von Grünschnitt. Kostenlose Besichtigung bei Ihnen. Tel. 0241 14 90 70, Herr Dietz.</p><p><b>j</b>&nbsp; Bäckerei Sonnenkorn: Frische Brötchen ab 6 Uhr, Sonntags bis 11 Uhr geöffnet. Bio-Brot aus dem Steinofen und Kuchen nach Bestellung für Geburtstage und Feiern. Frühstücksservice für Büros auf Anfrage. Bestellungen bis 16 Uhr am Vortag unter Tel. 0241 64 17 85.</p><p><b>k</b>&nbsp; Kindertheater am Dom: Jeden Sonntag um 15 Uhr ein neues Stück für Kinder von 4 bis 9 Jahren. Eintritt 6 Euro für Kinder, 9 Euro für Erwachsene. Nach der Vorstellung dürfen die Kinder die Schauspieler treffen. Karten an der Kasse oder unter Tel. 0241 20 31 40.</p><p><b>l</b>&nbsp; Chor Frohsinn sucht Männerstimmen! Wir singen Volkslieder und moderne Stücke, proben donnerstags von 19 bis 21 Uhr im Pfarrsaal. Noten und Probetermin gratis. Notenkenntnisse sind nicht nötig. Unsere nächsten Auftritte sind im Dezember. Info: Frau Albers, 0241 49 13 22.</p></div>",
    "items": [
     {
      "id": "l11",
-     "q": "Sie wollen für Ihr neues Zuhause günstig ein Sofa kaufen.",
+     "q": "Sie suchen einen Spanischkurs für Anfänger am Abend.",
      "letters": "abcdefghijklx",
-     "key": "b",
-     "why": "Passt zu Anzeige b."
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
     },
     {
      "id": "l12",
-     "q": "Sie möchten Gitarre spielen lernen.",
+     "q": "Sie möchten am Sonntagnachmittag mit Ihrer fünfjährigen Tochter etwas Kulturelles unternehmen.",
      "letters": "abcdefghijklx",
-     "key": "a",
-     "why": "Passt zu Anzeige a."
+     "key": "k",
+     "why": "Passt zu Anzeige k."
     },
     {
      "id": "l13",
-     "q": "Sie sind Student und suchen ein günstiges Zimmer mit Internet.",
-     "letters": "abcdefghijklx",
-     "key": "f",
-     "why": "Passt zu Anzeige f."
-    },
-    {
-     "id": "l14",
-     "q": "Sie haben eine Mieterhöhung erhalten und sind nicht sicher, ob sie erlaubt ist.",
+     "q": "Sie möchten gern lernen, wie man schwimmt, und können nur am Wochenende vormittags.",
      "letters": "abcdefghijklx",
      "key": "e",
      "why": "Passt zu Anzeige e."
     },
     {
+     "id": "l14",
+     "q": "Sie sind 17 Jahre alt, mögen Tiere und suchen ein Ehrenamt, bei dem Sie draußen sein können.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    },
+    {
      "id": "l15",
-     "q": "Sie wollen am Sonntag mit Ihrem 4-jährigen Kind frühstücken gehen.",
+     "q": "Ihr E-Bike funktioniert nicht mehr, und Sie brauchen es dringend für die Arbeit. Sie möchten nicht vorher anrufen.",
      "letters": "abcdefghijklx",
      "key": "c",
      "why": "Passt zu Anzeige c."
     },
     {
      "id": "l16",
-     "q": "Ihr Handy ist kaputt, und Sie haben nur mittags Zeit.",
+     "q": "Sie und Ihr Mann möchten vor der Hochzeit Ihrer Tochter tanzen lernen und haben noch nie getanzt.",
      "letters": "abcdefghijklx",
-     "key": "k",
-     "why": "Passt zu Anzeige k."
+     "key": "a",
+     "why": "Passt zu Anzeige a."
     },
     {
      "id": "l17",
-     "q": "Sie ziehen am Wochenende um und brauchen Hilfe beim Transport der Möbel.",
+     "q": "Sie haben für Ihr Büro einen Kaffeekränzchen-Tag geplant und möchten Kuchen für zwanzig Personen bestellen.",
      "letters": "abcdefghijklx",
-     "key": "l",
-     "why": "Passt zu Anzeige l."
+     "key": "j",
+     "why": "Passt zu Anzeige j."
     },
     {
      "id": "l18",
-     "q": "Sie suchen eine 2-Zimmer-Wohnung im Stadtzentrum für sich allein.",
+     "q": "Sie brauchen jemanden, der Ihre Katze betreut, während Sie zwei Wochen verreisen.",
      "letters": "abcdefghijklx",
      "key": "x",
      "why": "Keine Anzeige passt → x."
     },
     {
      "id": "l19",
-     "q": "Sie suchen ein Fahrrad für Ihre Tochter.",
+     "q": "Sie singen gern, sind ein Mann und haben nie Noten gelernt. Sie möchten das einmal ausprobieren, ohne zu zahlen.",
      "letters": "abcdefghijklx",
-     "key": "x",
-     "why": "Keine Anzeige passt → x."
+     "key": "l",
+     "why": "Passt zu Anzeige l."
     },
     {
      "id": "l20",
-     "q": "Sie fahren jeden Tag nach Köln zur Arbeit und möchten Geld sparen.",
+     "q": "Ihr Garten ist zu groß geworden, und Sie haben nicht mehr die Kraft, die Hecke zu schneiden. Sie möchten, dass jemand zu Ihnen kommt und Ihnen ein Angebot macht.",
      "letters": "abcdefghijklx",
      "key": "i",
      "why": "Passt zu Anzeige i."
@@ -186,7 +186,7 @@
   {
    "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
    "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
-   "left": "<div class=\"text\"><p>Liebe Frau Weber,</p><p>ich schreibe Ihnen, (21) ich Ihnen eine Bitte habe. Ich wohne seit drei Monaten im Haus und habe Ihre Familie schon im Treppenhaus (22). Ich wollte mich eigentlich schon früher (23), aber ich hatte viel zu tun. Am Samstag möchte ich meine Freunde (24) einer kleinen Feier einladen. Es werden etwa zehn Personen (25), und es kann ein bisschen lauter werden. Ich verspreche, dass um 22 Uhr (26) ist. Wenn Sie möchten, können Sie gern (27) uns feiern. Sollte die Musik zu laut sein, sagen Sie mir (28) Bescheid. Ich (29) dann sofort leiser machen. Ich freue mich, (30) bald besser kennenzulernen.</p><p>Freundliche Grüße<br>Paul Lehmann</p></div>",
+   "left": "<div class=\"text\"><p>Liebe Frau Weber,</p><p>ich schreibe Ihnen, (21) ich Ihnen eine Bitte habe. Ich wohne seit drei Monaten im Haus und habe Ihre Familie schon im Treppenhaus (22). Ich wollte mich eigentlich schon früher (23), aber ich hatte viel zu tun. Am Samstag möchte ich meine Freunde (24) einer kleinen Feier einladen. Es werden etwa zehn Personen (25), und es kann ein bisschen lauter werden. Ich verspreche, dass um 22 Uhr (26) ist. Wenn Sie möchten, können Sie gern (27) uns feiern. Sollte die Musik zu laut sein, sagen Sie mir (28) Bescheid. Ich (29) dann sofort leiser machen. Wenn Sie Fragen haben oder etwas stört, klingeln Sie bitte gern bei mir, denn ich bin meistens zu Hause und freue mich, wenn wir uns ein wenig kennenlernen und alles in Ruhe besprechen können. Ich freue mich, (30) bald besser kennenzulernen.</p><p>Freundliche Grüße<br>Paul Lehmann</p></div>",
    "items": [
     {
      "id": "s1",
@@ -303,7 +303,7 @@
   {
    "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
    "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
-   "left": "<div class=\"text\"><p>Sehr geehrter Herr Schubert,</p><p>ich schreibe Ihnen als (31) der Wohnung im ersten Stock. Seit etwa zwei Wochen gibt es im Haus ein Problem, das mich sehr (32). Jeden Abend nach 22 Uhr wird in der Wohnung über mir laut Musik (33) und gefeiert. Ich habe schon mit den Nachbarn (34), aber es hat sich nichts geändert. Deshalb bitte ich Sie, in dieser Sache zu (35). Ich arbeite früh am Morgen und brauche meinen (36). Außerdem sind meine Kinder noch (37) und wachen bei Lärm sofort auf. Laut Hausordnung gilt ab 22 Uhr (38). Ich hoffe, dass wir das Problem ohne (39) lösen können. Bitte melden Sie sich bei mir, damit wir einen (40) vereinbaren können.</p><p>Mit freundlichen Grüßen<br>Daniel Rossi</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> Nachtruhe &nbsp;·&nbsp; <b>b</b> stört &nbsp;·&nbsp; <b>c</b> gesprochen &nbsp;·&nbsp; <b>d</b> trotzdem &nbsp;·&nbsp; <b>e</b> Anwalt &nbsp;·&nbsp; <b>f</b> kaum &nbsp;·&nbsp; <b>g</b> Schlaf &nbsp;·&nbsp; <b>h</b> würde &nbsp;·&nbsp; <b>i</b> vermitteln &nbsp;·&nbsp; <b>j</b> Garten &nbsp;·&nbsp; <b>k</b> Termin &nbsp;·&nbsp; <b>l</b> damals &nbsp;·&nbsp; <b>m</b> Mieter &nbsp;·&nbsp; <b>n</b> gespielt &nbsp;·&nbsp; <b>o</b> klein</div>",
+   "left": "<div class=\"text\"><p>Sehr geehrter Herr Schubert,</p><p>ich schreibe Ihnen als (31) der Wohnung im ersten Stock. Seit etwa zwei Wochen gibt es im Haus ein Problem, das mich sehr (32). Jeden Abend nach 22 Uhr wird in der Wohnung über mir laut Musik (33) und gefeiert. Ich habe schon mit den Nachbarn (34), aber es hat sich nichts geändert. Deshalb bitte ich Sie, in dieser Sache zu (35). Ich arbeite früh am Morgen und brauche meinen (36). Außerdem sind meine Kinder noch (37) und wachen bei Lärm sofort auf. Laut Hausordnung gilt ab 22 Uhr (38). Ich hoffe, dass wir das Problem ohne (39) lösen können. Ich möchte betonen, dass ich normalerweise ein guter Nachbar bin und dass ich nur im äußersten Fall den Vermieter einschalte. Die Situation hat sich in den letzten Tagen jedoch verschlimmert, und ich mache mir Sorgen, dass meine Familie bald krank wird, wenn wir weiterhin so wenig Schlaf bekommen. Bitte melden Sie sich bei mir, damit wir einen (40) vereinbaren können.</p><p>Mit freundlichen Grüßen<br>Daniel Rossi</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> Nachtruhe &nbsp;·&nbsp; <b>b</b> stört &nbsp;·&nbsp; <b>c</b> gesprochen &nbsp;·&nbsp; <b>d</b> trotzdem &nbsp;·&nbsp; <b>e</b> Anwalt &nbsp;·&nbsp; <b>f</b> kaum &nbsp;·&nbsp; <b>g</b> Schlaf &nbsp;·&nbsp; <b>h</b> würde &nbsp;·&nbsp; <b>i</b> vermitteln &nbsp;·&nbsp; <b>j</b> Garten &nbsp;·&nbsp; <b>k</b> Termin &nbsp;·&nbsp; <b>l</b> damals &nbsp;·&nbsp; <b>m</b> Mieter &nbsp;·&nbsp; <b>n</b> gespielt &nbsp;·&nbsp; <b>o</b> klein</div>",
    "items": [
     {
      "id": "s11",
@@ -612,7 +612,7 @@
   },
   {
    "title": "Hören Teil 2 · Gute Nachbarschaft. Frau Lenz vom Mieterbund",
-   "html": "<div class=\"text\"><p>Frau Lenz, mit welchen Problemen kommen die Menschen zu Ihnen?</p><p>Mit Lärm, Müll, Rauchen auf dem Balkon und Streit um Parkplätze. Seltener geht es um die Frage, wer die Treppe putzen muss. Häufig ist es ein kleines Problem, das groß wird, weil niemand miteinander spricht.</p><p>Was ist der häufigste Streitpunkt?</p><p>Eindeutig Lärm. Besonders nachts und am Wochenende. Viele wissen gar nicht, dass es Ruhezeiten gibt. Andere finden, dass Kindergeräusche normal sind, und dem stimmt auch das Gesetz meistens zu.</p><p>Wann gelten die Ruhezeiten genau?</p><p>Das steht in der Hausordnung. Meistens von 22 bis 6 Uhr und mittags von 13 bis 15 Uhr. Sonntags gilt den ganzen Tag Ruhe. Bei Feiern sollte man die Nachbarn vorher informieren und um Verständnis bitten.</p><p>Darf man grillen?</p><p>Das hängt vom Haus ab. Meist ist es auf dem Balkon nur mit Elektrogrills erlaubt. Im Garten darf man grillen, wenn die Hausordnung das erlaubt. Bei starkem Rauch haben die Nachbarn das Recht, sich zu beschweren.</p><p>Was rät der Mieterbund bei Streit?</p><p>Zuerst ein ruhiges Gespräch. Wenn das nicht hilft, ein freundlicher Brief. Danach kann man den Vermieter einschalten. Wichtig ist immer, ruhig zu bleiben und nicht zu schreien.</p><p>Wann sollte man einen Anwalt nehmen?</p><p>Erst wenn es sehr ernst wird, zum Beispiel bei einer Kündigung. Sonst reicht oft ein Gespräch oder eine Beratung bei uns. Eine Mitgliedschaft kostet etwa achtzig Euro im Jahr.</p><p>Was ist mit Haustieren?</p><p>Hunde und Katzen dürfen in der Regel gehalten werden, wenn der Mietvertrag nichts anderes sagt. Wer einen Hund hat, sollte darauf achten, dass er nicht dauernd bellt. Große Tiere müssen oft genehmigt werden.</p><p>Was kann man gegen Einsamkeit im Haus tun?</p><p>Zum Beispiel einen Hausflurkaffee organisieren, einen Tauschschrank im Keller einrichten oder gemeinsam den Hof bepflanzen. Wer den ersten Schritt macht, wird oft überrascht, wie viele mitmachen.</p><p>Wie wichtig sind kleine Gesten?</p><p>Sehr wichtig. Einen Gruß, ein Dankeschön, ein Zettel, wenn man eine Party plant. Das kostet nichts und schafft Vertrauen. Wer das tut, bekommt im Konfliktfall viel eher Verständnis.</p><p>Was machen Sie, wenn jemand ständig Probleme macht?</p><p>Dann dokumentieren wir die Vorfälle, zum Beispiel mit einem Lärmprotokoll. Damit kann der Vermieter handeln. Als letzte Konsequenz kann es zu einer Abmahnung oder sogar zur Kündigung kommen.</p><p>Haben Sie noch einen Tipp?</p><p>Sprechen Sie mit Ihren Nachbarn, bevor ein Problem entsteht. Stellen Sie sich beim Einzug vor und fragen Sie, ob es Regeln gibt, die man beachten soll.</p><p>Vielen Dank, Frau Lenz.</p><p>Gern geschehen.</p></div>"
+   "html": "<div class=\"text\"><p>Frau Lenz, mit welchen Problemen kommen die Menschen zu Ihnen?</p><p>Mit Lärm, Müll, Rauchen auf dem Balkon und Streit um Parkplätze. Seltener geht es um die Frage, wer die Treppe putzen muss. Häufig ist es ein kleines Problem, das groß wird, weil niemand miteinander spricht.</p><p>Was ist der häufigste Streitpunkt?</p><p>Eindeutig Lärm. Besonders nachts und am Wochenende. Viele wissen gar nicht, dass es Ruhezeiten gibt. Andere finden, dass Kindergeräusche normal sind, und dem stimmt auch das Gesetz meistens zu.</p><p>Wann gelten die Ruhezeiten genau?</p><p>Das steht in der Hausordnung. Meistens von 22 bis 6 Uhr und mittags von 13 bis 15 Uhr. Sonntags gilt den ganzen Tag Ruhe. Bei Feiern sollte man die Nachbarn vorher informieren und um Verständnis bitten.</p><p>Darf man grillen?</p><p>Das hängt vom Haus ab. Meist ist es auf dem Balkon nur mit Elektrogrills erlaubt. Im Garten darf man grillen, wenn die Hausordnung das erlaubt. Bei starkem Rauch haben die Nachbarn das Recht, sich zu beschweren.</p><p>Was rät der Mieterbund bei Streit?</p><p>Zuerst ein ruhiges Gespräch. Wenn das nicht hilft, ein freundlicher Brief. Danach kann man den Vermieter einschalten. Wichtig ist immer, ruhig zu bleiben und nicht zu schreien.</p><p>Wann sollte man einen Anwalt nehmen?</p><p>Erst wenn es sehr ernst wird, zum Beispiel bei einer Kündigung. Sonst reicht oft ein Gespräch oder eine Beratung bei uns. Eine Mitgliedschaft kostet etwa achtzig Euro im Jahr.</p><p>Was ist mit Haustieren?</p><p>Hunde und Katzen dürfen in der Regel gehalten werden, wenn der Mietvertrag nichts anderes sagt. Wer einen Hund hat, sollte darauf achten, dass er nicht dauernd bellt. Große Tiere müssen oft genehmigt werden.</p><p>Was kann man gegen Einsamkeit im Haus tun?</p><p>Zum Beispiel einen Hausflurkaffee organisieren, einen Tauschschrank im Keller einrichten oder gemeinsam den Hof bepflanzen. Wer den ersten Schritt macht, wird oft überrascht, wie viele mitmachen.</p><p>Wie wichtig sind kleine Gesten?</p><p>Sehr wichtig. Einen Gruß, ein Dankeschön, ein Zettel, wenn man eine Party plant. Das kostet nichts und schafft Vertrauen. Wer das tut, bekommt im Konfliktfall viel eher Verständnis.</p><p>Was machen Sie, wenn jemand ständig Probleme macht?</p><p>Dann dokumentieren wir die Vorfälle, zum Beispiel mit einem Lärmprotokoll. Damit kann der Vermieter handeln. Als letzte Konsequenz kann es zu einer Abmahnung oder sogar zur Kündigung kommen.</p><p>Haben Sie noch einen Tipp?</p><p>Sprechen Sie mit Ihren Nachbarn, bevor ein Problem entsteht. Stellen Sie sich beim Einzug vor und fragen Sie, ob es Regeln gibt, die man beachten soll.</p><p>Was ist das Recht auf Ruhe in der Wohnung?</p><p>Jeder Mieter hat Anspruch darauf, dass er in seiner Wohnung nicht dauerhaft durch Lärm gestört wird. Das gilt besonders nachts und an Sonn- und Feiertagen. Zimmerlautstärke ist erlaubt, aber laute Musik oder Partys müssen rechtzeitig beendet werden.</p><p>Dürfen Kinder in der Wohnung laut sein?</p><p>Ja, das ist normal. Kindergeräusche gelten rechtlich nicht als Lärm im üblichen Sinn. Natürlich sollten Eltern darauf achten, dass die Kinder nachts und in der Mittagsruhe nicht stundenlang toben. Nachbarn sollten hier mehr Geduld haben, als sie bei Erwachsenen hätten.</p><p>Was tun, wenn der Nachbar gar nicht reagiert?</p><p>Dann ist ein Lärmprotokoll der nächste Schritt. Man notiert drei bis vier Wochen lang, wann und wie lange der Lärm stattfand. Mit diesem Protokoll geht man zum Vermieter oder zur Hausverwaltung, die den Nachbarn schriftlich abmahnen können.</p><p>Vielen Dank, Frau Lenz.</p><p>Gern geschehen.</p></div>"
   },
   {
    "title": "Hören Teil 3",
@@ -865,6 +865,42 @@
   },
   {
    "v": "de-DE-KillianNeural",
+   "t": "Was ist das Recht auf Ruhe in der Wohnung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Jeder Mieter hat Anspruch darauf, dass er in seiner Wohnung nicht dauerhaft durch Lärm gestört wird. Das gilt besonders nachts und an Sonn- und Feiertagen. Zimmerlautstärke ist erlaubt, aber laute Musik oder Partys müssen rechtzeitig beendet werden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Dürfen Kinder in der Wohnung laut sein?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, das ist normal. Kindergeräusche gelten rechtlich nicht als Lärm im üblichen Sinn. Natürlich sollten Eltern darauf achten, dass die Kinder nachts und in der Mittagsruhe nicht stundenlang toben. Nachbarn sollten hier mehr Geduld haben, als sie bei Erwachsenen hätten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was tun, wenn der Nachbar gar nicht reagiert?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dann ist ein Lärmprotokoll der nächste Schritt. Man notiert drei bis vier Wochen lang, wann und wie lange der Lärm stattfand. Mit diesem Protokoll geht man zum Vermieter oder zur Hausverwaltung, die den Nachbarn schriftlich abmahnen können.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
    "t": "Vielen Dank, Frau Lenz.",
    "p": 0.6,
    "r": "-8%"
@@ -1010,6 +1046,42 @@
   {
    "v": "de-DE-KatjaNeural",
    "t": "Sprechen Sie mit Ihren Nachbarn, bevor ein Problem entsteht. Stellen Sie sich beim Einzug vor und fragen Sie, ob es Regeln gibt, die man beachten soll.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist das Recht auf Ruhe in der Wohnung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Jeder Mieter hat Anspruch darauf, dass er in seiner Wohnung nicht dauerhaft durch Lärm gestört wird. Das gilt besonders nachts und an Sonn- und Feiertagen. Zimmerlautstärke ist erlaubt, aber laute Musik oder Partys müssen rechtzeitig beendet werden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Dürfen Kinder in der Wohnung laut sein?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, das ist normal. Kindergeräusche gelten rechtlich nicht als Lärm im üblichen Sinn. Natürlich sollten Eltern darauf achten, dass die Kinder nachts und in der Mittagsruhe nicht stundenlang toben. Nachbarn sollten hier mehr Geduld haben, als sie bei Erwachsenen hätten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was tun, wenn der Nachbar gar nicht reagiert?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dann ist ein Lärmprotokoll der nächste Schritt. Man notiert drei bis vier Wochen lang, wann und wie lange der Lärm stattfand. Mit diesem Protokoll geht man zum Vermieter oder zur Hausverwaltung, die den Nachbarn schriftlich abmahnen können.",
    "p": 0.6,
    "r": "-8%"
   },
