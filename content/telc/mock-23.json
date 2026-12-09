@@ -1,0 +1,1179 @@
+{
+ "n": 23,
+ "theme": "Gärten und Pflanzen",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Information für Bewerber · Stellenangebot Pflegehelfer Wir suchen zum 1. Juni Pflegehelfer in Voll- und Teilzeit. Sie brauchen keine abgeschlossene Ausbildung, aber Erfahrung in der Betreuung von Menschen ist von Vorteil. Wir bieten Ihnen ein Gehalt nach Tarif, 30 Tage Urlaub und die Möglichkeit, sich zur Pflegefachkraft weiterzubilden.</p><p><b>2</b>&nbsp; Fitness Plus · Information für Mitglieder Liebe Mitglieder, vom 3. bis zum 14. März bleibt der Saunabereich wegen Renovierung geschlossen. Das Training an den Geräten ist weiterhin zu den gewohnten Zeiten möglich. Als Ausgleich erhalten alle Mitglieder einen Gutschein für ein kostenloses Getränk an unserer Bar. Eine Beitragsminderung ist nicht vorgesehen. Die neue Sauna ist ab dem 15.</p><p><b>3</b>&nbsp; Einladung zum Sommerfest des Sportvereins Liebe Mitglieder, am 21. Juni feiern wir auf dem Vereinsgelände unser Sommerfest. Ab 14 Uhr gibt es ein Turnier für Kinder und Jugendliche, am Abend spielt eine Band. Bitte melden Sie sich bis zum 10. Juni im Vereinsbüro an, damit wir genug Essen vorbereiten können. Kuchenspenden sind willkommen.</p><p><b>4</b>&nbsp; Hinweis der Stadtwerke: Schwimmbad Das Freibad öffnet am 1. Mai. In diesem Jahr gelten neue Eintrittspreise: Erwachsene zahlen 4 Euro, Kinder bis 14 Jahre 2 Euro. Wer die Saisonkarte kauft, bekommt sie bis zum 15. April mit zwanzig Prozent Rabatt. Bei Gewitter muss das Wasser sofort verlassen werden. Hunde sind im Freibad nicht erlaubt, Fahrräder können vor dem Eingang abgestellt werden.</p><p><b>5</b>&nbsp; Restaurant Zur Linde · Mitteilung an unsere Gäste Liebe Gäste, wegen Renovierungsarbeiten bleibt unser Restaurant vom 15. bis zum 28. Februar geschlossen. Ab dem 1. März begrüßen wir Sie in neu gestalteten Räumen. Gutscheine, die vor dem 15. Februar gekauft wurden, behalten ihre Gültigkeit und können bis Ende des Jahres eingelöst werden. Reservierungen für März nehmen wir ab dem 20.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Neue Preise im Freibad<br><b>b</b>&nbsp; Saunabereich zeitweise zu<br><b>c</b>&nbsp; Freibad öffnet früher<br><b>d</b>&nbsp; Stelle ohne Ausbildung möglich<br><b>e</b>&nbsp; Fitnessstudio zieht um<br><b>f</b>&nbsp; Gutscheine nicht mehr gültig<br><b>g</b>&nbsp; Restaurant macht eine Pause<br><b>h</b>&nbsp; Neue Mitarbeiter im Restaurant<br><b>i</b>&nbsp; Feier mit Spielen und Musik<br><b>j</b>&nbsp; Turnier fällt aus</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "d",
+     "why": "Passt zu „Stelle ohne Ausbildung möglich“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "b",
+     "why": "Passt zu „Saunabereich zeitweise zu“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "i",
+     "why": "Passt zu „Feier mit Spielen und Musik“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "a",
+     "why": "Passt zu „Neue Preise im Freibad“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "g",
+     "why": "Passt zu „Restaurant macht eine Pause“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Gemüse mitten in der Stadt</p><p>Auf einer früheren Brachfläche hinter dem Bahnhof wachsen heute Tomaten, Bohnen und Kürbisse. Der „Gemeinschaftsgarten Südwiese“ wurde vor drei Jahren von einer Gruppe Nachbarn gegründet. Heute gehören etwa sechzig Familien dazu, und die Warteliste ist lang.</p><p>Jede Familie bekommt ein Beet von vier Quadratmetern und zahlt dafür zwanzig Euro im Jahr. Dazu gibt es einen Gemeinschaftsbereich mit Werkzeug, einem Wassertank und ein paar Bänken. Die Pflege dieser Flächen teilen sich alle: Jeder muss im Jahr acht Stunden mithelfen, zum Beispiel beim Rasenmähen oder bei der Kompostpflege.</p><p>Die Gründerin, Sabine Roth, 52, arbeitet im Büro und hatte nie einen Garten. „Ich wollte wissen, wie Gemüse wächst“, erzählt sie. „Am Anfang ist mir fast alles eingegangen. Dann haben mir die älteren Gärtner geholfen.“ Besonders stolz ist sie auf die Kartoffeln, die im letzten Herbst fast fünfzig Kilo ergaben.</p><p>Im Garten wird nur ohne chemische Mittel gearbeitet. Gegen Schnecken helfen Kaffeesatz und Eierschalen, gegen Blattläuse Marienkäfer. Für Kinder gibt es eine kleine Insektenwiese, auf der jedes Jahr neue Bienenarten gezählt werden. Im Frühjahr kommt eine Schulklasse und lernt, wie man Samen sät.</p><p>Jeden dritten Samstag im Monat ist der Garten für Besucher geöffnet. Dann gibt es Kaffee, Kuchen und Pflanzen zum Mitnehmen. Mit den Einnahmen werden Saatgut und neue Werkzeuge bezahlt. Der Eintritt ist frei, und für Fragen stehen immer ein paar Gärtner bereit.</p><p>Im nächsten Jahr will der Verein ein zweites Grundstück pachten. Die Stadt hat ihre Unterstützung zugesagt, die Verhandlungen laufen aber noch. Wer sich für ein Beet interessiert, kann sich auf die Warteliste setzen lassen. Die Wartezeit beträgt zurzeit etwa ein Jahr.</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Wann wurde der Gemeinschaftsgarten gegründet?",
+     "opts": [
+      "Vor zwölf Jahren.",
+      "Im letzten Herbst.",
+      "Vor drei Jahren."
+     ],
+     "key": "c",
+     "why": "Er wurde von Nachbarn gegründet."
+    },
+    {
+     "id": "l7",
+     "q": "Was bekommt jede Familie?",
+     "opts": [
+      "Ein Beet von vier Quadratmetern.",
+      "Einen eigenen Garten von hundert Quadratmetern.",
+      "Gemüse vom Verein."
+     ],
+     "key": "a",
+     "why": "Dafür zahlt sie zwanzig Euro im Jahr."
+    },
+    {
+     "id": "l8",
+     "q": "Wie ging es Sabine Roth am Anfang?",
+     "opts": [
+      "Sie kannte sich schon gut aus.",
+      "Fast alle Pflanzen sind eingegangen, dann halfen ihr ältere Gärtner.",
+      "Sie hatte sofort eine große Ernte."
+     ],
+     "key": "b",
+     "why": "Sie arbeitet im Büro und hatte nie einen Garten."
+    },
+    {
+     "id": "l9",
+     "q": "Was gilt für den Garten?",
+     "opts": [
+      "Besucher dürfen nie hinein.",
+      "Es werden keine chemischen Mittel benutzt.",
+      "Man benutzt viele chemische Mittel."
+     ],
+     "key": "b",
+     "why": "Gegen Schnecken helfen Kaffeesatz und Eierschalen."
+    },
+    {
+     "id": "l10",
+     "q": "Was plant der Verein für das nächste Jahr?",
+     "opts": [
+      "Er will den Garten schließen.",
+      "Er möchte ein zweites Grundstück pachten.",
+      "Er möchte die Beete verkleinern."
+     ],
+     "key": "b",
+     "why": "Die Stadt hat Unterstützung zugesagt."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Schlüsseldienst Schnell: Tag und Nacht für Sie da! Festpreis ab 69 Euro, kein Aufpreis am Wochenende. Wir öffnen Türen schnell und ohne Beschädigung. Auch Schlösser tauschen wir sofort aus. Zahlung bar oder mit Karte.</p><p><b>b</b>&nbsp; Rechtsanwältin Dr. Schulz: Verkehrsrecht, Schadensersatz bei Unfällen, kostenlose Erstberatung. Frau Dr. Schulz ist seit zwanzig Jahren in der Stadt tätig. Termine nach telefonischer Vereinbarung. Parkplätze direkt vor der Kanzlei. Die Kanzlei liegt im Zentrum und ist barrierefrei.</p><p><b>c</b>&nbsp; Fahrradwerkstatt Speiche: Reparatur und Sicherheits-Check, Schloss-Beratung, Fahrradcodierung kostenlos. Wir montieren auch neue Fahrradschlösser und Lichtanlagen. Termine nach Vereinbarung, kleine Reparaturen sofort. Geöffnet dienstags bis samstags. Unsere Werkstatt ist in der Innenstadt und liegt direkt an der Straßenbahnhaltestelle.</p><p><b>d</b>&nbsp; Möbel Outlet: Ausstellungsstücke mit bis zu 50 Prozent Rabatt. Abholung selbst, Lieferung nach Aufpreis. Alle Möbel können vor Ort angesehen werden. Zahlung bar oder mit Karte. Montags geschlossen. Die Anfahrt ist mit der Buslinie 5 möglich, und Parkplätze sind vor dem Haus vorhanden.</p><p><b>e</b>&nbsp; Optiker Klar: Brillen ab 49 Euro, Sehtest kostenlos, Kontaktlinsen im Abo. Unser Team berät Sie gern bei der Auswahl Ihrer neuen Brille. Termine für Sehtests können Sie auch online buchen. Gläser sind innerhalb von drei Tagen fertig.</p><p><b>f</b>&nbsp; Kinderkleiderbasar der Grundschule: Samstag 10 bis 13 Uhr in der Turnhalle. Es gibt auch Spielzeug, Bücher und Babyausstattung. Für Kaffee und Kuchen ist gesorgt. Der Erlös geht an die Schulbibliothek. Wer Kleidung verkaufen möchte, kann sich bis Mittwoch im Sekretariat melden.</p><p><b>g</b>&nbsp; Erste-Hilfe-Kurs für alle: Samstag 9 bis 17 Uhr, Rotes Kreuz, 45 Euro. Anmeldung online oder telefonisch. Die Kurse sind für Anfänger und Fortgeschrittene geeignet. Bitte bringen Sie bequeme Kleidung und etwas zu trinken mit. Teilnahmebescheinigung inklusive.</p><p><b>h</b>&nbsp; Elektro-Fachmarkt Technik: Fernseher, Waschmaschinen, Handys. Beratung auch am Samstag, kostenlose Lieferung ab 150 Euro. Wir nehmen Ihr altes Gerät kostenlos mit. Auf alle Geräte geben wir zwei Jahre Garantie. Parkplätze direkt am Haus.</p><p><b>i</b>&nbsp; Wochenmarkt Südstadt: Frisches Obst und Gemüse direkt vom Bauern. Mittwoch und Samstag, 7 bis 13 Uhr. Auch Käse, Eier und Blumen sind im Angebot. Parkplätze finden Sie am Stadion. Bei Regen findet der Markt wie gewohnt statt.</p><p><b>j</b>&nbsp; Bio-Supermarkt Natur: Regionale Produkte, unverpackt einkaufen. Eigene Behälter bitte mitbringen. Wir haben auch ein Café mit Frühstück bis elf Uhr. Mitarbeiter beraten Sie gern. Täglich geöffnet von acht bis zwanzig Uhr. Auch Eier, Käse und Brot kommen von Höfen aus der Umgebung.</p><p><b>k</b>&nbsp; Buchhandlung Seitenweise: Bücher, Hörbücher, Zeitschriften. Bestellung bis 17 Uhr, am nächsten Tag abholbereit. Lesungen für Kinder finden jeden ersten Samstag im Monat statt. Wir bestellen auch Bücher aus dem Ausland. Bei uns finden Sie außerdem Spiele und Schreibwaren.</p><p><b>l</b>&nbsp; Secondhand-Laden Wiederkehr: Gut erhaltene Kleidung für die ganze Familie. Annahme nur dienstags. Wir nehmen nur saubere und gut erhaltene Stücke an. Für Ihre Kleidung erhalten Sie Gutscheine. Geöffnet von zehn bis sechzehn Uhr.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Sie wollen Ihr Fahrrad besser gegen Diebstahl schützen.",
+     "letters": "abcdefghijklx",
+     "key": "c",
+     "why": "Passt zu Anzeige c."
+    },
+    {
+     "id": "l12",
+     "q": "Sie brauchen dringend eine neue Waschmaschine und möchten sie geliefert bekommen.",
+     "letters": "abcdefghijklx",
+     "key": "h",
+     "why": "Passt zu Anzeige h."
+    },
+    {
+     "id": "l13",
+     "q": "Sie suchen gebrauchte Kinderkleidung.",
+     "letters": "abcdefghijklx",
+     "key": "f",
+     "why": "Passt zu Anzeige f."
+    },
+    {
+     "id": "l14",
+     "q": "Sie möchten einen gebrauchten Wintermantel für Ihre Familie.",
+     "letters": "abcdefghijklx",
+     "key": "l",
+     "why": "Passt zu Anzeige l."
+    },
+    {
+     "id": "l15",
+     "q": "Sie suchen einen Friseur.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l16",
+     "q": "Sie möchten lernen, wie man bei einem Notfall Erste Hilfe leistet.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    },
+    {
+     "id": "l17",
+     "q": "Sie suchen einen billigen Küchentisch und können ihn selbst abholen.",
+     "letters": "abcdefghijklx",
+     "key": "d",
+     "why": "Passt zu Anzeige d."
+    },
+    {
+     "id": "l18",
+     "q": "Sie haben sich ausgesperrt und kommen nicht mehr in Ihre Wohnung.",
+     "letters": "abcdefghijklx",
+     "key": "a",
+     "why": "Passt zu Anzeige a."
+    },
+    {
+     "id": "l19",
+     "q": "Sie wollen Ihr Gemüse ohne Plastikverpackung kaufen.",
+     "letters": "abcdefghijklx",
+     "key": "j",
+     "why": "Passt zu Anzeige j."
+    },
+    {
+     "id": "l20",
+     "q": "Sie hatten einen Unfall und möchten rechtliche Beratung.",
+     "letters": "abcdefghijklx",
+     "key": "b",
+     "why": "Passt zu Anzeige b."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Liebe Anja,</p><p>danke für deine Karte aus dem Urlaub! Bei uns gibt es auch Neuigkeiten: Wir haben endlich einen kleinen Garten gepachtet, (21) direkt hinter dem Haus liegt. Am Wochenende haben wir die ersten Beete (22). Mein Mann baut Tomaten an, (23) ich lieber Blumen pflanze. Leider haben wir noch keine Erfahrung, (24) lesen wir viel im Internet. Gestern hat uns ein Nachbar (25), der schon seit Jahren einen Garten hat. Er hat uns (26), wie man Samen richtig sät. Zum Dank haben wir ihn (27) Abendessen eingeladen. Wenn das Wetter gut bleibt, (28) wir bald das erste Gemüse ernten. Du kannst uns gern (29), wenn du wieder zu Hause bist. Ich freue mich schon (30)!</p><p>Viele Grüße<br>Lena</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "der",
+      "das",
+      "die"
+     ],
+     "key": "a",
+     "why": "Relativpronomen maskulin, Nominativ"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "anlegte",
+      "anlegen",
+      "angelegt"
+     ],
+     "key": "c",
+     "why": "Perfekt: haben angelegt"
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "während",
+      "bevor",
+      "obwohl"
+     ],
+     "key": "a",
+     "why": "Gegensatz"
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "dass",
+      "weil",
+      "deshalb"
+     ],
+     "key": "c",
+     "why": "Folge"
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "helfen",
+      "hilft",
+      "geholfen"
+     ],
+     "key": "c",
+     "why": "Perfekt: hat geholfen"
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "gezeigt",
+      "zeigen",
+      "zeigt"
+     ],
+     "key": "a",
+     "why": "Perfekt: hat gezeigt"
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "zur",
+      "zu",
+      "zum"
+     ],
+     "key": "c",
+     "why": "einladen zu + Dativ: zum Abendessen"
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "konnte",
+      "können",
+      "kann"
+     ],
+     "key": "b",
+     "why": "Modalverb, wir können"
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "besuchst",
+      "besuchen",
+      "besuchte"
+     ],
+     "key": "b",
+     "why": "Infinitiv nach Modalverb"
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "darauf",
+      "davon",
+      "dafür"
+     ],
+     "key": "a",
+     "why": "sich freuen auf"
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrter Herr Schmidt,</p><p>ich habe in Ihrer Anzeige gelesen, dass Sie einen Gärtner für Ihr Grundstück (31). Ich möchte mich gern dafür (32). Ich habe zwei Jahre lang in einer Gärtnerei gearbeitet und kenne mich mit Gemüse und Blumen (33). Zurzeit arbeite ich in einem Büro, aber das Arbeiten im Freien (34) mir sehr. Ich könnte jeden Samstag bei Ihnen (35) und im Sommer auch an einem Nachmittag in der Woche. Mein Deutsch ist gut, und ich bin (36) und pünktlich. Meinen Lebenslauf habe ich Ihnen im (37) geschickt. Ich würde mich freuen, wenn wir einen (38) für ein Gespräch finden könnten. Sie erreichen mich am besten (39) unter der Nummer in meinem Lebenslauf. Vielen Dank (40) für Ihre Mühe.</p><p>Mit freundlichen Grüßen<br>Daniel Wagner</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> bewerben &nbsp;·&nbsp; <b>b</b> fehlt &nbsp;·&nbsp; <b>c</b> arbeiten &nbsp;·&nbsp; <b>d</b> aus &nbsp;·&nbsp; <b>e</b> zuverlässig &nbsp;·&nbsp; <b>f</b> wegen &nbsp;·&nbsp; <b>g</b> Baum &nbsp;·&nbsp; <b>h</b> Anhang &nbsp;·&nbsp; <b>i</b> suchen &nbsp;·&nbsp; <b>j</b> hätte &nbsp;·&nbsp; <b>k</b> im Voraus &nbsp;·&nbsp; <b>l</b> telefonisch &nbsp;·&nbsp; <b>m</b> schnell &nbsp;·&nbsp; <b>n</b> trotz &nbsp;·&nbsp; <b>o</b> Termin</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "i",
+     "why": "Verb im Präsens"
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "a",
+     "why": "sich bewerben"
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "d",
+     "why": "sich auskennen mit"
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "b",
+     "why": "Verb"
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "c",
+     "why": "Infinitiv nach Modalverb"
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "e",
+     "why": "Adjektiv"
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "h",
+     "why": "Nomen"
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "o",
+     "why": "Nomen"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "l",
+     "why": "Adverb"
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "k",
+     "why": "im Voraus"
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Diese Person möchte die Branche wechseln.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h2",
+     "q": "Diese Person schwimmt am liebsten im Hallenbad.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h3",
+     "q": "Diese Person trifft beim Sport regelmäßig Freunde.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person schwimmt am liebsten im Hallenbad.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h5",
+     "q": "Diese Person verzichtet aus ethischen Gründen auf Fleisch.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Der Garten liegt hinter dem Bahnhof.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "Es machen etwa zwanzig Familien mit.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es sind sechzig Familien."
+    },
+    {
+     "id": "h8",
+     "q": "Ein Beet kostet zwanzig Euro im Jahr.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h9",
+     "q": "Gurken und Paprika wachsen besonders gut.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie sind schwierig."
+    },
+    {
+     "id": "h10",
+     "q": "Anfänger bekommen einen Paten.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h11",
+     "q": "Im Garten werden viele chemische Mittel benutzt.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Man arbeitet ohne Chemie."
+    },
+    {
+     "id": "h12",
+     "q": "Im Winter trifft sich die Gruppe einmal im Monat.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h13",
+     "q": "Das größte Problem ist zu viel Regen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das größte Problem ist Wassermangel im Sommer."
+    },
+    {
+     "id": "h14",
+     "q": "Die Stadt hat Hilfe für ein zweites Grundstück versprochen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Das zweite Grundstück ist schon gepachtet.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Noch ist nichts unterschrieben."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Die Arbeitslosenquote ist im letzten Monat gesunken.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h17",
+     "q": "Die Zahl der offenen Stellen ist gesunken.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie ist um zehn Prozent gestiegen."
+    },
+    {
+     "id": "h18",
+     "q": "Der Gewinner wird am Montag in der Sendung gezogen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h19",
+     "q": "Auf der A4 zwischen Köln und Aachen sind beide Spuren gesperrt.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Nur eine Spur ist frei."
+    },
+    {
+     "id": "h20",
+     "q": "Herr Petrov muss zur Chorprobe seine Noten mitbringen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Freundin/eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Gartenarbeit am Wochenende</p><p>Liebe/Lieber …,</p><p>wir haben im Frühling einen kleinen Garten gepachtet, und jetzt gibt es viel zu tun: Beete anlegen, Unkraut jäten und einen Zaun bauen. Hast du Lust, uns am Samstag zu helfen? Außerdem suche ich Pflanzen für den Anfang. Weißt du, was für Anfänger besonders einfach ist? Nach der Arbeit grillen wir gemeinsam. Schreib mir bitte, was du davon möchtest. Viele Grüße, Katrin</p></div>",
+  "points": [
+   "Hilfe am Samstag",
+   "Pflanzen für Anfänger",
+   "Zaun bauen",
+   "Grillen"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "samstag|helfen|komme|zeit|leider",
+   "pflanze|tomaten|salat|kräuter|empfehle|einfach",
+   "zaun|werkzeug|hammer|bauen|mitbringen",
+   "grill|essen|freue|bringe|salat"
+  ],
+  "rg": "du"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Garten oder Balkon in der Stadt?</b></p><div class=\"text\"><p><b>Text A</b> · Eva Neumann, 45, Bibliothekarin</p><p>„Ich habe einen kleinen Garten am Stadtrand, und er ist mein Lieblingsplatz. Dort ernte ich Gemüse, Obst und Blumen. Die Arbeit entspannt mich nach einem langen Tag. Ich würde nie wieder ohne Garten leben wollen, auch wenn der Weg dorthin länger ist.“</p></div><div class=\"text\"><p><b>Text B</b> · Tim Becker, 30, Programmierer</p><p>„Ich wohne in der Innenstadt und habe nur einen Balkon. Dort wachsen Kräuter und ein paar Tomaten. Das reicht mir völlig. Ein Garten macht zu viel Arbeit, und ich fahre oft für ein paar Wochen weg. Wer soll dann gießen?“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie planen gemeinsam ein Gartenfest</b> für die Nachbarn. Besprechen Sie: Ort und Zeit · Essen und Getränke · Spiele für Kinder · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Liebe Katrin, danke für deine Einladung! Am Samstag komme ich gern und helfe dir im Garten. Für Anfänger würde ich Salat, Tomaten und Kräuter empfehlen, die wachsen fast von allein. Beim Zaun bringe ich meinen Hammer und mein Werkzeug mit. Das Grillen nach der Arbeit finde ich super, ich bringe einen Salat mit. Bis Samstag, Manoj</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text B gelesen. Herr Becker hat nur einen Balkon und mag das, weil es wenig Arbeit macht. Ich verstehe das, aber ein Garten wäre auch schön. Was denkst du?</p><p><b>Teil 3:</b> Ich schlage den Samstagnachmittag vor, weil das Wetter dann meistens besser ist. Ich bringe Getränke mit, und du kümmerst dich um das Essen.</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Für mich ist die Arbeitszeit entscheidend. Ich habe flexible Zeiten und kann ab und zu von zu Hause arbeiten. Das hilft mir, weil mein Vater krank ist und ich mich um ihn kümmern muss. Eine Stelle mit mehr Geld, aber festen Zeiten würde ich nicht nehmen. Meine Firma bietet das zum Glück an. Früher hatte ich eine Stelle mit festen Zeiten, da war es sehr schwer, Arzttermine für meinen Vater zu bekommen.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Ich gehe dreimal in der Woche ins Fitnessstudio. Allein macht mir das Training am meisten Spaß, weil ich dann in meinem eigenen Tempo arbeiten kann. Mannschaftssport habe ich früher gemacht, aber die vielen Termine waren mir zu stressig. Meine Frau sagt, ich solle mal einen Kurs ausprobieren, aber das ist nichts für mich. Ich höre beim Training Musik und bin zufrieden.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Ich spiele seit Jahren in einer Fußballmannschaft. Wir treffen uns zweimal pro Woche und danach sitzen wir noch zusammen. Der Sport ist für mich auch eine Möglichkeit, Freunde zu haben. Für ein Fitnessstudio wäre mir das Geld zu schade. Am Wochenende haben wir meistens ein Spiel, dann kommen auch viele Familien zum Zuschauen. Nach dem Sieg gibt es immer ein Essen im Vereinsheim.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Ich fahre jeden Tag mit dem Fahrrad zur Arbeit, das sind zwölf Kilometer. Zusätzliche Kurse brauche ich nicht. Am Wochenende gehe ich gern wandern, am liebsten mit meiner Familie und dem Hund. Im Sommer mache ich oft kleine Radtouren mit den Kindern, das ist günstiger als jede Reise und macht allen Spaß. Mein Arbeitsweg dauert etwa vierzig Minuten, aber ich bin dann wach und gut gelaunt.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Ich esse seit fünf Jahren kein Fleisch mehr, weil ich Tiere nicht leiden sehen möchte. Zuhause koche ich viel mit Gemüse und Hülsenfrüchten. Im Restaurant ist es manchmal schwierig, aber inzwischen gibt es fast überall eine vegetarische Auswahl. Meine Mutter findet das übertrieben, aber ich bleibe dabei. Ich lese auf Verpackungen immer die Zutatenliste. Mein Mann isst weiter Fleisch, und das ist völlig in Ordnung.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Der Gemeinschaftsgarten Südwiese. Sabine Roth, Gründerin",
+   "html": "<div class=\"text\"><p>Frau Roth, wie kam es zu dem Garten?</p><p>Wir waren eine Gruppe von Nachbarn, die gesehen hat, dass die Fläche hinter dem Bahnhof leer steht. Wir haben bei der Stadt nachgefragt, und nach einem Jahr durften wir das Grundstück pachten. Dann haben wir sofort angefangen.</p><p>Wie viele Menschen machen mit?</p><p>Zurzeit sind es sechzig Familien. Das sind ungefähr zweihundert Personen, vom Kleinkind bis zum Rentner. Besonders schön ist, dass so viele verschiedene Nationen zusammenkommen. Wir haben Leute aus zwölf Ländern.</p><p>Was kostet ein Beet?</p><p>Zwanzig Euro im Jahr für vier Quadratmeter. Dazu kommen acht Stunden Gemeinschaftsarbeit pro Jahr. Wer die Zeit nicht hat, kann auch zehn Euro mehr bezahlen. Das Geld nutzen wir für Wasser, Saatgut und Werkzeug.</p><p>Was wächst im Garten am besten?</p><p>Tomaten, Kartoffeln und Salat laufen eigentlich immer gut. Schwierig sind Gurken und Paprika, weil es bei uns oft zu kühl ist. Viele Familien pflanzen auch Kräuter, die man in der Küche gut brauchen kann.</p><p>Brauchen Anfänger Vorkenntnisse?</p><p>Nein, überhaupt nicht. Jeder Anfänger bekommt einen Paten, der schon länger dabei ist. Er erklärt alles, vom Boden bis zur Ernte. Am Anfang hat er auch ein Auge auf das Beet, damit nichts schiefgeht.</p><p>Arbeiten Sie ohne Chemie?</p><p>Ja, das ist uns sehr wichtig. Wir düngen mit Kompost und verwenden natürliche Mittel gegen Schädlinge. Außerdem haben wir eine Wiese für Insekten angelegt, auf der im Sommer viele Bienen und Schmetterlinge zu sehen sind.</p><p>Was machen Sie im Winter?</p><p>Im Winter ruht der Garten, aber wir treffen uns trotzdem einmal im Monat im Gartenhaus. Dann planen wir das neue Jahr, tauschen Samen und backen gemeinsam. Manche bauen auch neue Beete und reparieren Werkzeug.</p><p>Gibt es auch Veranstaltungen?</p><p>Ja, jeden dritten Samstag im Monat ist Tag der offenen Tür. Außerdem machen wir im Herbst ein Erntefest mit Suppe aus unserem Gemüse. Dazu kommen immer viele Nachbarn, auch wenn sie keinen Garten haben.</p><p>Welche Probleme gibt es?</p><p>Der größte Ärger ist der Wassermangel im Sommer. Wir haben nur einen Wassertank, und der ist bei Hitze schnell leer. Außerdem wird manchmal Gemüse gestohlen, aber das ist zum Glück selten.</p><p>Wie geht es mit dem Garten weiter?</p><p>Wir möchten ein zweites Grundstück pachten, denn die Warteliste ist lang. Die Stadt hat uns Hilfe versprochen, aber noch ist nichts unterschrieben. Wenn alles klappt, könnten wir nächstes Jahr dort anfangen.</p><p>Was ist Ihr schönster Moment im Garten?</p><p>Wenn Kinder zum ersten Mal sehen, dass eine Karotte in der Erde wächst. Viele wissen gar nicht, wo ihr Essen herkommt. Dann strahlen sie, und das macht mich jedes Mal sehr froh.</p><p>Vielen Dank, Frau Roth.</p><p>Gern geschehen. Kommen Sie doch einfach einmal vorbei!</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Die Agentur für Arbeit meldet: Die Arbeitslosenquote ist im letzten Monat um 0,2 Prozentpunkte gesunken und liegt jetzt bei fünf Prozent. Besonders gesucht werden Fachkräfte in der Pflege und im Handwerk. Die Zahl der offenen Stellen ist gegenüber dem Vorjahr um zehn Prozent gestiegen. Bei den Menschen unter 25 Jahren ist die Arbeitslosigkeit leicht gestiegen. Experten erwarten, dass sich die Lage im Herbst weiter verbessert, wenn viele Betriebe neue Mitarbeiter einstellen.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Zu gewinnen gibt es heute einen Gutschein für einen Weiterbildungskurs im Wert von dreihundert Euro. Die Frage lautet: In welchem Jahr wurde die Europäische Union gegründet? Schreiben Sie uns die Antwort in einer E-Mail bis Freitag. Den Gewinner ziehen wir am Montag in unserer Sendung. Der Gutschein gilt ein Jahr lang für alle Kurse der Volkshochschule. Mitarbeiter des Senders sind von der Teilnahme ausgeschlossen.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Verkehrsinformation für Pendler: Auf der Autobahn A vier zwischen Köln und Aachen ist wegen einer Baustelle nur eine Spur frei. Rechnen Sie mit Verspätungen von bis zu dreißig Minuten. Die Bahn fährt planmäßig, aber die Züge sind wegen Mehrverkehrs sehr voll. Wer kann, sollte morgens später losfahren. Auf der Bundesstraße zwischen Düren und Aachen ist ebenfalls viel Verkehr. Die Polizei bittet alle Fahrer um Geduld.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Achtung, eine Durchsage im Freibad Süd: Wegen eines Gewitters ist das Schwimmbad bis auf Weiteres geschlossen. Alle Gäste werden gebeten, das Wasser zu verlassen und das Gelände zu räumen. Die Eintrittskarte gilt morgen noch einmal. Das Restaurant am Eingang bleibt geöffnet. Bitte benutzen Sie die Ausgänge in der Nähe der Umkleidekabinen. Die Wertsachen aus den Schließfächern können Sie an der Kasse abholen.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Hallo Herr Petrov, hier ist Frau Weiss vom Volkshochschul-Chor. Wir proben ab nächster Woche nicht mehr im Raum 5, sondern im großen Saal im ersten Stock. Wegen der Corona-Regeln nehmen wir nur Mitglieder auf, die sich vorher angemeldet haben. Sie sind angemeldet. Bitte bringen Sie Ihre Noten mit. Die Probe beginnt wie immer um neunzehn Uhr dreißig und dauert bis einundzwanzig Uhr.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Für mich ist die Arbeitszeit entscheidend. Ich habe flexible Zeiten und kann ab und zu von zu Hause arbeiten. Das hilft mir, weil mein Vater krank ist und ich mich um ihn kümmern muss. Eine Stelle mit mehr Geld, aber festen Zeiten würde ich nicht nehmen. Meine Firma bietet das zum Glück an. Früher hatte ich eine Stelle mit festen Zeiten, da war es sehr schwer, Arzttermine für meinen Vater zu bekommen.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich gehe dreimal in der Woche ins Fitnessstudio. Allein macht mir das Training am meisten Spaß, weil ich dann in meinem eigenen Tempo arbeiten kann. Mannschaftssport habe ich früher gemacht, aber die vielen Termine waren mir zu stressig. Meine Frau sagt, ich solle mal einen Kurs ausprobieren, aber das ist nichts für mich. Ich höre beim Training Musik und bin zufrieden.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich spiele seit Jahren in einer Fußballmannschaft. Wir treffen uns zweimal pro Woche und danach sitzen wir noch zusammen. Der Sport ist für mich auch eine Möglichkeit, Freunde zu haben. Für ein Fitnessstudio wäre mir das Geld zu schade. Am Wochenende haben wir meistens ein Spiel, dann kommen auch viele Familien zum Zuschauen. Nach dem Sieg gibt es immer ein Essen im Vereinsheim.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ich fahre jeden Tag mit dem Fahrrad zur Arbeit, das sind zwölf Kilometer. Zusätzliche Kurse brauche ich nicht. Am Wochenende gehe ich gern wandern, am liebsten mit meiner Familie und dem Hund. Im Sommer mache ich oft kleine Radtouren mit den Kindern, das ist günstiger als jede Reise und macht allen Spaß. Mein Arbeitsweg dauert etwa vierzig Minuten, aber ich bin dann wach und gut gelaunt.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich esse seit fünf Jahren kein Fleisch mehr, weil ich Tiere nicht leiden sehen möchte. Zuhause koche ich viel mit Gemüse und Hülsenfrüchten. Im Restaurant ist es manchmal schwierig, aber inzwischen gibt es fast überall eine vegetarische Auswahl. Meine Mutter findet das übertrieben, aber ich bleibe dabei. Ich lese auf Verpackungen immer die Zutatenliste. Mein Mann isst weiter Fleisch, und das ist völlig in Ordnung.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Roth, wie kam es zu dem Garten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir waren eine Gruppe von Nachbarn, die gesehen hat, dass die Fläche hinter dem Bahnhof leer steht. Wir haben bei der Stadt nachgefragt, und nach einem Jahr durften wir das Grundstück pachten. Dann haben wir sofort angefangen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viele Menschen machen mit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zurzeit sind es sechzig Familien. Das sind ungefähr zweihundert Personen, vom Kleinkind bis zum Rentner. Besonders schön ist, dass so viele verschiedene Nationen zusammenkommen. Wir haben Leute aus zwölf Ländern.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet ein Beet?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zwanzig Euro im Jahr für vier Quadratmeter. Dazu kommen acht Stunden Gemeinschaftsarbeit pro Jahr. Wer die Zeit nicht hat, kann auch zehn Euro mehr bezahlen. Das Geld nutzen wir für Wasser, Saatgut und Werkzeug.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wächst im Garten am besten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Tomaten, Kartoffeln und Salat laufen eigentlich immer gut. Schwierig sind Gurken und Paprika, weil es bei uns oft zu kühl ist. Viele Familien pflanzen auch Kräuter, die man in der Küche gut brauchen kann.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Brauchen Anfänger Vorkenntnisse?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nein, überhaupt nicht. Jeder Anfänger bekommt einen Paten, der schon länger dabei ist. Er erklärt alles, vom Boden bis zur Ernte. Am Anfang hat er auch ein Auge auf das Beet, damit nichts schiefgeht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Arbeiten Sie ohne Chemie?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, das ist uns sehr wichtig. Wir düngen mit Kompost und verwenden natürliche Mittel gegen Schädlinge. Außerdem haben wir eine Wiese für Insekten angelegt, auf der im Sommer viele Bienen und Schmetterlinge zu sehen sind.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was machen Sie im Winter?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Im Winter ruht der Garten, aber wir treffen uns trotzdem einmal im Monat im Gartenhaus. Dann planen wir das neue Jahr, tauschen Samen und backen gemeinsam. Manche bauen auch neue Beete und reparieren Werkzeug.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es auch Veranstaltungen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, jeden dritten Samstag im Monat ist Tag der offenen Tür. Außerdem machen wir im Herbst ein Erntefest mit Suppe aus unserem Gemüse. Dazu kommen immer viele Nachbarn, auch wenn sie keinen Garten haben.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Welche Probleme gibt es?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Der größte Ärger ist der Wassermangel im Sommer. Wir haben nur einen Wassertank, und der ist bei Hitze schnell leer. Außerdem wird manchmal Gemüse gestohlen, aber das ist zum Glück selten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie geht es mit dem Garten weiter?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir möchten ein zweites Grundstück pachten, denn die Warteliste ist lang. Die Stadt hat uns Hilfe versprochen, aber noch ist nichts unterschrieben. Wenn alles klappt, könnten wir nächstes Jahr dort anfangen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist Ihr schönster Moment im Garten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wenn Kinder zum ersten Mal sehen, dass eine Karotte in der Erde wächst. Viele wissen gar nicht, wo ihr Essen herkommt. Dann strahlen sie, und das macht mich jedes Mal sehr froh.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Roth.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen. Kommen Sie doch einfach einmal vorbei!",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Roth, wie kam es zu dem Garten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir waren eine Gruppe von Nachbarn, die gesehen hat, dass die Fläche hinter dem Bahnhof leer steht. Wir haben bei der Stadt nachgefragt, und nach einem Jahr durften wir das Grundstück pachten. Dann haben wir sofort angefangen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viele Menschen machen mit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zurzeit sind es sechzig Familien. Das sind ungefähr zweihundert Personen, vom Kleinkind bis zum Rentner. Besonders schön ist, dass so viele verschiedene Nationen zusammenkommen. Wir haben Leute aus zwölf Ländern.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet ein Beet?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zwanzig Euro im Jahr für vier Quadratmeter. Dazu kommen acht Stunden Gemeinschaftsarbeit pro Jahr. Wer die Zeit nicht hat, kann auch zehn Euro mehr bezahlen. Das Geld nutzen wir für Wasser, Saatgut und Werkzeug.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wächst im Garten am besten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Tomaten, Kartoffeln und Salat laufen eigentlich immer gut. Schwierig sind Gurken und Paprika, weil es bei uns oft zu kühl ist. Viele Familien pflanzen auch Kräuter, die man in der Küche gut brauchen kann.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Brauchen Anfänger Vorkenntnisse?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nein, überhaupt nicht. Jeder Anfänger bekommt einen Paten, der schon länger dabei ist. Er erklärt alles, vom Boden bis zur Ernte. Am Anfang hat er auch ein Auge auf das Beet, damit nichts schiefgeht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Arbeiten Sie ohne Chemie?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, das ist uns sehr wichtig. Wir düngen mit Kompost und verwenden natürliche Mittel gegen Schädlinge. Außerdem haben wir eine Wiese für Insekten angelegt, auf der im Sommer viele Bienen und Schmetterlinge zu sehen sind.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was machen Sie im Winter?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Im Winter ruht der Garten, aber wir treffen uns trotzdem einmal im Monat im Gartenhaus. Dann planen wir das neue Jahr, tauschen Samen und backen gemeinsam. Manche bauen auch neue Beete und reparieren Werkzeug.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es auch Veranstaltungen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, jeden dritten Samstag im Monat ist Tag der offenen Tür. Außerdem machen wir im Herbst ein Erntefest mit Suppe aus unserem Gemüse. Dazu kommen immer viele Nachbarn, auch wenn sie keinen Garten haben.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Welche Probleme gibt es?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Der größte Ärger ist der Wassermangel im Sommer. Wir haben nur einen Wassertank, und der ist bei Hitze schnell leer. Außerdem wird manchmal Gemüse gestohlen, aber das ist zum Glück selten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie geht es mit dem Garten weiter?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir möchten ein zweites Grundstück pachten, denn die Warteliste ist lang. Die Stadt hat uns Hilfe versprochen, aber noch ist nichts unterschrieben. Wenn alles klappt, könnten wir nächstes Jahr dort anfangen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist Ihr schönster Moment im Garten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wenn Kinder zum ersten Mal sehen, dass eine Karotte in der Erde wächst. Viele wissen gar nicht, wo ihr Essen herkommt. Dann strahlen sie, und das macht mich jedes Mal sehr froh.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Roth.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen. Kommen Sie doch einfach einmal vorbei!",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die Agentur für Arbeit meldet: Die Arbeitslosenquote ist im letzten Monat um 0,2 Prozentpunkte gesunken und liegt jetzt bei fünf Prozent. Besonders gesucht werden Fachkräfte in der Pflege und im Handwerk. Die Zahl der offenen Stellen ist gegenüber dem Vorjahr um zehn Prozent gestiegen. Bei den Menschen unter 25 Jahren ist die Arbeitslosigkeit leicht gestiegen. Experten erwarten, dass sich die Lage im Herbst weiter verbessert, wenn viele Betriebe neue Mitarbeiter einstellen.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die Agentur für Arbeit meldet: Die Arbeitslosenquote ist im letzten Monat um 0,2 Prozentpunkte gesunken und liegt jetzt bei fünf Prozent. Besonders gesucht werden Fachkräfte in der Pflege und im Handwerk. Die Zahl der offenen Stellen ist gegenüber dem Vorjahr um zehn Prozent gestiegen. Bei den Menschen unter 25 Jahren ist die Arbeitslosigkeit leicht gestiegen. Experten erwarten, dass sich die Lage im Herbst weiter verbessert, wenn viele Betriebe neue Mitarbeiter einstellen.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Zu gewinnen gibt es heute einen Gutschein für einen Weiterbildungskurs im Wert von dreihundert Euro. Die Frage lautet: In welchem Jahr wurde die Europäische Union gegründet? Schreiben Sie uns die Antwort in einer E-Mail bis Freitag. Den Gewinner ziehen wir am Montag in unserer Sendung. Der Gutschein gilt ein Jahr lang für alle Kurse der Volkshochschule. Mitarbeiter des Senders sind von der Teilnahme ausgeschlossen.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Zu gewinnen gibt es heute einen Gutschein für einen Weiterbildungskurs im Wert von dreihundert Euro. Die Frage lautet: In welchem Jahr wurde die Europäische Union gegründet? Schreiben Sie uns die Antwort in einer E-Mail bis Freitag. Den Gewinner ziehen wir am Montag in unserer Sendung. Der Gutschein gilt ein Jahr lang für alle Kurse der Volkshochschule. Mitarbeiter des Senders sind von der Teilnahme ausgeschlossen.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Verkehrsinformation für Pendler: Auf der Autobahn A vier zwischen Köln und Aachen ist wegen einer Baustelle nur eine Spur frei. Rechnen Sie mit Verspätungen von bis zu dreißig Minuten. Die Bahn fährt planmäßig, aber die Züge sind wegen Mehrverkehrs sehr voll. Wer kann, sollte morgens später losfahren. Auf der Bundesstraße zwischen Düren und Aachen ist ebenfalls viel Verkehr. Die Polizei bittet alle Fahrer um Geduld.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Verkehrsinformation für Pendler: Auf der Autobahn A vier zwischen Köln und Aachen ist wegen einer Baustelle nur eine Spur frei. Rechnen Sie mit Verspätungen von bis zu dreißig Minuten. Die Bahn fährt planmäßig, aber die Züge sind wegen Mehrverkehrs sehr voll. Wer kann, sollte morgens später losfahren. Auf der Bundesstraße zwischen Düren und Aachen ist ebenfalls viel Verkehr. Die Polizei bittet alle Fahrer um Geduld.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Achtung, eine Durchsage im Freibad Süd: Wegen eines Gewitters ist das Schwimmbad bis auf Weiteres geschlossen. Alle Gäste werden gebeten, das Wasser zu verlassen und das Gelände zu räumen. Die Eintrittskarte gilt morgen noch einmal. Das Restaurant am Eingang bleibt geöffnet. Bitte benutzen Sie die Ausgänge in der Nähe der Umkleidekabinen. Die Wertsachen aus den Schließfächern können Sie an der Kasse abholen.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Achtung, eine Durchsage im Freibad Süd: Wegen eines Gewitters ist das Schwimmbad bis auf Weiteres geschlossen. Alle Gäste werden gebeten, das Wasser zu verlassen und das Gelände zu räumen. Die Eintrittskarte gilt morgen noch einmal. Das Restaurant am Eingang bleibt geöffnet. Bitte benutzen Sie die Ausgänge in der Nähe der Umkleidekabinen. Die Wertsachen aus den Schließfächern können Sie an der Kasse abholen.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo Herr Petrov, hier ist Frau Weiss vom Volkshochschul-Chor. Wir proben ab nächster Woche nicht mehr im Raum 5, sondern im großen Saal im ersten Stock. Wegen der Corona-Regeln nehmen wir nur Mitglieder auf, die sich vorher angemeldet haben. Sie sind angemeldet. Bitte bringen Sie Ihre Noten mit. Die Probe beginnt wie immer um neunzehn Uhr dreißig und dauert bis einundzwanzig Uhr.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo Herr Petrov, hier ist Frau Weiss vom Volkshochschul-Chor. Wir proben ab nächster Woche nicht mehr im Raum 5, sondern im großen Saal im ersten Stock. Wegen der Corona-Regeln nehmen wir nur Mitglieder auf, die sich vorher angemeldet haben. Sie sind angemeldet. Bitte bringen Sie Ihre Noten mit. Die Probe beginnt wie immer um neunzehn Uhr dreißig und dauert bis einundzwanzig Uhr.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

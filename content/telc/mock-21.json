@@ -1,0 +1,1179 @@
+{
+ "n": 21,
+ "theme": "Senioren und Pflege",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Betreff: Ihre Anmeldung zum Eltern-Kind-Kurs Sehr geehrte Frau Nowak, wir freuen uns über Ihre Anmeldung zum Kurs „Spielen und Bewegen“ ab dem 5. Mai. Leider ist der Kurs am Donnerstag bereits ausgebucht. Wir können Ihnen aber einen Platz im Kurs am Dienstag um 10 Uhr anbieten. Bitte teilen Sie uns bis zum 25. April mit, ob Sie damit einverstanden sind.</p><p><b>2</b>&nbsp; Information der Krankenkasse für Familien Die Krankenkasse übernimmt die Kosten für die Vorsorgeuntersuchungen Ihrer Kinder vollständig. Für Brillen und Zahnspangen gibt es dagegen nur einen Zuschuss. Wer eine Kur für sein Kind beantragen möchte, braucht eine ärztliche Verordnung und muss den Antrag mindestens sechs Wochen vor Beginn stellen. Bei Notfällen kann der Antrag auch später gestellt werden.</p><p><b>3</b>&nbsp; Hausverwaltung Klein · Mitteilung an alle Mieter Sehr geehrte Mieterinnen und Mieter, in der Woche vom 6. bis 10. Mai werden die Treppenhäuser neu gestrichen. In dieser Zeit sind die Eingangstüren tagsüber geöffnet, bitte schließen Sie Ihre Wohnungstür ab, wenn Sie das Haus verlassen. Fahrräder und Kinderwagen dürfen nicht im Treppenhaus stehen; bitte stellen Sie sie in den Keller.</p><p><b>4</b>&nbsp; Betreff: Nebenkostenabrechnung 2023 Sehr geehrter Herr Kowalski, anbei erhalten Sie die Abrechnung für das Jahr 2023. Sie haben ein Guthaben von 85 Euro, das wir in den nächsten zehn Tagen auf Ihr Konto überweisen. Die Abrechnung enthält alle Posten für Wasser, Heizung, Müll und Hausmeister. Die monatliche Vorauszahlung erhöht sich ab Juli von 120 auf 135 Euro, weil die Heizkosten gestiegen sind.</p><p><b>5</b>&nbsp; Informationsblatt für neue Mieter Im Haus gibt es für jede Wohnung einen Kellerraum und einen Platz für das Fahrrad. Waschmaschinen dürfen nur in der Waschküche genutzt werden. Der Hof ist für alle Bewohner da, Grillen ist aber nur an Wochenenden erlaubt. Haustiere sind erlaubt, wenn der Vermieter vorher zustimmt.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Aufzug ist defekt<br><b>b</b>&nbsp; Treppenhaus wird gestrichen<br><b>c</b>&nbsp; Geld kommt zurück aufs Konto<br><b>d</b>&nbsp; Mieterhöhung ab Januar<br><b>e</b>&nbsp; Wer zahlt für die Gesundheit der Kinder?<br><b>f</b>&nbsp; Hausregeln für neue Bewohner<br><b>g</b>&nbsp; Anderer Kurstag angeboten<br><b>h</b>&nbsp; Wohnung zu vermieten<br><b>i</b>&nbsp; Neue Spielgeräte im Hof<br><b>j</b>&nbsp; Neuer Kurs für Senioren</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "g",
+     "why": "Passt zu „Anderer Kurstag angeboten“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "e",
+     "why": "Passt zu „Wer zahlt für die Gesundheit der Kinder?“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "b",
+     "why": "Passt zu „Treppenhaus wird gestrichen“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "c",
+     "why": "Passt zu „Geld kommt zurück aufs Konto“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "f",
+     "why": "Passt zu „Hausregeln für neue Bewohner“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Zeit schenken</p><p>Hannelore Brandt, 76, wohnt seit dem Tod ihres Mannes allein in einer Wohnung im zweiten Stock. Ihre beiden Kinder leben in München und Hamburg und rufen jeden Sonntag an. Die Woche dazwischen war für sie lange sehr still. „Manchmal habe ich drei Tage mit niemandem gesprochen“, sagt sie.</p><p>Das änderte sich, als eine Nachbarin ihr vom Besuchsdienst der Kirchengemeinde erzählte. Seit zwei Jahren kommt nun jeden Dienstagnachmittag Lukas Meier, 24, Student der Sozialen Arbeit. Er bringt ein Brettspiel oder Kuchen mit, hört zu und hilft bei kleinen Dingen, zum Beispiel beim Einkaufen oder beim Ausfüllen von Formularen.</p><p>Den Dienst gibt es in Aachen seit zwölf Jahren. Er wird von einer Sozialarbeiterin geleitet und hat zurzeit vierzig Freiwillige, die etwa sechzig Senioren besuchen. Wer mitmachen möchte, bekommt zuerst eine Schulung von zwei Abenden und besucht dann gemeinsam mit einem erfahrenen Helfer eine Person. Erst danach entscheidet man, ob man weitermachen möchte.</p><p>Wichtig ist den Organisatoren, dass die Besuche regelmäßig stattfinden. „Für ältere Menschen ist Verlässlichkeit das Wichtigste“, erklärt die Leiterin, Frau Kaminski. „Wer weiß, dass am Dienstag jemand kommt, hat etwas, auf das er sich freuen kann.“ Deshalb vermittelt der Dienst nur Freiwillige, die sich mindestens ein Jahr verpflichten.</p><p>Die Kosten sind gering. Der Besuchsdienst erhält einen Zuschuss von der Stadt und Spenden von Bürgern. Für die Senioren sind die Besuche kostenlos. Die Freiwilligen bekommen ihre Fahrtkosten erstattet und einmal im Jahr eine Einladung zu einem gemeinsamen Ausflug.</p><p>Für Hannelore Brandt sind die Dienstage zum festen Punkt der Woche geworden. Sie hat sogar angefangen, aus Lukas’ Besuchen Geschichten zu schreiben, die sie ihren Enkelkindern schickt. „Er ist wie ein Enkel für mich“, sagt sie lächelnd. Ihre Kinder sind dankbar, dass die Mutter jetzt nicht mehr so allein ist.</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Wie ging es Hannelore Brandt vor den Besuchen?",
+     "opts": [
+      "Sie sprach oft tagelang mit niemandem.",
+      "Sie war oft krank.",
+      "Sie sah ihre Kinder jede Woche."
+     ],
+     "key": "a",
+     "why": "Manchmal drei Tage ohne Gespräch."
+    },
+    {
+     "id": "l7",
+     "q": "Was macht Lukas Meier bei seinen Besuchen?",
+     "opts": [
+      "Er kocht jede Woche das Abendessen.",
+      "Er pflegt Frau Brandt medizinisch.",
+      "Er spielt, hört zu und hilft bei kleinen Aufgaben."
+     ],
+     "key": "c",
+     "why": "Spiele, Zuhören, Einkaufen, Formulare."
+    },
+    {
+     "id": "l8",
+     "q": "Wie beginnen neue Helfer?",
+     "opts": [
+      "Sie unterschreiben einen Vertrag für drei Jahre.",
+      "Sie arbeiten sofort allein.",
+      "Mit einer Schulung und einem gemeinsamen Besuch."
+     ],
+     "key": "c",
+     "why": "Zwei Abende Schulung, dann Besuch mit einem erfahrenen Helfer."
+    },
+    {
+     "id": "l9",
+     "q": "Warum sind regelmäßige Besuche wichtig?",
+     "opts": [
+      "Verlässlichkeit gibt älteren Menschen Sicherheit und Vorfreude.",
+      "So bekommen die Helfer mehr Geld.",
+      "So müssen die Senioren weniger bezahlen."
+     ],
+     "key": "a",
+     "why": "Wer weiß, dass jemand kommt, freut sich darauf."
+    },
+    {
+     "id": "l10",
+     "q": "Was stimmt über die Kosten?",
+     "opts": [
+      "Für die Senioren sind die Besuche kostenlos.",
+      "Die Senioren zahlen eine kleine Gebühr.",
+      "Die Helfer bezahlen ihre Fahrtkosten selbst."
+     ],
+     "key": "a",
+     "why": "Die Stadt gibt einen Zuschuss."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Minijob: Reinigungskraft für Büros, 10 Stunden pro Woche, abends. Keine Vorkenntnisse nötig, Einarbeitung vorhanden. Tel. 0160 9876. Sie arbeiten montags bis freitags von 18 bis 20 Uhr in Büros in der Innenstadt. Putzmittel werden gestellt. Wir zahlen 12 Euro pro Stunde.</p><p><b>b</b>&nbsp; Kurs „Bewerbung leicht gemacht“: Lebenslauf, Anschreiben, Vorstellungsgespräch. 2 Tage, kostenlos für Arbeitssuchende, mit Bildungsgutschein. Sie üben Vorstellungsgespräche mit einem Berufscoach. Ihre Bewerbungsmappe wird kontrolliert. Der Kurs findet im Berufsinformationszentrum statt. Die Plätze sind begrenzt, bitte melden Sie sich rechtzeitig im Berufsinformationszentrum an.</p><p><b>c</b>&nbsp; Ferienprogramm für Kinder: Basteln, Spielen, Ausflüge. Zwei Wochen im August, 120 Euro pro Kind, Anmeldung bis 30. Juni. Die Betreuung ist täglich von 8 bis 16 Uhr, das Mittagessen ist im Preis enthalten. Das Programm wird von erfahrenen Erzieherinnen geleitet. Geschwister erhalten 10 Prozent Rabatt.</p><p><b>d</b>&nbsp; Handwerker für Renovierungsarbeiten gesucht: Maler, Fliesenleger und Elektriker. Gute Bezahlung, Firmenwagen, Vollzeit. Bewerbung mit Lebenslauf. Wir sind ein Meisterbetrieb mit festen Aufträgen für das ganze Jahr. Auch Quereinsteiger mit Erfahrung sind willkommen. Übertarifliche Bezahlung.</p><p><b>e</b>&nbsp; Chor „Die Spatzen“ sucht neue Sänger: Wir proben donnerstags im Gemeindehaus, keine Vorkenntnisse nötig. Beitrag: 5 Euro im Monat. Die Proben dauern zwei Stunden und beginnen um 19.30 Uhr. Im Sommer und im Winter gibt es je ein Konzert. Der Chorleiter, Herr Kramer, freut sich über jeden Anruf.</p><p><b>f</b>&nbsp; Open-Air-Kino im Stadtpark: Jeden Freitag im Juli. Eintritt frei, Decken und Stühle bitte mitbringen. Bei Regen fällt der Film aus. Die Filme beginnen bei Einbruch der Dunkelheit. Das Programm hängt am Parkeingang aus. Getränke und Popcorn gibt es am Kiosk. Hunde sind nicht erlaubt.</p><p><b>g</b>&nbsp; Altenpfleger (m/w/d) für Seniorenheim Sonnenhof. Vollzeit oder Teilzeit, Zuschläge für Nacht und Wochenende. Wir bezahlen auch Ihre Weiterbildung. Wir bieten ein freundliches Team, 30 Tage Urlaub und Fortbildungen. Auch Quereinsteiger sind willkommen. Bewerbungen bitte an die Heimleitung.</p><p><b>h</b>&nbsp; Fahrradtour am Fluss: Jeden Sonntag um 10 Uhr, 25 Kilometer, für Erwachsene. Treffpunkt am Bahnhof. Anmeldung nicht nötig, Helm Pflicht. Die Tour führt auf ruhigen Radwegen entlang des Flusses, mit einer Pause in einem Biergarten. Für Anfänger geeignet, die Geschwindigkeit ist gemütlich. Bei Regen fällt die Tour aus.</p><p><b>i</b>&nbsp; Tanzschule Rhythmus: Salsa für Anfänger, montags 20 Uhr. Probetraining kostenlos, Paare und Einzelpersonen willkommen. Die Kurse dauern zehn Wochen, die Kosten betragen 80 Euro pro Person. Bequeme Schuhe mit glatter Sohle sind notwendig. Anmeldung im Studio in der Schillerstraße.</p><p><b>j</b>&nbsp; Lagerarbeiter (m/w/d) für Spätschicht: 14 bis 22 Uhr, Gabelstaplerschein erwünscht. Bezahlung 14 Euro pro Stunde. Bewerbungen schriftlich an die Personalabteilung. Wir sind ein Logistikunternehmen mit 120 Mitarbeitern. Die Arbeit ist körperlich anstrengend, aber gut organisiert. Wir stellen Arbeitskleidung und Sicherheitsschuhe.</p><p><b>k</b>&nbsp; Volkshochschule: Töpfern für Anfänger, 8 Abende, 55 Euro zuzüglich Material. Beginn im März. Anmeldung bis Ende Februar. Der Kurs findet im Kellerraum der Volkshochschule statt, dienstags von 18 bis 20 Uhr. Eine Schürze und alte Kleidung sind mitzubringen. Es gibt nur 12 Plätze.</p><p><b>l</b>&nbsp; Familienflohmarkt im Gemeindehaus: Spielzeug, Bücher und Kleidung. Sonntag von 10 bis 16 Uhr. Standgebühr 5 Euro, Kuchenverkauf zugunsten der Kita. Wer einen Stand haben möchte, meldet sich bitte bei Frau Lorenz an. Tische können für 2 Euro gemietet werden. Für das leibliche Wohl ist gesorgt, auch Würstchen gibt es.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Sie haben viele alte Spielsachen, die Sie verkaufen möchten.",
+     "letters": "abcdefghijklx",
+     "key": "l",
+     "why": "Passt zu Anzeige l."
+    },
+    {
+     "id": "l12",
+     "q": "Sie wollen im Sommer mit Freunden einen kostenlosen Film im Freien sehen.",
+     "letters": "abcdefghijklx",
+     "key": "f",
+     "why": "Passt zu Anzeige f."
+    },
+    {
+     "id": "l13",
+     "q": "Sie sind Elektriker und suchen eine Vollzeitstelle.",
+     "letters": "abcdefghijklx",
+     "key": "d",
+     "why": "Passt zu Anzeige d."
+    },
+    {
+     "id": "l14",
+     "q": "Sie möchten gern in einer Gruppe singen. Sie haben nur wenig Geld und keine Erfahrung.",
+     "letters": "abcdefghijklx",
+     "key": "e",
+     "why": "Passt zu Anzeige e."
+    },
+    {
+     "id": "l15",
+     "q": "Sie wollen Ihre Bewerbungsunterlagen verbessern, aber nichts bezahlen.",
+     "letters": "abcdefghijklx",
+     "key": "b",
+     "why": "Passt zu Anzeige b."
+    },
+    {
+     "id": "l16",
+     "q": "Sie wollen Ihren Kindern in den Ferien etwas Spannendes bieten.",
+     "letters": "abcdefghijklx",
+     "key": "c",
+     "why": "Passt zu Anzeige c."
+    },
+    {
+     "id": "l17",
+     "q": "Sie suchen eine Stelle im Pflegebereich und möchten sich dabei weiterbilden.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    },
+    {
+     "id": "l18",
+     "q": "Sie möchten Ihr Deutsch für den Beruf verbessern und suchen einen Kurs am Vormittag.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l19",
+     "q": "Sie suchen einen Verein, in dem man Fußball spielen kann.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l20",
+     "q": "Sie arbeiten tagsüber und suchen einen Nebenjob am Abend ohne Vorkenntnisse.",
+     "letters": "abcdefghijklx",
+     "key": "a",
+     "why": "Passt zu Anzeige a."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Liebe Karin,</p><p>wie geht es dir? Bei mir ist in den letzten Wochen viel passiert. Meine Oma, (21) jetzt 84 ist, wohnt seit Mai in einem Seniorenheim. Am Anfang war sie darüber gar nicht glücklich, (22) sie ihre Wohnung vermisst hat. Inzwischen hat sie sich (23) alles gewöhnt und findet die Pflegerinnen sehr nett. Jeden Mittwoch besuche ich sie und (24) ihr frischen Kuchen mit. Ihr Zimmer ist klein, aber sie hat (25) Lieblingssessel mitgenommen. Wenn ich komme, spielen wir Karten, (26) wir gehen eine Runde im Garten spazieren. Letzte Woche hat sie mir (27), wie sie als junges Mädchen in Köln gewohnt hat. Ich würde gern mal mit dir (28) sprechen, denn du kennst dich ja mit alten Menschen aus. Ich fahre am Samstag (29) ihr, möchtest du mitkommen? Ich bin sicher, dass sich meine Oma sehr (30) wird.</p><p>Liebe Grüße<br>Mia</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "deren",
+      "die",
+      "der"
+     ],
+     "key": "b",
+     "why": "Relativpronomen feminin, Nominativ"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "weil",
+      "damit",
+      "obwohl"
+     ],
+     "key": "a",
+     "why": "Grund"
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "an",
+      "über",
+      "bei"
+     ],
+     "key": "a",
+     "why": "sich gewöhnen an + Akkusativ"
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "bringt",
+      "bringen",
+      "bringe"
+     ],
+     "key": "c",
+     "why": "1. Person Singular"
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "ihren",
+      "ihr",
+      "ihre"
+     ],
+     "key": "a",
+     "why": "Akkusativ maskulin"
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "aber",
+      "oder",
+      "denn"
+     ],
+     "key": "b",
+     "why": "Alternative"
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "erzählen",
+      "erzählte",
+      "erzählt"
+     ],
+     "key": "c",
+     "why": "Perfekt: hat erzählt"
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "dabei",
+      "dafür",
+      "darüber"
+     ],
+     "key": "c",
+     "why": "darüber sprechen"
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "nach",
+      "zu",
+      "bei"
+     ],
+     "key": "b",
+     "why": "zu + Dativ: zu ihr"
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "freut",
+      "freuen",
+      "freue"
+     ],
+     "key": "b",
+     "why": "Futur: wird … freuen"
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Frau Klein,</p><p>in meiner Wohnung im dritten Stock, Nummer 12, funktioniert die Heizung im Schlafzimmer seit zwei Wochen nicht mehr. Ich habe schon mehrmals bei Ihrem Hausmeister (31), aber leider ist bisher niemand (32). Die Wohnung ist inzwischen so (33), dass mein Kind schon eine Erkältung hat. Deshalb bitte ich Sie, möglichst schnell einen Handwerker zu (34). Ich bin täglich ab 16 Uhr zu Hause und (35). Falls das Problem nicht bis Ende der Woche gelöst ist, werde ich die Miete (36). Das ist mein gutes Recht, denn laut Mietvertrag muss die Wohnung (37) sein. Ich hoffe, dass wir die Sache ohne (38) klären können. Bitte rufen Sie mich (39), sobald Sie einen Termin haben. Vielen Dank für Ihr (40).</p><p>Mit freundlichen Grüßen<br>Maria Lopez</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> heiß &nbsp;·&nbsp; <b>b</b> gestern &nbsp;·&nbsp; <b>c</b> schicken &nbsp;·&nbsp; <b>d</b> mindern &nbsp;·&nbsp; <b>e</b> ruft &nbsp;·&nbsp; <b>f</b> erreichbar &nbsp;·&nbsp; <b>g</b> Fenster &nbsp;·&nbsp; <b>h</b> kalt &nbsp;·&nbsp; <b>i</b> zurück &nbsp;·&nbsp; <b>j</b> gekommen &nbsp;·&nbsp; <b>k</b> sondern &nbsp;·&nbsp; <b>l</b> Verständnis &nbsp;·&nbsp; <b>m</b> beheizbar &nbsp;·&nbsp; <b>n</b> Streit &nbsp;·&nbsp; <b>o</b> angerufen</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "o",
+     "why": "Perfekt: habe angerufen"
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "j",
+     "why": "Perfekt: ist gekommen"
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "h",
+     "why": "Adjektiv"
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "c",
+     "why": "bitten, zu + Infinitiv"
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "f",
+     "why": "erreichbar sein"
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "d",
+     "why": "Miete mindern"
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "m",
+     "why": "Adjektiv"
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "n",
+     "why": "Nomen"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "i",
+     "why": "zurückrufen"
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "l",
+     "why": "Nomen"
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Diese Person findet Hausaufgaben wichtig für die Selbstständigkeit.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h2",
+     "q": "Diese Person hilft dem Kind jeden Tag bis zum Abend.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h3",
+     "q": "Diese Person schätzt die kurzen Wege in der Stadt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person zahlt sehr hohe Miete.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h5",
+     "q": "Diese Person zahlt sehr hohe Miete.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Der Besuchsdienst besteht seit zwölf Jahren.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "Die meisten Freiwilligen sind Männer.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Etwa drei Viertel sind Frauen."
+    },
+    {
+     "id": "h8",
+     "q": "Viele Senioren wünschen sich vor allem Gespräche.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h9",
+     "q": "Die Besucher kommen zweimal pro Woche.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Einmal pro Woche."
+    },
+    {
+     "id": "h10",
+     "q": "In der Schulung lernen die Freiwilligen auch, was man bei einem Sturz tut.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h11",
+     "q": "Die Senioren zahlen einen kleinen Beitrag.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Alles ist kostenlos."
+    },
+    {
+     "id": "h12",
+     "q": "Der Besuchsdienst wird von der Stadt und von Spendern bezahlt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h13",
+     "q": "Der Besuchsdienst hat bereits einen eigenen Treffpunkt.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das ist noch ein Wunsch."
+    },
+    {
+     "id": "h14",
+     "q": "Bei traurigen Erfahrungen gibt es Gesprächsrunden für die Helfer.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Der nächste Kurs beginnt im März.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Er beginnt im Oktober."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Kinder unter acht Jahren dürfen im Auto nur im Kindersitz mitfahren.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h17",
+     "q": "Beim Sommerfest kostet das Essen für Kinder fünf Euro.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Kinder essen kostenlos."
+    },
+    {
+     "id": "h18",
+     "q": "Beim Gewinnspiel sind die Fahrtkosten im Preis enthalten.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Die Fahrtkosten sind nicht enthalten."
+    },
+    {
+     "id": "h19",
+     "q": "Frau Weber kann ihre Tabletten ab morgen früh abholen oder liefern lassen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h20",
+     "q": "Die Zusage für die Reha muss schriftlich oder per E-Mail bestätigt werden.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Freundin/eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Opas 80. Geburtstag</p><p>Liebe/Lieber …,</p><p>mein Opa wird am 14. April achtzig, und wir feiern bei uns im Garten. Hast du Lust zu kommen? Wir haben noch keine Idee für ein Geschenk. Was könnte man einem alten Mann schenken, der schon alles hat? Außerdem möchte ich fragen, ob du einen Kuchen mitbringen kannst, denn meine Mutter hat nicht genug Zeit zum Backen. Wenn du von weit her kommst, kannst du gern bei uns übernachten. Schreib mir bitte, was du davon möchtest. Liebe Grüße, Marlene</p></div>",
+  "points": [
+   "Zusage",
+   "Geschenkidee",
+   "Kuchen",
+   "Übernachtung"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "gern|komme|zusage|leider|freue",
+   "geschenk|buch|idee|schenken|vorschlag",
+   "kuchen|backe|bringe|mitbringen",
+   "übernacht|hotel|zug|zurück|nicht nötig|schlafen"
+  ],
+  "rg": "du"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Eltern im Alter: Pflege zu Hause oder im Heim?</b></p><div class=\"text\"><p><b>Text A</b> · Irene Sommer, 58, Lehrerin</p><p>„Meine Mutter ist 85 und lebt bei uns. Ich pflege sie mit Hilfe eines ambulanten Dienstes. Natürlich ist das anstrengend, aber sie ist glücklich in ihrer gewohnten Umgebung. Ich finde, wir sind unseren Eltern etwas schuldig, denn sie haben sich auch um uns gekümmert.“</p></div><div class=\"text\"><p><b>Text B</b> · Markus Dietz, 47, Ingenieur</p><p>„Mein Vater lebt in einem Seniorenheim, und das war die beste Entscheidung. Dort wird er rund um die Uhr betreut, und es gibt viele Aktivitäten. Zu Hause hätte ich ihn nicht gut pflegen können, weil ich Vollzeit arbeite. Ich besuche ihn zweimal pro Woche, und wir sind uns näher als früher.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie planen gemeinsam eine Überraschungsfeier</b> für den 80. Geburtstag Ihres Nachbarn. Besprechen Sie: Ort und Zeit · Gäste · Essen und Geschenk · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Liebe Marlene, vielen Dank für die Einladung! Ich komme sehr gern zur Feier deines Opas. Als Geschenk würde ich ein Fotobuch mit alten Bildern vorschlagen, das macht bestimmt Freude. Einen Kuchen bringe ich auch mit, ich backe einen Apfelkuchen. Übernachten muss ich nicht, ich fahre abends mit dem Zug zurück. Bis zum 14. April, liebe Grüße, Manoj</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Frau Sommer pflegt ihre Mutter zu Hause, weil sie ihr nahe sein möchte. Ich finde das schön, aber es ist auch sehr anstrengend. In Indien leben ältere Menschen oft bei der Familie. Wie ist das bei dir?</p><p><b>Teil 3:</b> Ich schlage den Samstagnachmittag vor, weil dann alle Zeit haben. Wir können im Gemeindehaus feiern. Ich bringe die Getränke mit, du backst einen Kuchen.</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Ich finde Hausaufgaben wichtig, weil die Kinder so lernen, selbstständig zu arbeiten. Meine Tochter macht sie immer gleich nach dem Essen, dann hat sie den restlichen Tag frei. Sie darf danach ihr Hobby machen, sie spielt Geige. Ohne Hausaufgaben würde sie meiner Meinung nach weniger lernen. Ihre Freundinnen haben oft viel weniger Hausaufgaben, aber das ist mir egal. Hauptsache, meine Tochter lernt, wie man seine Zeit einteilt.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Bei uns gibt es eine Regel: Nach der Schule erst spielen, dann lernen. Die Kinder brauchen Bewegung, damit sie sich später besser konzentrieren können. Mein Mann und ich kontrollieren die Hausaufgaben nicht, wir sehen nur nach, ob alles fertig ist. Das funktioniert eigentlich gut. Natürlich gibt es Tage, an denen es Streit gibt, zum Beispiel wenn eine Klassenarbeit ansteht. Aber im Großen und Ganzen sind wir zufrieden.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Ich wohne in einer kleinen Wohnung mitten in der Stadt und möchte nicht tauschen. Ich brauche keinen Garten, denn ich bin sowieso den ganzen Tag unterwegs. Cafés, Geschäfte und der Bahnhof sind alle zu Fuß erreichbar. Nur der Lärm ist manchmal ein Problem, besonders am Wochenende. Mein Weg zur Arbeit dauert zu Fuß nur zehn Minuten, das spart mir jeden Tag viel Zeit.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Wir haben vor zwei Jahren ein Haus auf dem Land gekauft. Die Kinder haben viel Platz zum Spielen, und wir haben einen Garten, in dem wir Gemüse anbauen. Der Nachteil ist, dass wir für alles ein Auto brauchen. Ohne Auto geht hier nichts, auch nicht der Einkauf. Die Schule der Kinder liegt im Nachbarort, deshalb bringe ich sie jeden Morgen mit dem Auto hin. Trotzdem möchte ich hier nie wieder weg.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Ich lebe in einer Wohngemeinschaft mit drei anderen Studenten. Das ist günstig und nett, weil immer jemand zu Hause ist. Manchmal gibt es Streit wegen des Putzens. Wenn ich mit dem Studium fertig bin, möchte ich aber eine eigene Wohnung haben. Die Küche und das Bad teilen wir uns, jeder hat sein eigenes Zimmer. Am Wochenende kochen wir manchmal zusammen, das macht richtig Spaß.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Besuchsdienst für Senioren. Frau Kaminski, Leiterin",
+   "html": "<div class=\"text\"><p>Frau Kaminski, wie lange gibt es den Besuchsdienst schon?</p><p>Seit zwölf Jahren. Angefangen haben wir mit fünf Freiwilligen und zehn Senioren. Heute besuchen vierzig Helfer rund sechzig ältere Menschen in der ganzen Stadt.</p><p>Wer sind die Freiwilligen?</p><p>Ganz unterschiedliche Leute: Studenten, Berufstätige und viele Rentner. Das Durchschnittsalter liegt bei etwa fünfzig. Etwa drei Viertel sind Frauen, aber wir würden uns mehr Männer wünschen.</p><p>Wie kommen die Senioren zu Ihnen?</p><p>Meistens über Nachbarn, Ärzte oder Kinder, die weit weg wohnen. Manche rufen auch selbst an. Wir machen dann zuerst einen Besuch zu Hause und fragen, was gewünscht ist.</p><p>Was wünschen sich die Senioren am meisten?</p><p>Gespräche. Fast alle sagen, dass ihnen jemand zum Reden fehlt. Praktische Hilfe wie Einkaufen kommt erst an zweiter Stelle. Viele möchten auch einfach wieder einmal Kaffee mit jemandem trinken.</p><p>Wie oft kommen die Besucher?</p><p>Einmal pro Woche für etwa zwei Stunden, immer am gleichen Tag und zur gleichen Zeit. Das ist uns wichtig. Wer nicht kommen kann, ruft vorher an oder schickt eine Vertretung.</p><p>Was lernt man in der Schulung?</p><p>Zwei Abende mit je drei Stunden. Dort lernen die Freiwilligen, wie man zuhört, wie man mit Demenz umgeht und was man tut, wenn jemand gestürzt ist. Danach besuchen sie gemeinsam mit uns zum ersten Mal einen Senior.</p><p>Kostet das die Senioren etwas?</p><p>Nein, alles ist kostenlos. Wir werden von der Stadt und von Spendern bezahlt. Pro Jahr brauchen wir etwa dreißigtausend Euro, hauptsächlich für die Schulungen und die Fahrtkosten.</p><p>Gibt es auch schwierige Situationen?</p><p>Ja, natürlich. Manchmal stirbt ein Senior, und das ist für die Helfer sehr traurig. Dafür bieten wir regelmäßige Gesprächsrunden an. Auch wenn ein Senior sehr anspruchsvoll ist, sprechen wir offen darüber.</p><p>Was gibt Ihnen selbst am meisten bei dieser Arbeit?</p><p>Wenn ich sehe, wie jemand durch einen Besuch auflebt. Eine Dame, die fast nicht mehr gesprochen hat, erzählt heute jede Woche Geschichten aus ihrem Leben. Das sind die schönsten Momente.</p><p>Wie kann man mitmachen?</p><p>Am einfachsten über unsere Internetseite oder telefonisch. Wir laden zu einem Kennenlerngespräch ein. Der nächste Kurs beginnt im Oktober. Wer neugierig ist, kann auch einfach einen Nachmittag mitkommen.</p><p>Haben Sie noch einen Wunsch?</p><p>Dass noch mehr junge Menschen mitmachen. Für sie ist es eine tolle Erfahrung, und für die Senioren sind sie oft die schönste Abwechslung. Außerdem würden wir gern einen eigenen Raum für Treffen haben.</p><p>Vielen Dank, Frau Kaminski.</p><p>Gern geschehen. Wir freuen uns über jede Anfrage.</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Und nun ein Tipp für Eltern: Kinder unter acht Jahren dürfen im Auto nur in einem Kindersitz mitfahren, auch auf kurzen Strecken. Bei der Wahl des Sitzes kommt es nicht auf den Preis an, sondern darauf, dass er zum Gewicht des Kindes passt. Die Verbraucherzentrale bietet am Samstag kostenlose Beratung in den Geschäften der Innenstadt an. Auch ältere Kindersitze sollten regelmäßig geprüft werden, besonders nach einem Unfall.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Das Familienzentrum lädt zum Sommerfest ein. Am Samstag gibt es von zehn bis siebzehn Uhr Spiele, eine Hüpfburg und Kinderschminken. Das Essen kostet fünf Euro für Erwachsene, Kinder essen kostenlos. Wegen der erwarteten Hitze bitten die Veranstalter, Sonnenhüte mitzubringen. Parkplätze gibt es nicht, bitte kommen Sie mit Bus oder Rad. Wer helfen möchte, zum Beispiel beim Kuchenverkauf, meldet sich bitte im Familienzentrum. Bei Regen findet das Fest in der Turnhalle statt.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Und hier unser Gewinnspiel für Familien: Wer kann mir sagen, wie viele Kinder in einer durchschnittlichen deutschen Familie leben? Rufen Sie jetzt an und gewinnen Sie einen Familientag im Freizeitpark für vier Personen mit Übernachtung. Die Fahrtkosten sind nicht im Preis enthalten, aber die Eintrittskarten schon. Wer die Lösung weiß, ruft bis neunzehn Uhr an. Die Gewinner werden morgen früh in unserer Sendung bekannt gegeben. Der Freizeitpark liegt etwa achtzig Kilometer von hier entfernt.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Sie haben die Apotheke am Markt erreicht. Unser Medikament für Frau Weber ist da. Die Tabletten liegen ab morgen früh bereit. Sie müssen nur die Zuzahlung von fünf Euro bezahlen, das Rezept haben wir ja schon. Wenn Sie nicht selbst kommen können, bringt unser Bote die Tabletten bis dreizehn Uhr zu Ihnen nach Hause. Unsere Öffnungszeiten sind montags bis freitags von acht bis neunzehn Uhr, samstags bis dreizehn Uhr.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Hier ist die Krankenkasse Gesund und Fit. Ihr Antrag auf die Reha-Maßnahme wurde bewilligt. Die Klinik in Bad Wildungen hat ab dem dritten Mai einen Platz für Sie. Bitte bestätigen Sie den Platz bis spätestens Freitag schriftlich oder per E-Mail. Telefonische Bestätigungen können wir leider nicht annehmen. Die Unterlagen zur Reha schicken wir Ihnen in den nächsten Tagen mit der Post zu. Bitte lesen Sie diese aufmerksam durch.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich finde Hausaufgaben wichtig, weil die Kinder so lernen, selbstständig zu arbeiten. Meine Tochter macht sie immer gleich nach dem Essen, dann hat sie den restlichen Tag frei. Sie darf danach ihr Hobby machen, sie spielt Geige. Ohne Hausaufgaben würde sie meiner Meinung nach weniger lernen. Ihre Freundinnen haben oft viel weniger Hausaufgaben, aber das ist mir egal. Hauptsache, meine Tochter lernt, wie man seine Zeit einteilt.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Bei uns gibt es eine Regel: Nach der Schule erst spielen, dann lernen. Die Kinder brauchen Bewegung, damit sie sich später besser konzentrieren können. Mein Mann und ich kontrollieren die Hausaufgaben nicht, wir sehen nur nach, ob alles fertig ist. Das funktioniert eigentlich gut. Natürlich gibt es Tage, an denen es Streit gibt, zum Beispiel wenn eine Klassenarbeit ansteht. Aber im Großen und Ganzen sind wir zufrieden.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich wohne in einer kleinen Wohnung mitten in der Stadt und möchte nicht tauschen. Ich brauche keinen Garten, denn ich bin sowieso den ganzen Tag unterwegs. Cafés, Geschäfte und der Bahnhof sind alle zu Fuß erreichbar. Nur der Lärm ist manchmal ein Problem, besonders am Wochenende. Mein Weg zur Arbeit dauert zu Fuß nur zehn Minuten, das spart mir jeden Tag viel Zeit.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wir haben vor zwei Jahren ein Haus auf dem Land gekauft. Die Kinder haben viel Platz zum Spielen, und wir haben einen Garten, in dem wir Gemüse anbauen. Der Nachteil ist, dass wir für alles ein Auto brauchen. Ohne Auto geht hier nichts, auch nicht der Einkauf. Die Schule der Kinder liegt im Nachbarort, deshalb bringe ich sie jeden Morgen mit dem Auto hin. Trotzdem möchte ich hier nie wieder weg.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich lebe in einer Wohngemeinschaft mit drei anderen Studenten. Das ist günstig und nett, weil immer jemand zu Hause ist. Manchmal gibt es Streit wegen des Putzens. Wenn ich mit dem Studium fertig bin, möchte ich aber eine eigene Wohnung haben. Die Küche und das Bad teilen wir uns, jeder hat sein eigenes Zimmer. Am Wochenende kochen wir manchmal zusammen, das macht richtig Spaß.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Kaminski, wie lange gibt es den Besuchsdienst schon?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Seit zwölf Jahren. Angefangen haben wir mit fünf Freiwilligen und zehn Senioren. Heute besuchen vierzig Helfer rund sechzig ältere Menschen in der ganzen Stadt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wer sind die Freiwilligen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ganz unterschiedliche Leute: Studenten, Berufstätige und viele Rentner. Das Durchschnittsalter liegt bei etwa fünfzig. Etwa drei Viertel sind Frauen, aber wir würden uns mehr Männer wünschen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie kommen die Senioren zu Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Meistens über Nachbarn, Ärzte oder Kinder, die weit weg wohnen. Manche rufen auch selbst an. Wir machen dann zuerst einen Besuch zu Hause und fragen, was gewünscht ist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wünschen sich die Senioren am meisten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gespräche. Fast alle sagen, dass ihnen jemand zum Reden fehlt. Praktische Hilfe wie Einkaufen kommt erst an zweiter Stelle. Viele möchten auch einfach wieder einmal Kaffee mit jemandem trinken.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie oft kommen die Besucher?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Einmal pro Woche für etwa zwei Stunden, immer am gleichen Tag und zur gleichen Zeit. Das ist uns wichtig. Wer nicht kommen kann, ruft vorher an oder schickt eine Vertretung.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was lernt man in der Schulung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zwei Abende mit je drei Stunden. Dort lernen die Freiwilligen, wie man zuhört, wie man mit Demenz umgeht und was man tut, wenn jemand gestürzt ist. Danach besuchen sie gemeinsam mit uns zum ersten Mal einen Senior.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Kostet das die Senioren etwas?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nein, alles ist kostenlos. Wir werden von der Stadt und von Spendern bezahlt. Pro Jahr brauchen wir etwa dreißigtausend Euro, hauptsächlich für die Schulungen und die Fahrtkosten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es auch schwierige Situationen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, natürlich. Manchmal stirbt ein Senior, und das ist für die Helfer sehr traurig. Dafür bieten wir regelmäßige Gesprächsrunden an. Auch wenn ein Senior sehr anspruchsvoll ist, sprechen wir offen darüber.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was gibt Ihnen selbst am meisten bei dieser Arbeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wenn ich sehe, wie jemand durch einen Besuch auflebt. Eine Dame, die fast nicht mehr gesprochen hat, erzählt heute jede Woche Geschichten aus ihrem Leben. Das sind die schönsten Momente.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie kann man mitmachen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Am einfachsten über unsere Internetseite oder telefonisch. Wir laden zu einem Kennenlerngespräch ein. Der nächste Kurs beginnt im Oktober. Wer neugierig ist, kann auch einfach einen Nachmittag mitkommen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie noch einen Wunsch?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dass noch mehr junge Menschen mitmachen. Für sie ist es eine tolle Erfahrung, und für die Senioren sind sie oft die schönste Abwechslung. Außerdem würden wir gern einen eigenen Raum für Treffen haben.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Kaminski.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen. Wir freuen uns über jede Anfrage.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Kaminski, wie lange gibt es den Besuchsdienst schon?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Seit zwölf Jahren. Angefangen haben wir mit fünf Freiwilligen und zehn Senioren. Heute besuchen vierzig Helfer rund sechzig ältere Menschen in der ganzen Stadt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wer sind die Freiwilligen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ganz unterschiedliche Leute: Studenten, Berufstätige und viele Rentner. Das Durchschnittsalter liegt bei etwa fünfzig. Etwa drei Viertel sind Frauen, aber wir würden uns mehr Männer wünschen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie kommen die Senioren zu Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Meistens über Nachbarn, Ärzte oder Kinder, die weit weg wohnen. Manche rufen auch selbst an. Wir machen dann zuerst einen Besuch zu Hause und fragen, was gewünscht ist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wünschen sich die Senioren am meisten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gespräche. Fast alle sagen, dass ihnen jemand zum Reden fehlt. Praktische Hilfe wie Einkaufen kommt erst an zweiter Stelle. Viele möchten auch einfach wieder einmal Kaffee mit jemandem trinken.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie oft kommen die Besucher?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Einmal pro Woche für etwa zwei Stunden, immer am gleichen Tag und zur gleichen Zeit. Das ist uns wichtig. Wer nicht kommen kann, ruft vorher an oder schickt eine Vertretung.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was lernt man in der Schulung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zwei Abende mit je drei Stunden. Dort lernen die Freiwilligen, wie man zuhört, wie man mit Demenz umgeht und was man tut, wenn jemand gestürzt ist. Danach besuchen sie gemeinsam mit uns zum ersten Mal einen Senior.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Kostet das die Senioren etwas?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nein, alles ist kostenlos. Wir werden von der Stadt und von Spendern bezahlt. Pro Jahr brauchen wir etwa dreißigtausend Euro, hauptsächlich für die Schulungen und die Fahrtkosten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es auch schwierige Situationen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, natürlich. Manchmal stirbt ein Senior, und das ist für die Helfer sehr traurig. Dafür bieten wir regelmäßige Gesprächsrunden an. Auch wenn ein Senior sehr anspruchsvoll ist, sprechen wir offen darüber.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was gibt Ihnen selbst am meisten bei dieser Arbeit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wenn ich sehe, wie jemand durch einen Besuch auflebt. Eine Dame, die fast nicht mehr gesprochen hat, erzählt heute jede Woche Geschichten aus ihrem Leben. Das sind die schönsten Momente.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie kann man mitmachen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Am einfachsten über unsere Internetseite oder telefonisch. Wir laden zu einem Kennenlerngespräch ein. Der nächste Kurs beginnt im Oktober. Wer neugierig ist, kann auch einfach einen Nachmittag mitkommen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie noch einen Wunsch?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dass noch mehr junge Menschen mitmachen. Für sie ist es eine tolle Erfahrung, und für die Senioren sind sie oft die schönste Abwechslung. Außerdem würden wir gern einen eigenen Raum für Treffen haben.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Kaminski.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen. Wir freuen uns über jede Anfrage.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und nun ein Tipp für Eltern: Kinder unter acht Jahren dürfen im Auto nur in einem Kindersitz mitfahren, auch auf kurzen Strecken. Bei der Wahl des Sitzes kommt es nicht auf den Preis an, sondern darauf, dass er zum Gewicht des Kindes passt. Die Verbraucherzentrale bietet am Samstag kostenlose Beratung in den Geschäften der Innenstadt an. Auch ältere Kindersitze sollten regelmäßig geprüft werden, besonders nach einem Unfall.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und nun ein Tipp für Eltern: Kinder unter acht Jahren dürfen im Auto nur in einem Kindersitz mitfahren, auch auf kurzen Strecken. Bei der Wahl des Sitzes kommt es nicht auf den Preis an, sondern darauf, dass er zum Gewicht des Kindes passt. Die Verbraucherzentrale bietet am Samstag kostenlose Beratung in den Geschäften der Innenstadt an. Auch ältere Kindersitze sollten regelmäßig geprüft werden, besonders nach einem Unfall.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Das Familienzentrum lädt zum Sommerfest ein. Am Samstag gibt es von zehn bis siebzehn Uhr Spiele, eine Hüpfburg und Kinderschminken. Das Essen kostet fünf Euro für Erwachsene, Kinder essen kostenlos. Wegen der erwarteten Hitze bitten die Veranstalter, Sonnenhüte mitzubringen. Parkplätze gibt es nicht, bitte kommen Sie mit Bus oder Rad. Wer helfen möchte, zum Beispiel beim Kuchenverkauf, meldet sich bitte im Familienzentrum. Bei Regen findet das Fest in der Turnhalle statt.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Das Familienzentrum lädt zum Sommerfest ein. Am Samstag gibt es von zehn bis siebzehn Uhr Spiele, eine Hüpfburg und Kinderschminken. Das Essen kostet fünf Euro für Erwachsene, Kinder essen kostenlos. Wegen der erwarteten Hitze bitten die Veranstalter, Sonnenhüte mitzubringen. Parkplätze gibt es nicht, bitte kommen Sie mit Bus oder Rad. Wer helfen möchte, zum Beispiel beim Kuchenverkauf, meldet sich bitte im Familienzentrum. Bei Regen findet das Fest in der Turnhalle statt.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Und hier unser Gewinnspiel für Familien: Wer kann mir sagen, wie viele Kinder in einer durchschnittlichen deutschen Familie leben? Rufen Sie jetzt an und gewinnen Sie einen Familientag im Freizeitpark für vier Personen mit Übernachtung. Die Fahrtkosten sind nicht im Preis enthalten, aber die Eintrittskarten schon. Wer die Lösung weiß, ruft bis neunzehn Uhr an. Die Gewinner werden morgen früh in unserer Sendung bekannt gegeben. Der Freizeitpark liegt etwa achtzig Kilometer von hier entfernt.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Und hier unser Gewinnspiel für Familien: Wer kann mir sagen, wie viele Kinder in einer durchschnittlichen deutschen Familie leben? Rufen Sie jetzt an und gewinnen Sie einen Familientag im Freizeitpark für vier Personen mit Übernachtung. Die Fahrtkosten sind nicht im Preis enthalten, aber die Eintrittskarten schon. Wer die Lösung weiß, ruft bis neunzehn Uhr an. Die Gewinner werden morgen früh in unserer Sendung bekannt gegeben. Der Freizeitpark liegt etwa achtzig Kilometer von hier entfernt.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Sie haben die Apotheke am Markt erreicht. Unser Medikament für Frau Weber ist da. Die Tabletten liegen ab morgen früh bereit. Sie müssen nur die Zuzahlung von fünf Euro bezahlen, das Rezept haben wir ja schon. Wenn Sie nicht selbst kommen können, bringt unser Bote die Tabletten bis dreizehn Uhr zu Ihnen nach Hause. Unsere Öffnungszeiten sind montags bis freitags von acht bis neunzehn Uhr, samstags bis dreizehn Uhr.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Sie haben die Apotheke am Markt erreicht. Unser Medikament für Frau Weber ist da. Die Tabletten liegen ab morgen früh bereit. Sie müssen nur die Zuzahlung von fünf Euro bezahlen, das Rezept haben wir ja schon. Wenn Sie nicht selbst kommen können, bringt unser Bote die Tabletten bis dreizehn Uhr zu Ihnen nach Hause. Unsere Öffnungszeiten sind montags bis freitags von acht bis neunzehn Uhr, samstags bis dreizehn Uhr.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hier ist die Krankenkasse Gesund und Fit. Ihr Antrag auf die Reha-Maßnahme wurde bewilligt. Die Klinik in Bad Wildungen hat ab dem dritten Mai einen Platz für Sie. Bitte bestätigen Sie den Platz bis spätestens Freitag schriftlich oder per E-Mail. Telefonische Bestätigungen können wir leider nicht annehmen. Die Unterlagen zur Reha schicken wir Ihnen in den nächsten Tagen mit der Post zu. Bitte lesen Sie diese aufmerksam durch.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hier ist die Krankenkasse Gesund und Fit. Ihr Antrag auf die Reha-Maßnahme wurde bewilligt. Die Klinik in Bad Wildungen hat ab dem dritten Mai einen Platz für Sie. Bitte bestätigen Sie den Platz bis spätestens Freitag schriftlich oder per E-Mail. Telefonische Bestätigungen können wir leider nicht annehmen. Die Unterlagen zur Reha schicken wir Ihnen in den nächsten Tagen mit der Post zu. Bitte lesen Sie diese aufmerksam durch.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

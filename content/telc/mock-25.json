@@ -1,0 +1,1179 @@
+{
+ "n": 25,
+ "theme": "Online-Bestellung und Reklamation",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Elektrohaus Vogel · Kundeninformation Sehr geehrte Kundin, sehr geehrter Kunde, wir bedanken uns für Ihren Einkauf. Die Garantie für Ihr Gerät beträgt zwei Jahre ab Kaufdatum. Bitte bewahren Sie den Kassenbon gut auf. Bei Schäden, die durch unsachgemäße Benutzung entstanden sind, entfällt die Garantie. Reklamationen nehmen wir montags bis freitags von 9 bis 18 Uhr entgegen.</p><p><b>2</b>&nbsp; Betreff: Ihre Bestellung Nr. 48372 Liebe Frau Kaya, leider können wir einen Teil Ihrer Bestellung nicht liefern. Der Wasserkocher ist vergriffen. Die übrigen Artikel (Toaster, Mixer) werden wie geplant am Donnerstag geliefert. Den Kaufpreis für den Wasserkocher erstatten wir Ihnen innerhalb von fünf Werktagen. Wenn Sie stattdessen ein ähnliches Gerät möchten, melden Sie sich bitte bis Mittwoch bei uns.</p><p><b>3</b>&nbsp; Aushang im Supermarkt · Pfandsystem Liebe Kunden, ab dem 1. April gilt: Einwegflaschen aus Plastik können nur noch am Automaten zurückgegeben werden. Der Pfandbon ist nur im Markt gültig und verfällt nach sechs Monaten. Pfand für Mehrwegkisten wird weiterhin an der Kasse erstattet. Wir bitten um Verständnis, dass beschädigte Flaschen nicht zurückgenommen werden können.</p><p><b>4</b>&nbsp; Deutsche Bahn · Kundeninformation Sehr geehrte Reisende, wegen Gleisbauarbeiten verkehren zwischen Mainz und Frankfurt vom 3. bis 9. Juni keine Regionalzüge. Es wird ein Schienenersatzverkehr mit Bussen eingerichtet. Die Fahrzeit verlängert sich um etwa 25 Minuten. Fahrkarten behalten ihre Gültigkeit. Reisende mit Fahrrad können in den Bussen leider nicht befördert werden. Bitte informieren Sie sich vor Fahrtantritt über die aktuellen Abfahrtszeiten.</p><p><b>5</b>&nbsp; Betreff: Ihre Buchung Nr. 77412 Sehr geehrter Herr Ramos, vielen Dank für Ihre Buchung. Ihr Flug nach Lissabon startet am 14. Mai um 7.35 Uhr. Bitte seien Sie zwei Stunden vor Abflug am Flughafen. Pro Person ist ein Handgepäckstück bis 8 Kilo im Preis enthalten. Aufgegebenes Gepäck können Sie online für 25 Euro hinzubuchen, am Flughafen kostet es 45 Euro.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Neue Öffnungszeiten im Elektrohaus<br><b>b</b>&nbsp; Rückgabe von Flaschen im Laden<br><b>c</b>&nbsp; Zugverbindung wird verbessert<br><b>d</b>&nbsp; Flaschen nur noch am Automaten<br><b>e</b>&nbsp; Gutschein für Ihren Flug<br><b>f</b>&nbsp; Busse statt Züge<br><b>g</b>&nbsp; Neue Lieferzeiten im Februar<br><b>h</b>&nbsp; Hinweise zum Gepäck beim Flug<br><b>i</b>&nbsp; Zwei Jahre Schutz bei Defekten<br><b>j</b>&nbsp; Ein Artikel kommt nicht an</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "i",
+     "why": "Passt zu „Zwei Jahre Schutz bei Defekten“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "j",
+     "why": "Passt zu „Ein Artikel kommt nicht an“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "d",
+     "why": "Passt zu „Flaschen nur noch am Automaten“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "f",
+     "why": "Passt zu „Busse statt Züge“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "h",
+     "why": "Passt zu „Hinweise zum Gepäck beim Flug“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Zurück an den Absender</p><p>Elena Marx, 34, wollte nur ein Paar Winterstiefel kaufen. Sie bestellte im Internet in zwei Größen, weil sie nicht wusste, welche passt. Beide Päckchen kamen schon am nächsten Tag an. Die Stiefel in Größe 39 waren perfekt, die anderen schickte sie zurück. So wie sie machen es viele Deutsche.</p><p>Jedes Jahr werden in Deutschland mehr als zweihundert Millionen Pakete zurückgeschickt. Bei Kleidung und Schuhen ist es sogar fast jede dritte Bestellung. Für die Händler ist das teuer, denn jede Rücksendung kostet im Durchschnitt etwa zehn Euro. Einige Geschäfte verlangen deshalb inzwischen eine kleine Gebühr.</p><p>Für Kunden gilt in Deutschland ein Widerrufsrecht von vierzehn Tagen. Wer online bestellt, kann die Ware ohne Angabe von Gründen zurückschicken. Die Frist beginnt, wenn man das Paket erhalten hat. Wichtig ist, den Widerruf schriftlich, zum Beispiel per E-Mail, zu erklären und das Paket rechtzeitig abzuschicken.</p><p>Anders ist es bei Mängeln. Wenn ein Gerät defekt ist, hat man zwei Jahre Garantie. Hier muss der Händler das Gerät reparieren, austauschen oder das Geld zurückgeben. Die Verbraucherzentrale rät, immer den Kassenbon oder die Rechnung aufzubewahren, denn ohne diesen Beleg wird es schwierig.</p><p>Umweltschützer sehen die vielen Rücksendungen kritisch. Die Pakete fahren oft hunderte Kilometer, und manche zurückgeschickte Ware wird nicht mehr verkauft, sondern weggeworfen. Eine Studie zeigt, dass sich viele Kunden darüber nicht im Klaren sind. Besser sei es, Größen vorher genau zu prüfen und Bewertungen zu lesen.</p><p>Elena Marx hat ihre Lehre gezogen. „Ich bestelle nur noch eine Größe und lese vorher, was andere Kunden schreiben“, sagt sie. Die Stiefel trägt sie inzwischen jeden Tag. Ihre alten Schuhe hat sie in die Kleidersammlung gegeben.</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Warum bestellte Elena Marx zwei Größen?",
+     "opts": [
+      "Das Geschäft hatte nur diese Größen.",
+      "Sie wollte ein Paar verschenken.",
+      "Sie wusste nicht, welche passt."
+     ],
+     "key": "c",
+     "why": "Beide Päckchen kamen am nächsten Tag."
+    },
+    {
+     "id": "l7",
+     "q": "Was kostet die Händler besonders viel?",
+     "opts": [
+      "Die Werbung im Internet.",
+      "Die Lieferung ins Ausland.",
+      "Jede Rücksendung kostet etwa zehn Euro."
+     ],
+     "key": "c",
+     "why": "Fast jedes dritte Paket mit Kleidung kommt zurück."
+    },
+    {
+     "id": "l8",
+     "q": "Was gilt für das Widerrufsrecht?",
+     "opts": [
+      "Es gilt nur im Geschäft.",
+      "Man kann vierzehn Tage lang ohne Gründe zurückschicken.",
+      "Man muss Gründe nennen."
+     ],
+     "key": "b",
+     "why": "Die Frist beginnt mit der Bestellung."
+    },
+    {
+     "id": "l9",
+     "q": "Was ist bei Mängeln wichtig?",
+     "opts": [
+      "Man braucht den Kassenbon oder die Rechnung.",
+      "Man muss die Ware wegwerfen.",
+      "Man darf nichts reklamieren."
+     ],
+     "key": "a",
+     "why": "Der Händler kann reparieren oder austauschen."
+    },
+    {
+     "id": "l10",
+     "q": "Was kritisieren Umweltschützer?",
+     "opts": [
+      "Die Händler bieten zu wenige Größen.",
+      "Die Kunden lesen keine Bewertungen.",
+      "Die Pakete fahren weit, und manche Ware wird weggeworfen."
+     ],
+     "key": "c",
+     "why": "Rücksendungen sind zu billig."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Paketshop im Kiosk am Markt: Pakete abgeben und abholen, täglich 7 bis 20 Uhr, auch sonntags. Wir nehmen auch Retouren an. Geben Sie einfach Ihre Paketnummer an der Kasse an. Parkplätze direkt vor dem Haus.</p><p><b>b</b>&nbsp; Kurs Excel für Anfänger: Abendkurs, 8 Termine, VHS. Anmeldung bis 1. September. Bringen Sie bitte Ihren eigenen Laptop mit. Der Kurs findet in der Volkshochschule, Raum 12, statt. Kursgebühr 48 Euro. Die Teilnehmerzahl ist begrenzt, und eine Teilnahmebescheinigung erhalten Sie am Ende.</p><p><b>c</b>&nbsp; Handyshop Connect: Display-Reparatur in 30 Minuten. Neue Handys ab 99 Euro. Auch Zubehör wie Hüllen und Ladekabel ist im Angebot. Mit Kundenkarte 10 Prozent Rabatt. Montags bis samstags geöffnet. Der Shop liegt in der Fußgängerzone, und die Beratung gibt es auch auf Englisch.</p><p><b>d</b>&nbsp; Internetcafé Netz: Surfen für 2 Euro die Stunde, Drucken und Scannen möglich. Geöffnet bis Mitternacht. Es gibt auch Getränke und kleine Snacks. Mit Studentenausweis nur 1,50 Euro. Wir haben schnelles WLAN und viele Steckdosen.</p><p><b>e</b>&nbsp; Datenrettung Sofort: Gelöschte Fotos wiederherstellen. Kostenvoranschlag am Telefon. Wir arbeiten schnell und diskret. Die Erfolgsquote liegt bei über 80 Prozent. Abholung des Geräts auch möglich. Wir beraten Sie auch zu sicheren Kopien, damit Ihre Fotos nicht wieder verloren gehen.</p><p><b>f</b>&nbsp; Waschsalon Sauber: Maschine 4 Euro, Trockner 2 Euro, täglich von 6 bis 22 Uhr. Waschpulver gibt es am Automaten. Bezahlung nur mit Münzen. Kinderwagen und Fahrräder bitte nicht im Raum abstellen.</p><p><b>g</b>&nbsp; PC-Doktor: Wir reparieren Ihren Computer vor Ort, auch Datenrettung. Hausbesuche nach Absprache. Wir installieren auch Software und entfernen Viren. Bitte rufen Sie vorher an. Rechnung für den Arbeitgeber möglich. Der Service ist auch für kleine Firmen geeignet, und Sie erhalten vorher einen Kostenvoranschlag.</p><p><b>h</b>&nbsp; Umzugsservice Fix: Transport und Aufbau von Möbeln, Preis nach Aufwand, kostenloses Angebot. Unsere Mitarbeiter sind versichert und erfahren. Am Wochenende gibt es einen Zuschlag. Angebote immer unverbindlich. Auf Wunsch bringen wir auch Umzugskartons mit und nehmen altes Verpackungsmaterial wieder mit.</p><p><b>i</b>&nbsp; Computerhilfe Müller: Wir kommen zu Ihnen nach Hause. Hilfe bei Internet, Drucker und E-Mail. 25 Euro pro Stunde. Wir erklären alles in Ruhe und ohne Fachwörter. Termine auch am Abend und am Samstag. Erste Beratung am Telefon kostenlos.</p><p><b>j</b>&nbsp; Webdesign Klick: Wir bauen Ihre Internetseite. Beratung kostenlos. Festpreise. Wir gestalten auch Ihren Online-Shop und kümmern uns um die Pflege. Rufen Sie uns an, wir kommen gern zu einem Gespräch. Die Seiten funktionieren auch auf dem Handy, und die Betreuung nach dem Start ist inklusive.</p><p><b>k</b>&nbsp; Reinigungsservice Glanz: Wohnungsreinigung, Fensterputzen, Treppenhaus. Wöchentlich oder einmalig. Alle Mitarbeiter sind fest angestellt und geprüft. Das Material bringen wir mit. Die erste Reinigung ist 20 Prozent günstiger. Wir arbeiten in der ganzen Stadt und sind bei Fragen telefonisch erreichbar.</p><p><b>l</b>&nbsp; Tierpension Pfötchen: Betreuung für Hunde und Katzen während Ihres Urlaubs, auch über Nacht. Unser Haus liegt am Waldrand und hat einen großen Garten. Abholung und Bringen möglich. Bitte Impfpass mitbringen.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Sie haben aus Versehen Urlaubsfotos gelöscht.",
+     "letters": "abcdefghijklx",
+     "key": "e",
+     "why": "Passt zu Anzeige e."
+    },
+    {
+     "id": "l12",
+     "q": "Sie brauchen ein neues Fahrrad.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l13",
+     "q": "Sie möchten eine eigene Internetseite für Ihr Geschäft.",
+     "letters": "abcdefghijklx",
+     "key": "j",
+     "why": "Passt zu Anzeige j."
+    },
+    {
+     "id": "l14",
+     "q": "Sie möchten Ihre Wohnung regelmäßig von einer Fachkraft putzen lassen.",
+     "letters": "abcdefghijklx",
+     "key": "k",
+     "why": "Passt zu Anzeige k."
+    },
+    {
+     "id": "l15",
+     "q": "Sie suchen einen Gärtner für Ihren Garten.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l16",
+     "q": "Sie fahren in den Urlaub und brauchen jemanden für Ihre Katze.",
+     "letters": "abcdefghijklx",
+     "key": "l",
+     "why": "Passt zu Anzeige l."
+    },
+    {
+     "id": "l17",
+     "q": "Sie haben keine Waschmaschine und möchten Ihre Wäsche selbst waschen.",
+     "letters": "abcdefghijklx",
+     "key": "f",
+     "why": "Passt zu Anzeige f."
+    },
+    {
+     "id": "l18",
+     "q": "Sie wollen am Abend lernen, Tabellen zu erstellen.",
+     "letters": "abcdefghijklx",
+     "key": "b",
+     "why": "Passt zu Anzeige b."
+    },
+    {
+     "id": "l19",
+     "q": "Ihr Laptop startet nicht mehr und wichtige Dateien sind darauf.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    },
+    {
+     "id": "l20",
+     "q": "Ihr Opa braucht Hilfe mit dem Drucker und kann nicht ins Geschäft kommen.",
+     "letters": "abcdefghijklx",
+     "key": "i",
+     "why": "Passt zu Anzeige i."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Liebe Sabine,</p><p>du hast mich nach meinem neuen Handy gefragt. Leider ist die Geschichte nicht schön. Ich habe es vor zwei Wochen im Internet (21), und es ist auch schnell angekommen. Aber der Bildschirm (22) schon einen Kratzer, als ich das Paket geöffnet habe. Ich habe sofort eine E-Mail an den Händler (23), (24) ich mein Geld zurückhaben wollte. Zuerst hat niemand (25). Nach einer Woche kam endlich eine Antwort: Ich soll das Gerät zurückschicken, (26) bekomme ich ein neues. Das Paket muss ich nicht (27), den Versand übernimmt der Händler. Ich habe es gestern zur Post gebracht und warte jetzt (28) das neue Gerät. Hoffentlich klappt es (29) Mal besser. Wenn du Interesse hast, kann ich dir den Namen des Händlers (30).</p><p>Bis bald<br>Mara</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "bestellte",
+      "bestellt",
+      "bestellen"
+     ],
+     "key": "b",
+     "why": "Perfekt: habe bestellt"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "hatte",
+      "haben",
+      "hat"
+     ],
+     "key": "a",
+     "why": "Präteritum, er hatte"
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "schreiben",
+      "schrieb",
+      "geschrieben"
+     ],
+     "key": "c",
+     "why": "Perfekt: habe geschrieben"
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "weil",
+      "obwohl",
+      "damit"
+     ],
+     "key": "a",
+     "why": "Grund"
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "antworten",
+      "geantwortet",
+      "antwortet"
+     ],
+     "key": "b",
+     "why": "Perfekt: hat geantwortet"
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "dann",
+      "denn",
+      "dass"
+     ],
+     "key": "a",
+     "why": "Folge"
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "bezahlen",
+      "bezahle",
+      "bezahlt"
+     ],
+     "key": "a",
+     "why": "Infinitiv nach Modalverb"
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "auf",
+      "an",
+      "für"
+     ],
+     "key": "a",
+     "why": "warten auf + Akkusativ"
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "dieses",
+      "diesen",
+      "diese"
+     ],
+     "key": "a",
+     "why": "Demonstrativ, Neutrum"
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "sage",
+      "sagt",
+      "sagen"
+     ],
+     "key": "c",
+     "why": "Infinitiv nach Modalverb"
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>am 3. März habe ich bei Ihnen eine (31) zum Preis von 89 Euro (32). Das Paket ist nach vier Tagen (33). Leider funktioniert das Gerät nicht richtig, denn das Wasser wird nicht (34). Ich habe es schon mehrmals neu gestartet und die Anleitung (35), aber das Problem bleibt. Deshalb möchte ich das Gerät (36) und bitte Sie, mir ein neues zu schicken. Die (37) und ein Foto vom Display finden Sie im Anhang. Ich bitte Sie, mir innerhalb von zehn Tagen zu (38). Falls ein Austausch nicht möglich ist, möchte ich das Geld (39) haben. Ich danke Ihnen im Voraus für Ihre (40).</p><p>Mit freundlichen Grüßen<br>Peter Kuhn</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> angekommen &nbsp;·&nbsp; <b>b</b> reklamieren &nbsp;·&nbsp; <b>c</b> gelesen &nbsp;·&nbsp; <b>d</b> wollte &nbsp;·&nbsp; <b>e</b> Rechnung &nbsp;·&nbsp; <b>f</b> antworten &nbsp;·&nbsp; <b>g</b> bestellt &nbsp;·&nbsp; <b>h</b> Kaffeemaschine &nbsp;·&nbsp; <b>i</b> Hilfe &nbsp;·&nbsp; <b>j</b> Mühe &nbsp;·&nbsp; <b>k</b> bald &nbsp;·&nbsp; <b>l</b> zurück &nbsp;·&nbsp; <b>m</b> heiß &nbsp;·&nbsp; <b>n</b> sondern &nbsp;·&nbsp; <b>o</b> über</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "h",
+     "why": "Nomen"
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "g",
+     "why": "Perfekt: habe bestellt"
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "a",
+     "why": "Perfekt: ist angekommen"
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "m",
+     "why": "Adjektiv"
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "c",
+     "why": "Perfekt: habe gelesen"
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "b",
+     "why": "Verb"
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "e",
+     "why": "Nomen"
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "f",
+     "why": "Infinitiv mit zu"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "l",
+     "why": "zurückbekommen"
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "j",
+     "why": "Nomen"
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Diese Person bestellt alles per Katalog.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h2",
+     "q": "Diese Person schätzt frische Lebensmittel vom Markt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h3",
+     "q": "Diese Person bestellt alles per Katalog.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person fliegt am liebsten.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h5",
+     "q": "Diese Person muss wegen schlechter Busverbindung das Auto nutzen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Die Zahl der Beschwerden steigt seit Jahren.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "Man soll beschädigte Ware wegwerfen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Man soll Fotos machen und dem Händler schreiben."
+    },
+    {
+     "id": "h8",
+     "q": "Bei Online-Käufen hat man vierzehn Tage Rückgaberecht.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h9",
+     "q": "Im Geschäft gibt es immer ein gesetzliches Rückgaberecht.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es gibt keines, aber manche Läden bieten es freiwillig an."
+    },
+    {
+     "id": "h10",
+     "q": "Bei Mängeln muss der Händler das Rückporto zahlen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h11",
+     "q": "Eine kurze Telefonauskunft kostet zwanzig Euro.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie ist kostenlos."
+    },
+    {
+     "id": "h12",
+     "q": "Die Garantie gilt zwei Jahre.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h13",
+     "q": "Lebensmittel, die schnell verderben, kann man zurückgeben.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie sind ausgeschlossen."
+    },
+    {
+     "id": "h14",
+     "q": "Bei kleinen Beträgen lohnt sich ein Anwalt oft nicht.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Bei Betrug soll man zuerst den Händler anrufen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Man soll die Bank informieren und die Polizei einschalten."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Die Stadtreinigung streut ab vier Uhr morgens die wichtigen Straßen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h17",
+     "q": "Der Erste-Hilfe-Kurs findet an einem Sonntag statt.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Er findet an einem Samstag statt."
+    },
+    {
+     "id": "h18",
+     "q": "Das Wasser wird in der Bahnhofstraße am Donnerstag abgestellt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h19",
+     "q": "In der Kantine gibt es nur Fleischgerichte.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es gibt auch eine vegetarische Lasagne."
+    },
+    {
+     "id": "h20",
+     "q": "Die Pizzeria ist morgen wieder normal geöffnet.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Freundin/eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Mein Paket ist beschädigt</p><p>Liebe/Lieber …,</p><p>stell dir vor, ich habe im Internet einen Mixer bestellt, und er ist kaputt angekommen. Die Verpackung war nass, und der Deckel ist gebrochen. Weißt du, was ich jetzt am besten tun soll? Außerdem möchte ich fragen, ob ich das Paket bei dir abstellen darf, falls der Händler einen neuen Mixer schickt, denn ich bin nächste Woche nicht zu Hause. Schreib mir bitte, was du davon möchtest. Viele Grüße, Lara</p></div>",
+  "points": [
+   "Ratschlag",
+   "Paket annehmen",
+   "Foto machen",
+   "Dank"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "händler|schreib|melde|reklam|rückgabe",
+   "paket|annehme|abstell|gern|kein problem",
+   "foto|bild|beweis|dokument",
+   "danke|gerne|freue|hilfe"
+  ],
+  "rg": "du"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Online kaufen oder im Geschäft?</b></p><div class=\"text\"><p><b>Text A</b> · Maria Costa, 28, Studentin</p><p>„Ich kaufe fast alles online, weil es bequem und billiger ist. Ich kann Preise vergleichen und Bewertungen lesen. Wenn etwas nicht passt, schicke ich es zurück, und das Geld bekomme ich schnell wieder. Für mich spart das viel Zeit und Mühe.“</p></div><div class=\"text\"><p><b>Text B</b> · Rolf Schreiber, 61, Buchhändler</p><p>„Ich gehe lieber ins Geschäft. Dort kann ich die Ware anfassen, ausprobieren und mich beraten lassen. Außerdem unterstütze ich die Läden in meiner Stadt. Wenn alle nur noch im Internet kaufen, sterben die Innenstädte aus. Das fände ich sehr schade.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie wollen gemeinsam ein Geschenk kaufen</b> für eine gute Freundin. Besprechen Sie: Was schenken? · online oder im Geschäft? · Budget · Verpackung · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Liebe Lara, das tut mir leid! Mach am besten ein Foto vom Paket und vom Mixer, dann schreib dem Händler eine E-Mail und bitte um einen neuen. Wenn der Händler ein Ersatzgerät schickt, nehme ich das Paket gern für dich an, das ist kein Problem. Ich bin nächste Woche zu Hause, und ich freue mich, dir zu helfen. Viele Grüße, Manoj</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Frau Costa kauft fast alles online, weil es bequem ist. Ich mache das auch oft, aber manchmal gehe ich lieber ins Geschäft. Wie ist das bei dir?</p><p><b>Teil 3:</b> Ich schlage vor, dass wir ein Buch kaufen, weil sie gern liest. Wir können zusammen in die Buchhandlung gehen. Mein Budget wäre zwanzig Euro. Und du?</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Ich kaufe fast alles im Internet, vom Buch bis zum Fernseher. Man spart Zeit, kann Preise vergleichen und alles liefern lassen. Nur bei Kleidung bin ich vorsichtig, weil ich sie anprobieren möchte. Letzte Woche habe ich zum Beispiel Schuhe bestellt und zurückgeschickt, weil sie nicht passten. Das war einfach und kostenlos. Im Laden fühle ich mich oft gestresst.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Ich gehe am liebsten auf den Wochenmarkt. Das Obst und Gemüse ist frisch, und ich kenne die Bauern. Im Supermarkt bin ich nur für Sachen, die man auf dem Markt nicht bekommt, zum Beispiel Putzmittel. Außerdem unterhalte ich mich gern mit den Verkäufern, das gehört für mich zum Einkaufen dazu. Meine Kinder kommen oft mit und dürfen ein Stück Obst probieren.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Ich vergleiche immer die Preise und kaufe dort, wo es am billigsten ist, oft im Discounter. Marken sind mir nicht wichtig. Bei Elektrogeräten dagegen lege ich Wert auf eine gute Beratung im Fachgeschäft. Dafür schaue ich jeden Monat in die Prospekte und plane meine Einkäufe genau. So spare ich im Jahr viel Geld. Meine Freundin lacht darüber, aber es lohnt sich.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Ich fahre fast alles mit dem Rad, auch im Winter. Es ist gesund, kostet nichts und ich komme oft schneller durch die Stadt als die Autofahrer. Nur bei starkem Regen nehme ich die U-Bahn. Außerdem habe ich so jeden Tag Bewegung, ohne ins Fitnessstudio zu müssen. Mein Rad steht im Keller, und im Winter trage ich warme Handschuhe und eine Mütze.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Ohne Auto ginge es bei mir nicht. Ich wohne auf dem Land, und der Bus fährt nur zweimal am Tag. Ich versuche aber, Fahrgemeinschaften zu bilden und das Auto nicht für kurze Strecken zu benutzen. Mein Mann arbeitet in der Stadt und nimmt jeden Morgen die Nachbarn mit. So sparen wir Benzin. Wenn der Bus öfter fahren würde, würde ich ihn sofort nehmen.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Reklamation und Rückgabe. Frau Dietrich von der Verbraucherzentrale",
+   "html": "<div class=\"text\"><p>Frau Dietrich, wie viele Beschwerden bekommen Sie pro Jahr?</p><p>Das sind mehrere tausend, und die Zahl steigt seit Jahren. Vor allem Probleme mit Online-Bestellungen nehmen zu, zum Beispiel falsche Ware, späte Lieferung oder defekte Geräte.</p><p>Was raten Sie, wenn die Ware beschädigt ankommt?</p><p>Als Erstes sollte man ein Foto machen und den Schaden dokumentieren. Dann schreibt man dem Händler eine E-Mail, am besten mit einer Frist von zwei Wochen. Den Beleg sollte man immer aufbewahren.</p><p>Wie lange hat man ein Rückgaberecht?</p><p>Bei Käufen im Internet vierzehn Tage, ab dem Erhalt der Ware. Bei einem Kauf im Geschäft gibt es kein gesetzliches Rückgaberecht. Viele Läden bieten es aber freiwillig an, zum Beispiel für dreißig Tage.</p><p>Wer bezahlt das Rückporto?</p><p>Das hängt vom Händler ab. Viele Geschäfte übernehmen die Kosten, manche verlangen aber, dass der Kunde sie trägt. Das muss vorher in den Geschäftsbedingungen stehen. Bei Mängeln muss immer der Händler zahlen.</p><p>Und wenn der Händler nicht antwortet?</p><p>Dann kann man ein zweites Schreiben schicken, diesmal per Einschreiben. Wenn das auch nichts hilft, können wir helfen. Wir schreiben dem Händler, und in den meisten Fällen kommt dann doch eine Lösung.</p><p>Wie lange gilt die Garantie?</p><p>Zwei Jahre ab dem Kauf. In den ersten zwölf Monaten muss der Händler beweisen, dass der Fehler nicht schon beim Kauf da war. Danach kehrt sich das um, und der Kunde muss es nachweisen. Das ist oft schwierig.</p><p>Gibt es Dinge, die man nicht zurückgeben kann?</p><p>Ja, zum Beispiel Lebensmittel, die schnell verderben, und Ware, die extra für Sie gemacht wurde. Auch bei geöffneter Software oder Hygieneartikeln gibt es Ausnahmen. Das steht aber meistens in den Bedingungen.</p><p>Was kostet Ihre Beratung?</p><p>Eine kurze Auskunft am Telefon kostet nichts. Bei einer ausführlichen Beratung oder wenn wir einen Brief schreiben, zahlt man eine kleine Gebühr von etwa zwanzig Euro. Mitglieder bekommen die Hilfe günstiger.</p><p>Wann sollte man einen Anwalt nehmen?</p><p>Erst, wenn es um viel Geld geht, zum Beispiel bei einem Auto oder einem Möbelkauf. Bei kleinen Beträgen lohnt sich das nicht, weil der Anwalt oft mehr kostet als die Ware. Wir können dann auch vermitteln.</p><p>Haben Sie einen Tipp für Online-Käufer?</p><p>Immer die Bewertungen lesen, die Geschäftsbedingungen prüfen und per Rechnung oder Lastschrift bezahlen. Dann hat man mehr Schutz. Außerdem sollte man bei sehr günstigen Angeboten vorsichtig sein.</p><p>Was passiert, wenn man betrogen wurde?</p><p>Dann sollte man sofort die Bank informieren und Anzeige bei der Polizei erstatten. Wir helfen, die Beweise zu sammeln. Je schneller man handelt, desto größer ist die Chance, das Geld zurückzubekommen.</p><p>Vielen Dank, Frau Dietrich.</p><p>Gern geschehen. Wir sind täglich von zehn bis sechzehn Uhr erreichbar.</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Zum Wetter: Für heute Nacht warnt der Wetterdienst vor Glatteis. Besonders gefährlich ist es auf Brücken und Landstraßen. Autofahrer sollten langsam fahren und mehr Abstand halten. Wer nicht unbedingt fahren muss, sollte das Auto stehen lassen. Die Stadtreinigung streut ab vier Uhr morgens die wichtigsten Straßen. Fußgänger sollten ebenfalls vorsichtig sein und festes Schuhwerk tragen. Auch die Straßenbahnen können Verspätung haben.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Das Rote Kreuz bietet im Mai wieder Erste-Hilfe-Kurse an. Der Kurs dauert neun Stunden und findet an einem Samstag statt. Er kostet fünfundvierzig Euro, für Schüler und Studierende nur dreißig. Die Teilnahmebescheinigung wird auch für den Führerschein anerkannt. Anmeldung ist online oder telefonisch möglich. Die Kurse finden im Gemeindehaus statt, Getränke sind inklusive. Bitte bringen Sie bequeme Kleidung mit.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Die Stadtwerke teilen mit: Am Donnerstag wird in der Bahnhofstraße wegen einer Wasserleitungsreparatur das Wasser von neun bis fünfzehn Uhr abgestellt. Betroffen sind die Hausnummern eins bis dreißig. Die Anwohner sollten sich vorher mit Wasser versorgen. Bei Fragen erreichen Sie den Notdienst unter der Nummer null zwei eins eins, vier vier fünf fünf. Nach der Reparatur kann das Wasser zunächst trüb sein. Lassen Sie es dann einige Minuten laufen.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Hier spricht die Kantine der Firma Meyer. Wegen einer Betriebsfeier am Freitag ist das Mittagessen schon ab elf Uhr dreißig statt ab zwölf Uhr erhältlich. Es gibt Schnitzel mit Kartoffelsalat oder eine vegetarische Gemüselasagne. Wer eine Allergie hat, kann bei der Ausgabe die Zutatenliste einsehen. Bezahlt wird nur mit der Firmenkarte, Bargeld wird nicht angenommen. Die Nachmittagspause ist am Freitag ausnahmsweise von vierzehn bis fünfzehn Uhr.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Pizzeria Napoli, guten Abend. Leider sind wir heute wegen einer privaten Feier geschlossen. Morgen sind wir wie gewohnt von elf bis dreiundzwanzig Uhr für Sie da. Bestellungen zum Mitnehmen nehmen wir auch telefonisch entgegen, dafür rufen Sie bitte mindestens dreißig Minuten vorher an. Mittwochs bieten wir alle Pizzen zum halben Preis an. Wir entschuldigen uns für die Unannehmlichkeiten und freuen uns auf Ihren Besuch.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich kaufe fast alles im Internet, vom Buch bis zum Fernseher. Man spart Zeit, kann Preise vergleichen und alles liefern lassen. Nur bei Kleidung bin ich vorsichtig, weil ich sie anprobieren möchte. Letzte Woche habe ich zum Beispiel Schuhe bestellt und zurückgeschickt, weil sie nicht passten. Das war einfach und kostenlos. Im Laden fühle ich mich oft gestresst.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich gehe am liebsten auf den Wochenmarkt. Das Obst und Gemüse ist frisch, und ich kenne die Bauern. Im Supermarkt bin ich nur für Sachen, die man auf dem Markt nicht bekommt, zum Beispiel Putzmittel. Außerdem unterhalte ich mich gern mit den Verkäufern, das gehört für mich zum Einkaufen dazu. Meine Kinder kommen oft mit und dürfen ein Stück Obst probieren.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich vergleiche immer die Preise und kaufe dort, wo es am billigsten ist, oft im Discounter. Marken sind mir nicht wichtig. Bei Elektrogeräten dagegen lege ich Wert auf eine gute Beratung im Fachgeschäft. Dafür schaue ich jeden Monat in die Prospekte und plane meine Einkäufe genau. So spare ich im Jahr viel Geld. Meine Freundin lacht darüber, aber es lohnt sich.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ich fahre fast alles mit dem Rad, auch im Winter. Es ist gesund, kostet nichts und ich komme oft schneller durch die Stadt als die Autofahrer. Nur bei starkem Regen nehme ich die U-Bahn. Außerdem habe ich so jeden Tag Bewegung, ohne ins Fitnessstudio zu müssen. Mein Rad steht im Keller, und im Winter trage ich warme Handschuhe und eine Mütze.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ohne Auto ginge es bei mir nicht. Ich wohne auf dem Land, und der Bus fährt nur zweimal am Tag. Ich versuche aber, Fahrgemeinschaften zu bilden und das Auto nicht für kurze Strecken zu benutzen. Mein Mann arbeitet in der Stadt und nimmt jeden Morgen die Nachbarn mit. So sparen wir Benzin. Wenn der Bus öfter fahren würde, würde ich ihn sofort nehmen.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Dietrich, wie viele Beschwerden bekommen Sie pro Jahr?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das sind mehrere tausend, und die Zahl steigt seit Jahren. Vor allem Probleme mit Online-Bestellungen nehmen zu, zum Beispiel falsche Ware, späte Lieferung oder defekte Geräte.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was raten Sie, wenn die Ware beschädigt ankommt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Als Erstes sollte man ein Foto machen und den Schaden dokumentieren. Dann schreibt man dem Händler eine E-Mail, am besten mit einer Frist von zwei Wochen. Den Beleg sollte man immer aufbewahren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie lange hat man ein Rückgaberecht?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Bei Käufen im Internet vierzehn Tage, ab dem Erhalt der Ware. Bei einem Kauf im Geschäft gibt es kein gesetzliches Rückgaberecht. Viele Läden bieten es aber freiwillig an, zum Beispiel für dreißig Tage.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wer bezahlt das Rückporto?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das hängt vom Händler ab. Viele Geschäfte übernehmen die Kosten, manche verlangen aber, dass der Kunde sie trägt. Das muss vorher in den Geschäftsbedingungen stehen. Bei Mängeln muss immer der Händler zahlen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Und wenn der Händler nicht antwortet?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dann kann man ein zweites Schreiben schicken, diesmal per Einschreiben. Wenn das auch nichts hilft, können wir helfen. Wir schreiben dem Händler, und in den meisten Fällen kommt dann doch eine Lösung.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie lange gilt die Garantie?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zwei Jahre ab dem Kauf. In den ersten zwölf Monaten muss der Händler beweisen, dass der Fehler nicht schon beim Kauf da war. Danach kehrt sich das um, und der Kunde muss es nachweisen. Das ist oft schwierig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es Dinge, die man nicht zurückgeben kann?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, zum Beispiel Lebensmittel, die schnell verderben, und Ware, die extra für Sie gemacht wurde. Auch bei geöffneter Software oder Hygieneartikeln gibt es Ausnahmen. Das steht aber meistens in den Bedingungen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet Ihre Beratung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Eine kurze Auskunft am Telefon kostet nichts. Bei einer ausführlichen Beratung oder wenn wir einen Brief schreiben, zahlt man eine kleine Gebühr von etwa zwanzig Euro. Mitglieder bekommen die Hilfe günstiger.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wann sollte man einen Anwalt nehmen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Erst, wenn es um viel Geld geht, zum Beispiel bei einem Auto oder einem Möbelkauf. Bei kleinen Beträgen lohnt sich das nicht, weil der Anwalt oft mehr kostet als die Ware. Wir können dann auch vermitteln.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie einen Tipp für Online-Käufer?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Immer die Bewertungen lesen, die Geschäftsbedingungen prüfen und per Rechnung oder Lastschrift bezahlen. Dann hat man mehr Schutz. Außerdem sollte man bei sehr günstigen Angeboten vorsichtig sein.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was passiert, wenn man betrogen wurde?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dann sollte man sofort die Bank informieren und Anzeige bei der Polizei erstatten. Wir helfen, die Beweise zu sammeln. Je schneller man handelt, desto größer ist die Chance, das Geld zurückzubekommen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Dietrich.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen. Wir sind täglich von zehn bis sechzehn Uhr erreichbar.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Dietrich, wie viele Beschwerden bekommen Sie pro Jahr?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das sind mehrere tausend, und die Zahl steigt seit Jahren. Vor allem Probleme mit Online-Bestellungen nehmen zu, zum Beispiel falsche Ware, späte Lieferung oder defekte Geräte.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was raten Sie, wenn die Ware beschädigt ankommt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Als Erstes sollte man ein Foto machen und den Schaden dokumentieren. Dann schreibt man dem Händler eine E-Mail, am besten mit einer Frist von zwei Wochen. Den Beleg sollte man immer aufbewahren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie lange hat man ein Rückgaberecht?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Bei Käufen im Internet vierzehn Tage, ab dem Erhalt der Ware. Bei einem Kauf im Geschäft gibt es kein gesetzliches Rückgaberecht. Viele Läden bieten es aber freiwillig an, zum Beispiel für dreißig Tage.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wer bezahlt das Rückporto?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das hängt vom Händler ab. Viele Geschäfte übernehmen die Kosten, manche verlangen aber, dass der Kunde sie trägt. Das muss vorher in den Geschäftsbedingungen stehen. Bei Mängeln muss immer der Händler zahlen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Und wenn der Händler nicht antwortet?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dann kann man ein zweites Schreiben schicken, diesmal per Einschreiben. Wenn das auch nichts hilft, können wir helfen. Wir schreiben dem Händler, und in den meisten Fällen kommt dann doch eine Lösung.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie lange gilt die Garantie?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zwei Jahre ab dem Kauf. In den ersten zwölf Monaten muss der Händler beweisen, dass der Fehler nicht schon beim Kauf da war. Danach kehrt sich das um, und der Kunde muss es nachweisen. Das ist oft schwierig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es Dinge, die man nicht zurückgeben kann?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, zum Beispiel Lebensmittel, die schnell verderben, und Ware, die extra für Sie gemacht wurde. Auch bei geöffneter Software oder Hygieneartikeln gibt es Ausnahmen. Das steht aber meistens in den Bedingungen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet Ihre Beratung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Eine kurze Auskunft am Telefon kostet nichts. Bei einer ausführlichen Beratung oder wenn wir einen Brief schreiben, zahlt man eine kleine Gebühr von etwa zwanzig Euro. Mitglieder bekommen die Hilfe günstiger.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wann sollte man einen Anwalt nehmen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Erst, wenn es um viel Geld geht, zum Beispiel bei einem Auto oder einem Möbelkauf. Bei kleinen Beträgen lohnt sich das nicht, weil der Anwalt oft mehr kostet als die Ware. Wir können dann auch vermitteln.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie einen Tipp für Online-Käufer?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Immer die Bewertungen lesen, die Geschäftsbedingungen prüfen und per Rechnung oder Lastschrift bezahlen. Dann hat man mehr Schutz. Außerdem sollte man bei sehr günstigen Angeboten vorsichtig sein.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was passiert, wenn man betrogen wurde?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dann sollte man sofort die Bank informieren und Anzeige bei der Polizei erstatten. Wir helfen, die Beweise zu sammeln. Je schneller man handelt, desto größer ist die Chance, das Geld zurückzubekommen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Dietrich.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen. Wir sind täglich von zehn bis sechzehn Uhr erreichbar.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zum Wetter: Für heute Nacht warnt der Wetterdienst vor Glatteis. Besonders gefährlich ist es auf Brücken und Landstraßen. Autofahrer sollten langsam fahren und mehr Abstand halten. Wer nicht unbedingt fahren muss, sollte das Auto stehen lassen. Die Stadtreinigung streut ab vier Uhr morgens die wichtigsten Straßen. Fußgänger sollten ebenfalls vorsichtig sein und festes Schuhwerk tragen. Auch die Straßenbahnen können Verspätung haben.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zum Wetter: Für heute Nacht warnt der Wetterdienst vor Glatteis. Besonders gefährlich ist es auf Brücken und Landstraßen. Autofahrer sollten langsam fahren und mehr Abstand halten. Wer nicht unbedingt fahren muss, sollte das Auto stehen lassen. Die Stadtreinigung streut ab vier Uhr morgens die wichtigsten Straßen. Fußgänger sollten ebenfalls vorsichtig sein und festes Schuhwerk tragen. Auch die Straßenbahnen können Verspätung haben.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Das Rote Kreuz bietet im Mai wieder Erste-Hilfe-Kurse an. Der Kurs dauert neun Stunden und findet an einem Samstag statt. Er kostet fünfundvierzig Euro, für Schüler und Studierende nur dreißig. Die Teilnahmebescheinigung wird auch für den Führerschein anerkannt. Anmeldung ist online oder telefonisch möglich. Die Kurse finden im Gemeindehaus statt, Getränke sind inklusive. Bitte bringen Sie bequeme Kleidung mit.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Das Rote Kreuz bietet im Mai wieder Erste-Hilfe-Kurse an. Der Kurs dauert neun Stunden und findet an einem Samstag statt. Er kostet fünfundvierzig Euro, für Schüler und Studierende nur dreißig. Die Teilnahmebescheinigung wird auch für den Führerschein anerkannt. Anmeldung ist online oder telefonisch möglich. Die Kurse finden im Gemeindehaus statt, Getränke sind inklusive. Bitte bringen Sie bequeme Kleidung mit.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Die Stadtwerke teilen mit: Am Donnerstag wird in der Bahnhofstraße wegen einer Wasserleitungsreparatur das Wasser von neun bis fünfzehn Uhr abgestellt. Betroffen sind die Hausnummern eins bis dreißig. Die Anwohner sollten sich vorher mit Wasser versorgen. Bei Fragen erreichen Sie den Notdienst unter der Nummer null zwei eins eins, vier vier fünf fünf. Nach der Reparatur kann das Wasser zunächst trüb sein. Lassen Sie es dann einige Minuten laufen.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Die Stadtwerke teilen mit: Am Donnerstag wird in der Bahnhofstraße wegen einer Wasserleitungsreparatur das Wasser von neun bis fünfzehn Uhr abgestellt. Betroffen sind die Hausnummern eins bis dreißig. Die Anwohner sollten sich vorher mit Wasser versorgen. Bei Fragen erreichen Sie den Notdienst unter der Nummer null zwei eins eins, vier vier fünf fünf. Nach der Reparatur kann das Wasser zunächst trüb sein. Lassen Sie es dann einige Minuten laufen.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Hier spricht die Kantine der Firma Meyer. Wegen einer Betriebsfeier am Freitag ist das Mittagessen schon ab elf Uhr dreißig statt ab zwölf Uhr erhältlich. Es gibt Schnitzel mit Kartoffelsalat oder eine vegetarische Gemüselasagne. Wer eine Allergie hat, kann bei der Ausgabe die Zutatenliste einsehen. Bezahlt wird nur mit der Firmenkarte, Bargeld wird nicht angenommen. Die Nachmittagspause ist am Freitag ausnahmsweise von vierzehn bis fünfzehn Uhr.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Hier spricht die Kantine der Firma Meyer. Wegen einer Betriebsfeier am Freitag ist das Mittagessen schon ab elf Uhr dreißig statt ab zwölf Uhr erhältlich. Es gibt Schnitzel mit Kartoffelsalat oder eine vegetarische Gemüselasagne. Wer eine Allergie hat, kann bei der Ausgabe die Zutatenliste einsehen. Bezahlt wird nur mit der Firmenkarte, Bargeld wird nicht angenommen. Die Nachmittagspause ist am Freitag ausnahmsweise von vierzehn bis fünfzehn Uhr.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Pizzeria Napoli, guten Abend. Leider sind wir heute wegen einer privaten Feier geschlossen. Morgen sind wir wie gewohnt von elf bis dreiundzwanzig Uhr für Sie da. Bestellungen zum Mitnehmen nehmen wir auch telefonisch entgegen, dafür rufen Sie bitte mindestens dreißig Minuten vorher an. Mittwochs bieten wir alle Pizzen zum halben Preis an. Wir entschuldigen uns für die Unannehmlichkeiten und freuen uns auf Ihren Besuch.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Pizzeria Napoli, guten Abend. Leider sind wir heute wegen einer privaten Feier geschlossen. Morgen sind wir wie gewohnt von elf bis dreiundzwanzig Uhr für Sie da. Bestellungen zum Mitnehmen nehmen wir auch telefonisch entgegen, dafür rufen Sie bitte mindestens dreißig Minuten vorher an. Mittwochs bieten wir alle Pizzen zum halben Preis an. Wir entschuldigen uns für die Unannehmlichkeiten und freuen uns auf Ihren Besuch.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

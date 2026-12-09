@@ -1,0 +1,1179 @@
+{
+ "n": 22,
+ "theme": "Handwerk und Reparatur",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Sportverein Eintracht · Information an Mitglieder Liebe Mitglieder, die Mitgliederversammlung findet am Freitag, den 15. März, um 19 Uhr im Vereinsheim statt. Auf der Tagesordnung stehen die Wahl des neuen Vorstands und die Erhöhung des Beitrags um zwei Euro pro Monat. Wer nicht teilnehmen kann, darf eine andere Person schriftlich bevollmächtigen. Bitte melden Sie sich bis zum 8.</p><p><b>2</b>&nbsp; Betreff: Ihre Reservierung Sehr geehrte Frau Yilmaz, vielen Dank für Ihre Reservierung von vier Karten für das Musical am 22. Juni. Die Karten liegen bis eine Woche vor der Vorstellung an der Kasse bereit. Wenn Sie die Karten nicht abholen, werden sie automatisch wieder verkauft. Bitte denken Sie daran, dass Kinder unter sechs Jahren aus Sicherheitsgründen keinen Zutritt haben.</p><p><b>3</b>&nbsp; Volkshochschule · Kurs fällt aus Sehr geehrter Herr Ivanov, leider muss der Kurs „Fotografieren mit dem Handy“ am Mittwoch, den 6. November, ausfallen, weil der Dozent krank ist. Der Ersatztermin ist der 13. November zur gewohnten Zeit. Wenn Sie diesen Termin nicht wahrnehmen können, erhalten Sie anteilig die Kursgebühr zurück.</p><p><b>4</b>&nbsp; Firma Technik Nord · Betriebsinformation Liebe Mitarbeiterinnen und Mitarbeiter, am Freitag, den 9. August, findet unser Sommerfest statt. Die Arbeit endet an diesem Tag bereits um 13 Uhr. Das Fest beginnt um 14 Uhr im Betriebsgarten. Familienangehörige sind herzlich eingeladen. Bitte melden Sie sich bis zum 2. August bei Frau Lange an und geben Sie an, wie viele Personen Sie mitbringen.</p><p><b>5</b>&nbsp; Betreff: Ihre Kündigung Sehr geehrter Herr Kaya, wir bestätigen den Eingang Ihrer Kündigung zum 31. März. Ihr Urlaub von zehn Tagen wird bis dahin genommen oder ausgezahlt. Bitte geben Sie bis zu Ihrem letzten Arbeitstag Ihren Schlüssel und Ihren Dienstausweis bei der Personalabteilung ab. Das Arbeitszeugnis erhalten Sie auf Wunsch innerhalb von zwei Wochen.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Schlüssel und Ausweis zurückgeben<br><b>b</b>&nbsp; Ersatztermin für Handykurs<br><b>c</b>&nbsp; Feier mit Familie im Betriebsgarten<br><b>d</b>&nbsp; Neuer Vorstand gesucht<br><b>e</b>&nbsp; Neuer Arbeitsvertrag<br><b>f</b>&nbsp; Tickets für das Konzert ausverkauft<br><b>g</b>&nbsp; Karten bleiben eine Woche reserviert<br><b>h</b>&nbsp; Kurs wird teurer<br><b>i</b>&nbsp; Betriebsausflug im Herbst<br><b>j</b>&nbsp; Wahl und höherer Beitrag im Verein</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "j",
+     "why": "Passt zu „Wahl und höherer Beitrag im Verein“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "g",
+     "why": "Passt zu „Karten bleiben eine Woche reserviert“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "b",
+     "why": "Passt zu „Ersatztermin für Handykurs“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "c",
+     "why": "Passt zu „Feier mit Familie im Betriebsgarten“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "a",
+     "why": "Passt zu „Schlüssel und Ausweis zurückgeben“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Reparieren statt wegwerfen</p><p>Jeden ersten Samstag im Monat wird das Gemeindehaus in der Lindenstraße zur Werkstatt. Auf den Tischen stehen Toaster, Lampen, Fahrräder und Kaffeemaschinen, und überall wird geschraubt, gelötet und gelacht. Das „Repair-Café“ gibt es seit vier Jahren, und es ist bei den Menschen im Stadtteil sehr beliebt.</p><p>Gegründet hat es der pensionierte Elektriker Werner Lang, 68. „Ich sah, wie viele Geräte wegen kleiner Fehler im Müll landen“, erzählt er. „Oft ist nur ein Kabel locker oder eine Sicherung kaputt. Dafür braucht man keinen Neukauf.“ Heute helfen ihm zwölf Freiwillige, darunter eine Schneiderin, ein Fahrradmechaniker und zwei Studenten der Technik.</p><p>Das Prinzip ist einfach: Wer etwas mitbringt, bleibt dabei und schaut zu oder hilft mit. Die Freiwilligen reparieren nichts allein, denn die Besucher sollen lernen, wie es geht. Wer mehr Ersatzteile braucht, kauft sie im Baumarkt. Eine Reparatur dauert meistens etwa eine halbe Stunde, bei Fahrrädern manchmal länger.</p><p>Die Hilfe ist kostenlos, aber in einer Dose am Eingang kann man eine Spende hinterlassen. Damit werden Werkzeug und kleine Ersatzteile bezahlt. Für Reparaturen an Geräten mit Garantie ist das Café allerdings nicht zuständig, hier muss man sich an den Hersteller wenden.</p><p>Nicht alles lässt sich retten. Etwa zwei Drittel der Geräte funktionieren nach dem Besuch wieder. Bei den anderen ist der Schaden zu groß, oder es gibt keine Ersatzteile mehr. „Auch dann hat man etwas gelernt“, sagt Werner Lang. „Und man weiß, warum man das Gerät nicht mehr reparieren kann.“</p><p>Viele Besucher kommen inzwischen regelmäßig, auch ohne etwas mitzubringen, einfach um Leute zu treffen. Die Stadt hat angekündigt, das Café im nächsten Jahr mit einem Zuschuss zu unterstützen. Dann könnte es sogar öfter öffnen. Bis dahin gilt: erster Samstag im Monat, von zehn bis dreizehn Uhr, ohne Anmeldung.</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Wie oft findet das Repair-Café statt?",
+     "opts": [
+      "Jeden Samstag.",
+      "Einmal im Jahr.",
+      "Einmal im Monat."
+     ],
+     "key": "c",
+     "why": "Jeden ersten Samstag im Monat."
+    },
+    {
+     "id": "l7",
+     "q": "Warum hat Werner Lang das Café gegründet?",
+     "opts": [
+      "Er wollte nicht, dass kaputte Geräte im Müll landen.",
+      "Er wollte Ersatzteile verkaufen.",
+      "Er suchte eine bezahlte Arbeit."
+     ],
+     "key": "a",
+     "why": "Oft ist nur ein kleiner Fehler die Ursache."
+    },
+    {
+     "id": "l8",
+     "q": "Wie funktioniert die Reparatur?",
+     "opts": [
+      "Die Freiwilligen reparieren alles allein.",
+      "Die Besucher lassen ihr Gerät dort und holen es später ab.",
+      "Die Besucher bleiben dabei und lernen mit."
+     ],
+     "key": "c",
+     "why": "Die Besucher sollen lernen, wie es geht."
+    },
+    {
+     "id": "l9",
+     "q": "Was gilt für Geräte mit Garantie?",
+     "opts": [
+      "Sie kosten mehr Geld.",
+      "Dafür ist der Hersteller zuständig.",
+      "Sie werden im Café zuerst repariert."
+     ],
+     "key": "b",
+     "why": "Hier muss man sich an den Hersteller wenden."
+    },
+    {
+     "id": "l10",
+     "q": "Was plant die Stadt für das nächste Jahr?",
+     "opts": [
+      "Sie baut ein neues Café.",
+      "Sie will das Café mit einem Zuschuss unterstützen.",
+      "Sie schließt das Gemeindehaus."
+     ],
+     "key": "b",
+     "why": "Das Café könnte dann öfter öffnen."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Anfängerkurs Yoga, jeden Mittwoch 19 Uhr, 10 Termine für 80 Euro. Matten werden gestellt. Auch für Menschen ohne Vorkenntnisse. Der Kurs findet im Gemeindehaus in der Lindenstraße statt. Bitte bringen Sie bequeme Kleidung mit. Die Kursleiterin spricht Deutsch und Englisch.</p><p><b>b</b>&nbsp; Tischtennis-Treff für Senioren, montags 15 Uhr in der Turnhalle. Kaffee und Kuchen danach. Schläger und Bälle sind vorhanden. Der Treff ist kostenlos, eine Anmeldung ist nicht nötig. Die Turnhalle befindet sich im Erdgeschoss der Grundschule und ist ebenerdig erreichbar.</p><p><b>c</b>&nbsp; Catering Familie Müller: Wir liefern Buffets für Feiern ab 20 Personen. Auf Wunsch mit Service und Geschirr. Unser Team berät Sie gern bei der Auswahl der Speisen. Es gibt Angebote für vegetarische und vegane Gäste. Bitte bestellen Sie mindestens eine Woche vorher.</p><p><b>d</b>&nbsp; Kochkurs in der Volkshochschule: Mittwochabend, Thema italienische Küche, 6 Termine, 90 Euro inklusive Zutaten. Die Teilnehmer kochen gemeinsam ein Menü und essen es danach zusammen. Der Kurs findet in der Schulküche statt. Anmeldung im Büro der Volkshochschule.</p><p><b>e</b>&nbsp; Bäckerei Schröder: Täglich ab 6 Uhr frische Brötchen, Brot und Kuchen. Sonntags geöffnet bis 11 Uhr. Wir backen alles nach traditionellen Rezepten. Am Samstag haben wir auch Frühstücksplatten im Angebot. Vorbestellungen für Feiern sind möglich.</p><p><b>f</b>&nbsp; Schwimmkurs für Erwachsene (Nichtschwimmer), Samstag 10 Uhr, 8 Termine, 96 Euro inklusive Eintritt. Der Kurs findet im Hallenbad Nord statt, die Teilnehmerzahl ist auf zehn Personen begrenzt. Bitte Badekleidung und Handtuch mitbringen. Anmeldung online oder an der Kasse.</p><p><b>g</b>&nbsp; Fußball-Jugendteam der SG Süd sucht Spieler zwischen 12 und 14 Jahren. Training dienstags und donnerstags, Schnuppertraining kostenlos. Wir spielen in der Kreisliga und haben einen erfahrenen Trainer. Spielkleidung wird vom Verein gestellt. Der Platz liegt direkt an der Haltestelle Südring.</p><p><b>h</b>&nbsp; Fitnessstudio Powerhouse: 24 Stunden geöffnet, 19,90 Euro im Monat, Kündigung jederzeit, keine Kurse. Duschen und Umkleiden sind vorhanden. Die Mitgliedskarte erhalten Sie sofort bei der Anmeldung. Ein Probetraining ist an jedem Wochentag möglich.</p><p><b>i</b>&nbsp; Bio-Café Grünblatt: Täglich frische Salate, vegane Kuchen und Suppen. Glutenfreie Optionen auf Anfrage. Das Café ist hell und ruhig, mit Platz für Kinderwagen. Frühstück gibt es bis 14 Uhr. Alle Zutaten kommen aus der Region.</p><p><b>j</b>&nbsp; Laufgruppe für Anfänger: Sonntag 9 Uhr am Stadtpark, 5 Kilometer langsam, jeder ist willkommen. Keine Anmeldung nötig. Wir laufen in kleinen Gruppen mit unterschiedlichem Tempo, niemand wird zurückgelassen. Nach dem Lauf trinken wir zusammen einen Kaffee im Parkcafé.</p><p><b>k</b>&nbsp; Wandergruppe Eifel: monatlich Tagestouren, Treffpunkt Hauptbahnhof. Bitte feste Schuhe, Mitgliedschaft nicht nötig. Die Touren dauern fünf bis sieben Stunden und führen durch Wälder und Täler. Wasser und Verpflegung bitte mitbringen. Die Tourenleiterin ist Frau Hoffmann.</p><p><b>l</b>&nbsp; Sportgeschäft Müller: Winterschlussverkauf bis 31. Januar, Skikleidung 40 Prozent reduziert. Auch Laufschuhe, Fahrradhelme und Trainingsanzüge sind im Angebot. Das Geschäft hat montags bis samstags von zehn bis neunzehn Uhr geöffnet. Beratung durch geschulte Mitarbeiter.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Sie feiern Ihren 40. Geburtstag mit 30 Gästen und wollen das Essen liefern lassen.",
+     "letters": "abcdefghijklx",
+     "key": "c",
+     "why": "Passt zu Anzeige c."
+    },
+    {
+     "id": "l12",
+     "q": "Sie suchen sonntags frische Brötchen für das Frühstück.",
+     "letters": "abcdefghijklx",
+     "key": "e",
+     "why": "Passt zu Anzeige e."
+    },
+    {
+     "id": "l13",
+     "q": "Sie sind Vegetarier und möchten mittags etwas Leichtes essen.",
+     "letters": "abcdefghijklx",
+     "key": "i",
+     "why": "Passt zu Anzeige i."
+    },
+    {
+     "id": "l14",
+     "q": "Sie möchten Entspannung und Dehnübungen lernen.",
+     "letters": "abcdefghijklx",
+     "key": "a",
+     "why": "Passt zu Anzeige a."
+    },
+    {
+     "id": "l15",
+     "q": "Sie können nicht schwimmen und möchten das lernen.",
+     "letters": "abcdefghijklx",
+     "key": "f",
+     "why": "Passt zu Anzeige f."
+    },
+    {
+     "id": "l16",
+     "q": "Ihr Sohn ist 13 und liebt Fußball.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    },
+    {
+     "id": "l17",
+     "q": "Sie suchen Skischuhe für Kinder.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l18",
+     "q": "Sie möchten lernen, wie man Pasta und Soßen selbst macht.",
+     "letters": "abcdefghijklx",
+     "key": "d",
+     "why": "Passt zu Anzeige d."
+    },
+    {
+     "id": "l19",
+     "q": "Sie möchten am Sonntagmorgen mit anderen langsam laufen lernen, ohne sich anzumelden.",
+     "letters": "abcdefghijklx",
+     "key": "j",
+     "why": "Passt zu Anzeige j."
+    },
+    {
+     "id": "l20",
+     "q": "Sie möchten einen Regenschirm kaufen.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Lieber Tom,</p><p>vielen Dank für deine Nachricht! Du fragst, (21) es mir in der neuen Wohnung geht. Sehr gut, aber am Anfang war viel zu tun. Die Waschmaschine ist gleich am ersten Tag kaputtgegangen, (22) musste ich einen Handwerker rufen. Er war (23) freundlich und hat den Fehler in zehn Minuten gefunden. Das Ersatzteil hat nur zwanzig Euro (24), aber für die Arbeit musste ich (25) Euro bezahlen. Nächste Woche (26) der Elektriker und installiert die neue Lampe im Flur. Ich habe die Wände (27) gestrichen, und das hat mir richtig Spaß gemacht. (28) du Zeit hast, kannst du gern am Wochenende vorbeikommen. Ich hoffe, (29) du kommen kannst. Ich freue mich (30) deinen Besuch!</p><p>Bis bald<br>Jonas</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "wann",
+      "was",
+      "wie"
+     ],
+     "key": "c",
+     "why": "Frage nach der Art und Weise"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "obwohl",
+      "weil",
+      "deshalb"
+     ],
+     "key": "c",
+     "why": "Folge, Hauptsatz mit Verb an Position 2"
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "viel",
+      "sehr",
+      "gern"
+     ],
+     "key": "b",
+     "why": "Gradpartikel"
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "kosten",
+      "gekostet",
+      "kostete"
+     ],
+     "key": "b",
+     "why": "Perfekt: hat gekostet"
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "achte",
+      "achtzig",
+      "achtzigste"
+     ],
+     "key": "b",
+     "why": "Zahl"
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "kommt",
+      "kommen",
+      "kam"
+     ],
+     "key": "a",
+     "why": "Präsens, 3. Person Singular"
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "selbst",
+      "selten",
+      "selber"
+     ],
+     "key": "a",
+     "why": "selbst gestrichen"
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "Als",
+      "Wenn",
+      "Ob"
+     ],
+     "key": "b",
+     "why": "Bedingung"
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "ob",
+      "wenn",
+      "dass"
+     ],
+     "key": "c",
+     "why": "Nebensatz mit dass"
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "auf",
+      "über",
+      "an"
+     ],
+     "key": "a",
+     "why": "sich freuen auf + Akkusativ"
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>ich habe vor drei Wochen bei Ihnen einen neuen Kühlschrank gekauft. Leider (31) das Gerät seit gestern nicht mehr. Es macht ein lautes Geräusch und kühlt nicht (32). Ich habe schon versucht, den Stecker herauszuziehen und wieder (33), aber das hat nichts geholfen. Auf dem Kaufbeleg steht, dass ich zwei Jahre Garantie (34). Deshalb bitte ich Sie, einen Techniker zu schicken oder mir ein neues Gerät (35). Die Lebensmittel im Kühlschrank sind inzwischen (36) geworden und müssen weggeworfen werden. Ich bin täglich nach 17 Uhr zu (37) und freue mich auf Ihre (38). Die Rechnungsnummer finden Sie im (39) dieser E-Mail. Wenn Sie noch weitere Informationen brauchen, (40) Sie sich bitte.</p><p>Mit freundlichen Grüßen<br>Elena Petrova</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> habe &nbsp;·&nbsp; <b>b</b> Fahrrad &nbsp;·&nbsp; <b>c</b> heute &nbsp;·&nbsp; <b>d</b> Anhang &nbsp;·&nbsp; <b>e</b> würde &nbsp;·&nbsp; <b>f</b> funktioniert &nbsp;·&nbsp; <b>g</b> einzustecken &nbsp;·&nbsp; <b>h</b> dazu &nbsp;·&nbsp; <b>i</b> zu liefern &nbsp;·&nbsp; <b>j</b> Hause &nbsp;·&nbsp; <b>k</b> lange &nbsp;·&nbsp; <b>l</b> warm &nbsp;·&nbsp; <b>m</b> mehr &nbsp;·&nbsp; <b>n</b> Antwort &nbsp;·&nbsp; <b>o</b> melden</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "f",
+     "why": "Verb im Präsens"
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "m",
+     "why": "nicht mehr"
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "g",
+     "why": "Infinitiv mit zu-Form: einzustecken"
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "a",
+     "why": "Verb haben"
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "i",
+     "why": "Infinitiv mit zu"
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "l",
+     "why": "Adjektiv"
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "j",
+     "why": "zu Hause"
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "n",
+     "why": "Nomen"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "d",
+     "why": "Nomen"
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "o",
+     "why": "sich melden"
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Diese Person geht jedes Wochenende ins Kino.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h2",
+     "q": "Diese Person braucht Ruhe, weil die Woche stressig ist.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h3",
+     "q": "Diese Person geht jedes Wochenende ins Kino.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person würde für mehr Geld den Arbeitsplatz wechseln.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h5",
+     "q": "Diese Person möchte die Branche wechseln.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Das Repair-Café gibt es seit vier Jahren.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "Herr Lang hat früher als Lehrer gearbeitet.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Er war Elektriker."
+    },
+    {
+     "id": "h8",
+     "q": "Auch ältere Menschen kommen mit ihren Geräten.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h9",
+     "q": "Das Café repariert vor allem Computer und Handys.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es repariert vor allem kleine Elektrogeräte."
+    },
+    {
+     "id": "h10",
+     "q": "Man braucht für den Besuch keinen Termin.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h11",
+     "q": "Die Besucher zahlen eine feste Gebühr.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Die Hilfe ist kostenlos."
+    },
+    {
+     "id": "h12",
+     "q": "Etwa zwei Drittel der Geräte funktionieren danach wieder.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h13",
+     "q": "Das Café repariert auch Waschmaschinen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Große Haushaltsgeräte werden nicht repariert."
+    },
+    {
+     "id": "h14",
+     "q": "Die Stadt will das Café im nächsten Jahr unterstützen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Herr Lang wünscht sich weniger Freiwillige.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Er wünscht sich mehr Freiwillige."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Wer bis 17 Uhr eine E-Mail mit dem richtigen Lösungswort schickt, kann einen Gutschein gewinnen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h17",
+     "q": "Die neuen Sozialwohnungen sind schon in einem halben Jahr bezugsfertig.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das dauert zwei Jahre."
+    },
+    {
+     "id": "h18",
+     "q": "Bei Regen wird das Open-Air-Konzert in die Stadthalle verlegt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h19",
+     "q": "Morgen wird das Wasser den ganzen Tag abgestellt.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Nur von acht bis elf Uhr."
+    },
+    {
+     "id": "h20",
+     "q": "Frau Santos soll Herrn Winter bis morgen zurückrufen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Freundin/eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Mein Wasserhahn tropft</p><p>Liebe/Lieber …,</p><p>seit einer Woche tropft in meiner Küche der Wasserhahn, und die Nächte sind sehr laut. Mein Vermieter sagt, ich soll selbst einen Handwerker rufen. Kennst du einen guten Installateur, der nicht zu teuer ist? Außerdem möchte ich fragen, ob du am Samstag Zeit hast, mir beim Streichen der Küche zu helfen. Wenn du kommst, koche ich danach für uns. Schreib mir bitte, was du davon möchtest. Viele Grüße, Paul</p></div>",
+  "points": [
+   "Installateur",
+   "Zeit am Samstag",
+   "Hilfe beim Streichen",
+   "Essen"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "installateur|handwerker|empfehle|kenne|nummer",
+   "samstag|zeit|kann|leider|komme",
+   "streichen|helfe|pinsel|farbe|mitbringen",
+   "essen|kochen|freue|pizza|danke|nicht nötig"
+  ],
+  "rg": "du"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Selbst reparieren oder Fachmann rufen?</b></p><div class=\"text\"><p><b>Text A</b> · Stefan Kraus, 39, Lehrer</p><p>„Ich repariere fast alles selbst: den Wasserhahn, die Lampe, sogar das Fahrrad meiner Kinder. Das spart viel Geld, und man lernt dazu. Im Internet gibt es für alles eine Anleitung. Nur bei Strom und Gas rufe ich einen Fachmann, denn das ist zu gefährlich.“</p></div><div class=\"text\"><p><b>Text B</b> · Anna Wolf, 42, Ärztin</p><p>„Ich habe wenig Zeit und zwei linke Hände. Deshalb rufe ich lieber einen Handwerker. Das kostet zwar mehr, aber ich weiß, dass die Arbeit richtig gemacht wird und dass ich eine Garantie habe. Meine Zeit verbringe ich lieber mit meiner Familie als mit Werkzeug.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie wollen gemeinsam ein Repair-Café</b> in Ihrer Nachbarschaft organisieren. Besprechen Sie: Ort und Zeit · Helfer · Werkzeug · Werbung · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Lieber Paul, danke für deine Nachricht. Ich kenne einen Installateur in unserer Straße, er war nicht teuer, und ich schicke dir seine Nummer. Am Samstag habe ich leider erst ab 14 Uhr Zeit, aber dann komme ich gern zum Streichen. Ich bringe meine eigenen Pinsel mit. Das Essen danach ist eine tolle Idee, ich freue mich darauf! Bis Samstag, Manoj</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Herr Kraus repariert vieles selbst, weil das Geld spart und Spaß macht. Ich finde das gut, aber bei Strom bin ich auch vorsichtig. Wie ist das bei dir?</p><p><b>Teil 3:</b> Ich schlage das Gemeindehaus vor, weil es dort viel Platz gibt. Wir können am ersten Samstag im Monat öffnen. Ich kümmere mich um die Plakate, und du fragst die Helfer.</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Am Wochenende bin ich fast immer im Verein. Ich spiele Handball und trainiere eine Jugendgruppe. Das ist anstrengend, aber ich liebe es. Meine Freunde sagen, ich hätte keine Freizeit, aber für mich ist das Freizeit. Wenn wir ein Spiel gewinnen, ist die Woche gerettet. Am Sonntag nach dem Spiel essen wir immer alle zusammen, auch die Eltern der Kinder kommen dazu.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Ich genieße es, am Wochenende einfach zu Hause zu bleiben. Während der Woche bin ich unterwegs, ich arbeite bei einer Firma mit vielen Terminen. Deshalb brauche ich am Samstag Ruhe. Ich lese, koche etwas Schönes und schaue abends einen Film. Nur sonntags gehe ich manchmal in die Stadt. Meine Freundinnen laden mich oft ein, aber ich sage meistens ab. Das ist keine Unhöflichkeit, ich brauche die Zeit einfach für mich.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Wir haben zwei kleine Kinder, deshalb ist das Wochenende bei uns Familienzeit. Meistens fahren wir irgendwohin: in den Zoo, auf einen Spielplatz oder zu den Großeltern. Es ist nicht immer entspannend, aber wir machen schöne Erinnerungen. Wenn die Kinder größer sind, möchten wir wieder mehr wandern. Der Große möchte unbedingt ein Haustier haben, aber das ist bei uns leider nicht möglich. Dafür waren wir letzte Woche im Tierpark.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Für mich ist das Gehalt am wichtigsten. Ich habe zwei Kinder und eine Wohnung, die viel kostet. Wenn jemand mehr zahlt, wechsle ich sofort die Firma. Natürlich ist ein nettes Team auch schön, aber davon kann ich meine Miete nicht bezahlen. Ich schaue deshalb jede Woche in die Stellenanzeigen und habe schon zwei Angebote bekommen. Mein Vertrag läuft noch bis Dezember, dann bin ich frei.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Ich arbeite seit zehn Jahren als Krankenpfleger und finde die Arbeit sinnvoll. Es ist körperlich anstrengend, und ich arbeite oft nachts. Aber wenn ich einem Patienten helfen kann, weiß ich, wofür ich es mache. Mit dem Geld bin ich nicht ganz zufrieden, aber das gehört dazu. Besonders schön ist, dass wir im Team sehr gut zusammenarbeiten. Auch wenn ich manchmal müde bin, gehe ich gern zur Arbeit.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Das Repair-Café. Werner Lang, Gründer",
+   "html": "<div class=\"text\"><p>Herr Lang, wie sind Sie auf die Idee mit dem Repair-Café gekommen?</p><p>Ich war lange Elektriker und habe gesehen, wie viele Geräte weggeworfen werden, obwohl sie fast noch in Ordnung sind. Nach meiner Pensionierung wollte ich mein Wissen weitergeben, und so ist das Café entstanden.</p><p>Wer kommt zu Ihnen?</p><p>Alle Altersgruppen. Es kommen Studenten mit kaputten Kopfhörern, Familien mit Spielzeug und viele ältere Menschen, deren Radio oder Lampe seit Jahren nicht mehr funktioniert. Manche bringen auch Kleidung zum Nähen.</p><p>Was wird am häufigsten repariert?</p><p>Kleine Elektrogeräte wie Toaster, Staubsauger und Kaffeemaschinen. Dann kommen Fahrräder und Lampen. Bei Computern und Handys sind wir vorsichtig, denn dort sind die Reparaturen oft kompliziert und die Ersatzteile teuer.</p><p>Wie viele Geräte können Sie an einem Samstag reparieren?</p><p>Das hängt von den Helfern ab. Mit zwölf Freiwilligen schaffen wir etwa dreißig bis vierzig Geräte in drei Stunden. Es gibt aber oft eine Warteschlange, deshalb sollte man früh kommen.</p><p>Muss man vorher einen Termin machen?</p><p>Nein, das ist nicht nötig. Man kommt einfach vorbei und bekommt einen Platz. Nur bei größeren Dingen wie einem Fahrrad bitten wir darum, vorher kurz anzurufen, damit wir den richtigen Helfer einplanen können.</p><p>Was kostet das?</p><p>Die Hilfe ist kostenlos. Wer möchte, gibt eine Spende in die Dose am Eingang. Das Geld brauchen wir für Werkzeug und kleine Teile wie Schrauben, Kabel und Sicherungen. Größere Ersatzteile muss der Besucher selbst kaufen.</p><p>Gibt es Geräte, die Sie nicht reparieren?</p><p>Ja. Alles mit Gas, außerdem große Haushaltsgeräte wie Waschmaschinen und Fernseher, die zu schwer und gefährlich sind. Auch für Geräte mit Garantie sind wir nicht zuständig, denn dort soll der Hersteller helfen.</p><p>Wie viele Geräte funktionieren nach dem Besuch wieder?</p><p>Ungefähr zwei Drittel. Das ist ein guter Wert, finde ich. Bei den restlichen Geräten erklären wir, was kaputt ist und warum man es nicht mehr retten kann. Auch das ist für viele Besucher interessant.</p><p>Was lernen die Besucher dabei?</p><p>Vor allem, dass man keine Angst vor Technik haben muss. Viele sind überrascht, wie einfach manche Reparaturen sind. Einige kommen später mit ihrem eigenen Werkzeug wieder und helfen sogar anderen.</p><p>Wie finanzieren Sie das Café?</p><p>Hauptsächlich durch Spenden und durch die Miete, die uns die Gemeinde erlässt. Nächstes Jahr bekommen wir einen Zuschuss von der Stadt. Dann können wir neues Werkzeug kaufen und vielleicht öfter öffnen.</p><p>Was wünschen Sie sich für die Zukunft?</p><p>Mehr Freiwillige, vor allem junge Leute. Außerdem hoffe ich, dass Hersteller ihre Geräte so bauen, dass man sie leichter reparieren kann. Ersatzteile sollten es günstiger und länger geben.</p><p>Vielen Dank für das Gespräch, Herr Lang.</p><p>Sehr gern. Wir freuen uns über jeden neuen Besucher.</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Und hier ein Gewinnspiel: Wer uns heute bis siebzehn Uhr eine E-Mail mit dem richtigen Lösungswort schickt, gewinnt einen Gutschein im Wert von fünfhundert Euro für ein Möbelhaus. Das Lösungswort lautet das Gegenteil von „Miete“. Die Gewinner werden morgen früh bekannt gegeben. Teilnehmen dürfen alle ab achtzehn Jahren. Mitarbeiter des Senders und deren Angehörige sind leider ausgeschlossen. Pro Person ist nur eine Teilnahme möglich.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Der Stadtrat hat beschlossen: Ab dem nächsten Jahr werden in der Innenstadt hundert neue Sozialwohnungen gebaut. Die Mieten sollen höchstens sechs Euro pro Quadratmeter betragen. Bewerben können sich Familien mit geringem Einkommen. Die Anträge gibt es ab Januar im Rathaus. Die ersten Wohnungen sollen in zwei Jahren bezugsfertig sein. Die Stadt rechnet mit Baukosten von etwa dreißig Millionen Euro. Vor Baubeginn gibt es im Rathaus eine Informationsveranstaltung für Anwohner.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Und nun die Veranstaltungstipps für das Wochenende: Am Samstag gibt es ein Open-Air-Konzert im Stadtpark, Beginn ist neunzehn Uhr. Der Eintritt ist frei, aber Getränke und Essen kosten extra. Bei Regen wird das Konzert in die Stadthalle verlegt. Bitte beachten Sie, dass im Park keine Hunde erlaubt sind. Außerdem gibt es am Sonntag einen Flohmarkt auf dem Marktplatz von zehn bis sechzehn Uhr. Die Stadtwerke setzen Sonderbusse ein.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Guten Tag, hier ist die Hausverwaltung Klein. Wegen einer Reparatur an der Wasserleitung wird morgen von acht bis elf Uhr das Wasser abgestellt. Bitte füllen Sie sich vorher Wasser ab. Wenn die Arbeiten länger dauern, hängen wir einen Zettel im Treppenhaus aus. Die Heizung ist von der Reparatur nicht betroffen. Die Hausverwaltung ist heute noch bis siebzehn Uhr unter der Nummer null zwei eins eins erreichbar.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Hallo Frau Santos, hier ist Herr Winter vom Maklerbüro Immo-Nord. Die Wohnung in der Lindenstraße ist leider schon vermietet. Dafür habe ich eine andere Wohnung mit drei Zimmern im Stadtteil Süd, sie kostet nur zwanzig Euro mehr im Monat. Die Besichtigung ist am Freitag um sechzehn Uhr. Rufen Sie mich bitte bis morgen zurück. Bringen Sie bitte Ihren Mietvertrag der alten Wohnung und einen Einkommensnachweis mit.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Am Wochenende bin ich fast immer im Verein. Ich spiele Handball und trainiere eine Jugendgruppe. Das ist anstrengend, aber ich liebe es. Meine Freunde sagen, ich hätte keine Freizeit, aber für mich ist das Freizeit. Wenn wir ein Spiel gewinnen, ist die Woche gerettet. Am Sonntag nach dem Spiel essen wir immer alle zusammen, auch die Eltern der Kinder kommen dazu.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich genieße es, am Wochenende einfach zu Hause zu bleiben. Während der Woche bin ich unterwegs, ich arbeite bei einer Firma mit vielen Terminen. Deshalb brauche ich am Samstag Ruhe. Ich lese, koche etwas Schönes und schaue abends einen Film. Nur sonntags gehe ich manchmal in die Stadt. Meine Freundinnen laden mich oft ein, aber ich sage meistens ab. Das ist keine Unhöflichkeit, ich brauche die Zeit einfach für mich.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir haben zwei kleine Kinder, deshalb ist das Wochenende bei uns Familienzeit. Meistens fahren wir irgendwohin: in den Zoo, auf einen Spielplatz oder zu den Großeltern. Es ist nicht immer entspannend, aber wir machen schöne Erinnerungen. Wenn die Kinder größer sind, möchten wir wieder mehr wandern. Der Große möchte unbedingt ein Haustier haben, aber das ist bei uns leider nicht möglich. Dafür waren wir letzte Woche im Tierpark.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Für mich ist das Gehalt am wichtigsten. Ich habe zwei Kinder und eine Wohnung, die viel kostet. Wenn jemand mehr zahlt, wechsle ich sofort die Firma. Natürlich ist ein nettes Team auch schön, aber davon kann ich meine Miete nicht bezahlen. Ich schaue deshalb jede Woche in die Stellenanzeigen und habe schon zwei Angebote bekommen. Mein Vertrag läuft noch bis Dezember, dann bin ich frei.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich arbeite seit zehn Jahren als Krankenpfleger und finde die Arbeit sinnvoll. Es ist körperlich anstrengend, und ich arbeite oft nachts. Aber wenn ich einem Patienten helfen kann, weiß ich, wofür ich es mache. Mit dem Geld bin ich nicht ganz zufrieden, aber das gehört dazu. Besonders schön ist, dass wir im Team sehr gut zusammenarbeiten. Auch wenn ich manchmal müde bin, gehe ich gern zur Arbeit.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Herr Lang, wie sind Sie auf die Idee mit dem Repair-Café gekommen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich war lange Elektriker und habe gesehen, wie viele Geräte weggeworfen werden, obwohl sie fast noch in Ordnung sind. Nach meiner Pensionierung wollte ich mein Wissen weitergeben, und so ist das Café entstanden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wer kommt zu Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Alle Altersgruppen. Es kommen Studenten mit kaputten Kopfhörern, Familien mit Spielzeug und viele ältere Menschen, deren Radio oder Lampe seit Jahren nicht mehr funktioniert. Manche bringen auch Kleidung zum Nähen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wird am häufigsten repariert?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Kleine Elektrogeräte wie Toaster, Staubsauger und Kaffeemaschinen. Dann kommen Fahrräder und Lampen. Bei Computern und Handys sind wir vorsichtig, denn dort sind die Reparaturen oft kompliziert und die Ersatzteile teuer.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viele Geräte können Sie an einem Samstag reparieren?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das hängt von den Helfern ab. Mit zwölf Freiwilligen schaffen wir etwa dreißig bis vierzig Geräte in drei Stunden. Es gibt aber oft eine Warteschlange, deshalb sollte man früh kommen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Muss man vorher einen Termin machen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nein, das ist nicht nötig. Man kommt einfach vorbei und bekommt einen Platz. Nur bei größeren Dingen wie einem Fahrrad bitten wir darum, vorher kurz anzurufen, damit wir den richtigen Helfer einplanen können.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet das?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die Hilfe ist kostenlos. Wer möchte, gibt eine Spende in die Dose am Eingang. Das Geld brauchen wir für Werkzeug und kleine Teile wie Schrauben, Kabel und Sicherungen. Größere Ersatzteile muss der Besucher selbst kaufen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es Geräte, die Sie nicht reparieren?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja. Alles mit Gas, außerdem große Haushaltsgeräte wie Waschmaschinen und Fernseher, die zu schwer und gefährlich sind. Auch für Geräte mit Garantie sind wir nicht zuständig, denn dort soll der Hersteller helfen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viele Geräte funktionieren nach dem Besuch wieder?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ungefähr zwei Drittel. Das ist ein guter Wert, finde ich. Bei den restlichen Geräten erklären wir, was kaputt ist und warum man es nicht mehr retten kann. Auch das ist für viele Besucher interessant.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was lernen die Besucher dabei?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vor allem, dass man keine Angst vor Technik haben muss. Viele sind überrascht, wie einfach manche Reparaturen sind. Einige kommen später mit ihrem eigenen Werkzeug wieder und helfen sogar anderen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie finanzieren Sie das Café?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hauptsächlich durch Spenden und durch die Miete, die uns die Gemeinde erlässt. Nächstes Jahr bekommen wir einen Zuschuss von der Stadt. Dann können wir neues Werkzeug kaufen und vielleicht öfter öffnen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wünschen Sie sich für die Zukunft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mehr Freiwillige, vor allem junge Leute. Außerdem hoffe ich, dass Hersteller ihre Geräte so bauen, dass man sie leichter reparieren kann. Ersatzteile sollten es günstiger und länger geben.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank für das Gespräch, Herr Lang.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr gern. Wir freuen uns über jeden neuen Besucher.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Herr Lang, wie sind Sie auf die Idee mit dem Repair-Café gekommen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich war lange Elektriker und habe gesehen, wie viele Geräte weggeworfen werden, obwohl sie fast noch in Ordnung sind. Nach meiner Pensionierung wollte ich mein Wissen weitergeben, und so ist das Café entstanden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wer kommt zu Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Alle Altersgruppen. Es kommen Studenten mit kaputten Kopfhörern, Familien mit Spielzeug und viele ältere Menschen, deren Radio oder Lampe seit Jahren nicht mehr funktioniert. Manche bringen auch Kleidung zum Nähen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wird am häufigsten repariert?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Kleine Elektrogeräte wie Toaster, Staubsauger und Kaffeemaschinen. Dann kommen Fahrräder und Lampen. Bei Computern und Handys sind wir vorsichtig, denn dort sind die Reparaturen oft kompliziert und die Ersatzteile teuer.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viele Geräte können Sie an einem Samstag reparieren?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das hängt von den Helfern ab. Mit zwölf Freiwilligen schaffen wir etwa dreißig bis vierzig Geräte in drei Stunden. Es gibt aber oft eine Warteschlange, deshalb sollte man früh kommen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Muss man vorher einen Termin machen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nein, das ist nicht nötig. Man kommt einfach vorbei und bekommt einen Platz. Nur bei größeren Dingen wie einem Fahrrad bitten wir darum, vorher kurz anzurufen, damit wir den richtigen Helfer einplanen können.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet das?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die Hilfe ist kostenlos. Wer möchte, gibt eine Spende in die Dose am Eingang. Das Geld brauchen wir für Werkzeug und kleine Teile wie Schrauben, Kabel und Sicherungen. Größere Ersatzteile muss der Besucher selbst kaufen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es Geräte, die Sie nicht reparieren?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja. Alles mit Gas, außerdem große Haushaltsgeräte wie Waschmaschinen und Fernseher, die zu schwer und gefährlich sind. Auch für Geräte mit Garantie sind wir nicht zuständig, denn dort soll der Hersteller helfen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viele Geräte funktionieren nach dem Besuch wieder?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ungefähr zwei Drittel. Das ist ein guter Wert, finde ich. Bei den restlichen Geräten erklären wir, was kaputt ist und warum man es nicht mehr retten kann. Auch das ist für viele Besucher interessant.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was lernen die Besucher dabei?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vor allem, dass man keine Angst vor Technik haben muss. Viele sind überrascht, wie einfach manche Reparaturen sind. Einige kommen später mit ihrem eigenen Werkzeug wieder und helfen sogar anderen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie finanzieren Sie das Café?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hauptsächlich durch Spenden und durch die Miete, die uns die Gemeinde erlässt. Nächstes Jahr bekommen wir einen Zuschuss von der Stadt. Dann können wir neues Werkzeug kaufen und vielleicht öfter öffnen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wünschen Sie sich für die Zukunft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mehr Freiwillige, vor allem junge Leute. Außerdem hoffe ich, dass Hersteller ihre Geräte so bauen, dass man sie leichter reparieren kann. Ersatzteile sollten es günstiger und länger geben.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank für das Gespräch, Herr Lang.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr gern. Wir freuen uns über jeden neuen Besucher.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und hier ein Gewinnspiel: Wer uns heute bis siebzehn Uhr eine E-Mail mit dem richtigen Lösungswort schickt, gewinnt einen Gutschein im Wert von fünfhundert Euro für ein Möbelhaus. Das Lösungswort lautet das Gegenteil von „Miete“. Die Gewinner werden morgen früh bekannt gegeben. Teilnehmen dürfen alle ab achtzehn Jahren. Mitarbeiter des Senders und deren Angehörige sind leider ausgeschlossen. Pro Person ist nur eine Teilnahme möglich.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und hier ein Gewinnspiel: Wer uns heute bis siebzehn Uhr eine E-Mail mit dem richtigen Lösungswort schickt, gewinnt einen Gutschein im Wert von fünfhundert Euro für ein Möbelhaus. Das Lösungswort lautet das Gegenteil von „Miete“. Die Gewinner werden morgen früh bekannt gegeben. Teilnehmen dürfen alle ab achtzehn Jahren. Mitarbeiter des Senders und deren Angehörige sind leider ausgeschlossen. Pro Person ist nur eine Teilnahme möglich.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Der Stadtrat hat beschlossen: Ab dem nächsten Jahr werden in der Innenstadt hundert neue Sozialwohnungen gebaut. Die Mieten sollen höchstens sechs Euro pro Quadratmeter betragen. Bewerben können sich Familien mit geringem Einkommen. Die Anträge gibt es ab Januar im Rathaus. Die ersten Wohnungen sollen in zwei Jahren bezugsfertig sein. Die Stadt rechnet mit Baukosten von etwa dreißig Millionen Euro. Vor Baubeginn gibt es im Rathaus eine Informationsveranstaltung für Anwohner.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Der Stadtrat hat beschlossen: Ab dem nächsten Jahr werden in der Innenstadt hundert neue Sozialwohnungen gebaut. Die Mieten sollen höchstens sechs Euro pro Quadratmeter betragen. Bewerben können sich Familien mit geringem Einkommen. Die Anträge gibt es ab Januar im Rathaus. Die ersten Wohnungen sollen in zwei Jahren bezugsfertig sein. Die Stadt rechnet mit Baukosten von etwa dreißig Millionen Euro. Vor Baubeginn gibt es im Rathaus eine Informationsveranstaltung für Anwohner.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Und nun die Veranstaltungstipps für das Wochenende: Am Samstag gibt es ein Open-Air-Konzert im Stadtpark, Beginn ist neunzehn Uhr. Der Eintritt ist frei, aber Getränke und Essen kosten extra. Bei Regen wird das Konzert in die Stadthalle verlegt. Bitte beachten Sie, dass im Park keine Hunde erlaubt sind. Außerdem gibt es am Sonntag einen Flohmarkt auf dem Marktplatz von zehn bis sechzehn Uhr. Die Stadtwerke setzen Sonderbusse ein.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Und nun die Veranstaltungstipps für das Wochenende: Am Samstag gibt es ein Open-Air-Konzert im Stadtpark, Beginn ist neunzehn Uhr. Der Eintritt ist frei, aber Getränke und Essen kosten extra. Bei Regen wird das Konzert in die Stadthalle verlegt. Bitte beachten Sie, dass im Park keine Hunde erlaubt sind. Außerdem gibt es am Sonntag einen Flohmarkt auf dem Marktplatz von zehn bis sechzehn Uhr. Die Stadtwerke setzen Sonderbusse ein.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Guten Tag, hier ist die Hausverwaltung Klein. Wegen einer Reparatur an der Wasserleitung wird morgen von acht bis elf Uhr das Wasser abgestellt. Bitte füllen Sie sich vorher Wasser ab. Wenn die Arbeiten länger dauern, hängen wir einen Zettel im Treppenhaus aus. Die Heizung ist von der Reparatur nicht betroffen. Die Hausverwaltung ist heute noch bis siebzehn Uhr unter der Nummer null zwei eins eins erreichbar.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Guten Tag, hier ist die Hausverwaltung Klein. Wegen einer Reparatur an der Wasserleitung wird morgen von acht bis elf Uhr das Wasser abgestellt. Bitte füllen Sie sich vorher Wasser ab. Wenn die Arbeiten länger dauern, hängen wir einen Zettel im Treppenhaus aus. Die Heizung ist von der Reparatur nicht betroffen. Die Hausverwaltung ist heute noch bis siebzehn Uhr unter der Nummer null zwei eins eins erreichbar.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo Frau Santos, hier ist Herr Winter vom Maklerbüro Immo-Nord. Die Wohnung in der Lindenstraße ist leider schon vermietet. Dafür habe ich eine andere Wohnung mit drei Zimmern im Stadtteil Süd, sie kostet nur zwanzig Euro mehr im Monat. Die Besichtigung ist am Freitag um sechzehn Uhr. Rufen Sie mich bitte bis morgen zurück. Bringen Sie bitte Ihren Mietvertrag der alten Wohnung und einen Einkommensnachweis mit.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo Frau Santos, hier ist Herr Winter vom Maklerbüro Immo-Nord. Die Wohnung in der Lindenstraße ist leider schon vermietet. Dafür habe ich eine andere Wohnung mit drei Zimmern im Stadtteil Süd, sie kostet nur zwanzig Euro mehr im Monat. Die Besichtigung ist am Freitag um sechzehn Uhr. Rufen Sie mich bitte bis morgen zurück. Bringen Sie bitte Ihren Mietvertrag der alten Wohnung und einen Einkommensnachweis mit.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}
