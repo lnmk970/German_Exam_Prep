@@ -1,0 +1,1179 @@
+{
+ "n": 29,
+ "theme": "Hausordnung und Ruhezeiten",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Aushang im Treppenhaus Liebe Nachbarn, am Samstag, dem 20. April, findet unser Hausputz statt. Wir treffen uns um 10 Uhr im Hof. Bitte bringen Sie Handschuhe und, wenn vorhanden, einen Besen mit. Für Getränke und ein kleines Frühstück ist gesorgt. Die Teilnahme ist freiwillig, aber jede Hilfe ist willkommen. Wer nicht kommen kann, meldet sich bitte vorher bei Frau Lang.</p><p><b>2</b>&nbsp; Stadtwerke Neuberg · Kundeninformation Sehr geehrte Kundin, sehr geehrter Kunde, ab dem 1. Januar erhöhen sich die Preise für Strom um 4 Cent pro Kilowattstunde. Grund sind gestiegene Kosten für Netzentgelte. Sie haben das Recht, den Vertrag innerhalb von sechs Wochen nach Erhalt dieses Schreibens außerordentlich zu kündigen. Wenn Sie keinen Widerspruch einlegen, gilt der neue Preis automatisch.</p><p><b>3</b>&nbsp; Betreff: Anmeldung Sperrmüll Liebe Frau Kaya, vielen Dank für die Anmeldung Ihres Sperrmülls. Die Abholung erfolgt am 12. Mai zwischen 6 und 18 Uhr. Bitte stellen Sie die Gegenstände am Vorabend an den Straßenrand, damit sie rechtzeitig abgeholt werden können. Nicht mitgenommen werden Elektrogeräte, Farben und Bauschutt. Diese können Sie am Wertstoffhof abgeben. Pro Abholung sind maximal drei Kubikmeter erlaubt.</p><p><b>4</b>&nbsp; Aushang im Stadtpark In unserem Park dürfen Hunde nur an der Leine geführt werden. Hundekot ist aufzunehmen und in den Abfallbehältern zu entsorgen. Das Grillen ist nur auf den gekennzeichneten Plätzen erlaubt. Offenes Feuer ist verboten. Beim Verlassen ist der Platz sauber zu hinterlassen. Verstöße können mit einem Bußgeld von bis zu 100 Euro geahndet werden.</p><p><b>5</b>&nbsp; Standesamt Neuberg · Merkblatt zur Eheschließung Wer heiraten möchte, muss die Eheschließung beim Standesamt anmelden. Dazu sind folgende Unterlagen erforderlich: Personalausweis oder Reisepass, Geburtsurkunde (neueren Datums, nicht älter als sechs Monate) und Meldebescheinigung. Die Anmeldung ist frühestens sechs Monate und spätestens sechs Wochen vor dem Wunschtermin möglich. Ausländische Urkunden müssen übersetzt und gegebenenfalls beglaubigt werden. Die Gebühr beträgt 80 Euro.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Unterlagen für die Heirat<br><b>b</b>&nbsp; Hundeschule im Park<br><b>c</b>&nbsp; Neue Hausordnung ab Januar<br><b>d</b>&nbsp; Strom wird billiger<br><b>e</b>&nbsp; Gemeinsam sauber machen im Hof<br><b>f</b>&nbsp; Sperrmüll am Vorabend rausstellen<br><b>g</b>&nbsp; Müllabholung fällt aus<br><b>h</b>&nbsp; Strom wird teurer<br><b>i</b>&nbsp; Standesamt zieht um<br><b>j</b>&nbsp; Regeln für Hunde und Grillen</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "e",
+     "why": "Passt zu „Gemeinsam sauber machen im Hof“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "h",
+     "why": "Passt zu „Strom wird teurer“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "f",
+     "why": "Passt zu „Sperrmüll am Vorabend rausstellen“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "j",
+     "why": "Passt zu „Regeln für Hunde und Grillen“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "a",
+     "why": "Passt zu „Unterlagen für die Heirat“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Gute Nachbarn, gute Nacht</p><p>Dass sich in Mehrfamilienhäusern manchmal Konflikte ergeben, ist normal. Nach einer Umfrage der Verbraucherzentrale hat fast jeder zweite Mieter in Deutschland schon einmal Ärger mit einem Nachbarn gehabt. Meistens geht es um Lärm, Müll oder Kinder im Treppenhaus.</p><p>Besonders streng sind die Ruhezeiten. In den meisten Häusern gilt von 22 bis 6 Uhr Nachtruhe, außerdem mittags von 13 bis 15 Uhr. Sonntags und an Feiertagen sollte man ganz auf lautes Arbeiten wie Bohren oder Rasenmähen verzichten. Wer die Regeln missachtet, muss im schlimmsten Fall mit einer Abmahnung rechnen.</p><p>Vieles lässt sich aber vermeiden, wenn man miteinander spricht. Familie Özdemir hat das ausprobiert. Als ihr Sohn Schlagzeug lernen wollte, ging sie zu allen Nachbarn und bat um Verständnis. Gemeinsam vereinbarten sie feste Übungszeiten, am Dienstag und Donnerstag zwischen 16 und 17 Uhr. Seitdem gibt es keine Beschwerden mehr.</p><p>Eine Mieterin aus dem dritten Stock hat einen anderen Weg gewählt. Sie hängte im Treppenhaus einen Zettel auf, auf dem sie ihre Nachbarn zu einem Kaffee einlud. Etwa zwanzig Personen kamen, und seitdem trifft man sich einmal im Monat im Hof. „Wir kennen uns nun endlich“, sagt sie.</p><p>Wenn ein Konflikt nicht zu lösen ist, empfiehlt der Mieterbund, zuerst einen Brief an den Nachbarn zu schreiben und ihn freundlich um Änderung zu bitten. Hilft das nicht, kann man die Hausverwaltung oder den Vermieter informieren. Ein Gerichtsverfahren sollte nur die letzte Lösung sein.</p><p>Wichtig ist auch das Miteinander im Alltag. Wer morgens grüßt, bei Reisen die Blumen gießen lässt oder Pakete annimmt, schafft Vertrauen. „Dann sind die meisten Nachbarn auch bereit, bei kleinen Problemen ein Auge zuzudrücken“, so ein Sprecher des Mieterbundes.</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Wie viele Mieter haben schon Ärger mit Nachbarn gehabt?",
+     "opts": [
+      "Fast jeder zweite.",
+      "Etwa jeder zehnte.",
+      "Fast niemand."
+     ],
+     "key": "a",
+     "why": "Meistens geht es um Lärm."
+    },
+    {
+     "id": "l7",
+     "q": "Wann gilt in den meisten Häusern die Nachtruhe?",
+     "opts": [
+      "Nur sonntags.",
+      "Von 20 bis 8 Uhr.",
+      "Von 22 bis 6 Uhr."
+     ],
+     "key": "c",
+     "why": "Auch mittags von 13 bis 15 Uhr."
+    },
+    {
+     "id": "l8",
+     "q": "Wie lösten die Özdemirs das Problem mit dem Schlagzeug?",
+     "opts": [
+      "Sie verkauften das Schlagzeug.",
+      "Sie zogen um.",
+      "Sie vereinbarten feste Übungszeiten mit den Nachbarn."
+     ],
+     "key": "c",
+     "why": "Der Sohn spielt nur im Keller."
+    },
+    {
+     "id": "l9",
+     "q": "Was tat die Mieterin aus dem dritten Stock?",
+     "opts": [
+      "Sie schrieb einen Brief an den Vermieter.",
+      "Sie rief die Polizei.",
+      "Sie lud ihre Nachbarn zu einem Kaffee ein."
+     ],
+     "key": "c",
+     "why": "Etwa zwanzig Personen kamen."
+    },
+    {
+     "id": "l10",
+     "q": "Was empfiehlt der Mieterbund bei einem Konflikt?",
+     "opts": [
+      "Sich nicht darum kümmern.",
+      "Zuerst einen freundlichen Brief an den Nachbarn.",
+      "Sofort vor Gericht gehen."
+     ],
+     "key": "b",
+     "why": "Die Hausverwaltung kommt zuletzt."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Gitarrenunterricht für Kinder und Erwachsene an der Musikschule Klang. Sie müssen keine Noten kennen, wir beginnen bei null. Einzel- oder Gruppenunterricht, nachmittags und abends. Die erste Stunde ist kostenlos, danach kostet die Stunde 18 €. Informationen unter Tel. 0241 112233.</p><p><b>b</b>&nbsp; Möbel günstig! Sofa, Tisch, 2 Betten, gebraucht, nur heute und morgen abzuholen. Preise Verhandlungssache. Tel. 0151 8888. Die Möbel sind gut erhalten und stammen aus einem Nichtraucherhaushalt. Abholung nur mit eigenem Transporter, keine Lieferung. Bitte melden Sie sich vorher telefonisch.</p><p><b>c</b>&nbsp; Frühstücksbuffet im Café Lena: jeden Sonntag von 9 bis 13 Uhr. Brötchen, Käse, Wurst, Obst und frischer Kaffee, so viel Sie möchten. Der Preis beträgt 12 € pro Person. Kinder bis 6 Jahre essen gratis, für größere Kinder zahlen Sie 6 €. Tischreservierung unter Tel. 0241 998822.</p><p><b>d</b>&nbsp; Zimmer in Wohngemeinschaft: 14 m², möbliert, 320 Euro warm. Zwei Mitbewohner, beide berufstätig. Frei ab 1. des Monats. Katzen nicht erwünscht. Die Küche und ein großes Bad werden gemeinsam genutzt. Die Wohnung liegt im dritten Stock, nahe der Straßenbahn. Bitte nur Anrufe nach 18 Uhr.</p><p><b>e</b>&nbsp; Mieterverein Nordstadt: Beratung bei Streit mit dem Vermieter, Mieterhöhungen und Nebenkostenabrechnungen. Beitrag 7 Euro pro Monat. Unsere Juristen beraten Sie dienstags und donnerstags von 16 bis 19 Uhr. Die erste Beratung für neue Mitglieder ist kostenlos. Bitte bringen Sie alle Unterlagen mit.</p><p><b>f</b>&nbsp; Studentenwohnheim: Einzelzimmer, 220 Euro warm, Internet inklusive. Nur für Studierende, Bewerbung online mit Immatrikulationsbescheinigung. Die Zimmer haben ein eigenes Bad, Gemeinschaftsküchen gibt es auf jedem Stockwerk. Die Bushaltestelle zur Uni ist direkt vor dem Haus. Kaution 200 Euro.</p><p><b>g</b>&nbsp; Putzhilfe gesucht! Wir sind eine vierköpfige Familie in Aachen-Nord und suchen eine zuverlässige Hilfe für unser Haus. Zweimal pro Woche, jeweils drei Stunden am Vormittag. Wir zahlen 12 € pro Stunde. Putzmittel sind vorhanden. Bitte melden Sie sich unter Tel. 0170 998811.</p><p><b>h</b>&nbsp; Elternabend zum Thema Medien: Wie viel Handy ist gut für Kinder? Eine Medienpädagogin gibt Tipps für den Alltag und beantwortet Ihre Fragen. Wir laden alle Eltern herzlich ein. Dienstag, 19 Uhr, Grundschule am Park, Raum 3. Der Eintritt ist frei, eine Anmeldung ist nicht nötig.</p><p><b>i</b>&nbsp; Fahrgemeinschaft Aachen–Köln: Ich fahre jeden Morgen um 7 Uhr von Aachen nach Köln und am Nachmittag gegen 17 Uhr zurück. Im Auto sind noch drei Plätze frei. Wer mitfahren möchte, zahlt nur 5 € pro Fahrt und spart so Geld und Nerven. Tel. 0160 556677</p><p><b>j</b>&nbsp; Verkaufe wegen Umzug ein gut erhaltenes Sofa: grau, 3-Sitzer, drei Jahre alt, aus einem Nichtraucherhaushalt. Der Preis beträgt nur 120 €. Das Sofa kann nicht geliefert werden, es ist nur Abholung möglich, am besten abends nach 18 Uhr. Tel. 0152 667788</p><p><b>k</b>&nbsp; Wir reparieren Ihr Handy in 30 Minuten! Display kaputt, Akku leer oder Wasserschaden? Kommen Sie einfach vorbei, ein Termin ist nicht nötig. Geöffnet Mo–Fr 10–18 Uhr, auch in der Mittagszeit. Handy-Doktor, Hauptstraße 5, direkt neben der Bäckerei.</p><p><b>l</b>&nbsp; Umzugsservice Günther: Mit Fahrer, Möbelpacker und Transporter ab 180 Euro. Kostenlose Besichtigung vor Angebot. Auch am Wochenende. Wir verkaufen außerdem Kartons und Verpackungsmaterial. Unsere Mitarbeiter sind versichert. Bitte rufen Sie mindestens drei Tage vorher an.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Sie wollen für Ihr neues Zuhause günstig ein Sofa kaufen.",
+     "letters": "abcdefghijklx",
+     "key": "b",
+     "why": "Passt zu Anzeige b."
+    },
+    {
+     "id": "l12",
+     "q": "Sie möchten Gitarre spielen lernen.",
+     "letters": "abcdefghijklx",
+     "key": "a",
+     "why": "Passt zu Anzeige a."
+    },
+    {
+     "id": "l13",
+     "q": "Sie sind Student und suchen ein günstiges Zimmer mit Internet.",
+     "letters": "abcdefghijklx",
+     "key": "f",
+     "why": "Passt zu Anzeige f."
+    },
+    {
+     "id": "l14",
+     "q": "Sie haben eine Mieterhöhung erhalten und sind nicht sicher, ob sie erlaubt ist.",
+     "letters": "abcdefghijklx",
+     "key": "e",
+     "why": "Passt zu Anzeige e."
+    },
+    {
+     "id": "l15",
+     "q": "Sie wollen am Sonntag mit Ihrem 4-jährigen Kind frühstücken gehen.",
+     "letters": "abcdefghijklx",
+     "key": "c",
+     "why": "Passt zu Anzeige c."
+    },
+    {
+     "id": "l16",
+     "q": "Ihr Handy ist kaputt, und Sie haben nur mittags Zeit.",
+     "letters": "abcdefghijklx",
+     "key": "k",
+     "why": "Passt zu Anzeige k."
+    },
+    {
+     "id": "l17",
+     "q": "Sie ziehen am Wochenende um und brauchen Hilfe beim Transport der Möbel.",
+     "letters": "abcdefghijklx",
+     "key": "l",
+     "why": "Passt zu Anzeige l."
+    },
+    {
+     "id": "l18",
+     "q": "Sie suchen eine 2-Zimmer-Wohnung im Stadtzentrum für sich allein.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l19",
+     "q": "Sie suchen ein Fahrrad für Ihre Tochter.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l20",
+     "q": "Sie fahren jeden Tag nach Köln zur Arbeit und möchten Geld sparen.",
+     "letters": "abcdefghijklx",
+     "key": "i",
+     "why": "Passt zu Anzeige i."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Liebe Frau Weber,</p><p>ich schreibe Ihnen, (21) ich Ihnen eine Bitte habe. Ich wohne seit drei Monaten im Haus und habe Ihre Familie schon im Treppenhaus (22). Ich wollte mich eigentlich schon früher (23), aber ich hatte viel zu tun. Am Samstag möchte ich meine Freunde (24) einer kleinen Feier einladen. Es werden etwa zehn Personen (25), und es kann ein bisschen lauter werden. Ich verspreche, dass um 22 Uhr (26) ist. Wenn Sie möchten, können Sie gern (27) uns feiern. Sollte die Musik zu laut sein, sagen Sie mir (28) Bescheid. Ich (29) dann sofort leiser machen. Ich freue mich, (30) bald besser kennenzulernen.</p><p>Freundliche Grüße<br>Paul Lehmann</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "weil",
+      "denn",
+      "obwohl"
+     ],
+     "key": "a",
+     "why": "Grund"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "sah",
+      "gesehen",
+      "sehen"
+     ],
+     "key": "b",
+     "why": "Perfekt: habe gesehen"
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "vorstellen",
+      "vorgestellt",
+      "vorstellt"
+     ],
+     "key": "a",
+     "why": "Infinitiv nach wollte"
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "zu",
+      "bei",
+      "an"
+     ],
+     "key": "a",
+     "why": "einladen zu + Dativ"
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "kommen",
+      "kommt",
+      "kamen"
+     ],
+     "key": "a",
+     "why": "Infinitiv nach werden"
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "Ruhe",
+      "Schluss",
+      "Ende"
+     ],
+     "key": "b",
+     "why": "feste Wendung: Schluss sein"
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "bei",
+      "zu",
+      "mit"
+     ],
+     "key": "c",
+     "why": "mitfeiern"
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "gern",
+      "bitte",
+      "schon"
+     ],
+     "key": "b",
+     "why": "Höflichkeitsbitte"
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "werde",
+      "wurde",
+      "würde"
+     ],
+     "key": "a",
+     "why": "Futur: werde dann sofort leiser machen"
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "Ihnen",
+      "Sie",
+      "Ihr"
+     ],
+     "key": "b",
+     "why": "Akkusativ: kennenlernen"
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrter Herr Schubert,</p><p>ich schreibe Ihnen als (31) der Wohnung im ersten Stock. Seit etwa zwei Wochen gibt es im Haus ein Problem, das mich sehr (32). Jeden Abend nach 22 Uhr wird in der Wohnung über mir laut Musik (33) und gefeiert. Ich habe schon mit den Nachbarn (34), aber es hat sich nichts geändert. Deshalb bitte ich Sie, in dieser Sache zu (35). Ich arbeite früh am Morgen und brauche meinen (36). Außerdem sind meine Kinder noch (37) und wachen bei Lärm sofort auf. Laut Hausordnung gilt ab 22 Uhr (38). Ich hoffe, dass wir das Problem ohne (39) lösen können. Bitte melden Sie sich bei mir, damit wir einen (40) vereinbaren können.</p><p>Mit freundlichen Grüßen<br>Daniel Rossi</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> Nachtruhe &nbsp;·&nbsp; <b>b</b> stört &nbsp;·&nbsp; <b>c</b> gesprochen &nbsp;·&nbsp; <b>d</b> trotzdem &nbsp;·&nbsp; <b>e</b> Anwalt &nbsp;·&nbsp; <b>f</b> kaum &nbsp;·&nbsp; <b>g</b> Schlaf &nbsp;·&nbsp; <b>h</b> würde &nbsp;·&nbsp; <b>i</b> vermitteln &nbsp;·&nbsp; <b>j</b> Garten &nbsp;·&nbsp; <b>k</b> Termin &nbsp;·&nbsp; <b>l</b> damals &nbsp;·&nbsp; <b>m</b> Mieter &nbsp;·&nbsp; <b>n</b> gespielt &nbsp;·&nbsp; <b>o</b> klein</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "m",
+     "why": "Nomen"
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "b",
+     "why": "Verb"
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "n",
+     "why": "Passiv"
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "c",
+     "why": "Perfekt: habe gesprochen"
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "i",
+     "why": "bitten, zu + Infinitiv"
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "g",
+     "why": "Nomen"
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "o",
+     "why": "Adjektiv"
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "a",
+     "why": "Nomen"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "e",
+     "why": "Nomen"
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "k",
+     "why": "Nomen"
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Diese Person hat Ärger mit Lärm und denkt an Umzug.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h2",
+     "q": "Diese Person hat Solarzellen auf dem Dach.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h3",
+     "q": "Diese Person hat Solarzellen auf dem Dach.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person fährt ein Elektroauto, weil sie ein Auto braucht.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h5",
+     "q": "Diese Person feiert nie.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Lärm ist der häufigste Streitpunkt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "Es gibt nirgends Ruhezeiten.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie stehen in der Hausordnung."
+    },
+    {
+     "id": "h8",
+     "q": "Sonntags gilt den ganzen Tag Ruhe.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h9",
+     "q": "Grillen auf dem Balkon ist mit jedem Grill erlaubt.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Meist nur mit Elektrogrills."
+    },
+    {
+     "id": "h10",
+     "q": "Zuerst empfiehlt Frau Lenz ein ruhiges Gespräch.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h11",
+     "q": "Die Mitgliedschaft beim Mieterbund ist kostenlos.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie kostet etwa achtzig Euro im Jahr."
+    },
+    {
+     "id": "h12",
+     "q": "Hunde dürfen meist gehalten werden, wenn der Mietvertrag nichts anderes sagt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h13",
+     "q": "Kleine Gesten bringen im Streit nichts.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie schaffen Vertrauen."
+    },
+    {
+     "id": "h14",
+     "q": "Ein Lärmprotokoll kann dem Vermieter helfen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Frau Lenz rät, sich erst beim Streit vorzustellen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Man soll sich beim Einzug vorstellen."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Wer abends Geld braucht, kann den Automaten vor der Bank benutzen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h17",
+     "q": "Bei Problemen soll man zuerst den Vermieter anrufen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Man soll zuerst mit dem Nachbarn sprechen."
+    },
+    {
+     "id": "h18",
+     "q": "Sonntags soll man auf lautes Arbeiten verzichten.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h19",
+     "q": "Das Abendprogramm beginnt um zwanzig Uhr fünfzehn.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es beginnt um einundzwanzig Uhr fünfzehn."
+    },
+    {
+     "id": "h20",
+     "q": "Die Reparatur des Laptops kostet neunzig Euro.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Freundin/eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Geburtstagsfeier im Haus</p><p>Liebe/Lieber …,</p><p>ich möchte am Samstag meinen Geburtstag in meiner Wohnung feiern. Hast du Zeit zu kommen? Ich habe Sorge, dass es zu laut wird, weil meine Nachbarn sehr empfindlich sind. Was meinst du, soll ich sie vorher informieren? Außerdem suche ich noch jemanden, der Kuchen mitbringt. Schreib mir bitte, was du davon möchtest. Viele Grüße, Jana</p></div>",
+  "points": [
+   "Zusage",
+   "Nachbarn informieren",
+   "Kuchen",
+   "Dank"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "gern|komme|zusage|leider|zeit",
+   "nachbar|informier|zettel|klingel|sprechen|gute idee",
+   "kuchen|backe|bringe|mitbring",
+   "danke|freue|einladung"
+  ],
+  "rg": "du"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Laute Nachbarn: Was tun?</b></p><div class=\"text\"><p><b>Text A</b> · Tobias Schmitt, 40, Lehrer</p><p>„Ich gehe zuerst zu meinem Nachbarn und spreche ruhig mit ihm. Meistens wissen die Leute gar nicht, dass sie zu laut sind. Wenn das nicht hilft, schreibe ich einen Brief. Ich finde, man sollte einen Streit immer direkt lösen, ohne gleich die Polizei oder den Vermieter einzuschalten.“</p></div><div class=\"text\"><p><b>Text B</b> · Birgit Roth, 52, Buchhalterin</p><p>„Ich rufe bei Lärm sofort den Vermieter an. Ich möchte nicht mit meinen Nachbarn streiten, weil wir uns täglich im Treppenhaus sehen. Der Vermieter kann das neutral klären. Außerdem habe ich dann einen Beweis, falls das Problem öfter vorkommt.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie planen gemeinsam ein Hausfest</b> für alle Nachbarn im Haus. Besprechen Sie: Zeit und Ort · Essen · Einladung · Regeln wegen Lärm · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Liebe Jana, danke für die Einladung! Ich komme gern am Samstag. Ich finde, du solltest deine Nachbarn vorher informieren, zum Beispiel mit einem kleinen Zettel an der Tür. Kuchen bringe ich auch mit, ich backe einen Schokoladenkuchen. Ich freue mich sehr auf deine Feier! Viele Grüße, Manoj</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Herr Schmitt spricht zuerst direkt mit dem Nachbarn. Das finde ich gut, aber es ist nicht immer einfach. Wie machst du das?</p><p><b>Teil 3:</b> Ich schlage den Hof für das Fest vor, weil dort viel Platz ist. Wir können am Samstagnachmittag beginnen. Ich schreibe die Einladung, und du organisierst das Essen.</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Wir haben große Probleme mit der Familie über uns. Es ist ständig laut, auch nachts. Gespräche haben nichts gebracht. Jetzt überlegen wir, mit dem Vermieter zu sprechen oder sogar umzuziehen. Meine Frau kann schon nicht mehr schlafen. Der Hausmeister kennt das Problem, aber er sagt, er könne nichts tun. Wir suchen schon neue Wohnungen im Internet.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Ich fahre kein Auto mehr. Für kurze Strecken nehme ich das Rad, für längere die Bahn. Das spart Geld und CO₂. Anfangs war es ungewohnt, aber jetzt möchte ich es nicht mehr anders. Meine Kinder sind begeistert, weil wir viel mehr gemeinsam unterwegs sind. Einen Parkplatz muss ich auch nicht mehr suchen. Nur im Winter wünsche ich mir manchmal ein Auto.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Ich kaufe nur regionale Lebensmittel und versuche, Plastik zu vermeiden. Auf dem Markt nehme ich meine eigenen Taschen mit. Reisen mit dem Flugzeug mache ich nicht mehr, auch wenn ich gern ferne Länder besuchen würde. Meine Familie findet das manchmal übertrieben, aber mir ist es wichtig. Ich glaube, jeder kann mit kleinen Schritten etwas bewirken. Plastiktüten gibt es bei mir zu Hause nicht mehr.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Ich bin eher praktisch eingestellt. Ich trenne Müll sorgfältig und spare Energie, wo es geht. Große Verzichte, etwa auf das Auto, sind für mich nicht möglich, weil ich auf dem Land wohne. Aber ich habe jetzt einen Elektroantrieb. Mit den Nachbarn teile ich oft eine Fahrt, damit nicht jeder allein fährt. Wenn es möglich ist, kaufe ich Obst und Gemüse beim Bauern im Dorf.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Ich liebe große Familienfeiern. Bei uns kommen oft über vierzig Personen. Man kocht tagelang und singt zusammen. Die Vorbereitung ist anstrengend, aber das ist mir egal, weil ich die Familie so selten sehe. Letztes Jahr haben wir den achtzigsten Geburtstag meiner Oma gefeiert, da waren sogar Verwandte aus dem Ausland da. Meine Kinder lernen so alle Cousins kennen.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Gute Nachbarschaft. Frau Lenz vom Mieterbund",
+   "html": "<div class=\"text\"><p>Frau Lenz, mit welchen Problemen kommen die Menschen zu Ihnen?</p><p>Mit Lärm, Müll, Rauchen auf dem Balkon und Streit um Parkplätze. Seltener geht es um die Frage, wer die Treppe putzen muss. Häufig ist es ein kleines Problem, das groß wird, weil niemand miteinander spricht.</p><p>Was ist der häufigste Streitpunkt?</p><p>Eindeutig Lärm. Besonders nachts und am Wochenende. Viele wissen gar nicht, dass es Ruhezeiten gibt. Andere finden, dass Kindergeräusche normal sind, und dem stimmt auch das Gesetz meistens zu.</p><p>Wann gelten die Ruhezeiten genau?</p><p>Das steht in der Hausordnung. Meistens von 22 bis 6 Uhr und mittags von 13 bis 15 Uhr. Sonntags gilt den ganzen Tag Ruhe. Bei Feiern sollte man die Nachbarn vorher informieren und um Verständnis bitten.</p><p>Darf man grillen?</p><p>Das hängt vom Haus ab. Meist ist es auf dem Balkon nur mit Elektrogrills erlaubt. Im Garten darf man grillen, wenn die Hausordnung das erlaubt. Bei starkem Rauch haben die Nachbarn das Recht, sich zu beschweren.</p><p>Was rät der Mieterbund bei Streit?</p><p>Zuerst ein ruhiges Gespräch. Wenn das nicht hilft, ein freundlicher Brief. Danach kann man den Vermieter einschalten. Wichtig ist immer, ruhig zu bleiben und nicht zu schreien.</p><p>Wann sollte man einen Anwalt nehmen?</p><p>Erst wenn es sehr ernst wird, zum Beispiel bei einer Kündigung. Sonst reicht oft ein Gespräch oder eine Beratung bei uns. Eine Mitgliedschaft kostet etwa achtzig Euro im Jahr.</p><p>Was ist mit Haustieren?</p><p>Hunde und Katzen dürfen in der Regel gehalten werden, wenn der Mietvertrag nichts anderes sagt. Wer einen Hund hat, sollte darauf achten, dass er nicht dauernd bellt. Große Tiere müssen oft genehmigt werden.</p><p>Was kann man gegen Einsamkeit im Haus tun?</p><p>Zum Beispiel einen Hausflurkaffee organisieren, einen Tauschschrank im Keller einrichten oder gemeinsam den Hof bepflanzen. Wer den ersten Schritt macht, wird oft überrascht, wie viele mitmachen.</p><p>Wie wichtig sind kleine Gesten?</p><p>Sehr wichtig. Einen Gruß, ein Dankeschön, ein Zettel, wenn man eine Party plant. Das kostet nichts und schafft Vertrauen. Wer das tut, bekommt im Konfliktfall viel eher Verständnis.</p><p>Was machen Sie, wenn jemand ständig Probleme macht?</p><p>Dann dokumentieren wir die Vorfälle, zum Beispiel mit einem Lärmprotokoll. Damit kann der Vermieter handeln. Als letzte Konsequenz kann es zu einer Abmahnung oder sogar zur Kündigung kommen.</p><p>Haben Sie noch einen Tipp?</p><p>Sprechen Sie mit Ihren Nachbarn, bevor ein Problem entsteht. Stellen Sie sich beim Einzug vor und fragen Sie, ob es Regeln gibt, die man beachten soll.</p><p>Vielen Dank, Frau Lenz.</p><p>Gern geschehen.</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Das Wetter morgen: Im Norden bedeckt, im Süden Sonne. Wer morgen zur Bank gehen möchte, sollte beachten: Viele Filialen schließen schon um sechzehn Uhr. Wer später Geld abheben will, nutzt den Automaten vor dem Gebäude, der rund um die Uhr zugänglich ist. Am Wochenende bleiben die Filialen geschlossen. Eine Bargeldeinzahlung ist an den meisten Automaten ebenfalls möglich. Bitte achten Sie dabei auf Ihre persönliche Sicherheit.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Der Tipp der Woche: Ein gutes Verhältnis zu den Nachbarn kann viel wert sein. Grüßen Sie freundlich, informieren Sie über Feiern und helfen Sie, wenn jemand Hilfe braucht. Bei Problemen sprechen Sie zuerst direkt mit dem Nachbarn, bevor Sie den Vermieter einschalten. Auch ein kleines Geschenk zum Einzug oder zum Geburtstag kann den Kontakt verbessern. Seien Sie dabei offen und freundlich. So entsteht Vertrauen.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Die Ruhezeiten in Deutschland sind meist von zweiundzwanzig bis sechs Uhr und mittags von dreizehn bis fünfzehn Uhr. Sonntags und an Feiertagen sollten Sie auf lautes Arbeiten, wie Bohren oder Rasenmähen, ganz verzichten. Wer die Regeln missachtet, muss mit einem Bußgeld rechnen. Auch Rasenmähen am Samstagabend kann Ärger machen. Informieren Sie Nachbarn vorher, wenn Sie einmal länger Lärm machen. Viele Mietverträge enthalten dazu genaue Regeln.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Liebe Zuschauer, wegen einer Live-Übertragung beginnt unser Abendprogramm heute erst um einundzwanzig Uhr fünfzehn statt um zwanzig Uhr fünfzehn. Die Nachrichten werden auf zweiundzwanzig Uhr verschoben. Die geplante Krimiserie wird am Donnerstag nachgeholt. Wir bitten um Ihr Verständnis für diese kurzfristige Änderung. Alle verpassten Sendungen finden Sie auch in unserer Mediathek im Internet. Ihr Fernsehteam wünscht Ihnen einen angenehmen Abend.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Hier ist die Computerhilfe Müller. Ich habe Ihren Laptop repariert, er kann abgeholt werden. Die Reparatur kostet neunzig Euro, nicht hundertzwanzig, wie zuerst gesagt, weil ich das Ersatzteil günstiger bekommen habe. Mein Geschäft ist montags bis freitags von zehn bis achtzehn Uhr geöffnet. Samstags bin ich nicht da. Bitte bringen Sie beim Abholen den Abholschein mit. Wir danken Ihnen für Ihr Vertrauen.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wir haben große Probleme mit der Familie über uns. Es ist ständig laut, auch nachts. Gespräche haben nichts gebracht. Jetzt überlegen wir, mit dem Vermieter zu sprechen oder sogar umzuziehen. Meine Frau kann schon nicht mehr schlafen. Der Hausmeister kennt das Problem, aber er sagt, er könne nichts tun. Wir suchen schon neue Wohnungen im Internet.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich fahre kein Auto mehr. Für kurze Strecken nehme ich das Rad, für längere die Bahn. Das spart Geld und CO₂. Anfangs war es ungewohnt, aber jetzt möchte ich es nicht mehr anders. Meine Kinder sind begeistert, weil wir viel mehr gemeinsam unterwegs sind. Einen Parkplatz muss ich auch nicht mehr suchen. Nur im Winter wünsche ich mir manchmal ein Auto.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich kaufe nur regionale Lebensmittel und versuche, Plastik zu vermeiden. Auf dem Markt nehme ich meine eigenen Taschen mit. Reisen mit dem Flugzeug mache ich nicht mehr, auch wenn ich gern ferne Länder besuchen würde. Meine Familie findet das manchmal übertrieben, aber mir ist es wichtig. Ich glaube, jeder kann mit kleinen Schritten etwas bewirken. Plastiktüten gibt es bei mir zu Hause nicht mehr.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ich bin eher praktisch eingestellt. Ich trenne Müll sorgfältig und spare Energie, wo es geht. Große Verzichte, etwa auf das Auto, sind für mich nicht möglich, weil ich auf dem Land wohne. Aber ich habe jetzt einen Elektroantrieb. Mit den Nachbarn teile ich oft eine Fahrt, damit nicht jeder allein fährt. Wenn es möglich ist, kaufe ich Obst und Gemüse beim Bauern im Dorf.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich liebe große Familienfeiern. Bei uns kommen oft über vierzig Personen. Man kocht tagelang und singt zusammen. Die Vorbereitung ist anstrengend, aber das ist mir egal, weil ich die Familie so selten sehe. Letztes Jahr haben wir den achtzigsten Geburtstag meiner Oma gefeiert, da waren sogar Verwandte aus dem Ausland da. Meine Kinder lernen so alle Cousins kennen.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Lenz, mit welchen Problemen kommen die Menschen zu Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mit Lärm, Müll, Rauchen auf dem Balkon und Streit um Parkplätze. Seltener geht es um die Frage, wer die Treppe putzen muss. Häufig ist es ein kleines Problem, das groß wird, weil niemand miteinander spricht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist der häufigste Streitpunkt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Eindeutig Lärm. Besonders nachts und am Wochenende. Viele wissen gar nicht, dass es Ruhezeiten gibt. Andere finden, dass Kindergeräusche normal sind, und dem stimmt auch das Gesetz meistens zu.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wann gelten die Ruhezeiten genau?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das steht in der Hausordnung. Meistens von 22 bis 6 Uhr und mittags von 13 bis 15 Uhr. Sonntags gilt den ganzen Tag Ruhe. Bei Feiern sollte man die Nachbarn vorher informieren und um Verständnis bitten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Darf man grillen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das hängt vom Haus ab. Meist ist es auf dem Balkon nur mit Elektrogrills erlaubt. Im Garten darf man grillen, wenn die Hausordnung das erlaubt. Bei starkem Rauch haben die Nachbarn das Recht, sich zu beschweren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was rät der Mieterbund bei Streit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zuerst ein ruhiges Gespräch. Wenn das nicht hilft, ein freundlicher Brief. Danach kann man den Vermieter einschalten. Wichtig ist immer, ruhig zu bleiben und nicht zu schreien.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wann sollte man einen Anwalt nehmen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Erst wenn es sehr ernst wird, zum Beispiel bei einer Kündigung. Sonst reicht oft ein Gespräch oder eine Beratung bei uns. Eine Mitgliedschaft kostet etwa achtzig Euro im Jahr.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist mit Haustieren?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hunde und Katzen dürfen in der Regel gehalten werden, wenn der Mietvertrag nichts anderes sagt. Wer einen Hund hat, sollte darauf achten, dass er nicht dauernd bellt. Große Tiere müssen oft genehmigt werden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kann man gegen Einsamkeit im Haus tun?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zum Beispiel einen Hausflurkaffee organisieren, einen Tauschschrank im Keller einrichten oder gemeinsam den Hof bepflanzen. Wer den ersten Schritt macht, wird oft überrascht, wie viele mitmachen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie wichtig sind kleine Gesten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr wichtig. Einen Gruß, ein Dankeschön, ein Zettel, wenn man eine Party plant. Das kostet nichts und schafft Vertrauen. Wer das tut, bekommt im Konfliktfall viel eher Verständnis.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was machen Sie, wenn jemand ständig Probleme macht?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dann dokumentieren wir die Vorfälle, zum Beispiel mit einem Lärmprotokoll. Damit kann der Vermieter handeln. Als letzte Konsequenz kann es zu einer Abmahnung oder sogar zur Kündigung kommen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie noch einen Tipp?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sprechen Sie mit Ihren Nachbarn, bevor ein Problem entsteht. Stellen Sie sich beim Einzug vor und fragen Sie, ob es Regeln gibt, die man beachten soll.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Lenz.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Lenz, mit welchen Problemen kommen die Menschen zu Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mit Lärm, Müll, Rauchen auf dem Balkon und Streit um Parkplätze. Seltener geht es um die Frage, wer die Treppe putzen muss. Häufig ist es ein kleines Problem, das groß wird, weil niemand miteinander spricht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist der häufigste Streitpunkt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Eindeutig Lärm. Besonders nachts und am Wochenende. Viele wissen gar nicht, dass es Ruhezeiten gibt. Andere finden, dass Kindergeräusche normal sind, und dem stimmt auch das Gesetz meistens zu.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wann gelten die Ruhezeiten genau?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das steht in der Hausordnung. Meistens von 22 bis 6 Uhr und mittags von 13 bis 15 Uhr. Sonntags gilt den ganzen Tag Ruhe. Bei Feiern sollte man die Nachbarn vorher informieren und um Verständnis bitten.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Darf man grillen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das hängt vom Haus ab. Meist ist es auf dem Balkon nur mit Elektrogrills erlaubt. Im Garten darf man grillen, wenn die Hausordnung das erlaubt. Bei starkem Rauch haben die Nachbarn das Recht, sich zu beschweren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was rät der Mieterbund bei Streit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zuerst ein ruhiges Gespräch. Wenn das nicht hilft, ein freundlicher Brief. Danach kann man den Vermieter einschalten. Wichtig ist immer, ruhig zu bleiben und nicht zu schreien.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wann sollte man einen Anwalt nehmen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Erst wenn es sehr ernst wird, zum Beispiel bei einer Kündigung. Sonst reicht oft ein Gespräch oder eine Beratung bei uns. Eine Mitgliedschaft kostet etwa achtzig Euro im Jahr.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist mit Haustieren?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hunde und Katzen dürfen in der Regel gehalten werden, wenn der Mietvertrag nichts anderes sagt. Wer einen Hund hat, sollte darauf achten, dass er nicht dauernd bellt. Große Tiere müssen oft genehmigt werden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kann man gegen Einsamkeit im Haus tun?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Zum Beispiel einen Hausflurkaffee organisieren, einen Tauschschrank im Keller einrichten oder gemeinsam den Hof bepflanzen. Wer den ersten Schritt macht, wird oft überrascht, wie viele mitmachen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie wichtig sind kleine Gesten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr wichtig. Einen Gruß, ein Dankeschön, ein Zettel, wenn man eine Party plant. Das kostet nichts und schafft Vertrauen. Wer das tut, bekommt im Konfliktfall viel eher Verständnis.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was machen Sie, wenn jemand ständig Probleme macht?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dann dokumentieren wir die Vorfälle, zum Beispiel mit einem Lärmprotokoll. Damit kann der Vermieter handeln. Als letzte Konsequenz kann es zu einer Abmahnung oder sogar zur Kündigung kommen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie noch einen Tipp?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sprechen Sie mit Ihren Nachbarn, bevor ein Problem entsteht. Stellen Sie sich beim Einzug vor und fragen Sie, ob es Regeln gibt, die man beachten soll.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Lenz.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das Wetter morgen: Im Norden bedeckt, im Süden Sonne. Wer morgen zur Bank gehen möchte, sollte beachten: Viele Filialen schließen schon um sechzehn Uhr. Wer später Geld abheben will, nutzt den Automaten vor dem Gebäude, der rund um die Uhr zugänglich ist. Am Wochenende bleiben die Filialen geschlossen. Eine Bargeldeinzahlung ist an den meisten Automaten ebenfalls möglich. Bitte achten Sie dabei auf Ihre persönliche Sicherheit.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das Wetter morgen: Im Norden bedeckt, im Süden Sonne. Wer morgen zur Bank gehen möchte, sollte beachten: Viele Filialen schließen schon um sechzehn Uhr. Wer später Geld abheben will, nutzt den Automaten vor dem Gebäude, der rund um die Uhr zugänglich ist. Am Wochenende bleiben die Filialen geschlossen. Eine Bargeldeinzahlung ist an den meisten Automaten ebenfalls möglich. Bitte achten Sie dabei auf Ihre persönliche Sicherheit.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Der Tipp der Woche: Ein gutes Verhältnis zu den Nachbarn kann viel wert sein. Grüßen Sie freundlich, informieren Sie über Feiern und helfen Sie, wenn jemand Hilfe braucht. Bei Problemen sprechen Sie zuerst direkt mit dem Nachbarn, bevor Sie den Vermieter einschalten. Auch ein kleines Geschenk zum Einzug oder zum Geburtstag kann den Kontakt verbessern. Seien Sie dabei offen und freundlich. So entsteht Vertrauen.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Der Tipp der Woche: Ein gutes Verhältnis zu den Nachbarn kann viel wert sein. Grüßen Sie freundlich, informieren Sie über Feiern und helfen Sie, wenn jemand Hilfe braucht. Bei Problemen sprechen Sie zuerst direkt mit dem Nachbarn, bevor Sie den Vermieter einschalten. Auch ein kleines Geschenk zum Einzug oder zum Geburtstag kann den Kontakt verbessern. Seien Sie dabei offen und freundlich. So entsteht Vertrauen.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Die Ruhezeiten in Deutschland sind meist von zweiundzwanzig bis sechs Uhr und mittags von dreizehn bis fünfzehn Uhr. Sonntags und an Feiertagen sollten Sie auf lautes Arbeiten, wie Bohren oder Rasenmähen, ganz verzichten. Wer die Regeln missachtet, muss mit einem Bußgeld rechnen. Auch Rasenmähen am Samstagabend kann Ärger machen. Informieren Sie Nachbarn vorher, wenn Sie einmal länger Lärm machen. Viele Mietverträge enthalten dazu genaue Regeln.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Die Ruhezeiten in Deutschland sind meist von zweiundzwanzig bis sechs Uhr und mittags von dreizehn bis fünfzehn Uhr. Sonntags und an Feiertagen sollten Sie auf lautes Arbeiten, wie Bohren oder Rasenmähen, ganz verzichten. Wer die Regeln missachtet, muss mit einem Bußgeld rechnen. Auch Rasenmähen am Samstagabend kann Ärger machen. Informieren Sie Nachbarn vorher, wenn Sie einmal länger Lärm machen. Viele Mietverträge enthalten dazu genaue Regeln.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Liebe Zuschauer, wegen einer Live-Übertragung beginnt unser Abendprogramm heute erst um einundzwanzig Uhr fünfzehn statt um zwanzig Uhr fünfzehn. Die Nachrichten werden auf zweiundzwanzig Uhr verschoben. Die geplante Krimiserie wird am Donnerstag nachgeholt. Wir bitten um Ihr Verständnis für diese kurzfristige Änderung. Alle verpassten Sendungen finden Sie auch in unserer Mediathek im Internet. Ihr Fernsehteam wünscht Ihnen einen angenehmen Abend.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Liebe Zuschauer, wegen einer Live-Übertragung beginnt unser Abendprogramm heute erst um einundzwanzig Uhr fünfzehn statt um zwanzig Uhr fünfzehn. Die Nachrichten werden auf zweiundzwanzig Uhr verschoben. Die geplante Krimiserie wird am Donnerstag nachgeholt. Wir bitten um Ihr Verständnis für diese kurzfristige Änderung. Alle verpassten Sendungen finden Sie auch in unserer Mediathek im Internet. Ihr Fernsehteam wünscht Ihnen einen angenehmen Abend.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hier ist die Computerhilfe Müller. Ich habe Ihren Laptop repariert, er kann abgeholt werden. Die Reparatur kostet neunzig Euro, nicht hundertzwanzig, wie zuerst gesagt, weil ich das Ersatzteil günstiger bekommen habe. Mein Geschäft ist montags bis freitags von zehn bis achtzehn Uhr geöffnet. Samstags bin ich nicht da. Bitte bringen Sie beim Abholen den Abholschein mit. Wir danken Ihnen für Ihr Vertrauen.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hier ist die Computerhilfe Müller. Ich habe Ihren Laptop repariert, er kann abgeholt werden. Die Reparatur kostet neunzig Euro, nicht hundertzwanzig, wie zuerst gesagt, weil ich das Ersatzteil günstiger bekommen habe. Mein Geschäft ist montags bis freitags von zehn bis achtzehn Uhr geöffnet. Samstags bin ich nicht da. Bitte bringen Sie beim Abholen den Abholschein mit. Wir danken Ihnen für Ihr Vertrauen.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

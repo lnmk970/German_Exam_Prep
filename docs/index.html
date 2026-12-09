@@ -63,7 +63,7 @@ const badge=(id,txt,cls)=>document.getElementById(id).innerHTML='<span class="ba
  rows('dtzr',[['Hören',avg(S.h)],['Lesen',avg(S.l)],['Schreiben',avg(S.s)],['Sprechen',avg(S.p)]]);
  document.getElementById('dtzb').innerHTML='<div class="sqs">'+chips.join('')+'</div>'+LEG})();
 // telc
-(function(){const N=12;const S={l:[],s:[],h:[],w:[],m:[]};let begun=0,fin=0;const chips=[];
+(function(){const N=30;const S={l:[],s:[],h:[],w:[],m:[]};let begun=0,fin=0;const chips=[];
  const ch=(n,cls,txt)=>'<a class="sq '+cls+'" title="Test '+n+' · '+txt+'" href="telc/b1/mock-test-'+pad(n)+'/?r=1">'+n+'</a>';
  for(let n=1;n<=N;n++){const st=get('telc:mt:'+n);if(st.t0)begun++;
   if(!st.fin||!st.sc){chips.push(st.t0?ch(n,'live','läuft · fortsetzen'):ch(n,'','offen'));continue}

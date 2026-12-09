@@ -2,7 +2,7 @@
 'use strict';
 const $=(s,r)=>(r||document).querySelector(s),$$=(s,r)=>Array.from((r||document).querySelectorAll(s));
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const EXAMS={dtz:{name:'DTZ B1',def:'2026-12-10',mock:n=>'dtz:'+n,N:24,dir:'dtz/b1'},telc:{name:'telc B1',def:'2027-02-25',mock:n=>'telc:mt:'+n,N:12,dir:'telc/b1'}};
+const EXAMS={dtz:{name:'DTZ B1',def:'2026-12-10',mock:n=>'dtz:'+n,N:24,dir:'dtz/b1'},telc:{name:'telc B1',def:'2027-02-25',mock:n=>'telc:mt:'+n,N:30,dir:'telc/b1'}};
 const SECS={hoeren:'Hören',lesen:'Lesen',schreiben:'Schreiben',sprechen:'Sprechen',grammatik:'Grammatik'};const PROD={schreiben:1,sprechen:1};const HOE=true;
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const DB=()=>{const d=LS.get('pg:v1',null)||{};d.ev=d.ev||[];d.rounds=d.rounds||[];return d};

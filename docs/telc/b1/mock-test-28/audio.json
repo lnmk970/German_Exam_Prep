@@ -1,0 +1,538 @@
+{
+ "hoeren.mp3": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich lege jeden Monat zehn Prozent meines Gehalts zurück. Das ist für mich selbstverständlich. Urlaub und Luxus kommen danach. Ich möchte später nicht auf die Hilfe anderer angewiesen sein. Meine Eltern haben mir das so beigebracht. Mein Mann lacht manchmal darüber, aber im Notfall bin ich froh über jeden Euro. Im Urlaub gebe ich trotzdem gern etwas aus.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich gebe mein Geld lieber aus, als es zu sparen. Mit dem Leben genießen, solange man jung ist. Natürlich habe ich auch einen kleinen Kredit für mein Auto, aber ich kann mir das leisten. Meine Freundin sagt, ich sollte mehr überlegen, aber ich sehe das lockerer. Ein Sparbuch habe ich nicht. Mein Gehalt ist sicher, und ich wohne noch bei meinen Eltern.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich habe ein klares Budget. Jeden Monat schreibe ich auf, was ich ausgebe. Das hilft mir, den Überblick zu behalten. Schulden hatte ich noch nie und möchte keine. Dafür benutze ich eine App auf dem Handy. Am Monatsende schaue ich, wo ich sparen kann. Mein Partner macht das nicht, aber das stört mich nicht.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Bei uns im Haus kennt jeder jeden. Wir gießen gegenseitig die Blumen, nehmen Pakete an und feiern zusammen. Das gibt mir ein gutes Gefühl. Ich könnte mir nicht vorstellen, anonym zu wohnen. Letztes Jahr haben wir sogar ein Hoffest organisiert, und alle sind gekommen. Wenn jemand krank ist, bringt ihm jemand Suppe vorbei. Das ist wie eine große Familie.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich wohne seit zehn Jahren in einem Hochhaus und kenne kaum jemanden. Ich grüße, aber mehr nicht. Das ist mir auch recht. Nach der Arbeit möchte ich meine Ruhe, und Ärger gab es bisher nie. Natürlich hilft man sich, wenn es wirklich nötig ist, zum Beispiel mit einem Werkzeug. Aber ich brauche keine engen Freundschaften im Haus. Meine Freunde wohnen woanders.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Herr Franke, wie viele Betrugsfälle gibt es in unserer Stadt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Im letzten Jahr hatten wir etwa 600 Anzeigen wegen Internet- und Telefonbetrug. Das sind etwa ein Drittel mehr als im Jahr davor. Die Dunkelziffer ist aber viel höher, denn viele Opfer schämen sich.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wer wird am häufigsten Opfer?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das sind nicht nur ältere Menschen, wie oft behauptet wird. Auch junge Leute fallen auf falsche Online-Shops herein. Ältere Menschen verlieren allerdings oft mehr Geld, weil die Täter ihr Vertrauen gewinnen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie erkennt man einen falschen Anruf?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Echte Mitarbeiter von Banken oder der Polizei fragen nie nach PIN oder Passwort. Wer Druck macht, indem er sagt, es sei dringend, ist meistens ein Betrüger. Am besten legt man sofort auf.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was passiert mit dem Geld, wenn man betrogen wurde?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Oft ist es weg, vor allem wenn man es selbst überwiesen hat. Wenn man schnell handelt, kann die Bank manchmal die Überweisung stoppen. Deshalb sollte man sofort bei der Bank anrufen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie schützt man sich im Internet?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Man sollte starke Passwörter benutzen, nie auf Links in unbekannten E-Mails klicken und nur auf sicheren Seiten einkaufen. Ein Schloss in der Adresszeile und der Zusatz https zeigen, dass die Seite besser geschützt ist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Sind Online-Shops gefährlich?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nicht alle, aber man sollte vorsichtig sein, wenn die Preise zu gut sind. Hilfreich ist es, vor dem Kauf Bewertungen zu lesen und nach einem Impressum zu suchen. Echte Shops geben eine Adresse an.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet eine Anzeige?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nichts. Man kann sie bei jeder Polizeidienststelle oder im Internet erstatten. Wichtig ist, alle Beweise mitzubringen: E-Mails, Kontoauszüge, Telefonnummern. Je mehr man hat, desto besser können wir ermitteln.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie lange dauert so ein Verfahren?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das ist unterschiedlich. Manchmal findet man die Täter schnell, manchmal dauert es Monate oder Jahre. Leider sitzen viele Täter im Ausland, und das macht die Arbeit der Polizei schwierig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es Beratung zum Thema?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, einmal im Monat bieten wir einen Vortrag im Rathaus an. Dort erklären wir typische Tricks und geben Tipps. Der Eintritt ist frei, und man braucht sich nicht anzumelden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was sollte man älteren Verwandten raten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie sollten mit ihnen über das Thema sprechen, ohne Angst zu machen. Es hilft, wenn man gemeinsam Regeln aufstellt: nie Geld an Fremde überweisen, nie die PIN nennen und bei Zweifeln jemanden fragen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie einen Rat für alle?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Misstrauen ist keine Unhöflichkeit. Wenn etwas komisch ist, lieber einmal zu oft nachfragen als einmal zu wenig. Das gilt am Telefon, an der Tür und im Netz.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank für das Gespräch, Herr Franke.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr gern geschehen.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Herr Franke, wie viele Betrugsfälle gibt es in unserer Stadt?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Im letzten Jahr hatten wir etwa 600 Anzeigen wegen Internet- und Telefonbetrug. Das sind etwa ein Drittel mehr als im Jahr davor. Die Dunkelziffer ist aber viel höher, denn viele Opfer schämen sich.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wer wird am häufigsten Opfer?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das sind nicht nur ältere Menschen, wie oft behauptet wird. Auch junge Leute fallen auf falsche Online-Shops herein. Ältere Menschen verlieren allerdings oft mehr Geld, weil die Täter ihr Vertrauen gewinnen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie erkennt man einen falschen Anruf?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Echte Mitarbeiter von Banken oder der Polizei fragen nie nach PIN oder Passwort. Wer Druck macht, indem er sagt, es sei dringend, ist meistens ein Betrüger. Am besten legt man sofort auf.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was passiert mit dem Geld, wenn man betrogen wurde?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Oft ist es weg, vor allem wenn man es selbst überwiesen hat. Wenn man schnell handelt, kann die Bank manchmal die Überweisung stoppen. Deshalb sollte man sofort bei der Bank anrufen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie schützt man sich im Internet?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Man sollte starke Passwörter benutzen, nie auf Links in unbekannten E-Mails klicken und nur auf sicheren Seiten einkaufen. Ein Schloss in der Adresszeile und der Zusatz https zeigen, dass die Seite besser geschützt ist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Sind Online-Shops gefährlich?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nicht alle, aber man sollte vorsichtig sein, wenn die Preise zu gut sind. Hilfreich ist es, vor dem Kauf Bewertungen zu lesen und nach einem Impressum zu suchen. Echte Shops geben eine Adresse an.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet eine Anzeige?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nichts. Man kann sie bei jeder Polizeidienststelle oder im Internet erstatten. Wichtig ist, alle Beweise mitzubringen: E-Mails, Kontoauszüge, Telefonnummern. Je mehr man hat, desto besser können wir ermitteln.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie lange dauert so ein Verfahren?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das ist unterschiedlich. Manchmal findet man die Täter schnell, manchmal dauert es Monate oder Jahre. Leider sitzen viele Täter im Ausland, und das macht die Arbeit der Polizei schwierig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es Beratung zum Thema?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, einmal im Monat bieten wir einen Vortrag im Rathaus an. Dort erklären wir typische Tricks und geben Tipps. Der Eintritt ist frei, und man braucht sich nicht anzumelden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was sollte man älteren Verwandten raten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie sollten mit ihnen über das Thema sprechen, ohne Angst zu machen. Es hilft, wenn man gemeinsam Regeln aufstellt: nie Geld an Fremde überweisen, nie die PIN nennen und bei Zweifeln jemanden fragen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie einen Rat für alle?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Misstrauen ist keine Unhöflichkeit. Wenn etwas komisch ist, lieber einmal zu oft nachfragen als einmal zu wenig. Das gilt am Telefon, an der Tür und im Netz.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank für das Gespräch, Herr Franke.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr gern geschehen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das Statistische Bundesamt meldet: Rund neunzig Prozent der Deutschen nutzen das Internet. Bei den über Siebzigjährigen sind es nur etwa fünfzig Prozent. Am häufigsten werden E-Mails geschrieben und Nachrichten gelesen. Online-Banking wird von der Hälfte aller Nutzer verwendet. Besonders junge Menschen sind fast täglich online. Etwa zwei Drittel der Nutzer lesen auch Nachrichten auf dem Handy. Die Zahlen stammen aus einer Befragung im vergangenen Jahr.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das Statistische Bundesamt meldet: Rund neunzig Prozent der Deutschen nutzen das Internet. Bei den über Siebzigjährigen sind es nur etwa fünfzig Prozent. Am häufigsten werden E-Mails geschrieben und Nachrichten gelesen. Online-Banking wird von der Hälfte aller Nutzer verwendet. Besonders junge Menschen sind fast täglich online. Etwa zwei Drittel der Nutzer lesen auch Nachrichten auf dem Handy. Die Zahlen stammen aus einer Befragung im vergangenen Jahr.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Die Stadtbibliothek bietet ab Montag einen kostenlosen Computerkurs für Senioren an. Der Kurs findet dienstags und donnerstags von zehn bis zwölf Uhr statt. Themen sind E-Mail, Fotos und Videotelefonie. Eigene Geräte kann man mitbringen, es stehen aber auch Computer zur Verfügung. Anmeldung bei Frau Roth. Die Teilnehmer lernen in kleinen Gruppen mit höchstens acht Personen. Die Kursleiter sind selbst Rentner und erklären alles in Ruhe. Es gibt noch freie Plätze.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Die Stadtbibliothek bietet ab Montag einen kostenlosen Computerkurs für Senioren an. Der Kurs findet dienstags und donnerstags von zehn bis zwölf Uhr statt. Themen sind E-Mail, Fotos und Videotelefonie. Eigene Geräte kann man mitbringen, es stehen aber auch Computer zur Verfügung. Anmeldung bei Frau Roth. Die Teilnehmer lernen in kleinen Gruppen mit höchstens acht Personen. Die Kursleiter sind selbst Rentner und erklären alles in Ruhe. Es gibt noch freie Plätze.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zu gewinnen gibt es heute ein neues Smartphone. Beantworten Sie die Frage: In welcher Stadt hat der Sender seinen Sitz? Schicken Sie die Lösung bis Mittwoch per E-Mail. Der Gewinner wird am Donnerstag in unserer Sendung bekannt gegeben. Mitarbeiter des Senders und deren Familien dürfen nicht teilnehmen. Die Teilnahme ist ab sechzehn Jahren möglich. Viel Glück!",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Zu gewinnen gibt es heute ein neues Smartphone. Beantworten Sie die Frage: In welcher Stadt hat der Sender seinen Sitz? Schicken Sie die Lösung bis Mittwoch per E-Mail. Der Gewinner wird am Donnerstag in unserer Sendung bekannt gegeben. Mitarbeiter des Senders und deren Familien dürfen nicht teilnehmen. Die Teilnahme ist ab sechzehn Jahren möglich. Viel Glück!",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Guten Tag, hier ist der Paketdienst Express. Wir haben heute versucht, ein Paket für Sie zuzustellen, aber leider war niemand zu Hause. Das Paket liegt jetzt in der Filiale in der Bahnhofstraße und kann dort ab morgen abgeholt werden. Bitte bringen Sie einen Ausweis und die Benachrichtigungskarte mit. Das Paket wird sieben Tage aufbewahrt, danach geht es an den Absender zurück. Die Filiale ist montags bis samstags von neun bis neunzehn Uhr geöffnet. Wir bedanken uns für Ihr Verständnis.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Guten Tag, hier ist der Paketdienst Express. Wir haben heute versucht, ein Paket für Sie zuzustellen, aber leider war niemand zu Hause. Das Paket liegt jetzt in der Filiale in der Bahnhofstraße und kann dort ab morgen abgeholt werden. Bitte bringen Sie einen Ausweis und die Benachrichtigungskarte mit. Das Paket wird sieben Tage aufbewahrt, danach geht es an den Absender zurück. Die Filiale ist montags bis samstags von neun bis neunzehn Uhr geöffnet. Wir bedanken uns für Ihr Verständnis.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Friseursalon Schnittpunkt, guten Tag. Ihr Termin am Donnerstag um vierzehn Uhr muss leider verschoben werden, weil unsere Friseurin krank ist. Wir können Ihnen am Freitag um zehn Uhr oder am nächsten Montag um sechzehn Uhr einen Ersatztermin anbieten. Bitte rufen Sie uns bis morgen Abend zurück, sonst vergeben wir den Termin neu. Wir sind täglich von acht bis achtzehn Uhr erreichbar. Wir entschuldigen uns für die Unannehmlichkeiten und freuen uns auf Ihren Besuch. Sie erreichen uns montags bis samstags ab acht Uhr.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Friseursalon Schnittpunkt, guten Tag. Ihr Termin am Donnerstag um vierzehn Uhr muss leider verschoben werden, weil unsere Friseurin krank ist. Wir können Ihnen am Freitag um zehn Uhr oder am nächsten Montag um sechzehn Uhr einen Ersatztermin anbieten. Bitte rufen Sie uns bis morgen Abend zurück, sonst vergeben wir den Termin neu. Wir sind täglich von acht bis achtzehn Uhr erreichbar. Wir entschuldigen uns für die Unannehmlichkeiten und freuen uns auf Ihren Besuch. Sie erreichen uns montags bis samstags ab acht Uhr.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

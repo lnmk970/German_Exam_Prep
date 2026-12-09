@@ -1,0 +1,1179 @@
+{
+ "n": 27,
+ "theme": "Verträge, Post und Telefon",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Telekom Plus · Rechnung und Vertragsänderung Sehr geehrter Herr Bauer, ab dem 1. August ändert sich der Preis für Ihren Tarif. Der monatliche Grundpreis steigt von 29,99 Euro auf 32,99 Euro. Gleichzeitig erhalten Sie mehr Datenvolumen: statt 20 nun 30 Gigabyte. Wenn Sie mit der Änderung nicht einverstanden sind, können Sie Ihren Vertrag bis zum 15. Juli außerordentlich kündigen.</p><p><b>2</b>&nbsp; Postfiliale · Aushang Wegen Personalmangels sind unsere Öffnungszeiten ab Montag eingeschränkt. Die Filiale ist künftig montags bis freitags von 9 bis 13 Uhr und nachmittags von 15 bis 17 Uhr geöffnet. Samstags bleibt sie geschlossen. Briefmarken erhalten Sie weiterhin am Automaten vor dem Haus, Pakete können Sie in der Packstation am Bahnhof abgeben. Wir bitten um Ihr Verständnis.</p><p><b>3</b>&nbsp; Telefon Plus · Kundeninformation Sehr geehrte Kundin, sehr geehrter Kunde, ab dem 1. August erhöhen wir den Preis für Ihren Tarif um 2 Euro pro Monat. Sie haben das Recht, den Vertrag bis zum 31. Juli außerordentlich zu kündigen. Eine Kündigung ist schriftlich per Brief oder E-Mail möglich. Wenn wir bis dahin nichts von Ihnen hören, gilt der neue Preis.</p><p><b>4</b>&nbsp; Betreff: Ihre Bestellung Sehr geehrter Herr Braun, Ihr Laptop wird heute versandt. Die voraussichtliche Lieferzeit beträgt drei bis fünf Werktage. Sie erhalten eine E-Mail mit der Sendungsnummer. Ist bei der Zustellung niemand zu Hause, wird das Paket beim Nachbarn oder in einer Abholstation abgegeben. Bitte kontrollieren Sie die Lieferung sofort und melden Sie Schäden innerhalb von drei Tagen.</p><p><b>5</b>&nbsp; Aushang in der Bibliothek Wir bieten ab Juli kostenloses WLAN an. Es kann an allen Plätzen genutzt werden. Zum Einloggen brauchen Sie Ihren Bibliotheksausweis. Das Herunterladen großer Dateien und das Anschauen von Videos ist nicht erlaubt. Bitte stellen Sie Ihr Handy im Lesesaal auf lautlos. Bei Verstößen kann der Zugang gesperrt werden.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Schnelleres Internet ohne Aufpreis<br><b>b</b>&nbsp; Neue Briefmarken am Automaten<br><b>c</b>&nbsp; Mehr Datenvolumen, aber teurer<br><b>d</b>&nbsp; Kostenloses Internet mit Ausweis<br><b>e</b>&nbsp; Laptop ist unterwegs<br><b>f</b>&nbsp; Neuer Mobilfunkvertrag günstiger<br><b>g</b>&nbsp; Paket kommt zur Packstation<br><b>h</b>&nbsp; Bibliothek ab Juli geschlossen<br><b>i</b>&nbsp; Kürzere Öffnung, samstags zu<br><b>j</b>&nbsp; Wer nichts tut, zahlt mehr</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "c",
+     "why": "Passt zu „Mehr Datenvolumen, aber teurer“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "i",
+     "why": "Passt zu „Kürzere Öffnung, samstags zu“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "j",
+     "why": "Passt zu „Wer nichts tut, zahlt mehr“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "e",
+     "why": "Passt zu „Laptop ist unterwegs“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "d",
+     "why": "Passt zu „Kostenloses Internet mit Ausweis“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Das Kleingedruckte</p><p>Viele Deutsche haben mindestens drei laufende Verträge: für Handy, Internet und Strom. Hinzu kommen oft ein Fitnessstudio, eine Zeitung oder ein Streamingdienst. Die Verbraucherzentrale schätzt, dass eine Familie im Durchschnitt zwölf Verträge hat. Viele davon laufen automatisch weiter, ohne dass jemand darüber nachdenkt.</p><p>Das kann teuer werden. Wer seinen Handyvertrag nach zwei Jahren nicht kündigt, zahlt oft weiter denselben Preis, obwohl es längst günstigere Tarife gibt. Seit einer Gesetzesänderung dürfen Verträge nach der ersten Laufzeit zwar nur noch monatlich weiterlaufen, aber kündigen muss man trotzdem selbst.</p><p>Wichtig ist, dass man die Kündigungsfrist kennt. Sie steht im Vertrag, meist unter „Laufzeit“. Üblich sind drei Monate zum Vertragsende. Wer sie verpasst, muss ein weiteres Jahr zahlen. Die Kündigung sollte immer schriftlich erfolgen, am besten per Brief oder per E-Mail, und man sollte den Eingang bestätigen lassen.</p><p>Auch beim Abschluss ist Vorsicht nötig. Am Telefon oder an der Haustür sollte man nichts unterschreiben, denn die Verkäufer arbeiten oft mit Druck. Bei Verträgen, die im Internet oder am Telefon geschlossen wurden, gilt aber ein vierzehntägiges Widerrufsrecht, das man schriftlich nutzen kann.</p><p>Die Verbraucherzentrale bietet für solche Fragen eine kostenlose Erstberatung an. „Viele Menschen haben Angst, einen Fehler zu machen, und kündigen deshalb gar nicht“, sagt Beraterin Sabine Lohmann. „Dabei ist das Kündigen oft leichter, als man denkt.“ Sie hilft auch beim Schreiben der Briefe.</p><p>Ein einfacher Tipp: Alle Verträge einmal im Jahr in einer Liste notieren, mit Preis, Laufzeit und Kündigungsfrist. So behält man den Überblick. Viele Familien sparen auf diese Weise mehrere hundert Euro pro Jahr, ohne auf etwas zu verzichten.</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Wie viele Verträge hat eine Familie im Durchschnitt?",
+     "opts": [
+      "Etwa zwölf.",
+      "Etwa drei.",
+      "Etwa dreißig."
+     ],
+     "key": "a",
+     "why": "Handy, Internet und Strom."
+    },
+    {
+     "id": "l7",
+     "q": "Was ist ein Problem bei Handyverträgen?",
+     "opts": [
+      "Sie werden immer teurer.",
+      "Man darf sie nie kündigen.",
+      "Man zahlt weiter, auch wenn es günstigere Tarife gibt."
+     ],
+     "key": "c",
+     "why": "Sie laufen nur noch einen Monat."
+    },
+    {
+     "id": "l8",
+     "q": "Wie sollte man kündigen?",
+     "opts": [
+      "Nur telefonisch.",
+      "Nur persönlich im Laden.",
+      "Schriftlich, per Brief oder E-Mail."
+     ],
+     "key": "c",
+     "why": "Man sollte den Eingang bestätigen lassen."
+    },
+    {
+     "id": "l9",
+     "q": "Was gilt bei Verträgen am Telefon oder im Internet?",
+     "opts": [
+      "Sie sind kostenlos.",
+      "Es gibt ein Widerrufsrecht von vierzehn Tagen.",
+      "Man darf sie nie kündigen."
+     ],
+     "key": "b",
+     "why": "Man soll sie sofort unterschreiben."
+    },
+    {
+     "id": "l10",
+     "q": "Was rät die Verbraucherzentrale zum Schluss?",
+     "opts": [
+      "Keine Verträge mehr abzuschließen.",
+      "Eine Liste aller Verträge zu führen.",
+      "Alles sofort zu kündigen."
+     ],
+     "key": "b",
+     "why": "Nur bei Angeboten an der Haustür zu kaufen."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Solartechnik Sonne: Beratung, Planung und Einbau von Solaranlagen. Förderberatung inklusive. Wir kümmern uns auch um Fördermittel und Genehmigungen. Die erste Beratung ist kostenlos. Hausbesuche nach Absprache. Unsere Monteure arbeiten seit zehn Jahren in der Region, und alle Anlagen werden geprüft.</p><p><b>b</b>&nbsp; Umweltverein Grün: Wir pflanzen Bäume und sammeln Müll. Mitmachen kann jeder, samstags 10 Uhr. Neue Mitglieder sind jederzeit willkommen. Treffpunkt ist der Stadtpark. Werkzeug und Handschuhe werden gestellt.</p><p><b>c</b>&nbsp; DJ Alex: Musik für Ihr Fest. Pop, Schlager, Klassiker. Anlage und Licht inklusive. Wir spielen auf Hochzeiten, Geburtstagen und Firmenfeiern. Musikwünsche sind selbstverständlich möglich. Anfrage per Telefon oder E-Mail. Der DJ spielt seit zehn Jahren auf Festen in der ganzen Region.</p><p><b>d</b>&nbsp; Blumen Rose: Hochzeitsschmuck, Tischdekoration und Brautsträuße. Lieferung und Aufbau am Festtag. Wir beraten Sie gern persönlich im Geschäft. Auch frische Schnittblumen für jeden Tag. Bestellung bis zwei Tage vorher. Der Laden liegt direkt am Marktplatz, und Parkplätze finden Sie hinter dem Haus.</p><p><b>e</b>&nbsp; Konditorei Süß: Torten für jeden Anlass, auch glutenfrei. Bestellung drei Tage vorher. Alle Torten werden frisch in unserer Backstube hergestellt. Abholung bis 17 Uhr. Beratung zu Größe und Dekoration. Die Konditorei gibt es seit 1985, und sie liegt im Stadtzentrum.</p><p><b>f</b>&nbsp; Partyservice Lecker: Buffet für Geburtstage und Feiern ab 20 Personen. Auf Wunsch auch vegetarisch. Wir liefern warm oder kalt und stellen Geschirr und Besteck. Vorbestellung mindestens eine Woche vorher. Kostenvoranschlag gratis.</p><p><b>g</b>&nbsp; Fotostudio Moment: Familienfotos, Hochzeitsreportagen. Termin auch am Wochenende. Auch Passbilder und Bewerbungsfotos. Bilder auf CD oder per Internet. Geöffnet dienstags bis samstags. Das Studio liegt im Zentrum, und Termine kann man auch telefonisch vereinbaren.</p><p><b>h</b>&nbsp; Energieberater Zukunft: Prüfung von Haus und Wohnung, Tipps zum Energiesparen. Erstgespräch kostenlos. Wir erstellen Ihnen einen Plan zur Senkung Ihrer Heizkosten. Auf Wunsch kommen wir auch zu Ihnen nach Hause. Auch Fragen zur Förderung beantworten wir.</p><p><b>i</b>&nbsp; Autohaus Elektro: E-Autos und Ladestationen. Probefahrt jederzeit. Wir haben auch Elektrofahrräder im Angebot. Eine Beratung zur Förderung ist kostenlos. Finanzierung möglich. Das Autohaus liegt am Stadtrand, und alle Fahrzeuge können Sie vor Ort besichtigen.</p><p><b>j</b>&nbsp; Reparaturcafé Flick: Jeden ersten Samstag reparieren Ehrenamtliche mit Ihnen kaputte Geräte. Kostenlos. Bringen Sie Radios, Lampen und kleine Haushaltsgeräte mit. Es gibt Kaffee und Kuchen. Der Treffpunkt ist das Gemeindehaus.</p><p><b>k</b>&nbsp; Bio-Supermarkt Natur: Regionale Produkte, unverpackt einkaufen. Eigene Behälter bitte mitbringen. Wir verkaufen Obst und Gemüse vom Bauern aus der Nähe. Täglich geöffnet von 8 bis 20 Uhr. Auch ein kleines Café ist vorhanden.</p><p><b>l</b>&nbsp; Kostümverleih Maske: Kostüme für Karneval, Mottopartys, Theater. Wir leihen Kostüme für Erwachsene und Kinder. Leihdauer bis zu drei Tage. Beratung auch für Gruppen. Das Geschäft liegt in der Altstadt, und die Kostüme werden vor jeder Ausleihe gereinigt.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Sie suchen eine Mülltonne für Ihre Küche.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l12",
+     "q": "Sie möchten Ihr Gemüse ohne Plastik kaufen.",
+     "letters": "abcdefghijklx",
+     "key": "k",
+     "why": "Passt zu Anzeige k."
+    },
+    {
+     "id": "l13",
+     "q": "Sie möchten ein Feuerwerk für Silvester kaufen.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l14",
+     "q": "Sie suchen eine glutenfreie Torte für den Geburtstag Ihrer Tochter.",
+     "letters": "abcdefghijklx",
+     "key": "e",
+     "why": "Passt zu Anzeige e."
+    },
+    {
+     "id": "l15",
+     "q": "Sie heiraten und möchten die Tische mit Blumen schmücken.",
+     "letters": "abcdefghijklx",
+     "key": "d",
+     "why": "Passt zu Anzeige d."
+    },
+    {
+     "id": "l16",
+     "q": "Sie möchten sich ehrenamtlich für die Umwelt engagieren.",
+     "letters": "abcdefghijklx",
+     "key": "b",
+     "why": "Passt zu Anzeige b."
+    },
+    {
+     "id": "l17",
+     "q": "Sie suchen einen Fotografen für die Hochzeit am Samstag.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    },
+    {
+     "id": "l18",
+     "q": "Sie möchten Ihr kaputtes Radio nicht wegwerfen, sondern reparieren lassen.",
+     "letters": "abcdefghijklx",
+     "key": "j",
+     "why": "Passt zu Anzeige j."
+    },
+    {
+     "id": "l19",
+     "q": "Sie wollen eine Solaranlage auf Ihrem Dach installieren.",
+     "letters": "abcdefghijklx",
+     "key": "a",
+     "why": "Passt zu Anzeige a."
+    },
+    {
+     "id": "l20",
+     "q": "Sie brauchen für Ihre Karnevalsfeier ein Kostüm.",
+     "letters": "abcdefghijklx",
+     "key": "l",
+     "why": "Passt zu Anzeige l."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Liebe Tanja,</p><p>ich habe endlich meinen Handyvertrag (21)! Der alte Tarif war viel zu teuer, (22) ich ihn kaum genutzt habe. Zuerst wusste ich nicht, wie man (23) kündigt. Dann habe ich bei der Verbraucherzentrale angerufen, und eine Beraterin hat mir einen Brief (24). Ich habe ihn gleich geschrieben und per E-Mail (25). Schon am nächsten Tag kam eine Bestätigung (26) der Firma. Den neuen Vertrag habe ich beim Konkurrenten abgeschlossen, (27) nur 15 Euro im Monat kostet. Dafür bekomme ich sogar (28) Datenvolumen als vorher. Wenn du Interesse (29), kann ich dir den Tarif zeigen. Ich muss (30) meine alte Rufnummer mitnehmen lassen.</p><p>Bis bald<br>Julia</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "gekündigt",
+      "kündigen",
+      "kündigte"
+     ],
+     "key": "a",
+     "why": "Perfekt: habe gekündigt"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "damit",
+      "weil",
+      "obwohl"
+     ],
+     "key": "b",
+     "why": "Grund"
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "richtiger",
+      "richtig",
+      "richtige"
+     ],
+     "key": "b",
+     "why": "Adverb"
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "vorgeschlagen",
+      "vorschlug",
+      "vorschlagen"
+     ],
+     "key": "a",
+     "why": "Perfekt: hat vorgeschlagen"
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "schickte",
+      "geschickt",
+      "schicken"
+     ],
+     "key": "b",
+     "why": "Perfekt: habe geschickt"
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "zu",
+      "bei",
+      "von"
+     ],
+     "key": "c",
+     "why": "von + Dativ"
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "das",
+      "die",
+      "der"
+     ],
+     "key": "c",
+     "why": "Relativpronomen maskulin, Nominativ"
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "viel",
+      "meist",
+      "mehr"
+     ],
+     "key": "c",
+     "why": "Komparativ"
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "habt",
+      "haben",
+      "hast"
+     ],
+     "key": "c",
+     "why": "2. Person Singular"
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "schon",
+      "noch",
+      "nur"
+     ],
+     "key": "c",
+     "why": "nur: die Nummer zeigen"
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>ich habe am 14. Juni bei Ihnen einen (31) (32). Der Verkäufer hat mir einen Preis von 19,99 Euro im Monat (33). Auf der ersten Rechnung stehen aber 34,99 Euro, und eine Erklärung dazu (34). Ich habe das Gefühl, dass der Preis in der (35) nicht dem Preis im Vertrag entspricht. Deshalb möchte ich Sie bitten, die Rechnung (36) und mir den Unterschied zu erklären. Sollte es sich um einen Fehler handeln, erwarte ich eine (37) bis Ende des Monats. Andernfalls werde ich den Vertrag (38) und die Verbraucherzentrale informieren. Eine Kopie des Vertrags finden Sie im (39). Ich bin täglich unter meiner Nummer (40) und freue mich auf Ihre Antwort.</p><p>Mit freundlichen Grüßen<br>Olga Petrova</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> Werbung &nbsp;·&nbsp; <b>b</b> erreichbar &nbsp;·&nbsp; <b>c</b> Brief &nbsp;·&nbsp; <b>d</b> fehlt &nbsp;·&nbsp; <b>e</b> bitte &nbsp;·&nbsp; <b>f</b> kündigen &nbsp;·&nbsp; <b>g</b> Anhang &nbsp;·&nbsp; <b>h</b> versprochen &nbsp;·&nbsp; <b>i</b> Handyvertrag &nbsp;·&nbsp; <b>j</b> zu prüfen &nbsp;·&nbsp; <b>k</b> sofort &nbsp;·&nbsp; <b>l</b> Korrektur &nbsp;·&nbsp; <b>m</b> abgeschlossen &nbsp;·&nbsp; <b>n</b> kaum &nbsp;·&nbsp; <b>o</b> später</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "i",
+     "why": "Nomen"
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "m",
+     "why": "Perfekt: habe abgeschlossen"
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "h",
+     "why": "Perfekt: hat versprochen"
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "d",
+     "why": "Verb"
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "a",
+     "why": "Nomen"
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "j",
+     "why": "bitten, zu + Infinitiv"
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "l",
+     "why": "Nomen"
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "f",
+     "why": "Infinitiv nach werde"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "g",
+     "why": "Nomen"
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "b",
+     "why": "Adjektiv"
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Diese Person repariert alles selbst.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h2",
+     "q": "Diese Person bezahlt für Hilfe im Haushalt, um Zeit zu sparen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h3",
+     "q": "Diese Person postet täglich Fotos.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person nutzt das Internet zur Weiterbildung.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h5",
+     "q": "Diese Person postet täglich Fotos.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Viele Menschen kündigen nicht, weil sie Angst vor Fehlern haben.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "Die Kündigungsfrist steht nie im Vertrag.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie steht meist unter Laufzeit oder Kündigung."
+    },
+    {
+     "id": "h8",
+     "q": "Eine gute Kündigung ist kurz und klar.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h9",
+     "q": "Eine E-Mail ist nie ausreichend.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Meistens reicht sie."
+    },
+    {
+     "id": "h10",
+     "q": "Bei Preiserhöhungen gibt es oft ein Sonderkündigungsrecht.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h11",
+     "q": "Die erste Beratung kostet fünfzehn Euro.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie ist kostenlos."
+    },
+    {
+     "id": "h12",
+     "q": "Man kann mit einer Liste den Überblick behalten.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h13",
+     "q": "Bei Strom und Gas spart man meist nur wenig.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Man kann mehrere hundert Euro sparen."
+    },
+    {
+     "id": "h14",
+     "q": "Frau Lohmann rät, nie unter Druck zu unterschreiben.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Die Verbraucherzentrale hilft nur am Telefon.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie hilft auch bei Briefen."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Die Ämter bleiben morgen wegen des Regens geschlossen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie sind offen, aber man muss draußen warten."
+    },
+    {
+     "id": "h17",
+     "q": "Der Gewinner des Sprachkurses wird telefonisch informiert.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h18",
+     "q": "Ein Standardbrief kostet ab Juli neunzig Cent.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h19",
+     "q": "Die Passagiere nach Madrid bekommen den Gutschein am Schalter A.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Am Schalter C."
+    },
+    {
+     "id": "h20",
+     "q": "Die Buslinien drei und acht halten am Wochenende nicht am Marktplatz.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Freundin/eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Mein Handyvertrag</p><p>Liebe/Lieber …,</p><p>mein Handyvertrag ist zu teuer geworden, und ich möchte ihn kündigen. Weißt du, wie man das am besten macht? Außerdem suche ich einen günstigen neuen Tarif. Hast du einen Tipp? Ich habe auch gehört, dass man seine Nummer mitnehmen kann. Stimmt das? Schreib mir bitte, was du davon weißt. Viele Grüße, Emre</p></div>",
+  "points": [
+   "Kündigung",
+   "Neuer Tarif",
+   "Nummer mitnehmen",
+   "Dank"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "kündig|schreib|brief|e-mail|frist",
+   "tarif|günstig|empfehle|anbieter|euro",
+   "nummer|mitnehm|rufnummer|stimmt|ja",
+   "danke|gern|helfe|freue"
+  ],
+  "rg": "du"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Handyvertrag oder Prepaid?</b></p><div class=\"text\"><p><b>Text A</b> · Sandra Meier, 29, Grafikerin</p><p>„Ich habe einen Vertrag mit viel Datenvolumen. Ich nutze mein Handy den ganzen Tag, für Arbeit, Navigation und Musik. Der Vertrag ist günstiger als Prepaid, und ich muss nie darauf achten, ob mein Guthaben reicht. Das ist für mich sehr bequem.“</p></div><div class=\"text\"><p><b>Text B</b> · Dieter Hoppe, 57, Hausmeister</p><p>„Ich verwende ein Prepaid-Handy. Ich telefoniere nur selten, und ich möchte mich nicht für zwei Jahre binden. Wenn ich mehr Guthaben brauche, lade ich es im Supermarkt auf. So habe ich die Kosten immer im Blick und es gibt keine Überraschung auf der Rechnung.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie wollen gemeinsam ein neues Handy kaufen</b> für Ihre Mutter. Besprechen Sie: Modell · Vertrag oder Prepaid · Preis · Einrichtung · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Lieber Emre, du kannst den Vertrag einfach per E-Mail kündigen, am besten mit einer kurzen Nachricht und der Kundennummer. Als neuen Tarif empfehle ich dir einen kleinen Anbieter, der nur 15 Euro kostet. Ja, die Nummer kannst du mitnehmen, das stimmt. Ich helfe dir gern beim Brief. Viele Grüße, Manoj</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Frau Meier hat einen Vertrag, weil sie viel Datenvolumen braucht. Ich habe auch einen Vertrag, aber manchmal ist er zu teuer. Und du?</p><p><b>Teil 3:</b> Ich schlage ein einfaches Handy mit großen Tasten vor, weil meine Mutter schlecht sieht. Ich denke, Prepaid ist besser, denn sie telefoniert nur wenig. Was meinst du?</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Ich gehe lieber persönlich in die Geschäfte. Ich möchte die Ware sehen und anfassen, und ich unterhalte mich gern mit den Verkäufern. Ins Internet gehe ich nur, wenn es etwas nicht im Laden gibt. Außerdem finde ich es schön, wenn man die Leute kennt. Mein Friseur und mein Schuhmacher kennen mich seit Jahren. Das fehlt im Internet.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Ich habe zwei Kinder und wenig Zeit. Deshalb lasse ich vieles machen: Eine Reinigungskraft kommt jede Woche, und die Wäsche gebe ich in die Reinigung. Das kostet zwar Geld, aber so habe ich mehr Zeit für die Familie. Am Wochenende koche ich dann gern selbst und gehe mit den Kindern in den Park. Mein Mann findet diese Lösung ebenfalls gut, denn wir streiten nicht mehr über den Haushalt.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Ich arbeite viel online und schreibe den ganzen Tag E-Mails. Privat versuche ich, das Handy am Abend auszuschalten, damit ich abschalten kann. Am Wochenende mache ich einen Tag ganz ohne Bildschirm. Mein Chef findet das nicht immer gut, aber ich brauche die Pause. Meine Familie freut sich, weil ich abends wieder Zeit für Spiele und Gespräche habe.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Ich lerne viel über das Internet. Ich sehe Videos und Online-Kurse, um mich weiterzubilden. Mein Beruf hat sich verändert, und ohne das Internet hätte ich keine neue Stelle gefunden. Soziale Netzwerke benutze ich aber nicht. Außerdem tausche ich mich in Foren mit anderen Lernenden aus. Gestern habe ich dort einen Tipp für meine Bewerbung bekommen. Meine Kinder zeigen mir manchmal neue Funktionen.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Ich finde das Internet praktisch zum Einkaufen und Bezahlen. Ich bestelle fast alles online und mache Überweisungen am Handy. Nachrichten lese ich lieber in der Zeitung, weil mir Bildschirme zu anstrengend sind. Meine Tochter hat mir die Banking-App gezeigt, und jetzt bin ich sehr zufrieden. Trotzdem rufe ich bei Problemen lieber bei der Bank an, weil ich gern mit einem Menschen spreche.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Verträge richtig kündigen. Sabine Lohmann, Verbraucherberaterin",
+   "html": "<div class=\"text\"><p>Frau Lohmann, warum ist das Kündigen für viele so schwer?</p><p>Weil sie Angst haben, etwas falsch zu machen. Verträge sind in kompliziertem Deutsch geschrieben, und viele wissen nicht, welche Frist gilt. Dabei ist es meistens einfacher, als man denkt.</p><p>Wo steht die Kündigungsfrist?</p><p>Im Vertrag, meist unter dem Stichwort Laufzeit oder Kündigung. Wer den Vertrag nicht mehr hat, kann den Anbieter anrufen und fragen. Die Frist sollte man sich dann schriftlich bestätigen lassen.</p><p>Wie lang ist so eine Frist normalerweise?</p><p>Meistens ein bis drei Monate zum Ende der Laufzeit. Bei vielen Handyverträgen kann man nach der ersten Laufzeit monatlich kündigen. Bei Zeitschriften oder Fitnessstudios sind die Fristen oft länger.</p><p>Wie sieht eine gute Kündigung aus?</p><p>Kurz und klar: Ihr Name, Ihre Kundennummer, der Name des Vertrags und der Satz, dass Sie zum nächstmöglichen Zeitpunkt kündigen. Dann bitten Sie um eine schriftliche Bestätigung. Das genügt.</p><p>Reicht eine E-Mail?</p><p>Meistens ja. Viele Anbieter haben ein Kündigungsformular auf ihrer Internetseite. Sicherer ist aber ein Einschreiben, denn dann haben Sie einen Beweis, dass der Brief angekommen ist.</p><p>Was ist, wenn der Anbieter nicht antwortet?</p><p>Dann sollte man nach einer Woche nachfragen und danach erneut schriftlich kündigen. Man kann sich auch bei der Verbraucherzentrale beschweren. Wir schreiben dann einen Brief an die Firma.</p><p>Gibt es Verträge, die man nicht kündigen kann?</p><p>Doch, aber manchmal nicht sofort. Bei Mietverträgen und Versicherungen gelten besondere Fristen. Bei einem Umzug oder bei Preiserhöhungen gibt es oft ein Sonderkündigungsrecht. Das sollte man prüfen.</p><p>Wie kann man Verträge besser im Blick behalten?</p><p>Mit einer einfachen Liste oder einer Tabelle auf dem Computer. Dort schreibt man Anbieter, Preis, Laufzeit und Kündigungsfrist auf. Wer will, setzt sich einen Termin im Kalender, einen Monat vor Ablauf der Frist.</p><p>Was kostet die Beratung bei Ihnen?</p><p>Die erste Beratung ist kostenlos und dauert etwa eine halbe Stunde. Für weitere Hilfe, zum Beispiel einen Brief an die Firma, zahlt man fünfzehn Euro. Mitglieder bekommen die Hilfe günstiger.</p><p>Wie viel Geld kann man durch Kündigen sparen?</p><p>Das ist sehr unterschiedlich. Bei Handy und Internet spart man oft zehn bis zwanzig Euro im Monat. Bei Strom und Gas kann man mehrere hundert Euro im Jahr sparen, wenn man den Anbieter wechselt.</p><p>Haben Sie einen letzten Tipp?</p><p>Nie unter Druck unterschreiben und nie am Telefon zustimmen, wenn man nicht alles verstanden hat. Man sollte sich immer Zeit nehmen und die Unterlagen in Ruhe lesen.</p><p>Vielen Dank, Frau Lohmann.</p><p>Sehr gern geschehen.</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Wetter und Nachrichten für den Standort Köln: Am Dienstag Regen, am Mittwoch wechselhaft. Wer morgen zu einem Amt muss, sollte einen Regenschirm mitnehmen, denn vor dem Gebäude gibt es nur wenige überdachte Wartebereiche. Wer Hilfe beim Ausfüllen von Formularen braucht, kann im Foyer einen Mitarbeiter fragen. Die Ämter öffnen morgens schon um sieben Uhr dreißig.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Zu gewinnen gibt es heute einen Sprachkurs im Wert von zweihundertfünfzig Euro. Die Frage: Welche Farben hat die deutsche Flagge? Rufen Sie an und nennen Sie die Lösung bis siebzehn Uhr. Der Gewinner wird noch heute telefonisch benachrichtigt. Die Teilnehmer müssen mindestens achtzehn Jahre alt sein. Der Kurs beginnt im nächsten Monat und findet abends statt. Mitarbeiter der Sender sind von der Teilnahme ausgeschlossen.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Und nun ein Hinweis für alle, die Pakete verschicken: Ab dem ersten Juli ändern sich die Preise bei der Post. Ein Standardbrief kostet dann neunzig Cent statt achtzig. Pakete bis zwei Kilo werden ebenfalls teurer. Wer viel verschickt, kann im Internet Marken ausdrucken und spart dadurch ein paar Cent pro Sendung. Informationen zu den neuen Preisen finden Sie auf der Internetseite der Post oder in jeder Filiale. Die Mitarbeiter beraten Sie gern.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Fluggäste nach Madrid, bitte beachten Sie: Ihr Flug verspätet sich um neunzig Minuten. Der neue Abflug ist um sechzehn Uhr fünfzehn. Die Passagiere erhalten am Schalter C einen Verpflegungsgutschein über zwölf Euro. Der Check-in bleibt geöffnet. Bitte halten Sie Ihre Bordkarte bereit. Wir bitten alle Fluggäste, die Durchsagen am Gate zu beachten. Wir danken Ihnen für Ihre Geduld und wünschen einen guten Flug.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Liebe Fahrgäste, wegen eines Straßenfestes werden die Buslinien drei und acht am Wochenende umgeleitet. Die Haltestelle Marktplatz wird nicht bedient. Bitte nutzen Sie die Ersatzhaltestelle in der Schillerstraße, etwa dreihundert Meter entfernt. Fahrkarten gelten weiterhin wie gewohnt. Die letzte Fahrt am Samstag endet schon um dreiundzwanzig Uhr. Weitere Informationen finden Sie im Internet oder an den Haltestellen.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich gehe lieber persönlich in die Geschäfte. Ich möchte die Ware sehen und anfassen, und ich unterhalte mich gern mit den Verkäufern. Ins Internet gehe ich nur, wenn es etwas nicht im Laden gibt. Außerdem finde ich es schön, wenn man die Leute kennt. Mein Friseur und mein Schuhmacher kennen mich seit Jahren. Das fehlt im Internet.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich habe zwei Kinder und wenig Zeit. Deshalb lasse ich vieles machen: Eine Reinigungskraft kommt jede Woche, und die Wäsche gebe ich in die Reinigung. Das kostet zwar Geld, aber so habe ich mehr Zeit für die Familie. Am Wochenende koche ich dann gern selbst und gehe mit den Kindern in den Park. Mein Mann findet diese Lösung ebenfalls gut, denn wir streiten nicht mehr über den Haushalt.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich arbeite viel online und schreibe den ganzen Tag E-Mails. Privat versuche ich, das Handy am Abend auszuschalten, damit ich abschalten kann. Am Wochenende mache ich einen Tag ganz ohne Bildschirm. Mein Chef findet das nicht immer gut, aber ich brauche die Pause. Meine Familie freut sich, weil ich abends wieder Zeit für Spiele und Gespräche habe.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ich lerne viel über das Internet. Ich sehe Videos und Online-Kurse, um mich weiterzubilden. Mein Beruf hat sich verändert, und ohne das Internet hätte ich keine neue Stelle gefunden. Soziale Netzwerke benutze ich aber nicht. Außerdem tausche ich mich in Foren mit anderen Lernenden aus. Gestern habe ich dort einen Tipp für meine Bewerbung bekommen. Meine Kinder zeigen mir manchmal neue Funktionen.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich finde das Internet praktisch zum Einkaufen und Bezahlen. Ich bestelle fast alles online und mache Überweisungen am Handy. Nachrichten lese ich lieber in der Zeitung, weil mir Bildschirme zu anstrengend sind. Meine Tochter hat mir die Banking-App gezeigt, und jetzt bin ich sehr zufrieden. Trotzdem rufe ich bei Problemen lieber bei der Bank an, weil ich gern mit einem Menschen spreche.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Lohmann, warum ist das Kündigen für viele so schwer?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weil sie Angst haben, etwas falsch zu machen. Verträge sind in kompliziertem Deutsch geschrieben, und viele wissen nicht, welche Frist gilt. Dabei ist es meistens einfacher, als man denkt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wo steht die Kündigungsfrist?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Im Vertrag, meist unter dem Stichwort Laufzeit oder Kündigung. Wer den Vertrag nicht mehr hat, kann den Anbieter anrufen und fragen. Die Frist sollte man sich dann schriftlich bestätigen lassen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie lang ist so eine Frist normalerweise?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Meistens ein bis drei Monate zum Ende der Laufzeit. Bei vielen Handyverträgen kann man nach der ersten Laufzeit monatlich kündigen. Bei Zeitschriften oder Fitnessstudios sind die Fristen oft länger.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie sieht eine gute Kündigung aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Kurz und klar: Ihr Name, Ihre Kundennummer, der Name des Vertrags und der Satz, dass Sie zum nächstmöglichen Zeitpunkt kündigen. Dann bitten Sie um eine schriftliche Bestätigung. Das genügt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Reicht eine E-Mail?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Meistens ja. Viele Anbieter haben ein Kündigungsformular auf ihrer Internetseite. Sicherer ist aber ein Einschreiben, denn dann haben Sie einen Beweis, dass der Brief angekommen ist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist, wenn der Anbieter nicht antwortet?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dann sollte man nach einer Woche nachfragen und danach erneut schriftlich kündigen. Man kann sich auch bei der Verbraucherzentrale beschweren. Wir schreiben dann einen Brief an die Firma.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es Verträge, die man nicht kündigen kann?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Doch, aber manchmal nicht sofort. Bei Mietverträgen und Versicherungen gelten besondere Fristen. Bei einem Umzug oder bei Preiserhöhungen gibt es oft ein Sonderkündigungsrecht. Das sollte man prüfen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie kann man Verträge besser im Blick behalten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mit einer einfachen Liste oder einer Tabelle auf dem Computer. Dort schreibt man Anbieter, Preis, Laufzeit und Kündigungsfrist auf. Wer will, setzt sich einen Termin im Kalender, einen Monat vor Ablauf der Frist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet die Beratung bei Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die erste Beratung ist kostenlos und dauert etwa eine halbe Stunde. Für weitere Hilfe, zum Beispiel einen Brief an die Firma, zahlt man fünfzehn Euro. Mitglieder bekommen die Hilfe günstiger.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viel Geld kann man durch Kündigen sparen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das ist sehr unterschiedlich. Bei Handy und Internet spart man oft zehn bis zwanzig Euro im Monat. Bei Strom und Gas kann man mehrere hundert Euro im Jahr sparen, wenn man den Anbieter wechselt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie einen letzten Tipp?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nie unter Druck unterschreiben und nie am Telefon zustimmen, wenn man nicht alles verstanden hat. Man sollte sich immer Zeit nehmen und die Unterlagen in Ruhe lesen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Lohmann.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr gern geschehen.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Lohmann, warum ist das Kündigen für viele so schwer?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Weil sie Angst haben, etwas falsch zu machen. Verträge sind in kompliziertem Deutsch geschrieben, und viele wissen nicht, welche Frist gilt. Dabei ist es meistens einfacher, als man denkt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wo steht die Kündigungsfrist?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Im Vertrag, meist unter dem Stichwort Laufzeit oder Kündigung. Wer den Vertrag nicht mehr hat, kann den Anbieter anrufen und fragen. Die Frist sollte man sich dann schriftlich bestätigen lassen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie lang ist so eine Frist normalerweise?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Meistens ein bis drei Monate zum Ende der Laufzeit. Bei vielen Handyverträgen kann man nach der ersten Laufzeit monatlich kündigen. Bei Zeitschriften oder Fitnessstudios sind die Fristen oft länger.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie sieht eine gute Kündigung aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Kurz und klar: Ihr Name, Ihre Kundennummer, der Name des Vertrags und der Satz, dass Sie zum nächstmöglichen Zeitpunkt kündigen. Dann bitten Sie um eine schriftliche Bestätigung. Das genügt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Reicht eine E-Mail?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Meistens ja. Viele Anbieter haben ein Kündigungsformular auf ihrer Internetseite. Sicherer ist aber ein Einschreiben, denn dann haben Sie einen Beweis, dass der Brief angekommen ist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist, wenn der Anbieter nicht antwortet?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dann sollte man nach einer Woche nachfragen und danach erneut schriftlich kündigen. Man kann sich auch bei der Verbraucherzentrale beschweren. Wir schreiben dann einen Brief an die Firma.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es Verträge, die man nicht kündigen kann?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Doch, aber manchmal nicht sofort. Bei Mietverträgen und Versicherungen gelten besondere Fristen. Bei einem Umzug oder bei Preiserhöhungen gibt es oft ein Sonderkündigungsrecht. Das sollte man prüfen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie kann man Verträge besser im Blick behalten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Mit einer einfachen Liste oder einer Tabelle auf dem Computer. Dort schreibt man Anbieter, Preis, Laufzeit und Kündigungsfrist auf. Wer will, setzt sich einen Termin im Kalender, einen Monat vor Ablauf der Frist.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet die Beratung bei Ihnen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die erste Beratung ist kostenlos und dauert etwa eine halbe Stunde. Für weitere Hilfe, zum Beispiel einen Brief an die Firma, zahlt man fünfzehn Euro. Mitglieder bekommen die Hilfe günstiger.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viel Geld kann man durch Kündigen sparen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das ist sehr unterschiedlich. Bei Handy und Internet spart man oft zehn bis zwanzig Euro im Monat. Bei Strom und Gas kann man mehrere hundert Euro im Jahr sparen, wenn man den Anbieter wechselt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie einen letzten Tipp?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nie unter Druck unterschreiben und nie am Telefon zustimmen, wenn man nicht alles verstanden hat. Man sollte sich immer Zeit nehmen und die Unterlagen in Ruhe lesen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Lohmann.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr gern geschehen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wetter und Nachrichten für den Standort Köln: Am Dienstag Regen, am Mittwoch wechselhaft. Wer morgen zu einem Amt muss, sollte einen Regenschirm mitnehmen, denn vor dem Gebäude gibt es nur wenige überdachte Wartebereiche. Wer Hilfe beim Ausfüllen von Formularen braucht, kann im Foyer einen Mitarbeiter fragen. Die Ämter öffnen morgens schon um sieben Uhr dreißig.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wetter und Nachrichten für den Standort Köln: Am Dienstag Regen, am Mittwoch wechselhaft. Wer morgen zu einem Amt muss, sollte einen Regenschirm mitnehmen, denn vor dem Gebäude gibt es nur wenige überdachte Wartebereiche. Wer Hilfe beim Ausfüllen von Formularen braucht, kann im Foyer einen Mitarbeiter fragen. Die Ämter öffnen morgens schon um sieben Uhr dreißig.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Zu gewinnen gibt es heute einen Sprachkurs im Wert von zweihundertfünfzig Euro. Die Frage: Welche Farben hat die deutsche Flagge? Rufen Sie an und nennen Sie die Lösung bis siebzehn Uhr. Der Gewinner wird noch heute telefonisch benachrichtigt. Die Teilnehmer müssen mindestens achtzehn Jahre alt sein. Der Kurs beginnt im nächsten Monat und findet abends statt. Mitarbeiter der Sender sind von der Teilnahme ausgeschlossen.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Zu gewinnen gibt es heute einen Sprachkurs im Wert von zweihundertfünfzig Euro. Die Frage: Welche Farben hat die deutsche Flagge? Rufen Sie an und nennen Sie die Lösung bis siebzehn Uhr. Der Gewinner wird noch heute telefonisch benachrichtigt. Die Teilnehmer müssen mindestens achtzehn Jahre alt sein. Der Kurs beginnt im nächsten Monat und findet abends statt. Mitarbeiter der Sender sind von der Teilnahme ausgeschlossen.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Und nun ein Hinweis für alle, die Pakete verschicken: Ab dem ersten Juli ändern sich die Preise bei der Post. Ein Standardbrief kostet dann neunzig Cent statt achtzig. Pakete bis zwei Kilo werden ebenfalls teurer. Wer viel verschickt, kann im Internet Marken ausdrucken und spart dadurch ein paar Cent pro Sendung. Informationen zu den neuen Preisen finden Sie auf der Internetseite der Post oder in jeder Filiale. Die Mitarbeiter beraten Sie gern.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Und nun ein Hinweis für alle, die Pakete verschicken: Ab dem ersten Juli ändern sich die Preise bei der Post. Ein Standardbrief kostet dann neunzig Cent statt achtzig. Pakete bis zwei Kilo werden ebenfalls teurer. Wer viel verschickt, kann im Internet Marken ausdrucken und spart dadurch ein paar Cent pro Sendung. Informationen zu den neuen Preisen finden Sie auf der Internetseite der Post oder in jeder Filiale. Die Mitarbeiter beraten Sie gern.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Fluggäste nach Madrid, bitte beachten Sie: Ihr Flug verspätet sich um neunzig Minuten. Der neue Abflug ist um sechzehn Uhr fünfzehn. Die Passagiere erhalten am Schalter C einen Verpflegungsgutschein über zwölf Euro. Der Check-in bleibt geöffnet. Bitte halten Sie Ihre Bordkarte bereit. Wir bitten alle Fluggäste, die Durchsagen am Gate zu beachten. Wir danken Ihnen für Ihre Geduld und wünschen einen guten Flug.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Fluggäste nach Madrid, bitte beachten Sie: Ihr Flug verspätet sich um neunzig Minuten. Der neue Abflug ist um sechzehn Uhr fünfzehn. Die Passagiere erhalten am Schalter C einen Verpflegungsgutschein über zwölf Euro. Der Check-in bleibt geöffnet. Bitte halten Sie Ihre Bordkarte bereit. Wir bitten alle Fluggäste, die Durchsagen am Gate zu beachten. Wir danken Ihnen für Ihre Geduld und wünschen einen guten Flug.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Liebe Fahrgäste, wegen eines Straßenfestes werden die Buslinien drei und acht am Wochenende umgeleitet. Die Haltestelle Marktplatz wird nicht bedient. Bitte nutzen Sie die Ersatzhaltestelle in der Schillerstraße, etwa dreihundert Meter entfernt. Fahrkarten gelten weiterhin wie gewohnt. Die letzte Fahrt am Samstag endet schon um dreiundzwanzig Uhr. Weitere Informationen finden Sie im Internet oder an den Haltestellen.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Liebe Fahrgäste, wegen eines Straßenfestes werden die Buslinien drei und acht am Wochenende umgeleitet. Die Haltestelle Marktplatz wird nicht bedient. Bitte nutzen Sie die Ersatzhaltestelle in der Schillerstraße, etwa dreihundert Meter entfernt. Fahrkarten gelten weiterhin wie gewohnt. Die letzte Fahrt am Samstag endet schon um dreiundzwanzig Uhr. Weitere Informationen finden Sie im Internet oder an den Haltestellen.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

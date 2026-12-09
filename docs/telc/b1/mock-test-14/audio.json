@@ -1,1 +1,538 @@
-{"hoeren.mp3": [{"v": "de-DE-AmalaNeural", "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "", "p": 30, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer einundvierzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Ich bringe jede Woche einer älteren Dame aus unserem Haus das Essen. Sie hat Schwierigkeiten beim Gehen und kann kaum noch einkaufen. Das ist für mich nicht viel Arbeit, weil ich sowieso zum Supermarkt gehe. Wir sitzen dann oft noch eine halbe Stunde zusammen und trinken Tee. Sie erzählt wunderbare Geschichten aus ihrer Jugend.", "p": 16, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer zweiundvierzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-ConradNeural", "t": "Ich bin bei der Freiwilligen Feuerwehr. Wir treffen uns jeden Dienstagabend und üben. Im Notfall bekommen wir auf dem Handy eine Nachricht und müssen sofort zur Wache. Das kann auch mitten in der Nacht sein. Mein Chef weiß davon und erlaubt mir, früher zu gehen. Ohne diese Unterstützung wäre es unmöglich.", "p": 16, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer dreiundvierzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Ich helfe nicht regelmäßig, sondern nur, wenn jemand Hilfe braucht. Letzte Woche habe ich zum Beispiel einem Nachbarn geholfen, seine Wohnung zu streichen. Das hat Spaß gemacht, weil wir dabei viel geredet haben. Ich glaube, im Alltag fehlt oft nur jemand, der fragt, ob man etwas braucht.", "p": 16, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer vierundvierzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-KillianNeural", "t": "Ich unterstütze einen Verein, der Spielzeug für Kinder sammelt. Einmal im Monat fahre ich mit meinem Auto durch die Stadt und hole die Kartons ab. Dann sortieren wir alles im Vereinsraum. Das Spielzeug bekommen Familien, die wenig Geld haben. Im Dezember gibt es dafür sogar ein kleines Fest, auf das ich mich schon freue.", "p": 16, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer fünfundvierzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Leider habe ich keine Zeit, um regelmäßig zu helfen, weil ich Vollzeit arbeite und zwei kleine Kinder habe. Aber ich spende jeden Monat Geld an eine Organisation, die Brunnen in Afrika baut. Das ist mein Weg, etwas Gutes zu tun. Vielleicht habe ich später mehr Zeit, wenn die Kinder größer sind.", "p": 16, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Das ist das Ende des Teils.", "p": 30, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "", "p": 60, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Frau Özdemir, Ihr Verein „Gute Nachbarn“ feiert dieses Jahr sein zehnjähriges Bestehen. Wie hat alles angefangen?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Ganz klein. Vor zehn Jahren haben mein Mann und ich gemerkt, dass in unserem Haus viele ältere Menschen allein leben. Wir haben einen Zettel an die Tür gehängt und gefragt, wer bei kleinen Dingen helfen kann. Innerhalb einer Woche haben sich zwölf Menschen gemeldet.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Und heute?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Heute haben wir etwa zweihundert aktive Mitglieder in vier Stadtteilen. Die meisten sind zwischen 30 und 60 Jahre alt. Wir haben auch einige junge Leute, die nach der Schule hineinschnuppern wollen.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Wie funktioniert die Hilfe konkret?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Wer Hilfe braucht, ruft in unserem Büro an oder schreibt eine Nachricht. Wir fragen, was benötigt wird, und suchen dann jemanden, der in der Nähe wohnt. Meistens finden wir innerhalb von zwei Tagen eine Lösung. Bei Notfällen geht es auch schneller.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Was sind die häufigsten Anfragen?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Einkaufen, Arztbesuche und Hilfe mit Formularen. Dann gibt es viele Anfragen für kleine Reparaturen, zum Beispiel eine Lampe aufhängen oder eine Tür einstellen. Manchmal braucht auch einfach jemand Gesellschaft für einen Spaziergang.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Kosten die Angebote etwas?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nein, alles ist kostenlos. Wir finanzieren uns durch Mitgliedsbeiträge von zehn Euro im Jahr und durch Spenden von Firmen. Die Stadt gibt außerdem einen kleinen Zuschuss für das Büro.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Gibt es auch Probleme?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Ja, natürlich. Manche Menschen trauen sich nicht, nach Hilfe zu fragen, weil sie sich schämen. Andere wollen zu viel und sehen uns als billige Hausmeister. Da müssen wir freundlich, aber klar sein. Wir sagen dann, wofür wir da sind und wofür nicht.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Wie schwer ist es, Freiwillige zu finden?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Es wird schwieriger. Viele Menschen haben heute weniger Zeit, weil beide Partner arbeiten. Dafür melden sich mehr Rentner. Wir bieten auch kurze Einsätze an, damit man nicht gleich jede Woche kommen muss. Das hilft.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Was bekommen die Helfer dafür?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Kein Geld, aber viel Dank. Einmal im Jahr laden wir alle zu einem Fest ein, und wer will, bekommt eine kleine Schulung, zum Beispiel einen Erste-Hilfe-Kurs. Viele sagen mir, dass sie selbst am meisten profitieren, weil sie Kontakte knüpfen.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Was ist Ihre schönste Erfahrung?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Eine alte Dame, die wir drei Jahre lang betreut haben, hat uns in ihrem Testament eine Geldsumme hinterlassen. Davon haben wir einen Kleinbus gekauft, mit dem wir Menschen zu Ärzten fahren. Das war ein bewegender Moment.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Welche Pläne haben Sie für die Zukunft?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Wir möchten ein Nachbarschaftshaus eröffnen, in dem man sich treffen, essen und lernen kann. Die Stadt hat uns ein leeres Gebäude angeboten. Wir müssen es noch renovieren, und das kostet viel. Deshalb sammeln wir jetzt Spenden.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Und was würden Sie Menschen raten, die sich engagieren möchten?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Einfach anfangen, am besten mit etwas Kleinem. Wer einmal gesehen hat, wie dankbar die Menschen sind, bleibt meistens dabei. Und man sollte keine Angst haben, Fehler zu machen. Wir lernen alle dazu.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Vielen Dank für das Gespräch, Frau Özdemir.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sehr gern. Und wer Interesse hat, kann uns einfach besuchen. Wir freuen uns über jeden, der vorbeikommt.", "p": 30, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sie hören den Text noch einmal.", "p": 1.5, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Frau Özdemir, Ihr Verein „Gute Nachbarn“ feiert dieses Jahr sein zehnjähriges Bestehen. Wie hat alles angefangen?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Ganz klein. Vor zehn Jahren haben mein Mann und ich gemerkt, dass in unserem Haus viele ältere Menschen allein leben. Wir haben einen Zettel an die Tür gehängt und gefragt, wer bei kleinen Dingen helfen kann. Innerhalb einer Woche haben sich zwölf Menschen gemeldet.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Und heute?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Heute haben wir etwa zweihundert aktive Mitglieder in vier Stadtteilen. Die meisten sind zwischen 30 und 60 Jahre alt. Wir haben auch einige junge Leute, die nach der Schule hineinschnuppern wollen.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Wie funktioniert die Hilfe konkret?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Wer Hilfe braucht, ruft in unserem Büro an oder schreibt eine Nachricht. Wir fragen, was benötigt wird, und suchen dann jemanden, der in der Nähe wohnt. Meistens finden wir innerhalb von zwei Tagen eine Lösung. Bei Notfällen geht es auch schneller.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Was sind die häufigsten Anfragen?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Einkaufen, Arztbesuche und Hilfe mit Formularen. Dann gibt es viele Anfragen für kleine Reparaturen, zum Beispiel eine Lampe aufhängen oder eine Tür einstellen. Manchmal braucht auch einfach jemand Gesellschaft für einen Spaziergang.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Kosten die Angebote etwas?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nein, alles ist kostenlos. Wir finanzieren uns durch Mitgliedsbeiträge von zehn Euro im Jahr und durch Spenden von Firmen. Die Stadt gibt außerdem einen kleinen Zuschuss für das Büro.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Gibt es auch Probleme?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Ja, natürlich. Manche Menschen trauen sich nicht, nach Hilfe zu fragen, weil sie sich schämen. Andere wollen zu viel und sehen uns als billige Hausmeister. Da müssen wir freundlich, aber klar sein. Wir sagen dann, wofür wir da sind und wofür nicht.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Wie schwer ist es, Freiwillige zu finden?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Es wird schwieriger. Viele Menschen haben heute weniger Zeit, weil beide Partner arbeiten. Dafür melden sich mehr Rentner. Wir bieten auch kurze Einsätze an, damit man nicht gleich jede Woche kommen muss. Das hilft.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Was bekommen die Helfer dafür?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Kein Geld, aber viel Dank. Einmal im Jahr laden wir alle zu einem Fest ein, und wer will, bekommt eine kleine Schulung, zum Beispiel einen Erste-Hilfe-Kurs. Viele sagen mir, dass sie selbst am meisten profitieren, weil sie Kontakte knüpfen.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Was ist Ihre schönste Erfahrung?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Eine alte Dame, die wir drei Jahre lang betreut haben, hat uns in ihrem Testament eine Geldsumme hinterlassen. Davon haben wir einen Kleinbus gekauft, mit dem wir Menschen zu Ärzten fahren. Das war ein bewegender Moment.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Welche Pläne haben Sie für die Zukunft?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Wir möchten ein Nachbarschaftshaus eröffnen, in dem man sich treffen, essen und lernen kann. Die Stadt hat uns ein leeres Gebäude angeboten. Wir müssen es noch renovieren, und das kostet viel. Deshalb sammeln wir jetzt Spenden.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Und was würden Sie Menschen raten, die sich engagieren möchten?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Einfach anfangen, am besten mit etwas Kleinem. Wer einmal gesehen hat, wie dankbar die Menschen sind, bleibt meistens dabei. Und man sollte keine Angst haben, Fehler zu machen. Wir lernen alle dazu.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Vielen Dank für das Gespräch, Frau Özdemir.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sehr gern. Und wer Interesse hat, kann uns einfach besuchen. Wir freuen uns über jeden, der vorbeikommt.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Das ist das Ende des Teils.", "p": 45, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "", "p": 30, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer sechsundfünfzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Achtung, eine Durchsage der Verkehrsbetriebe: Wegen einer Baustelle fährt die Linie 7 heute zwischen Hauptbahnhof und Marktplatz nicht. Bitte benutzen Sie den Ersatzbus, der vor dem Bahnhof abfährt. Die Fahrt dauert etwa zehn Minuten länger als sonst. Wir bitten um Ihr Verständnis.", "p": 5, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sie hören den Text noch einmal.", "p": 1, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Achtung, eine Durchsage der Verkehrsbetriebe: Wegen einer Baustelle fährt die Linie 7 heute zwischen Hauptbahnhof und Marktplatz nicht. Bitte benutzen Sie den Ersatzbus, der vor dem Bahnhof abfährt. Die Fahrt dauert etwa zehn Minuten länger als sonst. Wir bitten um Ihr Verständnis.", "p": 15, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer siebenundfünfzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-ConradNeural", "t": "Liebe Kunden, heute im Supermarkt am Markt: Alle Milchprodukte sind bis Samstag um zwanzig Prozent reduziert. Frisches Obst aus der Region gibt es im Angebot, zum Beispiel Äpfel für nur einen Euro pro Kilo. Außerdem lädt unsere Bäckerei Sie zu einer kostenlosen Probe ein.", "p": 5, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sie hören den Text noch einmal.", "p": 1, "r": "+0%"}, {"v": "de-DE-ConradNeural", "t": "Liebe Kunden, heute im Supermarkt am Markt: Alle Milchprodukte sind bis Samstag um zwanzig Prozent reduziert. Frisches Obst aus der Region gibt es im Angebot, zum Beispiel Äpfel für nur einen Euro pro Kilo. Außerdem lädt unsere Bäckerei Sie zu einer kostenlosen Probe ein.", "p": 15, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer achtundfünfzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Hier ist die Praxis Dr. Brandt. Leider ist Ihr Termin am Mittwoch um zehn Uhr nicht möglich, weil Dr. Brandt an einem Kongress teilnimmt. Wir bieten Ihnen stattdessen Donnerstag um elf Uhr an. Bitte rufen Sie zurück, ob Ihnen der neue Termin passt.", "p": 5, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sie hören den Text noch einmal.", "p": 1, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Hier ist die Praxis Dr. Brandt. Leider ist Ihr Termin am Mittwoch um zehn Uhr nicht möglich, weil Dr. Brandt an einem Kongress teilnimmt. Wir bieten Ihnen stattdessen Donnerstag um elf Uhr an. Bitte rufen Sie zurück, ob Ihnen der neue Termin passt.", "p": 15, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer neunundfünfzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-KillianNeural", "t": "Die Stadtbibliothek informiert: Ab dem ersten März gelten neue Öffnungszeiten. Montag bis Freitag öffnen wir von zehn bis neunzehn Uhr, samstags von zehn bis vierzehn Uhr. Neu ist, dass wir sonntags geschlossen haben. Bücher können Sie weiterhin jederzeit im Briefkasten zurückgeben.", "p": 5, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sie hören den Text noch einmal.", "p": 1, "r": "+0%"}, {"v": "de-DE-KillianNeural", "t": "Die Stadtbibliothek informiert: Ab dem ersten März gelten neue Öffnungszeiten. Montag bis Freitag öffnen wir von zehn bis neunzehn Uhr, samstags von zehn bis vierzehn Uhr. Neu ist, dass wir sonntags geschlossen haben. Bücher können Sie weiterhin jederzeit im Briefkasten zurückgeben.", "p": 15, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer sechzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Hallo, hier ist Katrin. Ich wollte dich fragen, ob du am Samstag Zeit hast, mir beim Umzug zu helfen. Mein Bruder fährt mit dem Transporter, wir treffen uns um neun Uhr vor meiner Wohnung. Danach lade ich alle zu einer Pizza ein. Ruf mich bitte zurück, danke!", "p": 5, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sie hören den Text noch einmal.", "p": 1, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Hallo, hier ist Katrin. Ich wollte dich fragen, ob du am Samstag Zeit hast, mir beim Umzug zu helfen. Mein Bruder fährt mit dem Transporter, wir treffen uns um neun Uhr vor meiner Wohnung. Danach lade ich alle zu einer Pizza ein. Ruf mich bitte zurück, danke!", "p": 15, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "", "p": 399, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Ende des Hörverstehens.", "p": 0.5, "r": "+0%"}], "hoeren_t1.mp3": [{"v": "de-DE-AmalaNeural", "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "", "p": 30, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer einundvierzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Ich bringe jede Woche einer älteren Dame aus unserem Haus das Essen. Sie hat Schwierigkeiten beim Gehen und kann kaum noch einkaufen. Das ist für mich nicht viel Arbeit, weil ich sowieso zum Supermarkt gehe. Wir sitzen dann oft noch eine halbe Stunde zusammen und trinken Tee. Sie erzählt wunderbare Geschichten aus ihrer Jugend.", "p": 16, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer zweiundvierzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-ConradNeural", "t": "Ich bin bei der Freiwilligen Feuerwehr. Wir treffen uns jeden Dienstagabend und üben. Im Notfall bekommen wir auf dem Handy eine Nachricht und müssen sofort zur Wache. Das kann auch mitten in der Nacht sein. Mein Chef weiß davon und erlaubt mir, früher zu gehen. Ohne diese Unterstützung wäre es unmöglich.", "p": 16, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer dreiundvierzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Ich helfe nicht regelmäßig, sondern nur, wenn jemand Hilfe braucht. Letzte Woche habe ich zum Beispiel einem Nachbarn geholfen, seine Wohnung zu streichen. Das hat Spaß gemacht, weil wir dabei viel geredet haben. Ich glaube, im Alltag fehlt oft nur jemand, der fragt, ob man etwas braucht.", "p": 16, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer vierundvierzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-KillianNeural", "t": "Ich unterstütze einen Verein, der Spielzeug für Kinder sammelt. Einmal im Monat fahre ich mit meinem Auto durch die Stadt und hole die Kartons ab. Dann sortieren wir alles im Vereinsraum. Das Spielzeug bekommen Familien, die wenig Geld haben. Im Dezember gibt es dafür sogar ein kleines Fest, auf das ich mich schon freue.", "p": 16, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer fünfundvierzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Leider habe ich keine Zeit, um regelmäßig zu helfen, weil ich Vollzeit arbeite und zwei kleine Kinder habe. Aber ich spende jeden Monat Geld an eine Organisation, die Brunnen in Afrika baut. Das ist mein Weg, etwas Gutes zu tun. Vielleicht habe ich später mehr Zeit, wenn die Kinder größer sind.", "p": 16, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Das ist das Ende des Teils.", "p": 30, "r": "+0%"}], "hoeren_t2.mp3": [{"v": "de-DE-AmalaNeural", "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "", "p": 60, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Frau Özdemir, Ihr Verein „Gute Nachbarn“ feiert dieses Jahr sein zehnjähriges Bestehen. Wie hat alles angefangen?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Ganz klein. Vor zehn Jahren haben mein Mann und ich gemerkt, dass in unserem Haus viele ältere Menschen allein leben. Wir haben einen Zettel an die Tür gehängt und gefragt, wer bei kleinen Dingen helfen kann. Innerhalb einer Woche haben sich zwölf Menschen gemeldet.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Und heute?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Heute haben wir etwa zweihundert aktive Mitglieder in vier Stadtteilen. Die meisten sind zwischen 30 und 60 Jahre alt. Wir haben auch einige junge Leute, die nach der Schule hineinschnuppern wollen.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Wie funktioniert die Hilfe konkret?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Wer Hilfe braucht, ruft in unserem Büro an oder schreibt eine Nachricht. Wir fragen, was benötigt wird, und suchen dann jemanden, der in der Nähe wohnt. Meistens finden wir innerhalb von zwei Tagen eine Lösung. Bei Notfällen geht es auch schneller.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Was sind die häufigsten Anfragen?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Einkaufen, Arztbesuche und Hilfe mit Formularen. Dann gibt es viele Anfragen für kleine Reparaturen, zum Beispiel eine Lampe aufhängen oder eine Tür einstellen. Manchmal braucht auch einfach jemand Gesellschaft für einen Spaziergang.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Kosten die Angebote etwas?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nein, alles ist kostenlos. Wir finanzieren uns durch Mitgliedsbeiträge von zehn Euro im Jahr und durch Spenden von Firmen. Die Stadt gibt außerdem einen kleinen Zuschuss für das Büro.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Gibt es auch Probleme?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Ja, natürlich. Manche Menschen trauen sich nicht, nach Hilfe zu fragen, weil sie sich schämen. Andere wollen zu viel und sehen uns als billige Hausmeister. Da müssen wir freundlich, aber klar sein. Wir sagen dann, wofür wir da sind und wofür nicht.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Wie schwer ist es, Freiwillige zu finden?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Es wird schwieriger. Viele Menschen haben heute weniger Zeit, weil beide Partner arbeiten. Dafür melden sich mehr Rentner. Wir bieten auch kurze Einsätze an, damit man nicht gleich jede Woche kommen muss. Das hilft.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Was bekommen die Helfer dafür?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Kein Geld, aber viel Dank. Einmal im Jahr laden wir alle zu einem Fest ein, und wer will, bekommt eine kleine Schulung, zum Beispiel einen Erste-Hilfe-Kurs. Viele sagen mir, dass sie selbst am meisten profitieren, weil sie Kontakte knüpfen.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Was ist Ihre schönste Erfahrung?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Eine alte Dame, die wir drei Jahre lang betreut haben, hat uns in ihrem Testament eine Geldsumme hinterlassen. Davon haben wir einen Kleinbus gekauft, mit dem wir Menschen zu Ärzten fahren. Das war ein bewegender Moment.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Welche Pläne haben Sie für die Zukunft?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Wir möchten ein Nachbarschaftshaus eröffnen, in dem man sich treffen, essen und lernen kann. Die Stadt hat uns ein leeres Gebäude angeboten. Wir müssen es noch renovieren, und das kostet viel. Deshalb sammeln wir jetzt Spenden.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Und was würden Sie Menschen raten, die sich engagieren möchten?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Einfach anfangen, am besten mit etwas Kleinem. Wer einmal gesehen hat, wie dankbar die Menschen sind, bleibt meistens dabei. Und man sollte keine Angst haben, Fehler zu machen. Wir lernen alle dazu.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Vielen Dank für das Gespräch, Frau Özdemir.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sehr gern. Und wer Interesse hat, kann uns einfach besuchen. Wir freuen uns über jeden, der vorbeikommt.", "p": 30, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sie hören den Text noch einmal.", "p": 1.5, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Frau Özdemir, Ihr Verein „Gute Nachbarn“ feiert dieses Jahr sein zehnjähriges Bestehen. Wie hat alles angefangen?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Ganz klein. Vor zehn Jahren haben mein Mann und ich gemerkt, dass in unserem Haus viele ältere Menschen allein leben. Wir haben einen Zettel an die Tür gehängt und gefragt, wer bei kleinen Dingen helfen kann. Innerhalb einer Woche haben sich zwölf Menschen gemeldet.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Und heute?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Heute haben wir etwa zweihundert aktive Mitglieder in vier Stadtteilen. Die meisten sind zwischen 30 und 60 Jahre alt. Wir haben auch einige junge Leute, die nach der Schule hineinschnuppern wollen.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Wie funktioniert die Hilfe konkret?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Wer Hilfe braucht, ruft in unserem Büro an oder schreibt eine Nachricht. Wir fragen, was benötigt wird, und suchen dann jemanden, der in der Nähe wohnt. Meistens finden wir innerhalb von zwei Tagen eine Lösung. Bei Notfällen geht es auch schneller.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Was sind die häufigsten Anfragen?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Einkaufen, Arztbesuche und Hilfe mit Formularen. Dann gibt es viele Anfragen für kleine Reparaturen, zum Beispiel eine Lampe aufhängen oder eine Tür einstellen. Manchmal braucht auch einfach jemand Gesellschaft für einen Spaziergang.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Kosten die Angebote etwas?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nein, alles ist kostenlos. Wir finanzieren uns durch Mitgliedsbeiträge von zehn Euro im Jahr und durch Spenden von Firmen. Die Stadt gibt außerdem einen kleinen Zuschuss für das Büro.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Gibt es auch Probleme?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Ja, natürlich. Manche Menschen trauen sich nicht, nach Hilfe zu fragen, weil sie sich schämen. Andere wollen zu viel und sehen uns als billige Hausmeister. Da müssen wir freundlich, aber klar sein. Wir sagen dann, wofür wir da sind und wofür nicht.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Wie schwer ist es, Freiwillige zu finden?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Es wird schwieriger. Viele Menschen haben heute weniger Zeit, weil beide Partner arbeiten. Dafür melden sich mehr Rentner. Wir bieten auch kurze Einsätze an, damit man nicht gleich jede Woche kommen muss. Das hilft.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Was bekommen die Helfer dafür?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Kein Geld, aber viel Dank. Einmal im Jahr laden wir alle zu einem Fest ein, und wer will, bekommt eine kleine Schulung, zum Beispiel einen Erste-Hilfe-Kurs. Viele sagen mir, dass sie selbst am meisten profitieren, weil sie Kontakte knüpfen.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Was ist Ihre schönste Erfahrung?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Eine alte Dame, die wir drei Jahre lang betreut haben, hat uns in ihrem Testament eine Geldsumme hinterlassen. Davon haben wir einen Kleinbus gekauft, mit dem wir Menschen zu Ärzten fahren. Das war ein bewegender Moment.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Welche Pläne haben Sie für die Zukunft?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Wir möchten ein Nachbarschaftshaus eröffnen, in dem man sich treffen, essen und lernen kann. Die Stadt hat uns ein leeres Gebäude angeboten. Wir müssen es noch renovieren, und das kostet viel. Deshalb sammeln wir jetzt Spenden.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Und was würden Sie Menschen raten, die sich engagieren möchten?", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Einfach anfangen, am besten mit etwas Kleinem. Wer einmal gesehen hat, wie dankbar die Menschen sind, bleibt meistens dabei. Und man sollte keine Angst haben, Fehler zu machen. Wir lernen alle dazu.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-KatjaNeural", "t": "Vielen Dank für das Gespräch, Frau Özdemir.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sehr gern. Und wer Interesse hat, kann uns einfach besuchen. Wir freuen uns über jeden, der vorbeikommt.", "p": 0.6, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Das ist das Ende des Teils.", "p": 45, "r": "+0%"}], "hoeren_t3.mp3": [{"v": "de-DE-AmalaNeural", "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "", "p": 30, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer sechsundfünfzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Achtung, eine Durchsage der Verkehrsbetriebe: Wegen einer Baustelle fährt die Linie 7 heute zwischen Hauptbahnhof und Marktplatz nicht. Bitte benutzen Sie den Ersatzbus, der vor dem Bahnhof abfährt. Die Fahrt dauert etwa zehn Minuten länger als sonst. Wir bitten um Ihr Verständnis.", "p": 5, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sie hören den Text noch einmal.", "p": 1, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Achtung, eine Durchsage der Verkehrsbetriebe: Wegen einer Baustelle fährt die Linie 7 heute zwischen Hauptbahnhof und Marktplatz nicht. Bitte benutzen Sie den Ersatzbus, der vor dem Bahnhof abfährt. Die Fahrt dauert etwa zehn Minuten länger als sonst. Wir bitten um Ihr Verständnis.", "p": 15, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer siebenundfünfzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-ConradNeural", "t": "Liebe Kunden, heute im Supermarkt am Markt: Alle Milchprodukte sind bis Samstag um zwanzig Prozent reduziert. Frisches Obst aus der Region gibt es im Angebot, zum Beispiel Äpfel für nur einen Euro pro Kilo. Außerdem lädt unsere Bäckerei Sie zu einer kostenlosen Probe ein.", "p": 5, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sie hören den Text noch einmal.", "p": 1, "r": "+0%"}, {"v": "de-DE-ConradNeural", "t": "Liebe Kunden, heute im Supermarkt am Markt: Alle Milchprodukte sind bis Samstag um zwanzig Prozent reduziert. Frisches Obst aus der Region gibt es im Angebot, zum Beispiel Äpfel für nur einen Euro pro Kilo. Außerdem lädt unsere Bäckerei Sie zu einer kostenlosen Probe ein.", "p": 15, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer achtundfünfzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Hier ist die Praxis Dr. Brandt. Leider ist Ihr Termin am Mittwoch um zehn Uhr nicht möglich, weil Dr. Brandt an einem Kongress teilnimmt. Wir bieten Ihnen stattdessen Donnerstag um elf Uhr an. Bitte rufen Sie zurück, ob Ihnen der neue Termin passt.", "p": 5, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sie hören den Text noch einmal.", "p": 1, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Hier ist die Praxis Dr. Brandt. Leider ist Ihr Termin am Mittwoch um zehn Uhr nicht möglich, weil Dr. Brandt an einem Kongress teilnimmt. Wir bieten Ihnen stattdessen Donnerstag um elf Uhr an. Bitte rufen Sie zurück, ob Ihnen der neue Termin passt.", "p": 15, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer neunundfünfzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-KillianNeural", "t": "Die Stadtbibliothek informiert: Ab dem ersten März gelten neue Öffnungszeiten. Montag bis Freitag öffnen wir von zehn bis neunzehn Uhr, samstags von zehn bis vierzehn Uhr. Neu ist, dass wir sonntags geschlossen haben. Bücher können Sie weiterhin jederzeit im Briefkasten zurückgeben.", "p": 5, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sie hören den Text noch einmal.", "p": 1, "r": "+0%"}, {"v": "de-DE-KillianNeural", "t": "Die Stadtbibliothek informiert: Ab dem ersten März gelten neue Öffnungszeiten. Montag bis Freitag öffnen wir von zehn bis neunzehn Uhr, samstags von zehn bis vierzehn Uhr. Neu ist, dass wir sonntags geschlossen haben. Bücher können Sie weiterhin jederzeit im Briefkasten zurückgeben.", "p": 15, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Nummer sechzig.", "p": 0.5, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Hallo, hier ist Katrin. Ich wollte dich fragen, ob du am Samstag Zeit hast, mir beim Umzug zu helfen. Mein Bruder fährt mit dem Transporter, wir treffen uns um neun Uhr vor meiner Wohnung. Danach lade ich alle zu einer Pizza ein. Ruf mich bitte zurück, danke!", "p": 5, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "Sie hören den Text noch einmal.", "p": 1, "r": "+0%"}, {"v": "de-DE-KatjaNeural", "t": "Hallo, hier ist Katrin. Ich wollte dich fragen, ob du am Samstag Zeit hast, mir beim Umzug zu helfen. Mein Bruder fährt mit dem Transporter, wir treffen uns um neun Uhr vor meiner Wohnung. Danach lade ich alle zu einer Pizza ein. Ruf mich bitte zurück, danke!", "p": 15, "r": "-8%"}, {"v": "de-DE-AmalaNeural", "t": "", "p": 399, "r": "+0%"}, {"v": "de-DE-AmalaNeural", "t": "Ende des Hörverstehens.", "p": 0.5, "r": "+0%"}]}
+{
+ "hoeren.mp3": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich bringe jede Woche einer älteren Dame aus unserem Haus das Essen. Sie hat Schwierigkeiten beim Gehen und kann kaum noch einkaufen. Das ist für mich nicht viel Arbeit, weil ich sowieso zum Supermarkt gehe. Wir sitzen dann oft noch eine halbe Stunde zusammen und trinken Tee. Sie erzählt wunderbare Geschichten aus ihrer Jugend.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich bin bei der Freiwilligen Feuerwehr. Wir treffen uns jeden Dienstagabend und üben. Im Notfall bekommen wir auf dem Handy eine Nachricht und müssen sofort zur Wache. Das kann auch mitten in der Nacht sein. Mein Chef weiß davon und erlaubt mir, früher zu gehen. Ohne diese Unterstützung wäre es unmöglich.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich helfe nicht regelmäßig, sondern nur, wenn jemand Hilfe braucht. Letzte Woche habe ich zum Beispiel einem Nachbarn geholfen, seine Wohnung zu streichen. Das hat Spaß gemacht, weil wir dabei viel geredet haben. Ich glaube, im Alltag fehlt oft nur jemand, der fragt, ob man etwas braucht.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ich unterstütze einen Verein, der Spielzeug für Kinder sammelt. Einmal im Monat fahre ich mit meinem Auto durch die Stadt und hole die Kartons ab. Dann sortieren wir alles im Vereinsraum. Das Spielzeug bekommen Familien, die wenig Geld haben. Im Dezember gibt es dafür sogar ein kleines Fest, auf das ich mich schon freue.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Leider habe ich keine Zeit, um regelmäßig zu helfen, weil ich Vollzeit arbeite und zwei kleine Kinder habe. Aber ich spende jeden Monat Geld an eine Organisation, die Brunnen in Afrika baut. Das ist mein Weg, etwas Gutes zu tun. Vielleicht habe ich später mehr Zeit, wenn die Kinder größer sind.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Frau Özdemir, Ihr Verein „Gute Nachbarn“ feiert dieses Jahr sein zehnjähriges Bestehen. Wie hat alles angefangen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ganz klein. Vor zehn Jahren haben mein Mann und ich gemerkt, dass in unserem Haus viele ältere Menschen allein leben. Wir haben einen Zettel an die Tür gehängt und gefragt, wer bei kleinen Dingen helfen kann. Innerhalb einer Woche haben sich zwölf Menschen gemeldet.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und heute?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Heute haben wir etwa zweihundert aktive Mitglieder in vier Stadtteilen. Die meisten sind zwischen 30 und 60 Jahre alt. Wir haben auch einige junge Leute, die nach der Schule hineinschnuppern wollen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie funktioniert die Hilfe konkret?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wer Hilfe braucht, ruft in unserem Büro an oder schreibt eine Nachricht. Wir fragen, was benötigt wird, und suchen dann jemanden, der in der Nähe wohnt. Meistens finden wir innerhalb von zwei Tagen eine Lösung. Bei Notfällen geht es auch schneller.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was sind die häufigsten Anfragen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Einkaufen, Arztbesuche und Hilfe mit Formularen. Dann gibt es viele Anfragen für kleine Reparaturen, zum Beispiel eine Lampe aufhängen oder eine Tür einstellen. Manchmal braucht auch einfach jemand Gesellschaft für einen Spaziergang.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Kosten die Angebote etwas?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nein, alles ist kostenlos. Wir finanzieren uns durch Mitgliedsbeiträge von zehn Euro im Jahr und durch Spenden von Firmen. Die Stadt gibt außerdem einen kleinen Zuschuss für das Büro.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gibt es auch Probleme?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, natürlich. Manche Menschen trauen sich nicht, nach Hilfe zu fragen, weil sie sich schämen. Andere wollen zu viel und sehen uns als billige Hausmeister. Da müssen wir freundlich, aber klar sein. Wir sagen dann, wofür wir da sind und wofür nicht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie schwer ist es, Freiwillige zu finden?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Es wird schwieriger. Viele Menschen haben heute weniger Zeit, weil beide Partner arbeiten. Dafür melden sich mehr Rentner. Wir bieten auch kurze Einsätze an, damit man nicht gleich jede Woche kommen muss. Das hilft.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was bekommen die Helfer dafür?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Kein Geld, aber viel Dank. Einmal im Jahr laden wir alle zu einem Fest ein, und wer will, bekommt eine kleine Schulung, zum Beispiel einen Erste-Hilfe-Kurs. Viele sagen mir, dass sie selbst am meisten profitieren, weil sie Kontakte knüpfen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was ist Ihre schönste Erfahrung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Eine alte Dame, die wir drei Jahre lang betreut haben, hat uns in ihrem Testament eine Geldsumme hinterlassen. Davon haben wir einen Kleinbus gekauft, mit dem wir Menschen zu Ärzten fahren. Das war ein bewegender Moment.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche Pläne haben Sie für die Zukunft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wir möchten ein Nachbarschaftshaus eröffnen, in dem man sich treffen, essen und lernen kann. Die Stadt hat uns ein leeres Gebäude angeboten. Wir müssen es noch renovieren, und das kostet viel. Deshalb sammeln wir jetzt Spenden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und was würden Sie Menschen raten, die sich engagieren möchten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Einfach anfangen, am besten mit etwas Kleinem. Wer einmal gesehen hat, wie dankbar die Menschen sind, bleibt meistens dabei. Und man sollte keine Angst haben, Fehler zu machen. Wir lernen alle dazu.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vielen Dank für das Gespräch, Frau Özdemir.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sehr gern. Und wer Interesse hat, kann uns einfach besuchen. Wir freuen uns über jeden, der vorbeikommt.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Frau Özdemir, Ihr Verein „Gute Nachbarn“ feiert dieses Jahr sein zehnjähriges Bestehen. Wie hat alles angefangen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ganz klein. Vor zehn Jahren haben mein Mann und ich gemerkt, dass in unserem Haus viele ältere Menschen allein leben. Wir haben einen Zettel an die Tür gehängt und gefragt, wer bei kleinen Dingen helfen kann. Innerhalb einer Woche haben sich zwölf Menschen gemeldet.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und heute?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Heute haben wir etwa zweihundert aktive Mitglieder in vier Stadtteilen. Die meisten sind zwischen 30 und 60 Jahre alt. Wir haben auch einige junge Leute, die nach der Schule hineinschnuppern wollen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie funktioniert die Hilfe konkret?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wer Hilfe braucht, ruft in unserem Büro an oder schreibt eine Nachricht. Wir fragen, was benötigt wird, und suchen dann jemanden, der in der Nähe wohnt. Meistens finden wir innerhalb von zwei Tagen eine Lösung. Bei Notfällen geht es auch schneller.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was sind die häufigsten Anfragen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Einkaufen, Arztbesuche und Hilfe mit Formularen. Dann gibt es viele Anfragen für kleine Reparaturen, zum Beispiel eine Lampe aufhängen oder eine Tür einstellen. Manchmal braucht auch einfach jemand Gesellschaft für einen Spaziergang.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Kosten die Angebote etwas?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nein, alles ist kostenlos. Wir finanzieren uns durch Mitgliedsbeiträge von zehn Euro im Jahr und durch Spenden von Firmen. Die Stadt gibt außerdem einen kleinen Zuschuss für das Büro.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gibt es auch Probleme?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ja, natürlich. Manche Menschen trauen sich nicht, nach Hilfe zu fragen, weil sie sich schämen. Andere wollen zu viel und sehen uns als billige Hausmeister. Da müssen wir freundlich, aber klar sein. Wir sagen dann, wofür wir da sind und wofür nicht.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wie schwer ist es, Freiwillige zu finden?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Es wird schwieriger. Viele Menschen haben heute weniger Zeit, weil beide Partner arbeiten. Dafür melden sich mehr Rentner. Wir bieten auch kurze Einsätze an, damit man nicht gleich jede Woche kommen muss. Das hilft.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was bekommen die Helfer dafür?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Kein Geld, aber viel Dank. Einmal im Jahr laden wir alle zu einem Fest ein, und wer will, bekommt eine kleine Schulung, zum Beispiel einen Erste-Hilfe-Kurs. Viele sagen mir, dass sie selbst am meisten profitieren, weil sie Kontakte knüpfen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Was ist Ihre schönste Erfahrung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Eine alte Dame, die wir drei Jahre lang betreut haben, hat uns in ihrem Testament eine Geldsumme hinterlassen. Davon haben wir einen Kleinbus gekauft, mit dem wir Menschen zu Ärzten fahren. Das war ein bewegender Moment.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Welche Pläne haben Sie für die Zukunft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Wir möchten ein Nachbarschaftshaus eröffnen, in dem man sich treffen, essen und lernen kann. Die Stadt hat uns ein leeres Gebäude angeboten. Wir müssen es noch renovieren, und das kostet viel. Deshalb sammeln wir jetzt Spenden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Und was würden Sie Menschen raten, die sich engagieren möchten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Einfach anfangen, am besten mit etwas Kleinem. Wer einmal gesehen hat, wie dankbar die Menschen sind, bleibt meistens dabei. Und man sollte keine Angst haben, Fehler zu machen. Wir lernen alle dazu.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vielen Dank für das Gespräch, Frau Özdemir.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sehr gern. Und wer Interesse hat, kann uns einfach besuchen. Wir freuen uns über jeden, der vorbeikommt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Achtung, eine Durchsage der Verkehrsbetriebe: Wegen einer Baustelle fährt die Linie 7 heute zwischen Hauptbahnhof und Marktplatz nicht. Bitte benutzen Sie den Ersatzbus, der vor dem Bahnhof abfährt. Die Fahrt dauert etwa zehn Minuten länger als sonst. Wir bitten um Ihr Verständnis.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Achtung, eine Durchsage der Verkehrsbetriebe: Wegen einer Baustelle fährt die Linie 7 heute zwischen Hauptbahnhof und Marktplatz nicht. Bitte benutzen Sie den Ersatzbus, der vor dem Bahnhof abfährt. Die Fahrt dauert etwa zehn Minuten länger als sonst. Wir bitten um Ihr Verständnis.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Liebe Kunden, heute im Supermarkt am Markt: Alle Milchprodukte sind bis Samstag um zwanzig Prozent reduziert. Frisches Obst aus der Region gibt es im Angebot, zum Beispiel Äpfel für nur einen Euro pro Kilo. Außerdem lädt unsere Bäckerei Sie zu einer kostenlosen Probe ein.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Liebe Kunden, heute im Supermarkt am Markt: Alle Milchprodukte sind bis Samstag um zwanzig Prozent reduziert. Frisches Obst aus der Region gibt es im Angebot, zum Beispiel Äpfel für nur einen Euro pro Kilo. Außerdem lädt unsere Bäckerei Sie zu einer kostenlosen Probe ein.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Hier ist die Praxis Dr. Brandt. Leider ist Ihr Termin am Mittwoch um zehn Uhr nicht möglich, weil Dr. Brandt an einem Kongress teilnimmt. Wir bieten Ihnen stattdessen Donnerstag um elf Uhr an. Bitte rufen Sie zurück, ob Ihnen der neue Termin passt.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Hier ist die Praxis Dr. Brandt. Leider ist Ihr Termin am Mittwoch um zehn Uhr nicht möglich, weil Dr. Brandt an einem Kongress teilnimmt. Wir bieten Ihnen stattdessen Donnerstag um elf Uhr an. Bitte rufen Sie zurück, ob Ihnen der neue Termin passt.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Die Stadtbibliothek informiert: Ab dem ersten März gelten neue Öffnungszeiten. Montag bis Freitag öffnen wir von zehn bis neunzehn Uhr, samstags von zehn bis vierzehn Uhr. Neu ist, dass wir sonntags geschlossen haben. Bücher können Sie weiterhin jederzeit im Briefkasten zurückgeben.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Die Stadtbibliothek informiert: Ab dem ersten März gelten neue Öffnungszeiten. Montag bis Freitag öffnen wir von zehn bis neunzehn Uhr, samstags von zehn bis vierzehn Uhr. Neu ist, dass wir sonntags geschlossen haben. Bücher können Sie weiterhin jederzeit im Briefkasten zurückgeben.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo, hier ist Katrin. Ich wollte dich fragen, ob du am Samstag Zeit hast, mir beim Umzug zu helfen. Mein Bruder fährt mit dem Transporter, wir treffen uns um neun Uhr vor meiner Wohnung. Danach lade ich alle zu einer Pizza ein. Ruf mich bitte zurück, danke!",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Hallo, hier ist Katrin. Ich wollte dich fragen, ob du am Samstag Zeit hast, mir beim Umzug zu helfen. Mein Bruder fährt mit dem Transporter, wir treffen uns um neun Uhr vor meiner Wohnung. Danach lade ich alle zu einer Pizza ein. Ruf mich bitte zurück, danke!",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

@@ -1,0 +1,1179 @@
+{
+ "n": 26,
+ "theme": "Integration und Anträge",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Info der Verkehrsbetriebe · Neues Ticket Ab dem 1. April gibt es ein neues Jobticket. Mitarbeiter von Firmen, die das Ticket anbieten, zahlen nur 39 Euro statt 49 Euro im Monat. Das Ticket gilt im gesamten Verkehrsgebiet, jedoch nicht in Fernzügen. Es ist nicht übertragbar und muss mit einem Ausweis vorgezeigt werden. Das Abo kann monatlich zum Monatsende gekündigt werden.</p><p><b>2</b>&nbsp; Bundesamt für Migration · Informationsschreiben Sehr geehrte Frau Haddad, Ihre Zulassung zum Integrationskurs wurde erteilt. Sie sind verpflichtet, regelmäßig am Kurs teilzunehmen. Bei mehr als 20 Prozent Fehlzeiten ohne Entschuldigung kann die Kostenübernahme widerrufen werden. Der Berechtigungsschein ist sechs Monate gültig. Wenn Sie den Kurs nicht innerhalb dieser Zeit beginnen, müssen Sie einen neuen Antrag stellen. Die Kursträger informieren Sie über Prüfungstermine.</p><p><b>3</b>&nbsp; Betreff: Ihr Antrag auf Wohngeld Sehr geehrter Herr Ali, wir haben Ihren Antrag erhalten. Zur Bearbeitung benötigen wir noch Ihre Mietbescheinigung sowie Nachweise über Ihr Einkommen der letzten drei Monate. Bitte reichen Sie diese Unterlagen bis zum 28. dieses Monats ein. Sollten die Unterlagen nicht rechtzeitig vorliegen, müssen wir Ihren Antrag leider ablehnen.</p><p><b>4</b>&nbsp; Aushang im Bürgeramt Ab dem 1. Juni können Sie Ihren Personalausweis auch online beantragen. Die Gebühr beträgt 37 Euro (unter 24 Jahren 22,80 Euro). Der neue Ausweis muss innerhalb von zwei Wochen nach Benachrichtigung persönlich abgeholt werden. Bei Abholung durch eine andere Person ist eine Vollmacht erforderlich. Nicht abgeholte Ausweise werden nach drei Monaten vernichtet.</p><p><b>5</b>&nbsp; Paketdienst Express · Benachrichtigung Sehr geehrte Kundin, sehr geehrter Kunde, wir konnten Ihr Paket heute nicht zustellen. Es wurde im Paketshop Kiosk am Markt hinterlegt. Bitte holen Sie es innerhalb von sieben Werktagen ab und bringen Sie einen Ausweis mit. Sollten Sie das Paket nicht abholen können, kann auch eine andere Person mit Ihrer Vollmacht und deren Ausweis das Paket erhalten.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Wohnung zu vermieten<br><b>b</b>&nbsp; Ausweis jetzt im Internet beantragen<br><b>c</b>&nbsp; Personalausweis abholen<br><b>d</b>&nbsp; Günstiger zur Arbeit fahren<br><b>e</b>&nbsp; Sendung liegt im Kiosk<br><b>f</b>&nbsp; Regelmäßig zum Kurs kommen<br><b>g</b>&nbsp; Paket kommt morgen<br><b>h</b>&nbsp; Neue Fahrpläne ab April<br><b>i</b>&nbsp; Unterlagen für den Mietzuschuss fehlen<br><b>j</b>&nbsp; Zulassung zum Kurs abgelehnt</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "d",
+     "why": "Passt zu „Günstiger zur Arbeit fahren“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "f",
+     "why": "Passt zu „Regelmäßig zum Kurs kommen“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "i",
+     "why": "Passt zu „Unterlagen für den Mietzuschuss fehlen“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "b",
+     "why": "Passt zu „Ausweis jetzt im Internet beantragen“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "e",
+     "why": "Passt zu „Sendung liegt im Kiosk“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Die ersten Monate</p><p>Als Amira Haddad vor zwei Jahren aus Syrien nach Deutschland kam, sprach sie kein Wort Deutsch. Heute arbeitet die 31-Jährige als Pflegehelferin in einem Krankenhaus in Köln. Ihre Kollegen sagen, dass sie sich von Woche zu Woche verbessert. „Aber der Anfang war sehr schwer“, erinnert sie sich.</p><p>Das Wichtigste war der Integrationskurs. Er dauert sechs Monate und besteht aus einem Sprachteil und einem Orientierungskurs, in dem man etwas über Politik, Geschichte und Alltag in Deutschland lernt. Amira besuchte ihn jeden Vormittag von neun bis dreizehn Uhr. Am Ende machte sie die Prüfung auf dem Niveau B1.</p><p>Probleme gab es auch mit den Behörden. Für jeden Antrag brauchte sie andere Papiere, und manche mussten übersetzt werden. Eine Mitarbeiterin der Beratungsstelle begleitete sie zu den ersten Terminen und erklärte, welche Formulare wichtig sind. „Ohne diese Hilfe hätte ich aufgegeben“, sagt Amira.</p><p>Eine Wohnung zu finden war noch schwieriger. Sie bewarb sich bei mehr als dreißig Vermietern, aber ohne feste Arbeit bekam sie nur Absagen. Erst als sie ihr Praktikum im Krankenhaus begann, fand sie ein kleines Zimmer in einer Wohngemeinschaft. Heute hat sie eine eigene Wohnung.</p><p>Wichtig waren auch die Menschen. Ihre Nachbarin, eine Rentnerin, lud sie regelmäßig zum Kaffee ein und sprach mit ihr nur Deutsch. „Das war der beste Sprachkurs“, lacht Amira. Sie hat auch viele neue Freunde im Sportverein gefunden, wo sie zweimal pro Woche schwimmt.</p><p>Was würde sie neuen Zuwanderern raten? „Lernen Sie jeden Tag ein bisschen. Habt keine Angst vor Fehlern. Und fragt nach Hilfe, auch wenn es peinlich ist. Die meisten Menschen freuen sich, wenn sie helfen können.“ Im nächsten Jahr will Amira eine Ausbildung zur Krankenschwester beginnen.</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Wie war Amira Haddads Deutsch am Anfang?",
+     "opts": [
+      "Sie sprach kein Wort Deutsch.",
+      "Sie sprach schon sehr gut.",
+      "Sie kannte nur ein paar Wörter."
+     ],
+     "key": "a",
+     "why": "Heute arbeitet sie in Köln."
+    },
+    {
+     "id": "l7",
+     "q": "Was lernt man im Integrationskurs?",
+     "opts": [
+      "Nur Rechnen.",
+      "Sprache und etwas über das Leben in Deutschland.",
+      "Nur Grammatik."
+     ],
+     "key": "b",
+     "why": "Der Kurs dauert sechs Monate."
+    },
+    {
+     "id": "l8",
+     "q": "Wer half Amira bei den Behörden?",
+     "opts": [
+      "Ihr Chef.",
+      "Ihre Schwester.",
+      "Eine Mitarbeiterin der Beratungsstelle."
+     ],
+     "key": "c",
+     "why": "Sie hat die Papiere übersetzt."
+    },
+    {
+     "id": "l9",
+     "q": "Warum bekam Amira zuerst nur Absagen für Wohnungen?",
+     "opts": [
+      "Sie wollte ein großes Zimmer.",
+      "Sie sprach kein Deutsch.",
+      "Sie hatte keine feste Arbeit."
+     ],
+     "key": "c",
+     "why": "Sie bewarb sich bei dreißig Vermietern."
+    },
+    {
+     "id": "l10",
+     "q": "Was plant Amira für das nächste Jahr?",
+     "opts": [
+      "Einen Umzug nach München.",
+      "Einen Urlaub in Syrien.",
+      "Eine Ausbildung zur Krankenschwester."
+     ],
+     "key": "c",
+     "why": "Sie will im Sportverein schwimmen."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Nachbarschaftshilfe Südpark: Hilfe beim Einkaufen und bei Behördengängen für ältere Menschen. Ehrenamtlich und kostenlos. Unsere Helfer kommen wöchentlich oder nach Bedarf. Anruf genügt, ein Mitarbeiter meldet sich zurück. Auch Begleitung zum Arzt möglich.</p><p><b>b</b>&nbsp; Tierpension Pfötchen: Betreuung Ihrer Hunde und Katzen im Urlaub. Abholung möglich. Wir haben ein großes Grundstück mit Auslauf. Tierärztliche Betreuung nach Absprache. Bitte Impfpass mitbringen. Das Gelände liegt am Stadtrand, und Besitzer können die Pension vorher besichtigen.</p><p><b>c</b>&nbsp; Schuldnerberatung Neustart: Kostenlose Hilfe bei Schulden, Mahnungen und Pfändungen. Termine nach Vereinbarung. Wir sprechen mit Ihren Gläubigern und helfen bei Ratenzahlungen. Die Beratung ist vertraulich. Auch für Familien. Die Beratungsstelle wird von der Stadt unterstützt und liegt im Stadtteil Nord.</p><p><b>d</b>&nbsp; Reparaturcafé Flick: Jeden ersten Samstag im Monat reparieren Ehrenamtliche mit Ihnen kaputte Geräte. Kostenlos. Wir haben Werkzeug und Ersatzteile vor Ort. Kaffee und Kuchen gibt es gegen Spende. Bringen Sie einfach Ihr Gerät mit.</p><p><b>e</b>&nbsp; Schlüsseldienst Rapid: Tag und Nacht. Türöffnung ab 59 Euro. Wir sind in 20 Minuten bei Ihnen. Zahlung bar oder mit Karte. Rechnung für die Versicherung möglich. Unser Notdienst arbeitet auch an Feiertagen und erreicht alle Stadtteile.</p><p><b>f</b>&nbsp; Anlageberatung Zukunft: Aktien, Fonds, Altersvorsorge. Beratung ab 10.000 Euro. Wir erstellen mit Ihnen einen persönlichen Plan. Das erste Gespräch ist unverbindlich. Termine nur nach Vereinbarung. Die Beraterin hat zwanzig Jahre Erfahrung und arbeitet unabhängig von Banken.</p><p><b>g</b>&nbsp; Versicherungsmakler Sicher: Vergleich von Haftpflicht, Hausrat, Rechtsschutz. Unabhängige Beratung. Wir vergleichen mehr als 50 Anbieter für Sie. Keine Kosten bei Vertragsabschluss. Beratung auch telefonisch. Unser Büro liegt im Zentrum, und Sie erhalten Ihre Unterlagen auch per E-Mail.</p><p><b>h</b>&nbsp; Steuerberater Lehmann: Hilfe bei Steuererklärung und Lohnabrechnung. Erstgespräch kostenlos. Wir bereiten Ihre Unterlagen vor und erledigen die Formulare für Sie. Termine auch am Samstag. Rechnung nach Aufwand. Das Büro befindet sich in der Bahnhofstraße und ist gut mit dem Bus zu erreichen.</p><p><b>i</b>&nbsp; Pfandhaus Gold: Wir kaufen Schmuck, Uhren, Gold. Sofort Bargeld. Wir bewerten Ihre Wertsachen fair und ehrlich. Geöffnet von Dienstag bis Samstag. Bitte bringen Sie einen Ausweis mit. Das Geschäft liegt in der Altstadt, nahe dem Marktplatz.</p><p><b>j</b>&nbsp; Wechselstube International: Währungstausch, günstige Kurse, Überweisung ins Ausland. Geldtransfer in über 100 Länder. Geöffnet täglich von 9 bis 19 Uhr. Gebühren schon ab 2 Euro. Das Büro liegt am Hauptbahnhof, und größere Beträge sind bitte vorher anzumelden.</p><p><b>k</b>&nbsp; Kreditvermittlung Schnell: Kredite von 1.000 bis 50.000 Euro, auch ohne Bonität. Zinsen ab 9,9 Prozent. Kein Papierkram, Geld in 24 Stunden. Beratung auch am Wochenende. Bitte Gehaltsnachweis mitbringen. Wir sind eine kleine Firma in der Innenstadt und bearbeiten Anfragen auch online.</p><p><b>l</b>&nbsp; Buchhaltung Mittelstand: Buchführung für kleine Betriebe, Jahresabschluss. Wir beraten kleine und mittlere Firmen seit 15 Jahren. Lohnabrechnung und Steuern aus einer Hand. Termine nach Vereinbarung. Die Kanzlei hat drei Mitarbeiter und betreut Firmen in der ganzen Region.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Sie suchen die beste Haftpflichtversicherung zum Vergleich.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    },
+    {
+     "id": "l12",
+     "q": "Sie möchten ein Haus bauen und suchen Unterstützung beim Bauplan.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l13",
+     "q": "Sie haben sich ausgesperrt, es ist Mitternacht.",
+     "letters": "abcdefghijklx",
+     "key": "e",
+     "why": "Passt zu Anzeige e."
+    },
+    {
+     "id": "l14",
+     "q": "Ihr Toaster ist kaputt, aber Sie möchten ihn nicht wegwerfen.",
+     "letters": "abcdefghijklx",
+     "key": "d",
+     "why": "Passt zu Anzeige d."
+    },
+    {
+     "id": "l15",
+     "q": "Sie suchen einen Kurs für Gartenarbeit.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l16",
+     "q": "Ihre alte Nachbarin kann nicht mehr allein einkaufen.",
+     "letters": "abcdefghijklx",
+     "key": "a",
+     "why": "Passt zu Anzeige a."
+    },
+    {
+     "id": "l17",
+     "q": "Sie brauchen Hilfe bei Ihrer Steuererklärung.",
+     "letters": "abcdefghijklx",
+     "key": "h",
+     "why": "Passt zu Anzeige h."
+    },
+    {
+     "id": "l18",
+     "q": "Sie wollen Geld ins Ausland überweisen.",
+     "letters": "abcdefghijklx",
+     "key": "j",
+     "why": "Passt zu Anzeige j."
+    },
+    {
+     "id": "l19",
+     "q": "Sie fahren in den Urlaub und brauchen Betreuung für Ihre Katze.",
+     "letters": "abcdefghijklx",
+     "key": "b",
+     "why": "Passt zu Anzeige b."
+    },
+    {
+     "id": "l20",
+     "q": "Sie haben Schulden und wissen nicht, wie Sie sie zurückzahlen sollen.",
+     "letters": "abcdefghijklx",
+     "key": "c",
+     "why": "Passt zu Anzeige c."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Liebe Nadja,</p><p>ich hoffe, es geht dir gut! Ich möchte dir von meinem neuen Deutschkurs (21). Der Kurs findet dreimal pro Woche am Abend statt, (22) ich tagsüber arbeite. Meine Lehrerin heißt Frau Brandt und ist sehr (23) und geduldig. Im Kurs sind Menschen aus acht (24) Ländern, und wir sprechen natürlich nur Deutsch. Am Anfang habe ich fast nichts (25), aber jetzt geht es schon besser. Letzte Woche haben wir (26), wie man (27) Termin beim Amt macht. Das war sehr nützlich, denn ich brauche bald einen neuen Ausweis. Wenn ich die Prüfung (28), kann ich im Herbst einen Fortbildungskurs machen. Ich (29) jeden Tag eine halbe Stunde zu Hause. Hast du Lust, (30) im Sommer zu besuchen?</p><p>Liebe Grüße<br>Sara</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "erzählen",
+      "erzählt",
+      "erzählte"
+     ],
+     "key": "a",
+     "why": "Infinitiv nach Modalverb"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "weil",
+      "obwohl",
+      "denn"
+     ],
+     "key": "a",
+     "why": "Grund, Nebensatz"
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "nett",
+      "nette",
+      "netter"
+     ],
+     "key": "a",
+     "why": "Adjektiv nach sein"
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "verschiedenen",
+      "verschiedene",
+      "verschieden"
+     ],
+     "key": "a",
+     "why": "Adjektiv Dativ Plural"
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "verstehen",
+      "verstand",
+      "verstanden"
+     ],
+     "key": "c",
+     "why": "Perfekt: habe verstanden"
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "lernen",
+      "gelernt",
+      "lernte"
+     ],
+     "key": "b",
+     "why": "Perfekt: haben gelernt"
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "einen",
+      "einem",
+      "ein"
+     ],
+     "key": "a",
+     "why": "Akkusativ maskulin"
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "bestehen",
+      "besteht",
+      "bestehe"
+     ],
+     "key": "b",
+     "why": "Präsens, ich bestehe"
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "lernst",
+      "lerne",
+      "lernen"
+     ],
+     "key": "b",
+     "why": "1. Person Singular"
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "mich",
+      "mir",
+      "ich"
+     ],
+     "key": "a",
+     "why": "Akkusativ: besuchen + Akkusativ"
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>ich möchte bei Ihnen einen Antrag auf Wohngeld (31). Ich wohne seit einem Jahr in einer Zwei-Zimmer-Wohnung, und die (32) beträgt 650 Euro im (33). Mein Einkommen ist leider so niedrig, dass ich die Miete kaum noch (34) kann. Deshalb bitte ich Sie, mir die Antragsformulare zu (35). Ich weiß nicht, welche (36) ich außerdem brauche. Ich arbeite halbtags, (37) erreichen Sie mich am besten am Vormittag. Mein Mietvertrag und meine Gehaltsabrechnungen liegen schon (38). Ich würde mich über eine schnelle (39) freuen. Falls ich einen Termin vereinbaren muss, (40) ich Sie gern an.</p><p>Mit freundlichen Grüßen<br>Karim Aziz</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> Monat &nbsp;·&nbsp; <b>b</b> bereit &nbsp;·&nbsp; <b>c</b> Haus &nbsp;·&nbsp; <b>d</b> rufe &nbsp;·&nbsp; <b>e</b> Unterlagen &nbsp;·&nbsp; <b>f</b> wenig &nbsp;·&nbsp; <b>g</b> dafür &nbsp;·&nbsp; <b>h</b> leider &nbsp;·&nbsp; <b>i</b> deshalb &nbsp;·&nbsp; <b>j</b> Miete &nbsp;·&nbsp; <b>k</b> Antwort &nbsp;·&nbsp; <b>l</b> bezahlen &nbsp;·&nbsp; <b>m</b> aber &nbsp;·&nbsp; <b>n</b> stellen &nbsp;·&nbsp; <b>o</b> schicken</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "n",
+     "why": "Infinitiv mit Modalverb"
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "j",
+     "why": "Nomen"
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "a",
+     "why": "Nomen"
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "l",
+     "why": "Infinitiv nach Modalverb"
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "o",
+     "why": "bitten, zu + Infinitiv"
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "e",
+     "why": "Nomen"
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "i",
+     "why": "Folge"
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "b",
+     "why": "Adjektiv"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "k",
+     "why": "Nomen"
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "d",
+     "why": "Präsens"
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Diese Person ärgert sich über unpünktliche Züge.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h2",
+     "q": "Diese Person fand die Behörden besonders hilfsbereit.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h3",
+     "q": "Diese Person hat durch einen Verein schnell Anschluss gefunden.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person fand die Behörden besonders hilfsbereit.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h5",
+     "q": "Diese Person repariert alles selbst.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Etwa die Hälfte der Ratsuchenden sind Frauen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "Die meisten Fragen betreffen Reisen und Urlaub.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es geht um Wohnung, Arbeit und Deutschkurse."
+    },
+    {
+     "id": "h8",
+     "q": "Ein Integrationskurs dauert etwa sechs bis neun Monate.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h9",
+     "q": "Wer den Kurs oft verpasst, hat keine Folgen zu befürchten.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es kann Kürzungen geben."
+    },
+    {
+     "id": "h10",
+     "q": "Für einen Antrag braucht man meistens Pass oder Ausweis.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h11",
+     "q": "Wohnungssuche ist einfach.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie ist die größte Hürde."
+    },
+    {
+     "id": "h12",
+     "q": "Die Agentur für Arbeit bietet Beratung bei der Arbeitssuche.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h13",
+     "q": "Wer nur im Kurs Deutsch spricht, lernt am schnellsten.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Er lernt langsam."
+    },
+    {
+     "id": "h14",
+     "q": "Die Beratung ist kostenlos.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Frau Hoffmann rät, möglichst alles an einem Tag zu erledigen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Man soll Schritt für Schritt vorgehen."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Radfahrer ohne Licht müssen mit einem Bußgeld von zwanzig Euro rechnen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h17",
+     "q": "Die Preise für Fernverkehrstickets bleiben gleich.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Sie steigen um drei Prozent."
+    },
+    {
+     "id": "h18",
+     "q": "Das Reisebüro-Angebot gilt nur bei Buchung bis Freitag.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h19",
+     "q": "Die Waschmaschine wird schon am Mittwoch geliefert.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Erst am Freitag."
+    },
+    {
+     "id": "h20",
+     "q": "Die Supermarkt-Hotline sagt, dass der Markt sonntags geschlossen ist.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Freundin/eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Hilfe mit dem Antrag</p><p>Liebe/Lieber …,</p><p>ich muss bis nächste Woche einen Antrag beim Bürgeramt stellen, aber ich verstehe das Formular nicht. Kannst du mir helfen, es auszufüllen? Wann hast du Zeit? Außerdem brauche ich Passfotos, und ich weiß nicht, wo man sie schnell machen lassen kann. Hast du einen Tipp? Danach lade ich dich zum Essen ein. Schreib mir bitte, was du davon möchtest. Viele Grüße, Hamid</p></div>",
+  "points": [
+   "Hilfe beim Formular",
+   "Zeit",
+   "Passfotos",
+   "Einladung"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "helfe|formular|ausfüll|gern|klar",
+   "zeit|dienstag|abend|samstag|nachmittag",
+   "foto|fotograf|automat|drogerie|bahnhof",
+   "einladung|essen|danke|freue|nicht nötig"
+  ],
+  "rg": "du"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Mit Behörden online oder persönlich?</b></p><div class=\"text\"><p><b>Text A</b> · Julia Maier, 36, Marketingmanagerin</p><p>„Ich erledige alles online: Ummeldung, Anträge, Steuern. Das spart Zeit, denn ich muss nicht zum Amt fahren und lange warten. Alles funktioniert rund um die Uhr, auch am Wochenende. Ich verstehe nicht, warum manche Menschen das nicht nutzen.“</p></div><div class=\"text\"><p><b>Text B</b> · Herbert Franke, 68, Rentner</p><p>„Ich gehe lieber persönlich zum Amt. Dort kann ich Fragen stellen und bekomme sofort eine Antwort. Im Internet verstehe ich die Formulare nicht, und ich habe Angst, Fehler zu machen. Außerdem möchte ich meine Daten nicht überall im Netz haben.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie planen gemeinsam eine Informationsveranstaltung</b> zum Thema Behördengänge für Neuzugewanderte. Besprechen Sie: Ort und Zeit · Themen · Einladung · Dolmetscher · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Lieber Hamid, natürlich helfe ich dir gern beim Formular. Ich habe am Dienstagabend Zeit, passt dir das? Passfotos kannst du im Fotoautomaten am Bahnhof machen, das geht schnell. Die Einladung zum Essen ist nett, danke, ich freue mich schon darauf! Bis Dienstag, Manoj</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Frau Maier erledigt alles online, weil es Zeit spart. Ich mache das manchmal auch, aber bei schwierigen Fragen gehe ich lieber persönlich zum Amt. Wie machst du das?</p><p><b>Teil 3:</b> Ich schlage das Gemeindehaus vor, weil es zentral liegt. Die Veranstaltung kann am Samstagvormittag stattfinden. Ich kümmere mich um die Einladungen, und du suchst einen Dolmetscher.</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Ich nutze am liebsten die Bahn. Ich kann lesen oder arbeiten, und das Deutschlandticket ist ein gutes Angebot. Ärgerlich ist nur, dass die Züge oft Verspätung haben und im Berufsverkehr überfüllt sind. Mit meinem Ticket kann ich am Wochenende auch kleine Ausflüge machen. Ein Auto brauche ich nicht. Nur bei Reisen mit großem Gepäck wünsche ich mir mehr Platz.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Für mich war der Sprachkurs das Wichtigste. Ohne Deutsch kann man hier nichts machen: nicht arbeiten, nicht mit Behörden sprechen. Ich übe jeden Tag und versuche, mit Nachbarn zu reden, auch wenn ich Fehler mache. Zum Glück hat die Lehrerin viel Geduld mit uns. Am Wochenende sehe ich deutsche Filme mit Untertiteln, das hilft beim Hören. Mit meiner Tochter übe ich auch Vokabeln.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Bei mir war es der Sportverein. Ich habe dort sofort Freunde gefunden und gleichzeitig Deutsch gelernt. Die Leute haben mir viel geholfen, zum Beispiel bei der Wohnungssuche. Ohne den Verein wäre ich viel länger einsam gewesen. Wir trainieren zweimal in der Woche und spielen am Sonntag oft gegen andere Vereine. Danach sitzen wir zusammen, essen etwas und unterhalten uns lange.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Ich habe zuerst gearbeitet, dann Deutsch gelernt. Auf der Arbeit lernt man die Sprache schneller als im Kurs, finde ich. Meine Kollegen waren sehr geduldig. Später habe ich dann noch einen B1-Kurs besucht, um die Prüfung zu bestehen. Mein Chef hat mir sogar frei gegeben, damit ich zur Prüfung gehen konnte. Meine Kollegen laden mich oft zum Mittagessen ein. Dabei lerne ich jeden Tag neue Wörter.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Ich bestelle fast alles im Internet, weil ich unter der Woche keine Zeit zum Einkaufen habe. Wenn ich nicht zu Hause bin, lasse ich die Pakete zum Paketshop schicken. Das ist praktisch, aber manchmal sind die Wartezeiten dort lang. Vor Kurzem war ich eine Stunde in der Schlange, nur um ein Paket abzuholen. Deshalb überlege ich, eine Packstation zu nutzen. Dort kann man rund um die Uhr hin.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Der Weg in den Alltag. Frau Hoffmann, Beraterin für Neuzugewanderte",
+   "html": "<div class=\"text\"><p>Frau Hoffmann, wer kommt zu Ihnen in die Beratung?</p><p>Das ist sehr unterschiedlich: Menschen, die gerade angekommen sind, aber auch solche, die schon seit Jahren hier leben und Hilfe bei einem Antrag brauchen. Etwa die Hälfte sind Frauen, viele mit kleinen Kindern.</p><p>Was sind die häufigsten Fragen?</p><p>Fast immer geht es um Wohnung, Arbeit und Deutschkurse. Danach kommen Fragen zu Krankenversicherung und Schule. Viele sind überrascht, wie viele Formulare man in Deutschland ausfüllen muss.</p><p>Wie lange dauert ein Integrationskurs?</p><p>Etwa sechs bis neun Monate, je nachdem, wie schnell man lernt. Es gibt Kurse am Vormittag und am Abend, auch für Berufstätige. Wer bestimmte Voraussetzungen erfüllt, bekommt die Kosten fast komplett erstattet.</p><p>Was passiert, wenn man nicht regelmäßig zum Kurs geht?</p><p>Das kann Folgen haben. Wer mehr als zwanzig Prozent der Stunden verpasst, muss mit Kürzungen von Leistungen rechnen. Deshalb raten wir immer, bei Krankheit sofort Bescheid zu geben und ein Attest zu bringen.</p><p>Welche Papiere braucht man für einen Antrag?</p><p>Das kommt auf den Antrag an. Fast immer braucht man Pass oder Ausweis, Meldebescheinigung und Einkommensnachweise. Manchmal werden auch Mietvertrag und Kontoauszüge verlangt. Wir geben eine Checkliste mit.</p><p>Wie finden Neuankömmlinge eine Wohnung?</p><p>Das ist die größte Hürde. Wir empfehlen, bei Wohnungsgenossenschaften und über Bekannte zu suchen und alle Unterlagen vollständig bereitzuhalten. Auch eine Schufa-Auskunft und ein Gehaltsnachweis sind wichtig.</p><p>Gibt es auch Hilfe bei der Arbeitssuche?</p><p>Ja, die Agentur für Arbeit bietet Beratung an. Wir helfen beim Lebenslauf und bei der Anerkennung von Abschlüssen. Das dauert manchmal lange, aber es lohnt sich, denn mit anerkanntem Abschluss ist das Gehalt viel besser.</p><p>Wie wichtig ist das Deutschlernen außerhalb des Kurses?</p><p>Sehr wichtig. Wer nur im Kurs Deutsch spricht, lernt langsam. Wir empfehlen Sportvereine, Nachbarschaftstreffs oder ein Ehrenamt. Dort lernt man die Sprache im Alltag und findet Freunde.</p><p>Was ist das größte Problem der Zuwanderer?</p><p>Einsamkeit. Viele haben ihre Familie zurückgelassen und kennen niemanden. Deshalb organisieren wir jeden Monat ein Treffen, bei dem man Kaffee trinken und andere kennenlernen kann.</p><p>Was kostet Ihre Beratung?</p><p>Nichts, sie ist kostenlos. Wir werden vom Land bezahlt. Für Übersetzungen oder Dolmetscher gibt es manchmal Wartezeiten, aber wir bemühen uns, schnell einen Termin zu finden.</p><p>Haben Sie einen Rat für Neuankömmlinge?</p><p>Geduld haben und Schritt für Schritt vorgehen. Man muss nicht alles an einem Tag schaffen. Und wichtig: immer nachfragen, wenn man etwas nicht versteht. Das ist keine Schwäche, sondern klug.</p><p>Vielen Dank, Frau Hoffmann.</p><p>Gern geschehen. Kommen Sie ruhig vorbei, auch ohne Termin.</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Im Verkehrstipp: Viele Radfahrer unterschätzen die Dunkelheit. Im Herbst und Winter sollten Fahrradlampen immer funktionieren, Reflektoren sind Pflicht. Wer ohne Licht fährt, riskiert ein Bußgeld von zwanzig Euro. Auch helle Kleidung erhöht die Sicherheit. Fahrradhändler bieten dazu im Moment günstige Lichtsets an. Auch ein Helm schützt, ist aber nicht vorgeschrieben. Kontrollieren Sie Ihr Rad deshalb rechtzeitig vor der dunklen Jahreszeit.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Die Deutsche Bahn erhöht zum Fahrplanwechsel die Preise im Fernverkehr um durchschnittlich drei Prozent. Die Preise für Zeitkarten im Nahverkehr bleiben unverändert. Die Bahn begründet die Erhöhung mit gestiegenen Energiekosten. Besonders Pendler sollten das beachten. Die neuen Preise gelten ab dem ersten Dezember. Tickets für Kinder bis sechs Jahre bleiben kostenlos.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Das Reisebüro Weitblick bietet diese Woche ein Sonderangebot: Eine Woche Mallorca mit Flug und Hotel für vierhundertneunzig Euro pro Person. Das Angebot gilt nur bei Buchung bis Freitag. Die Reise muss bis Ende Mai angetreten werden. Kinder bis sechs Jahre reisen kostenlos. Das Reisebüro hat montags bis samstags geöffnet. Auch Last-Minute-Angebote nach Griechenland und in die Türkei gibt es zurzeit günstig. Beratung ist kostenlos.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Guten Tag Herr Sommer, hier ist das Elektrohaus Vogel. Die Waschmaschine, die Sie letzte Woche bestellt haben, ist leider erst am Freitag lieferbar, nicht wie angekündigt am Mittwoch. Die Lieferung erfolgt zwischen acht und zwölf Uhr. Wenn Sie den Termin nicht wahrnehmen können, rufen Sie bitte vorher an, sonst berechnen wir zwanzig Euro für eine zweite Anfahrt. Wir bitten um Entschuldigung für die Verzögerung. Unsere Mitarbeiter bringen die Maschine bis in die Wohnung und nehmen die alte Maschine auf Wunsch kostenlos mit.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Sie haben die Servicenummer des Supermarkts Frisch erreicht. Unser Markt ist montags bis samstags von sieben bis zwanzig Uhr geöffnet. Am Sonntag bleibt er geschlossen. Für Fragen zu Ihrer Kundenkarte drücken Sie die Eins, für Reklamationen die Zwei. Bei Rückgaben bringen Sie bitte immer den Kassenbon mit. Das Parken ist für Kunden die ersten zwei Stunden kostenlos. Wir freuen uns auf Ihren Besuch und wünschen Ihnen einen schönen Tag.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich nutze am liebsten die Bahn. Ich kann lesen oder arbeiten, und das Deutschlandticket ist ein gutes Angebot. Ärgerlich ist nur, dass die Züge oft Verspätung haben und im Berufsverkehr überfüllt sind. Mit meinem Ticket kann ich am Wochenende auch kleine Ausflüge machen. Ein Auto brauche ich nicht. Nur bei Reisen mit großem Gepäck wünsche ich mir mehr Platz.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Für mich war der Sprachkurs das Wichtigste. Ohne Deutsch kann man hier nichts machen: nicht arbeiten, nicht mit Behörden sprechen. Ich übe jeden Tag und versuche, mit Nachbarn zu reden, auch wenn ich Fehler mache. Zum Glück hat die Lehrerin viel Geduld mit uns. Am Wochenende sehe ich deutsche Filme mit Untertiteln, das hilft beim Hören. Mit meiner Tochter übe ich auch Vokabeln.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Bei mir war es der Sportverein. Ich habe dort sofort Freunde gefunden und gleichzeitig Deutsch gelernt. Die Leute haben mir viel geholfen, zum Beispiel bei der Wohnungssuche. Ohne den Verein wäre ich viel länger einsam gewesen. Wir trainieren zweimal in der Woche und spielen am Sonntag oft gegen andere Vereine. Danach sitzen wir zusammen, essen etwas und unterhalten uns lange.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ich habe zuerst gearbeitet, dann Deutsch gelernt. Auf der Arbeit lernt man die Sprache schneller als im Kurs, finde ich. Meine Kollegen waren sehr geduldig. Später habe ich dann noch einen B1-Kurs besucht, um die Prüfung zu bestehen. Mein Chef hat mir sogar frei gegeben, damit ich zur Prüfung gehen konnte. Meine Kollegen laden mich oft zum Mittagessen ein. Dabei lerne ich jeden Tag neue Wörter.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich bestelle fast alles im Internet, weil ich unter der Woche keine Zeit zum Einkaufen habe. Wenn ich nicht zu Hause bin, lasse ich die Pakete zum Paketshop schicken. Das ist praktisch, aber manchmal sind die Wartezeiten dort lang. Vor Kurzem war ich eine Stunde in der Schlange, nur um ein Paket abzuholen. Deshalb überlege ich, eine Packstation zu nutzen. Dort kann man rund um die Uhr hin.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Hoffmann, wer kommt zu Ihnen in die Beratung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das ist sehr unterschiedlich: Menschen, die gerade angekommen sind, aber auch solche, die schon seit Jahren hier leben und Hilfe bei einem Antrag brauchen. Etwa die Hälfte sind Frauen, viele mit kleinen Kindern.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was sind die häufigsten Fragen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Fast immer geht es um Wohnung, Arbeit und Deutschkurse. Danach kommen Fragen zu Krankenversicherung und Schule. Viele sind überrascht, wie viele Formulare man in Deutschland ausfüllen muss.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie lange dauert ein Integrationskurs?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Etwa sechs bis neun Monate, je nachdem, wie schnell man lernt. Es gibt Kurse am Vormittag und am Abend, auch für Berufstätige. Wer bestimmte Voraussetzungen erfüllt, bekommt die Kosten fast komplett erstattet.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was passiert, wenn man nicht regelmäßig zum Kurs geht?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das kann Folgen haben. Wer mehr als zwanzig Prozent der Stunden verpasst, muss mit Kürzungen von Leistungen rechnen. Deshalb raten wir immer, bei Krankheit sofort Bescheid zu geben und ein Attest zu bringen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Welche Papiere braucht man für einen Antrag?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das kommt auf den Antrag an. Fast immer braucht man Pass oder Ausweis, Meldebescheinigung und Einkommensnachweise. Manchmal werden auch Mietvertrag und Kontoauszüge verlangt. Wir geben eine Checkliste mit.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie finden Neuankömmlinge eine Wohnung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das ist die größte Hürde. Wir empfehlen, bei Wohnungsgenossenschaften und über Bekannte zu suchen und alle Unterlagen vollständig bereitzuhalten. Auch eine Schufa-Auskunft und ein Gehaltsnachweis sind wichtig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es auch Hilfe bei der Arbeitssuche?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, die Agentur für Arbeit bietet Beratung an. Wir helfen beim Lebenslauf und bei der Anerkennung von Abschlüssen. Das dauert manchmal lange, aber es lohnt sich, denn mit anerkanntem Abschluss ist das Gehalt viel besser.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie wichtig ist das Deutschlernen außerhalb des Kurses?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr wichtig. Wer nur im Kurs Deutsch spricht, lernt langsam. Wir empfehlen Sportvereine, Nachbarschaftstreffs oder ein Ehrenamt. Dort lernt man die Sprache im Alltag und findet Freunde.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist das größte Problem der Zuwanderer?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Einsamkeit. Viele haben ihre Familie zurückgelassen und kennen niemanden. Deshalb organisieren wir jeden Monat ein Treffen, bei dem man Kaffee trinken und andere kennenlernen kann.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet Ihre Beratung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nichts, sie ist kostenlos. Wir werden vom Land bezahlt. Für Übersetzungen oder Dolmetscher gibt es manchmal Wartezeiten, aber wir bemühen uns, schnell einen Termin zu finden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie einen Rat für Neuankömmlinge?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Geduld haben und Schritt für Schritt vorgehen. Man muss nicht alles an einem Tag schaffen. Und wichtig: immer nachfragen, wenn man etwas nicht versteht. Das ist keine Schwäche, sondern klug.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Hoffmann.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen. Kommen Sie ruhig vorbei, auch ohne Termin.",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Hoffmann, wer kommt zu Ihnen in die Beratung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das ist sehr unterschiedlich: Menschen, die gerade angekommen sind, aber auch solche, die schon seit Jahren hier leben und Hilfe bei einem Antrag brauchen. Etwa die Hälfte sind Frauen, viele mit kleinen Kindern.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was sind die häufigsten Fragen?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Fast immer geht es um Wohnung, Arbeit und Deutschkurse. Danach kommen Fragen zu Krankenversicherung und Schule. Viele sind überrascht, wie viele Formulare man in Deutschland ausfüllen muss.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie lange dauert ein Integrationskurs?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Etwa sechs bis neun Monate, je nachdem, wie schnell man lernt. Es gibt Kurse am Vormittag und am Abend, auch für Berufstätige. Wer bestimmte Voraussetzungen erfüllt, bekommt die Kosten fast komplett erstattet.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was passiert, wenn man nicht regelmäßig zum Kurs geht?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das kann Folgen haben. Wer mehr als zwanzig Prozent der Stunden verpasst, muss mit Kürzungen von Leistungen rechnen. Deshalb raten wir immer, bei Krankheit sofort Bescheid zu geben und ein Attest zu bringen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Welche Papiere braucht man für einen Antrag?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das kommt auf den Antrag an. Fast immer braucht man Pass oder Ausweis, Meldebescheinigung und Einkommensnachweise. Manchmal werden auch Mietvertrag und Kontoauszüge verlangt. Wir geben eine Checkliste mit.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie finden Neuankömmlinge eine Wohnung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das ist die größte Hürde. Wir empfehlen, bei Wohnungsgenossenschaften und über Bekannte zu suchen und alle Unterlagen vollständig bereitzuhalten. Auch eine Schufa-Auskunft und ein Gehaltsnachweis sind wichtig.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es auch Hilfe bei der Arbeitssuche?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja, die Agentur für Arbeit bietet Beratung an. Wir helfen beim Lebenslauf und bei der Anerkennung von Abschlüssen. Das dauert manchmal lange, aber es lohnt sich, denn mit anerkanntem Abschluss ist das Gehalt viel besser.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie wichtig ist das Deutschlernen außerhalb des Kurses?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sehr wichtig. Wer nur im Kurs Deutsch spricht, lernt langsam. Wir empfehlen Sportvereine, Nachbarschaftstreffs oder ein Ehrenamt. Dort lernt man die Sprache im Alltag und findet Freunde.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist das größte Problem der Zuwanderer?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Einsamkeit. Viele haben ihre Familie zurückgelassen und kennen niemanden. Deshalb organisieren wir jeden Monat ein Treffen, bei dem man Kaffee trinken und andere kennenlernen kann.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was kostet Ihre Beratung?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Nichts, sie ist kostenlos. Wir werden vom Land bezahlt. Für Übersetzungen oder Dolmetscher gibt es manchmal Wartezeiten, aber wir bemühen uns, schnell einen Termin zu finden.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Haben Sie einen Rat für Neuankömmlinge?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Geduld haben und Schritt für Schritt vorgehen. Man muss nicht alles an einem Tag schaffen. Und wichtig: immer nachfragen, wenn man etwas nicht versteht. Das ist keine Schwäche, sondern klug.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Hoffmann.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen. Kommen Sie ruhig vorbei, auch ohne Termin.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Im Verkehrstipp: Viele Radfahrer unterschätzen die Dunkelheit. Im Herbst und Winter sollten Fahrradlampen immer funktionieren, Reflektoren sind Pflicht. Wer ohne Licht fährt, riskiert ein Bußgeld von zwanzig Euro. Auch helle Kleidung erhöht die Sicherheit. Fahrradhändler bieten dazu im Moment günstige Lichtsets an. Auch ein Helm schützt, ist aber nicht vorgeschrieben. Kontrollieren Sie Ihr Rad deshalb rechtzeitig vor der dunklen Jahreszeit.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Im Verkehrstipp: Viele Radfahrer unterschätzen die Dunkelheit. Im Herbst und Winter sollten Fahrradlampen immer funktionieren, Reflektoren sind Pflicht. Wer ohne Licht fährt, riskiert ein Bußgeld von zwanzig Euro. Auch helle Kleidung erhöht die Sicherheit. Fahrradhändler bieten dazu im Moment günstige Lichtsets an. Auch ein Helm schützt, ist aber nicht vorgeschrieben. Kontrollieren Sie Ihr Rad deshalb rechtzeitig vor der dunklen Jahreszeit.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Die Deutsche Bahn erhöht zum Fahrplanwechsel die Preise im Fernverkehr um durchschnittlich drei Prozent. Die Preise für Zeitkarten im Nahverkehr bleiben unverändert. Die Bahn begründet die Erhöhung mit gestiegenen Energiekosten. Besonders Pendler sollten das beachten. Die neuen Preise gelten ab dem ersten Dezember. Tickets für Kinder bis sechs Jahre bleiben kostenlos.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Die Deutsche Bahn erhöht zum Fahrplanwechsel die Preise im Fernverkehr um durchschnittlich drei Prozent. Die Preise für Zeitkarten im Nahverkehr bleiben unverändert. Die Bahn begründet die Erhöhung mit gestiegenen Energiekosten. Besonders Pendler sollten das beachten. Die neuen Preise gelten ab dem ersten Dezember. Tickets für Kinder bis sechs Jahre bleiben kostenlos.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das Reisebüro Weitblick bietet diese Woche ein Sonderangebot: Eine Woche Mallorca mit Flug und Hotel für vierhundertneunzig Euro pro Person. Das Angebot gilt nur bei Buchung bis Freitag. Die Reise muss bis Ende Mai angetreten werden. Kinder bis sechs Jahre reisen kostenlos. Das Reisebüro hat montags bis samstags geöffnet. Auch Last-Minute-Angebote nach Griechenland und in die Türkei gibt es zurzeit günstig. Beratung ist kostenlos.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das Reisebüro Weitblick bietet diese Woche ein Sonderangebot: Eine Woche Mallorca mit Flug und Hotel für vierhundertneunzig Euro pro Person. Das Angebot gilt nur bei Buchung bis Freitag. Die Reise muss bis Ende Mai angetreten werden. Kinder bis sechs Jahre reisen kostenlos. Das Reisebüro hat montags bis samstags geöffnet. Auch Last-Minute-Angebote nach Griechenland und in die Türkei gibt es zurzeit günstig. Beratung ist kostenlos.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Guten Tag Herr Sommer, hier ist das Elektrohaus Vogel. Die Waschmaschine, die Sie letzte Woche bestellt haben, ist leider erst am Freitag lieferbar, nicht wie angekündigt am Mittwoch. Die Lieferung erfolgt zwischen acht und zwölf Uhr. Wenn Sie den Termin nicht wahrnehmen können, rufen Sie bitte vorher an, sonst berechnen wir zwanzig Euro für eine zweite Anfahrt. Wir bitten um Entschuldigung für die Verzögerung. Unsere Mitarbeiter bringen die Maschine bis in die Wohnung und nehmen die alte Maschine auf Wunsch kostenlos mit.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Guten Tag Herr Sommer, hier ist das Elektrohaus Vogel. Die Waschmaschine, die Sie letzte Woche bestellt haben, ist leider erst am Freitag lieferbar, nicht wie angekündigt am Mittwoch. Die Lieferung erfolgt zwischen acht und zwölf Uhr. Wenn Sie den Termin nicht wahrnehmen können, rufen Sie bitte vorher an, sonst berechnen wir zwanzig Euro für eine zweite Anfahrt. Wir bitten um Entschuldigung für die Verzögerung. Unsere Mitarbeiter bringen die Maschine bis in die Wohnung und nehmen die alte Maschine auf Wunsch kostenlos mit.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie haben die Servicenummer des Supermarkts Frisch erreicht. Unser Markt ist montags bis samstags von sieben bis zwanzig Uhr geöffnet. Am Sonntag bleibt er geschlossen. Für Fragen zu Ihrer Kundenkarte drücken Sie die Eins, für Reklamationen die Zwei. Bei Rückgaben bringen Sie bitte immer den Kassenbon mit. Das Parken ist für Kunden die ersten zwei Stunden kostenlos. Wir freuen uns auf Ihren Besuch und wünschen Ihnen einen schönen Tag.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Sie haben die Servicenummer des Supermarkts Frisch erreicht. Unser Markt ist montags bis samstags von sieben bis zwanzig Uhr geöffnet. Am Sonntag bleibt er geschlossen. Für Fragen zu Ihrer Kundenkarte drücken Sie die Eins, für Reklamationen die Zwei. Bei Rückgaben bringen Sie bitte immer den Kassenbon mit. Das Parken ist für Kunden die ersten zwei Stunden kostenlos. Wir freuen uns auf Ihren Besuch und wünschen Ihnen einen schönen Tag.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}

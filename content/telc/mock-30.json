@@ -1,0 +1,1179 @@
+{
+ "n": 30,
+ "theme": "Stadtfest und Bürgerservice",
+ "lesen": [
+  {
+   "title": "Lesen · Teil 1: Überschriften zuordnen",
+   "instr": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Zeit: ca. 15 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the headings a–j and the five short texts. Pick the heading that fits each text. Use every heading only once. Five headings are wrong on purpose. Think about the main idea of the whole text (global reading). About 15 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>1</b>&nbsp; Betreff: Einladung zum Stadtfest Liebe Bürgerinnen und Bürger, am 2. und 3. Juli findet unser Stadtfest statt. Auf dem Marktplatz erwarten Sie Livemusik, Essensstände und ein Kinderprogramm. Der Eintritt ist frei. Das Feuerwerk beginnt am Samstag um 22 Uhr. Die Innenstadt ist ab Freitagabend für den Autoverkehr gesperrt. Bitte nutzen Sie die Parkplätze am Stadtrand mit kostenlosem Shuttlebus.</p><p><b>2</b>&nbsp; Elterninformation · Grundschule Sonnenschein Liebe Eltern, unser Sommerfest findet am Freitag, dem 5. Juli, von 15 bis 18 Uhr auf dem Schulhof statt. Wir freuen uns über Kuchen- und Salatspenden. Bitte tragen Sie sich dafür in die Liste im Eingangsbereich ein. Für Getränke und Würstchen sorgt der Förderverein. Bei Regen findet das Fest in der Turnhalle statt.</p><p><b>3</b>&nbsp; Hustensaft Pulmo Plus – Hinweise zur Anwendung Erwachsene und Kinder ab 12 Jahren nehmen dreimal täglich 10 ml. Kinder von 6 bis 11 Jahren nehmen dreimal täglich 5 ml. Für Kinder unter 6 Jahren ist das Medikament nicht geeignet. Schütteln Sie die Flasche vor Gebrauch gut. Nehmen Sie den Saft am besten nach dem Essen.</p><p><b>4</b>&nbsp; Wichtige Hinweise zur Teilnahme an der Erste-Hilfe-Schulung Die Schulung dauert zwei Tage, jeweils von 9 bis 16 Uhr. Bitte bringen Sie Ihr Mittagessen selbst mit, es gibt nur Getränke. Die Teilnahmegebühr von 45 Euro zahlen Sie bar am ersten Tag. Wer zur Schulung nicht kommen kann, muss spätestens drei Tage vorher absagen, sonst muss er die Gebühr trotzdem bezahlen.</p><p><b>5</b>&nbsp; Wichtige Informationen zur Online-Anmeldung beim Bürgeramt Sie können einen Termin bequem im Internet buchen. Das spart Wartezeit, denn ohne Termin müssen Sie oft mehrere Stunden warten. Für die Buchung brauchen Sie nur Ihren Namen und Ihre E-Mail-Adresse. Nach der Buchung erhalten Sie eine Bestätigung mit einer Nummer. Bitte bringen Sie diese Nummer zum Termin mit, ausgedruckt oder auf dem Handy.</p></div><div class=\"text\"><b>Überschriften</b><br><b>a</b>&nbsp; Straßen bleiben gesperrt<br><b>b</b>&nbsp; Wartezeit wird länger<br><b>c</b>&nbsp; Feuerwerk und Livemusik in der Innenstadt<br><b>d</b>&nbsp; Zwei Tage Kurs, Essen mitbringen<br><b>e</b>&nbsp; Eintritt kostet zehn Euro<br><b>f</b>&nbsp; Termin im Internet buchen<br><b>g</b>&nbsp; So viel Saft für Kinder<br><b>h</b>&nbsp; Kinder unter sechs nicht geeignet<br><b>i</b>&nbsp; Kuchen für das Schulfest<br><b>j</b>&nbsp; Kurs ist kostenlos</div>",
+   "items": [
+    {
+     "id": "l1",
+     "q": "Text 1",
+     "letters": "abcdefghij",
+     "key": "c",
+     "why": "Passt zu „Feuerwerk und Livemusik in der Innenstadt“."
+    },
+    {
+     "id": "l2",
+     "q": "Text 2",
+     "letters": "abcdefghij",
+     "key": "i",
+     "why": "Passt zu „Kuchen für das Schulfest“."
+    },
+    {
+     "id": "l3",
+     "q": "Text 3",
+     "letters": "abcdefghij",
+     "key": "g",
+     "why": "Passt zu „So viel Saft für Kinder“."
+    },
+    {
+     "id": "l4",
+     "q": "Text 4",
+     "letters": "abcdefghij",
+     "key": "d",
+     "why": "Passt zu „Zwei Tage Kurs, Essen mitbringen“."
+    },
+    {
+     "id": "l5",
+     "q": "Text 5",
+     "letters": "abcdefghij",
+     "key": "f",
+     "why": "Passt zu „Termin im Internet buchen“."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 2: Zeitungsartikel verstehen",
+   "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben folgen der Reihenfolge im Text. Zeit: ca. 20 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Read the article, then answer questions 6–10 with a, b or c. The questions follow the order of the text, so solve them one after another. This tests detailed reading. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p>Ein Fest für alle</p><p>Wenn Sabine Krüger im Juli über den Marktplatz geht, hört sie schon Wochen vorher die Probe der Stadtkapelle. Die 58-Jährige organisiert seit zwanzig Jahren das Stadtfest in Neuberg, das jedes Jahr am ersten Wochenende im Juli stattfindet. „Ich habe mich nie gelangweilt“, sagt sie lachend.</p><p>Das Fest hat im Lauf der Jahre eine große Geschichte gehabt. Angefangen hat es mit zwei Ständen und einer Band. Heute kommen mehr als 15000 Besucher, und es gibt vier Bühnen, einen Flohmarkt, ein Kinderprogramm und am Samstagabend ein Feuerwerk. Alle Veranstaltungen sind gratis.</p><p>Bezahlt wird das Fest hauptsächlich von der Stadt und von örtlichen Firmen. Dazu kommen Einnahmen aus den Ständen, an denen Vereine und Schulen Essen verkaufen. Der Gewinn geht an soziale Projekte. Im letzten Jahr kamen so 8000 Euro für die Jugendarbeit zusammen.</p><p>Ohne die Freiwilligen wäre das Fest nicht möglich. Etwa 150 Helfer bauen auf, verkaufen Getränke und sorgen für Sauberkeit. Viele machen seit Jahren mit, und manche kommen aus anderen Städten. Für ihre Arbeit bekommen sie ein T-Shirt, ein Essen und einen Platz beim Feuerwerk.</p><p>Natürlich gibt es auch Kritik. Anwohner beschweren sich über Lärm, und Autofahrer ärgern sich über gesperrte Straßen. Sabine Krüger nimmt das ernst. Deshalb endet die Musik um Mitternacht, und es gibt extra Busse. Anwohner dürfen außerdem im Vorfeld Fragen und Wünsche per E-Mail einreichen.</p><p>Für den Sommer gibt es eine Neuheit: Zum ersten Mal wird eine Kinder-Bühne eingerichtet, auf der Schulklassen ihre eigenen Programme zeigen. Sabine Krüger freut sich besonders darauf. „Das Fest soll von den Menschen für die Menschen sein“, sagt sie.</p></div>",
+   "items": [
+    {
+     "id": "l6",
+     "q": "Wie lange organisiert Sabine Krüger das Fest schon?",
+     "opts": [
+      "Seit fünf Jahren.",
+      "Seit zwanzig Jahren.",
+      "Seit zwei Jahren."
+     ],
+     "key": "b",
+     "why": "Es findet im Juli statt."
+    },
+    {
+     "id": "l7",
+     "q": "Wie viele Besucher kommen heute?",
+     "opts": [
+      "Etwa 2000.",
+      "Etwa 500.",
+      "Mehr als 15000."
+     ],
+     "key": "c",
+     "why": "Es gibt vier Bühnen."
+    },
+    {
+     "id": "l8",
+     "q": "Wofür wird der Gewinn verwendet?",
+     "opts": [
+      "Für soziale Projekte.",
+      "Für die Stadt.",
+      "Für neue Straßen."
+     ],
+     "key": "a",
+     "why": "Der Gewinn kommt aus den Ständen."
+    },
+    {
+     "id": "l9",
+     "q": "Was bekommen die Freiwilligen?",
+     "opts": [
+      "Freikarten für das ganze Jahr.",
+      "Ein T-Shirt, Essen und einen Platz beim Feuerwerk.",
+      "Eine Bezahlung."
+     ],
+     "key": "b",
+     "why": "Es sind etwa 150 Helfer."
+    },
+    {
+     "id": "l10",
+     "q": "Was ist in diesem Jahr neu?",
+     "opts": [
+      "Eintrittsgeld für das Fest.",
+      "Ein zweites Feuerwerk.",
+      "Eine Bühne für Schulklassen."
+     ],
+     "key": "c",
+     "why": "Anwohner dürfen Fragen stellen."
+    }
+   ]
+  },
+  {
+   "title": "Lesen · Teil 3: Anzeigen zuordnen",
+   "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x. Zeit: ca. 20 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: Match each of the ten situations to one of the twelve ads. Every ad can be used once. For two situations no ad fits: mark x. Underline who, what, when and where in each situation first. About 20 minutes.</span>",
+   "left": "<div class=\"text\"><p><b>a</b>&nbsp; Ferienwohnung an der Ostsee, 2 Zimmer, Balkon, 60 € pro Nacht. Hunde sind erlaubt. Der Mindestaufenthalt beträgt 5 Nächte. Tel. 04321 5566 Die Wohnung liegt zehn Minuten vom Strand entfernt, Bettwäsche und Handtücher sind vorhanden.</p><p><b>b</b>&nbsp; Pension Seeblick: Zimmer mit Frühstück, 45 € pro Person und Nacht. Keine Haustiere. Ruhige Lage, Parkplatz vorhanden. Anreise nur bis 20 Uhr möglich. Das Haus liegt am Ortsrand, ein Restaurant ist in der Nähe. Alle Zimmer haben ein eigenes Bad und WLAN.</p><p><b>c</b>&nbsp; Schwimmkurs für Erwachsene (Nichtschwimmer), Samstag 10 Uhr, 8 Termine, 96 Euro inklusive Eintritt. Der Kurs findet im Hallenbad Nord statt, die Teilnehmerzahl ist auf zehn Personen begrenzt. Bitte Badekleidung und Handtuch mitbringen. Anmeldung online oder an der Kasse.</p><p><b>d</b>&nbsp; Tischtennis-Treff für Senioren, montags 15 Uhr in der Turnhalle. Kaffee und Kuchen danach. Schläger und Bälle sind vorhanden. Der Treff ist kostenlos, eine Anmeldung ist nicht nötig. Die Turnhalle befindet sich im Erdgeschoss der Grundschule und ist ebenerdig erreichbar.</p><p><b>e</b>&nbsp; Fitnessstudio Powerhouse: 24 Stunden geöffnet, 19,90 Euro im Monat, Kündigung jederzeit, keine Kurse. Duschen und Umkleiden sind vorhanden. Die Mitgliedskarte erhalten Sie sofort bei der Anmeldung. Ein Probetraining ist an jedem Wochentag möglich.</p><p><b>f</b>&nbsp; Laufgruppe für Anfänger: Sonntag 9 Uhr am Stadtpark, 5 Kilometer langsam, jeder ist willkommen. Keine Anmeldung nötig. Wir laufen in kleinen Gruppen mit unterschiedlichem Tempo, niemand wird zurückgelassen. Nach dem Lauf trinken wir zusammen einen Kaffee im Parkcafé.</p><p><b>g</b>&nbsp; Radverleih am Bahnhof: Tagesmiete 12 €, E-Bikes 25 €. Kinderräder und Kinderanhänger sind vorhanden. Täglich von 9 bis 18 Uhr, Reservierung online. Helme gibt es kostenlos dazu. Gruppen ab zehn Personen erhalten einen Rabatt.</p><p><b>h</b>&nbsp; Anfängerkurs Yoga, jeden Mittwoch 19 Uhr, 10 Termine für 80 Euro. Matten werden gestellt. Auch für Menschen ohne Vorkenntnisse. Der Kurs findet im Gemeindehaus in der Lindenstraße statt. Bitte bringen Sie bequeme Kleidung mit. Die Kursleiterin spricht Deutsch und Englisch.</p><p><b>i</b>&nbsp; Jugendherberge Am Fluss: Mehrbettzimmer ab 22 €, auch Familienzimmer. Einzelgäste über 27 Jahre zahlen einen Zuschlag von 5 €. Frühstück 5 € extra. Die Herberge liegt zehn Minuten zu Fuß vom Bahnhof entfernt. Bettwäsche kann für 3 € gemietet werden.</p><p><b>j</b>&nbsp; Stadtführung auf Deutsch und Englisch jeden Sonntag um 11 Uhr, 10 € pro Person, Dauer zwei Stunden. Treffpunkt am Marktbrunnen, eine Anmeldung ist nicht nötig. Bitte tragen Sie bequeme Schuhe. Bei Regen findet die Führung trotzdem statt.</p><p><b>k</b>&nbsp; Campingplatz Waldsee: Zelt oder Wohnwagen ab 18 € pro Nacht, Duschen und kleiner Laden. Geöffnet von Mai bis September. Der Platz liegt direkt am Waldrand, Grillplätze sind vorhanden. Bitte beachten Sie die Ruhezeiten.</p><p><b>l</b>&nbsp; Fußball-Jugendteam der SG Süd sucht Spieler zwischen 12 und 14 Jahren. Training dienstags und donnerstags, Schnuppertraining kostenlos. Wir spielen in der Kreisliga und haben einen erfahrenen Trainer. Spielkleidung wird vom Verein gestellt. Der Platz liegt direkt an der Haltestelle Südring.</p></div>",
+   "items": [
+    {
+     "id": "l11",
+     "q": "Ihr Sohn ist 13 und liebt Fußball.",
+     "letters": "abcdefghijklx",
+     "key": "l",
+     "why": "Passt zu Anzeige l."
+    },
+    {
+     "id": "l12",
+     "q": "Sie möchten mit Ihrer Familie einen Ausflug mit Fahrrädern machen. Ihr Sohn ist vier Jahre alt.",
+     "letters": "abcdefghijklx",
+     "key": "g",
+     "why": "Passt zu Anzeige g."
+    },
+    {
+     "id": "l13",
+     "q": "Sie reisen mit Ihrem Hund und möchten mindestens eine Woche an der Ostsee bleiben.",
+     "letters": "abcdefghijklx",
+     "key": "a",
+     "why": "Passt zu Anzeige a."
+    },
+    {
+     "id": "l14",
+     "q": "Sie möchten am Sonntagmorgen mit anderen langsam laufen lernen, ohne sich anzumelden.",
+     "letters": "abcdefghijklx",
+     "key": "f",
+     "why": "Passt zu Anzeige f."
+    },
+    {
+     "id": "l15",
+     "q": "Sie suchen Skischuhe für Kinder.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l16",
+     "q": "Sie sind zu dritt mit einem Zelt unterwegs und möchten im Oktober ein paar Tage am See verbringen.",
+     "letters": "abcdefghijklx",
+     "key": "x",
+     "why": "Keine Anzeige passt → x."
+    },
+    {
+     "id": "l17",
+     "q": "Sie möchten Entspannung und Dehnübungen lernen.",
+     "letters": "abcdefghijklx",
+     "key": "h",
+     "why": "Passt zu Anzeige h."
+    },
+    {
+     "id": "l18",
+     "q": "Sie können nicht schwimmen und möchten das lernen.",
+     "letters": "abcdefghijklx",
+     "key": "c",
+     "why": "Passt zu Anzeige c."
+    },
+    {
+     "id": "l19",
+     "q": "Sie möchten die Stadt mit einem Führer kennenlernen und haben nur am Wochenende Zeit.",
+     "letters": "abcdefghijklx",
+     "key": "j",
+     "why": "Passt zu Anzeige j."
+    },
+    {
+     "id": "l20",
+     "q": "Sie sind 35 Jahre alt und reisen mit Frau und zwei Kindern. Sie suchen ein Zimmer für alle vier, möglichst günstig.",
+     "letters": "abcdefghijklx",
+     "key": "i",
+     "why": "Passt zu Anzeige i."
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 1: Lücken im Brief (a, b oder c)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Zeit: ca. 15 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the e-mail and fill gaps 21–30 by choosing a, b or c. Mostly grammar: cases, verb forms, conjunctions, prepositions, adjective endings. Look at the words before and after each gap. Always mark an answer; there is no minus for wrong answers.</span>",
+   "left": "<div class=\"text\"><p>Liebe Mia,</p><p>am Wochenende war bei uns das Stadtfest, und ich möchte dir (21) erzählen. Wir sind schon am Freitagabend (22), weil dort ein Konzert war. Die Band (23) richtig gut, und wir haben bis spät (24). Am Samstag sind wir mit den Kindern wieder hin, (25) das Kinderprogramm war toll. Mein Sohn hat sich (26) lassen und sah aus wie ein Tiger. Am Abend gab es ein (27) Feuerwerk, das alle begeistert hat. Leider hat es (28) vor Schluss angefangen zu regnen. Wir sind trotzdem bis zum Ende geblieben. Nächstes Jahr (29) wir zusammen hingehen. Hast du Lust, (30) uns zu kommen?</p><p>Viele Grüße<br>Eva</p></div>",
+   "items": [
+    {
+     "id": "s1",
+     "q": "Lücke 21",
+     "opts": [
+      "dafür",
+      "davon",
+      "darüber"
+     ],
+     "key": "b",
+     "why": "Pronominaladverb: davon erzählen"
+    },
+    {
+     "id": "s2",
+     "q": "Lücke 22",
+     "opts": [
+      "hingegangen",
+      "hingehen",
+      "hingingen"
+     ],
+     "key": "a",
+     "why": "Perfekt: sind hingegangen"
+    },
+    {
+     "id": "s3",
+     "q": "Lücke 23",
+     "opts": [
+      "war",
+      "ist",
+      "wurde"
+     ],
+     "key": "a",
+     "why": "Präteritum: war"
+    },
+    {
+     "id": "s4",
+     "q": "Lücke 24",
+     "opts": [
+      "getanzt",
+      "tanzen",
+      "tanzte"
+     ],
+     "key": "a",
+     "why": "Perfekt: haben getanzt"
+    },
+    {
+     "id": "s5",
+     "q": "Lücke 25",
+     "opts": [
+      "weil",
+      "dass",
+      "denn"
+     ],
+     "key": "c",
+     "why": "Grund, Hauptsatz"
+    },
+    {
+     "id": "s6",
+     "q": "Lücke 26",
+     "opts": [
+      "schminkt",
+      "schminkte",
+      "schminken"
+     ],
+     "key": "c",
+     "why": "Infinitiv nach lassen"
+    },
+    {
+     "id": "s7",
+     "q": "Lücke 27",
+     "opts": [
+      "schöne",
+      "schöner",
+      "schönes"
+     ],
+     "key": "c",
+     "why": "Adjektiv Nominativ Neutrum"
+    },
+    {
+     "id": "s8",
+     "q": "Lücke 28",
+     "opts": [
+      "kurz",
+      "kurze",
+      "kürzer"
+     ],
+     "key": "a",
+     "why": "Adverb"
+    },
+    {
+     "id": "s9",
+     "q": "Lücke 29",
+     "opts": [
+      "sollte",
+      "sollten",
+      "sollst"
+     ],
+     "key": "b",
+     "why": "Konjunktiv II: sollten"
+    },
+    {
+     "id": "s10",
+     "q": "Lücke 30",
+     "opts": [
+      "mit",
+      "zu",
+      "bei"
+     ],
+     "key": "a",
+     "why": "mitkommen"
+    }
+   ]
+  },
+  {
+   "title": "Sprachbausteine · Teil 2: Lücken und Wortkasten (a bis o)",
+   "instr": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Zeit: ca. 20 Minuten, 1,5 Punkte pro Lücke. <span class=\"en\">English: Read the letter and fill gaps 31–40 with the words a–o. Every word can be used only once, and five words are left over. Mostly vocabulary and connecting words. Read the whole text once first.</span>",
+   "left": "<div class=\"text\"><p>Sehr geehrte Damen und Herren,</p><p>ich möchte mich für einen Stand auf dem diesjährigen Stadtfest (31). Ich leite einen kleinen Verein, der sich um Kinder im Stadtteil (32). Wir möchten gern selbstgebackenen Kuchen und Getränke (33). Den Gewinn würden wir für unsere Ausflüge im Sommer (34). Wir sind etwa zwanzig Personen und haben schon viel Erfahrung mit solchen (35). Bitte teilen Sie uns mit, welche (36) wir einreichen müssen und wie hoch die (37) für den Stand ist. Wir bringen einen eigenen Pavillon, Tische und Bänke (38). Falls noch Plätze frei sind, würden wir uns (39) sehr. Für Rückfragen sind wir jederzeit unter der unten stehenden (40) erreichbar.</p><p>Mit freundlichen Grüßen<br>Katja Meyer</p></div><div class=\"text\"><b>Wortkasten</b><br><b>a</b> Nummer &nbsp;·&nbsp; <b>b</b> Unterlagen &nbsp;·&nbsp; <b>c</b> verwenden &nbsp;·&nbsp; <b>d</b> Idee &nbsp;·&nbsp; <b>e</b> gerade &nbsp;·&nbsp; <b>f</b> Gebühr &nbsp;·&nbsp; <b>g</b> kümmert &nbsp;·&nbsp; <b>h</b> bewerben &nbsp;·&nbsp; <b>i</b> freuen &nbsp;·&nbsp; <b>j</b> wegen &nbsp;·&nbsp; <b>k</b> verkaufen &nbsp;·&nbsp; <b>l</b> könnte &nbsp;·&nbsp; <b>m</b> Veranstaltungen &nbsp;·&nbsp; <b>n</b> mit &nbsp;·&nbsp; <b>o</b> aber</div>",
+   "items": [
+    {
+     "id": "s11",
+     "q": "Lücke 31",
+     "letters": "abcdefghijklmno",
+     "key": "h",
+     "why": "sich bewerben"
+    },
+    {
+     "id": "s12",
+     "q": "Lücke 32",
+     "letters": "abcdefghijklmno",
+     "key": "g",
+     "why": "Verb"
+    },
+    {
+     "id": "s13",
+     "q": "Lücke 33",
+     "letters": "abcdefghijklmno",
+     "key": "k",
+     "why": "Infinitiv nach möchten"
+    },
+    {
+     "id": "s14",
+     "q": "Lücke 34",
+     "letters": "abcdefghijklmno",
+     "key": "c",
+     "why": "Infinitiv nach würden"
+    },
+    {
+     "id": "s15",
+     "q": "Lücke 35",
+     "letters": "abcdefghijklmno",
+     "key": "m",
+     "why": "Nomen Plural"
+    },
+    {
+     "id": "s16",
+     "q": "Lücke 36",
+     "letters": "abcdefghijklmno",
+     "key": "b",
+     "why": "Nomen"
+    },
+    {
+     "id": "s17",
+     "q": "Lücke 37",
+     "letters": "abcdefghijklmno",
+     "key": "f",
+     "why": "Nomen"
+    },
+    {
+     "id": "s18",
+     "q": "Lücke 38",
+     "letters": "abcdefghijklmno",
+     "key": "n",
+     "why": "mitbringen"
+    },
+    {
+     "id": "s19",
+     "q": "Lücke 39",
+     "letters": "abcdefghijklmno",
+     "key": "i",
+     "why": "sich freuen"
+    },
+    {
+     "id": "s20",
+     "q": "Lücke 40",
+     "letters": "abcdefghijklmno",
+     "key": "a",
+     "why": "Nomen"
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h1",
+     "q": "Diese Person feiert nie.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h2",
+     "q": "Diese Person feiert gern draußen mit Freunden.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h3",
+     "q": "Diese Person sitzt nach der Arbeit lieber zu Hause.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person arbeitet nur am Tag.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h5",
+     "q": "Diese Person spielt in einer Band.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 2: Interview (zweimal hören)",
+   "instr": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Sie haben vor dem Hören eine Minute Zeit, die Aufgaben zu lesen. Zeit: ca. 15 Minuten, 2,5 Punkte pro Aufgabe. <span class=\"en\">English: An interview or conversation between two people. You hear it twice. Decide true or false for ten statements 46–55; they follow the order of the conversation. This tests details. You get one minute to read the statements first.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h6",
+     "q": "Die Organisation beginnt schon im Januar.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h7",
+     "q": "Es arbeiten nur fünf Menschen am Fest mit.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es sind etwa 150 Freiwillige."
+    },
+    {
+     "id": "h8",
+     "q": "Die Bands kommen vor allem aus der Region.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h9",
+     "q": "Das Feuerwerk findet am Freitag statt.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es findet am Samstag statt."
+    },
+    {
+     "id": "h10",
+     "q": "Die Besucher dürfen keine Glasflaschen mitbringen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h11",
+     "q": "Es gibt kein Konzept für den Müll.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es gibt Mehrwegbecher und Müllsäcke."
+    },
+    {
+     "id": "h12",
+     "q": "Am Festtag kann man mit dem Bus kostenlos fahren.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h13",
+     "q": "Eine Standgebühr kostet für alle fünfzig Euro.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Für Firmen hundert Euro."
+    },
+    {
+     "id": "h14",
+     "q": "Die Konzerte enden um Mitternacht.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h15",
+     "q": "Frau Krüger wünscht sich ein viel größeres Fest.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Es soll nicht zu groß werden."
+    }
+   ]
+  },
+  {
+   "title": "Hören · Teil 3: fünf kurze Ansagen (zweimal hören)",
+   "instr": "Sie hören nun fünf kurze Texte, zum Beispiel Durchsagen oder Nachrichten auf dem Anrufbeantworter. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Zeit: ca. 10 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short announcements or messages on different topics. You hear each one twice. Decide true or false for statements 56–60. Listen only for the one piece of information in the statement (selective listening). Use the second listening to check.</span>",
+   "left": null,
+   "items": [
+    {
+     "id": "h16",
+     "q": "Die Freiwilligen bekommen Handschuhe und Müllsäcke gestellt.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h17",
+     "q": "Man kann beim Gewinnspiel persönlich teilnehmen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Man muss per E-Mail teilnehmen."
+    },
+    {
+     "id": "h18",
+     "q": "Am Mittwoch lässt der Wind nach.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
+     "id": "h19",
+     "q": "Herr Lang möchte Wein verkaufen.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Er will vor Lärm warnen."
+    },
+    {
+     "id": "h20",
+     "q": "In der Waschküche kann man am Dienstag nicht waschen.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    }
+   ]
+  }
+ ],
+ "schreiben": {
+  "title": "Schreiben: Antwort auf die E-Mail einer Freundin/eines Freundes (du)",
+  "situation": "<p><b>Sie haben eine E-Mail bekommen.</b> Schreiben Sie eine Antwort.</p><div class=\"mail\"><p class=\"mh\"><b>Betreff:</b> Stadtfest am Wochenende</p><p>Liebe/Lieber …,</p><p>am Wochenende ist das Stadtfest, und ich möchte gern mit dir hingehen. Hast du Zeit? Am Samstagabend gibt es ein Feuerwerk, und ich weiß noch nicht, wie wir hinkommen, da die Innenstadt gesperrt ist. Hast du eine Idee? Außerdem möchte ich vorher etwas essen gehen. Kennst du ein Restaurant in der Nähe? Schreib mir bitte, was du davon möchtest. Viele Grüße, Lukas</p></div>",
+  "points": [
+   "Zusage",
+   "Anreise",
+   "Restaurant",
+   "Treffpunkt"
+  ],
+  "len": "Schreiben Sie eine E-Mail (etwa 80 bis 100 Wörter) und gehen Sie auf alle vier Leitpunkte ein. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Zeit: 30 Minuten.",
+  "kw": [
+   "gern|komme|zeit|leider|klar",
+   "bus|fahrrad|zu fuß|parkplatz|bahn|stadtrand",
+   "restaurant|essen|pizza|empfehle|kenne",
+   "treffen|uhr|treffpunkt|marktplatz|bahnhof"
+  ],
+  "rg": "du"
+ },
+ "sprechen": [
+  {
+   "title": "Teil 1 · Kontaktaufnahme (ca. 3 Minuten)",
+   "text": "<p><b>Stellen Sie sich Ihrem Partner/Ihrer Partnerin vor</b> und stellen Sie ihm/ihr dann Fragen. Sprechen Sie über: Name · Woher kommen Sie? · Wie wohnen Sie? · Familie · Wo haben Sie Deutsch gelernt? · Was machen Sie (Arbeit, Studium, Schule)? · Welche Sprachen sprechen Sie? Reagieren Sie auf die Antworten.</p><p class=\"en-help\"><i>English: Introduce yourself to your partner, then ask questions. The topics are always the same: name, where you are from, how you live, family, where you learned German, what you do, languages you speak. Reply to what your partner says. About 3 minutes.</i></p>"
+  },
+  {
+   "title": "Teil 2 · Gespräch über ein Thema (ca. 6 Minuten, 20 Minuten Vorbereitung)",
+   "text": "<p><b>Thema: Stadtfest oder ruhiger Abend?</b></p><div class=\"text\"><p><b>Text A</b> · Franziska Beck, 34, Krankenschwester</p><p>„Ich gehe jedes Jahr zum Stadtfest, weil ich dort viele Bekannte treffe. Es gibt gutes Essen, Musik und eine tolle Atmosphäre. Natürlich ist es laut und voll, aber das gehört dazu. Ich finde, dass solche Feste das Gemeinschaftsgefühl in der Stadt stärken.“</p></div><div class=\"text\"><p><b>Text B</b> · Peter Haas, 49, Buchhalter</p><p>„Ich bleibe an solchen Tagen lieber zu Hause. Die Straßen sind gesperrt, es ist laut, und die Preise sind hoch. Ich genieße einen ruhigen Abend mit einem Buch. Wenn ich Kontakt zu Freunden haben möchte, treffe ich sie lieber in einem Café.“</p></div><p>Wählen Sie Text A oder Text B. In der Prüfung hat Ihr Partner oder Ihre Partnerin den anderen Text. <b>Berichten Sie kurz</b>, welche Informationen in Ihrem Text stehen (ca. 1 Minute). <b>Danach unterhalten Sie sich über das Thema:</b> Erzählen Sie von eigenen Erfahrungen, stellen Sie Fragen und reagieren Sie auf Ihre Partnerin oder Ihren Partner.</p><p class=\"en-help\"><i>English: Choose text A or B. Tell your partner what your text says (about 1 minute). Then discuss the topic together: share your own experience, ask questions, react.</i></p>"
+  },
+  {
+   "title": "Teil 3 · Gemeinsam etwas planen (ca. 6 Minuten)",
+   "text": "<p><b>Sie organisieren gemeinsam einen Stand</b> für Ihren Verein auf dem Stadtfest. Besprechen Sie: Was verkaufen? · Helfer · Material · Preise · …</p><p class=\"en-help\"><i>English: Plan this together. Talk about the points shown and add your own ideas (the \"…\"). Make suggestions, react to your partner, and agree on a plan. About 6 minutes.</i></p>"
+  }
+ ],
+ "model": {
+  "letter": "<p>Lieber Lukas, ich komme gern mit zum Stadtfest! Wir können mit dem Bus fahren, denn an dem Tag ist die Fahrt kostenlos. Zum Essen kenne ich ein kleines Restaurant am Marktplatz, dort gibt es gute Pizza. Wir treffen uns um 18 Uhr am Bahnhof, okay? Viele Grüße, Manoj</p>",
+  "check": [
+   "Alle vier Leitpunkte beantwortet",
+   "Passender Betreff, Anrede und Gruß (du: Liebe/Lieber … · Sie: Sehr geehrte/r …)",
+   "Sätze nicht nur mit „Ich“ beginnen; Verbindungen nutzen (weil, deshalb, dass …)",
+   "Verb an der richtigen Stelle, Nomen groß",
+   "Etwa 80 bis 100 Wörter, in 30 Minuten"
+  ],
+  "speak": "<p><b>Teil 1:</b> Guten Tag, ich heiße Manoj, ich komme aus Indien und wohne in Aachen. Ich lebe mit meiner Frau in einer Wohnung. Deutsch habe ich in einem Kurs gelernt. Ich arbeite als Softwareentwickler. Ich spreche Telugu, Englisch und ein bisschen Deutsch. Und du?</p><p><b>Teil 2:</b> Ich habe Text A gelesen. Frau Beck geht gern zum Stadtfest, weil sie dort viele Bekannte trifft. Ich mag Feste auch, aber manchmal sind sie zu laut. Wie siehst du das?</p><p><b>Teil 3:</b> Ich schlage vor, dass wir Kuchen und Getränke verkaufen, weil das einfach ist. Für das Material brauchen wir einen Pavillon und zwei Tische. Ich spreche mit dem Verein, und du fragst die Helfer.</p>"
+ },
+ "hoertexte": [
+  {
+   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "texts": [
+    [
+     "Sprecher 1",
+     "<p>Ich bin eher der ruhige Typ. Ich feiere meinen Geburtstag nur mit meinem Partner und ein paar engen Freunden. Ein gutes Essen in einem Restaurant reicht mir. Große Partys sind mir zu laut. Natürlich verstehe ich, dass andere das anders sehen. Für mich ist es wichtig, dass ich mich wohlfühle. Mein Partner kocht dann etwas Besonderes, und wir sitzen den ganzen Abend bei Kerzenlicht.</p>"
+    ],
+    [
+     "Sprecher 2",
+     "<p>Ich feiere gern draußen. Im Sommer lade ich Freunde zum Grillen in den Garten ein. Jeder bringt etwas mit, und wir sitzen bis spät in die Nacht zusammen. Bei Regen gibt es leider ein Problem, weil meine Wohnung zu klein ist. Letztes Jahr haben wir deshalb ein Zelt gemietet, das war eine tolle Lösung. Mein Nachbar bringt oft seine Gitarre mit. Dann singen alle zusammen.</p>"
+    ],
+    [
+     "Sprecher 3",
+     "<p>Ich arbeite im Büro und sitze deshalb den ganzen Tag. Nach der Arbeit brauche ich Bewegung. Am liebsten fahre ich mit dem Rad durch den Park, auch wenn es regnet. Zu Hause koche ich dann etwas Einfaches und sehe eine Serie. Am Wochenende besuche ich oft meine Eltern, die ein paar Kilometer außerhalb der Stadt wohnen. Meine Mutter kocht dann immer meine Lieblingssuppe.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Ich bin Krankenschwester und arbeite oft nachts. Das ist anstrengend, aber ich mag meine Arbeit. Tagsüber schlafe ich lange, und danach gehe ich einkaufen. Am Abend spreche ich mit meinen Freundinnen oft über Video, weil ich sie wegen der Arbeitszeiten selten sehe. Mein freier Tag ist der Donnerstag. Dann gehe ich ins Kino oder besuche das Museum.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Ich liebe Musik und spiele seit zehn Jahren Gitarre. Jeden Mittwoch gehe ich zur Probe meiner Band. Wir spielen vor allem Rock und treten manchmal in kleinen Kneipen auf. Mein Beruf hat nichts mit Musik zu tun, ich bin Elektriker. Aber das Spielen ist für mich ein wichtiger Ausgleich. Mein Traum ist, einmal bei einem Stadtfest aufzutreten.</p>"
+    ]
+   ]
+  },
+  {
+   "title": "Hören Teil 2 · Das Stadtfest Neuberg. Sabine Krüger, Organisatorin",
+   "html": "<div class=\"text\"><p>Frau Krüger, wie fängt die Organisation des Festes an?</p><p>Schon im Januar. Wir treffen uns mit der Stadt, den Vereinen und den Sicherheitsdiensten und planen den Ablauf. Im Frühling beginnen wir mit der Werbung, und im Sommer wird alles aufgebaut.</p><p>Wie viele Menschen arbeiten mit?</p><p>Insgesamt etwa 150 Freiwillige und ein kleines Team von fünf Leuten, die das ganze Jahr arbeiten. Außerdem helfen Mitarbeiter der Stadt, der Polizei und der Feuerwehr, damit alles sicher abläuft.</p><p>Wie wählen Sie die Bands aus?</p><p>Wir suchen vor allem regionale Gruppen, weil sie mehr Publikum anziehen und weniger kosten. Ein bis zwei große Namen holen wir jedes Jahr dazu. Jeder, der auftreten will, kann ein Video einschicken.</p><p>Was gefällt den Besuchern am besten?</p><p>Das Feuerwerk am Samstagabend, aber auch die vielen Essensstände. Hier gibt es Spezialitäten aus aller Welt, weil auch viele Zuwanderer Stände betreiben. Kinder lieben das Karussell und die Hüpfburg.</p><p>Wie sieht es mit der Sicherheit aus?</p><p>Wir haben ein ausführliches Konzept mit Sanitätern, Feuerwehr und Security. Die Besucher dürfen keine Flaschen aus Glas mitbringen, und es gibt Fluchtwege. Ein Erste-Hilfe-Zelt steht in der Mitte des Marktplatzes.</p><p>Was ist mit dem Müll?</p><p>Auch hier gibt es ein Konzept. Es gibt Mehrwegbecher mit Pfand, und die Vereine bekommen Müllsäcke. Nach dem Fest sind etwa 40 Helfer im Einsatz und machen die Straßen sauber.</p><p>Wie kommen die Besucher zum Fest?</p><p>Viele kommen zu Fuß oder mit dem Rad. Die Innenstadt ist für Autos gesperrt, aber es gibt Parkplätze am Stadtrand und Sonderbusse. Mit dem Busticket kann man an diesen Tagen kostenlos fahren.</p><p>Wer kann einen Stand anmelden?</p><p>Vereine, Schulen und kleine Betriebe. Die Gebühr beträgt fünfzig Euro für Vereine und hundert Euro für Firmen. Die Anmeldung läuft bis Ende April über die Internetseite der Stadt.</p><p>Gibt es Kritik am Fest?</p><p>Ja. Manche Anwohner finden es zu laut. Deshalb enden die Konzerte um Mitternacht. Wir laden die Nachbarn jedes Jahr vor dem Fest ein und hören uns ihre Wünsche an.</p><p>Was war das schönste Erlebnis?</p><p>Vor drei Jahren hat ein kleiner Junge auf der Bühne zum ersten Mal Gitarre gespielt, und das ganze Publikum hat mitgeklatscht. Das war ein toller Moment, den ich nie vergessen werde.</p><p>Was wünschen Sie sich für die Zukunft?</p><p>Dass das Fest weiter wächst, aber nicht zu groß wird. Es soll ein Fest für Familien und Nachbarn bleiben. Und ich würde mir mehr junge Freiwillige wünschen.</p><p>Vielen Dank, Frau Krüger.</p><p>Gern geschehen. Wir sehen uns im Juli!</p></div>"
+  },
+  {
+   "title": "Hören Teil 3",
+   "texts": [
+    [
+     "Ansage 1",
+     "<p>Die Stadt Neuberg startet im Frühling eine Aktion „Sauberer Stadtpark“. Freiwillige sammeln am Samstag von zehn bis zwölf Uhr Müll im Park. Handschuhe und Müllsäcke werden gestellt, es gibt anschließend Kaffee und Kuchen. Eine Anmeldung ist bis Donnerstag unter der Telefonnummer der Stadt möglich. Jeder ist willkommen, auch Kinder in Begleitung von Erwachsenen. Bitte tragen Sie feste Schuhe und wetterfeste Kleidung. Bei starkem Regen wird die Aktion verschoben.</p>"
+    ],
+    [
+     "Ansage 2",
+     "<p>Zu gewinnen gibt es heute ein Fahrrad im Wert von dreihundert Euro. Die Frage: Wie nennt man Müll, der wiederverwertet wird? Antworten Sie bis Freitag per E-Mail. Der Gewinner wird am Montag ausgelost und benachrichtigt. Mitarbeiter der Stadt sind von der Teilnahme ausgeschlossen. Das Fahrrad wird vom Gewinner im Rathaus abgeholt. Wir wünschen allen Teilnehmern viel Glück.</p>"
+    ],
+    [
+     "Ansage 3",
+     "<p>Das Wetter morgen: Es bleibt trocken und windig. Der Wind kommt aus Westen mit Geschwindigkeiten bis zu fünfzig Kilometern pro Stunde. Für Radfahrer ist Vorsicht geboten. Am Mittwoch lässt der Wind nach, und die Sonne scheint. Am Dienstag ist es noch bewölkt, aber ohne Regen. Autofahrer sollten auf Seitenwind achten. Die Temperaturen liegen bei etwa zwölf Grad.</p>"
+    ],
+    [
+     "Ansage 4",
+     "<p>Hallo Frau Schulz, hier ist Herr Lang aus dem dritten Stock. Ich wollte Sie nur informieren, dass ich am Samstag eine kleine Feier habe, und zwar ab neunzehn Uhr. Es kann etwas lauter werden, aber um dreiundzwanzig Uhr ist Schluss. Wenn es Probleme gibt, klingeln Sie einfach. Ich habe außerdem eine Flasche Wein für Sie als Entschuldigung vor die Tür gestellt. Natürlich sind Sie auch herzlich eingeladen, wenn Sie Lust haben. Ich hoffe, dass wir Sie nicht stören, und danke Ihnen für Ihr Verständnis.</p>"
+    ],
+    [
+     "Ansage 5",
+     "<p>Liebe Hausbewohner, hier spricht der Hausmeister Herr Brandt. Am Dienstag wird zwischen acht und zwölf Uhr das Wasser abgestellt, weil im Keller ein Rohr repariert wird. Bitte füllen Sie vorher Wasser in Behälter. Die Waschküche ist an diesem Tag geschlossen. Falls Sie Fragen haben, bin ich unter der Nummer 0176 45 erreichbar. Der Hausmeister ist in dieser Zeit im Keller erreichbar. Wir danken für Ihr Verständnis und bitten um Entschuldigung für die Unannehmlichkeiten.</p>"
+    ]
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil eins. Sie hören jetzt fünf Personen, die ihre Meinung zu einem Thema sagen. Sie hören jeden Text einmal. Lesen Sie zuerst die Aufgaben einundvierzig bis fünfundvierzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer einundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich bin eher der ruhige Typ. Ich feiere meinen Geburtstag nur mit meinem Partner und ein paar engen Freunden. Ein gutes Essen in einem Restaurant reicht mir. Große Partys sind mir zu laut. Natürlich verstehe ich, dass andere das anders sehen. Für mich ist es wichtig, dass ich mich wohlfühle. Mein Partner kocht dann etwas Besonderes, und wir sitzen den ganzen Abend bei Kerzenlicht.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer zweiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Ich feiere gern draußen. Im Sommer lade ich Freunde zum Grillen in den Garten ein. Jeder bringt etwas mit, und wir sitzen bis spät in die Nacht zusammen. Bei Regen gibt es leider ein Problem, weil meine Wohnung zu klein ist. Letztes Jahr haben wir deshalb ein Zelt gemietet, das war eine tolle Lösung. Mein Nachbar bringt oft seine Gitarre mit. Dann singen alle zusammen.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer dreiundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ich arbeite im Büro und sitze deshalb den ganzen Tag. Nach der Arbeit brauche ich Bewegung. Am liebsten fahre ich mit dem Rad durch den Park, auch wenn es regnet. Zu Hause koche ich dann etwas Einfaches und sehe eine Serie. Am Wochenende besuche ich oft meine Eltern, die ein paar Kilometer außerhalb der Stadt wohnen. Meine Mutter kocht dann immer meine Lieblingssuppe.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer vierundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Ich bin Krankenschwester und arbeite oft nachts. Das ist anstrengend, aber ich mag meine Arbeit. Tagsüber schlafe ich lange, und danach gehe ich einkaufen. Am Abend spreche ich mit meinen Freundinnen oft über Video, weil ich sie wegen der Arbeitszeiten selten sehe. Mein freier Tag ist der Donnerstag. Dann gehe ich ins Kino oder besuche das Museum.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer fünfundvierzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ich liebe Musik und spiele seit zehn Jahren Gitarre. Jeden Mittwoch gehe ich zur Probe meiner Band. Wir spielen vor allem Rock und treten manchmal in kleinen Kneipen auf. Mein Beruf hat nichts mit Musik zu tun, ich bin Elektriker. Aber das Spielen ist für mich ein wichtiger Ausgleich. Mein Traum ist, einmal bei einem Stadtfest aufzutreten.",
+   "p": 16,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil zwei. Sie hören jetzt ein Interview. Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben sechsundvierzig bis fünfundfünfzig. Dafür haben Sie eine Minute.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 60,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Krüger, wie fängt die Organisation des Festes an?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Schon im Januar. Wir treffen uns mit der Stadt, den Vereinen und den Sicherheitsdiensten und planen den Ablauf. Im Frühling beginnen wir mit der Werbung, und im Sommer wird alles aufgebaut.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viele Menschen arbeiten mit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Insgesamt etwa 150 Freiwillige und ein kleines Team von fünf Leuten, die das ganze Jahr arbeiten. Außerdem helfen Mitarbeiter der Stadt, der Polizei und der Feuerwehr, damit alles sicher abläuft.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie wählen Sie die Bands aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir suchen vor allem regionale Gruppen, weil sie mehr Publikum anziehen und weniger kosten. Ein bis zwei große Namen holen wir jedes Jahr dazu. Jeder, der auftreten will, kann ein Video einschicken.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was gefällt den Besuchern am besten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das Feuerwerk am Samstagabend, aber auch die vielen Essensstände. Hier gibt es Spezialitäten aus aller Welt, weil auch viele Zuwanderer Stände betreiben. Kinder lieben das Karussell und die Hüpfburg.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie sieht es mit der Sicherheit aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir haben ein ausführliches Konzept mit Sanitätern, Feuerwehr und Security. Die Besucher dürfen keine Flaschen aus Glas mitbringen, und es gibt Fluchtwege. Ein Erste-Hilfe-Zelt steht in der Mitte des Marktplatzes.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist mit dem Müll?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Auch hier gibt es ein Konzept. Es gibt Mehrwegbecher mit Pfand, und die Vereine bekommen Müllsäcke. Nach dem Fest sind etwa 40 Helfer im Einsatz und machen die Straßen sauber.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie kommen die Besucher zum Fest?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Viele kommen zu Fuß oder mit dem Rad. Die Innenstadt ist für Autos gesperrt, aber es gibt Parkplätze am Stadtrand und Sonderbusse. Mit dem Busticket kann man an diesen Tagen kostenlos fahren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wer kann einen Stand anmelden?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vereine, Schulen und kleine Betriebe. Die Gebühr beträgt fünfzig Euro für Vereine und hundert Euro für Firmen. Die Anmeldung läuft bis Ende April über die Internetseite der Stadt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es Kritik am Fest?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja. Manche Anwohner finden es zu laut. Deshalb enden die Konzerte um Mitternacht. Wir laden die Nachbarn jedes Jahr vor dem Fest ein und hören uns ihre Wünsche an.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was war das schönste Erlebnis?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vor drei Jahren hat ein kleiner Junge auf der Bühne zum ersten Mal Gitarre gespielt, und das ganze Publikum hat mitgeklatscht. Das war ein toller Moment, den ich nie vergessen werde.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wünschen Sie sich für die Zukunft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dass das Fest weiter wächst, aber nicht zu groß wird. Es soll ein Fest für Familien und Nachbarn bleiben. Und ich würde mir mehr junge Freiwillige wünschen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Krüger.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen. Wir sehen uns im Juli!",
+   "p": 30,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Frau Krüger, wie fängt die Organisation des Festes an?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Schon im Januar. Wir treffen uns mit der Stadt, den Vereinen und den Sicherheitsdiensten und planen den Ablauf. Im Frühling beginnen wir mit der Werbung, und im Sommer wird alles aufgebaut.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie viele Menschen arbeiten mit?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Insgesamt etwa 150 Freiwillige und ein kleines Team von fünf Leuten, die das ganze Jahr arbeiten. Außerdem helfen Mitarbeiter der Stadt, der Polizei und der Feuerwehr, damit alles sicher abläuft.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie wählen Sie die Bands aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir suchen vor allem regionale Gruppen, weil sie mehr Publikum anziehen und weniger kosten. Ein bis zwei große Namen holen wir jedes Jahr dazu. Jeder, der auftreten will, kann ein Video einschicken.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was gefällt den Besuchern am besten?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Das Feuerwerk am Samstagabend, aber auch die vielen Essensstände. Hier gibt es Spezialitäten aus aller Welt, weil auch viele Zuwanderer Stände betreiben. Kinder lieben das Karussell und die Hüpfburg.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie sieht es mit der Sicherheit aus?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Wir haben ein ausführliches Konzept mit Sanitätern, Feuerwehr und Security. Die Besucher dürfen keine Flaschen aus Glas mitbringen, und es gibt Fluchtwege. Ein Erste-Hilfe-Zelt steht in der Mitte des Marktplatzes.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was ist mit dem Müll?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Auch hier gibt es ein Konzept. Es gibt Mehrwegbecher mit Pfand, und die Vereine bekommen Müllsäcke. Nach dem Fest sind etwa 40 Helfer im Einsatz und machen die Straßen sauber.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wie kommen die Besucher zum Fest?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Viele kommen zu Fuß oder mit dem Rad. Die Innenstadt ist für Autos gesperrt, aber es gibt Parkplätze am Stadtrand und Sonderbusse. Mit dem Busticket kann man an diesen Tagen kostenlos fahren.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Wer kann einen Stand anmelden?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vereine, Schulen und kleine Betriebe. Die Gebühr beträgt fünfzig Euro für Vereine und hundert Euro für Firmen. Die Anmeldung läuft bis Ende April über die Internetseite der Stadt.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Gibt es Kritik am Fest?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Ja. Manche Anwohner finden es zu laut. Deshalb enden die Konzerte um Mitternacht. Wir laden die Nachbarn jedes Jahr vor dem Fest ein und hören uns ihre Wünsche an.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was war das schönste Erlebnis?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Vor drei Jahren hat ein kleiner Junge auf der Bühne zum ersten Mal Gitarre gespielt, und das ganze Publikum hat mitgeklatscht. Das war ein toller Moment, den ich nie vergessen werde.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Was wünschen Sie sich für die Zukunft?",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Dass das Fest weiter wächst, aber nicht zu groß wird. Es soll ein Fest für Familien und Nachbarn bleiben. Und ich würde mir mehr junge Freiwillige wünschen.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Vielen Dank, Frau Krüger.",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Gern geschehen. Wir sehen uns im Juli!",
+   "p": 0.6,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das ist das Ende des Teils.",
+   "p": 45,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Teil drei. Sie hören jetzt fünf kurze Ansagen. Sie hören jeden Text zweimal. Lesen Sie zuerst die Aufgaben sechsundfünfzig bis sechzig. Dafür haben Sie dreißig Sekunden.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 30,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechsundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die Stadt Neuberg startet im Frühling eine Aktion „Sauberer Stadtpark“. Freiwillige sammeln am Samstag von zehn bis zwölf Uhr Müll im Park. Handschuhe und Müllsäcke werden gestellt, es gibt anschließend Kaffee und Kuchen. Eine Anmeldung ist bis Donnerstag unter der Telefonnummer der Stadt möglich. Jeder ist willkommen, auch Kinder in Begleitung von Erwachsenen. Bitte tragen Sie feste Schuhe und wetterfeste Kleidung. Bei starkem Regen wird die Aktion verschoben.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Die Stadt Neuberg startet im Frühling eine Aktion „Sauberer Stadtpark“. Freiwillige sammeln am Samstag von zehn bis zwölf Uhr Müll im Park. Handschuhe und Müllsäcke werden gestellt, es gibt anschließend Kaffee und Kuchen. Eine Anmeldung ist bis Donnerstag unter der Telefonnummer der Stadt möglich. Jeder ist willkommen, auch Kinder in Begleitung von Erwachsenen. Bitte tragen Sie feste Schuhe und wetterfeste Kleidung. Bei starkem Regen wird die Aktion verschoben.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer siebenundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Zu gewinnen gibt es heute ein Fahrrad im Wert von dreihundert Euro. Die Frage: Wie nennt man Müll, der wiederverwertet wird? Antworten Sie bis Freitag per E-Mail. Der Gewinner wird am Montag ausgelost und benachrichtigt. Mitarbeiter der Stadt sind von der Teilnahme ausgeschlossen. Das Fahrrad wird vom Gewinner im Rathaus abgeholt. Wir wünschen allen Teilnehmern viel Glück.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-ConradNeural",
+   "t": "Zu gewinnen gibt es heute ein Fahrrad im Wert von dreihundert Euro. Die Frage: Wie nennt man Müll, der wiederverwertet wird? Antworten Sie bis Freitag per E-Mail. Der Gewinner wird am Montag ausgelost und benachrichtigt. Mitarbeiter der Stadt sind von der Teilnahme ausgeschlossen. Das Fahrrad wird vom Gewinner im Rathaus abgeholt. Wir wünschen allen Teilnehmern viel Glück.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer achtundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das Wetter morgen: Es bleibt trocken und windig. Der Wind kommt aus Westen mit Geschwindigkeiten bis zu fünfzig Kilometern pro Stunde. Für Radfahrer ist Vorsicht geboten. Am Mittwoch lässt der Wind nach, und die Sonne scheint. Am Dienstag ist es noch bewölkt, aber ohne Regen. Autofahrer sollten auf Seitenwind achten. Die Temperaturen liegen bei etwa zwölf Grad.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Das Wetter morgen: Es bleibt trocken und windig. Der Wind kommt aus Westen mit Geschwindigkeiten bis zu fünfzig Kilometern pro Stunde. Für Radfahrer ist Vorsicht geboten. Am Mittwoch lässt der Wind nach, und die Sonne scheint. Am Dienstag ist es noch bewölkt, aber ohne Regen. Autofahrer sollten auf Seitenwind achten. Die Temperaturen liegen bei etwa zwölf Grad.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer neunundfünfzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Hallo Frau Schulz, hier ist Herr Lang aus dem dritten Stock. Ich wollte Sie nur informieren, dass ich am Samstag eine kleine Feier habe, und zwar ab neunzehn Uhr. Es kann etwas lauter werden, aber um dreiundzwanzig Uhr ist Schluss. Wenn es Probleme gibt, klingeln Sie einfach. Ich habe außerdem eine Flasche Wein für Sie als Entschuldigung vor die Tür gestellt. Natürlich sind Sie auch herzlich eingeladen, wenn Sie Lust haben. Ich hoffe, dass wir Sie nicht stören, und danke Ihnen für Ihr Verständnis.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KillianNeural",
+   "t": "Hallo Frau Schulz, hier ist Herr Lang aus dem dritten Stock. Ich wollte Sie nur informieren, dass ich am Samstag eine kleine Feier habe, und zwar ab neunzehn Uhr. Es kann etwas lauter werden, aber um dreiundzwanzig Uhr ist Schluss. Wenn es Probleme gibt, klingeln Sie einfach. Ich habe außerdem eine Flasche Wein für Sie als Entschuldigung vor die Tür gestellt. Natürlich sind Sie auch herzlich eingeladen, wenn Sie Lust haben. Ich hoffe, dass wir Sie nicht stören, und danke Ihnen für Ihr Verständnis.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Nummer sechzig.",
+   "p": 0.5,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Liebe Hausbewohner, hier spricht der Hausmeister Herr Brandt. Am Dienstag wird zwischen acht und zwölf Uhr das Wasser abgestellt, weil im Keller ein Rohr repariert wird. Bitte füllen Sie vorher Wasser in Behälter. Die Waschküche ist an diesem Tag geschlossen. Falls Sie Fragen haben, bin ich unter der Nummer 0176 45 erreichbar. Der Hausmeister ist in dieser Zeit im Keller erreichbar. Wir danken für Ihr Verständnis und bitten um Entschuldigung für die Unannehmlichkeiten.",
+   "p": 5,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Sie hören den Text noch einmal.",
+   "p": 1,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-KatjaNeural",
+   "t": "Liebe Hausbewohner, hier spricht der Hausmeister Herr Brandt. Am Dienstag wird zwischen acht und zwölf Uhr das Wasser abgestellt, weil im Keller ein Rohr repariert wird. Bitte füllen Sie vorher Wasser in Behälter. Die Waschküche ist an diesem Tag geschlossen. Falls Sie Fragen haben, bin ich unter der Nummer 0176 45 erreichbar. Der Hausmeister ist in dieser Zeit im Keller erreichbar. Wir danken für Ihr Verständnis und bitten um Entschuldigung für die Unannehmlichkeiten.",
+   "p": 15,
+   "r": "-8%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "",
+   "p": 399,
+   "r": "+0%"
+  },
+  {
+   "v": "de-DE-AmalaNeural",
+   "t": "Ende des Hörverstehens.",
+   "p": 0.5,
+   "r": "+0%"
+  }
+ ]
+}
