@@ -381,40 +381,40 @@
  "hoeren": [
   {
    "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
-   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie kaufen Sie ein?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
    "left": null,
    "items": [
     {
      "id": "h1",
-     "q": "Diese Person bereitet Essen im Voraus zu.",
+     "q": "Diese Person bestellt vieles online, probiert aber Kleidung lieber im Geschäft aus.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
      "id": "h2",
-     "q": "Diese Person isst manchmal in der Schule.",
+     "q": "Diese Person bestellt alles per Katalog.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h3",
-     "q": "Diese Person isst manchmal in der Schule.",
+     "q": "Diese Person kauft nur Markenprodukte.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h4",
-     "q": "Diese Person erledigt Behördengänge lieber im Internet.",
+     "q": "Diese Person kauft Kleidung gern gebraucht.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
      "id": "h5",
-     "q": "Diese Person findet die Mitarbeiter unfreundlich.",
+     "q": "Diese Person kauft spontan ein.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
@@ -586,27 +586,27 @@
  },
  "hoertexte": [
   {
-   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "title": "Hören Teil 1 · Wie kaufen Sie ein?",
    "texts": [
     [
      "Sprecher 1",
-     "<p>Ich koche jeden Abend frisch, auch wenn ich müde bin. Fertiggerichte schmecken mir nicht, und ich weiß gern, was in meinem Essen ist. Am Wochenende koche ich oft für die ganze Woche vor und friere Portionen ein. Das spart Zeit und Geld, und ich esse gesünder. Dadurch bleibt mir unter der Woche mehr Zeit für meine Familie.</p>"
+     "<p>Ich kaufe fast alles im Internet, vom Buch bis zum Fernseher. Man spart Zeit, kann Preise vergleichen und alles liefern lassen. Nur bei Kleidung bin ich vorsichtig, weil ich sie anprobieren möchte. Letzte Woche habe ich zum Beispiel Schuhe bestellt und zurückgeschickt, weil sie nicht passten. Das war einfach und kostenlos. Im Laden fühle ich mich oft gestresst.</p>"
     ],
     [
      "Sprecher 2",
-     "<p>Bei uns ist das Frühstück die wichtigste Mahlzeit. Wir setzen uns alle zusammen, meine Frau, die Kinder und ich. Abends sind wir selten komplett, weil ich oft lange arbeite. Das gemeinsame Frühstück ist die einzige Zeit, in der wir ohne Handy miteinander sprechen. Samstags gibt es bei uns dazu frische Brötchen vom Bäcker an der Ecke.</p>"
+     "<p>Ich gehe am liebsten auf den Wochenmarkt. Das Obst und Gemüse ist frisch, und ich kenne die Bauern. Im Supermarkt bin ich nur für Sachen, die man auf dem Markt nicht bekommt, zum Beispiel Putzmittel. Außerdem unterhalte ich mich gern mit den Verkäufern, das gehört für mich zum Einkaufen dazu. Meine Kinder kommen oft mit und dürfen ein Stück Obst probieren.</p>"
     ],
     [
      "Sprecher 3",
-     "<p>Ich esse oft auswärts, meistens in der Kantine oder beim Imbiss. Kochen macht mir keinen Spaß, und für eine Person lohnt es sich kaum. Ich weiß, dass das nicht besonders gesund ist, deshalb nehme ich mir vor, öfter Salat zu essen. Aber meistens bleibt es beim Vorsatz. Am Wochenende bestelle ich auch gern etwas, das spart den Abwasch.</p>"
+     "<p>Ich vergleiche immer die Preise und kaufe dort, wo es am billigsten ist, oft im Discounter. Marken sind mir nicht wichtig. Bei Elektrogeräten dagegen lege ich Wert auf eine gute Beratung im Fachgeschäft. Dafür schaue ich jeden Monat in die Prospekte und plane meine Einkäufe genau. So spare ich im Jahr viel Geld. Meine Freundin lacht darüber, aber es lohnt sich.</p>"
     ],
     [
      "Sprecher 4",
-     "<p>Am Anfang hatte ich Angst vor den Ämtern, weil die Formulare so kompliziert sind. Aber inzwischen finde ich vieles online einfacher, zum Beispiel die Ummeldung. Ich muss nicht mehr stundenlang warten. Wenn ich etwas nicht verstehe, rufe ich einfach die Hotline an, und die Mitarbeiter erklären es mir geduldig. Die Online-Formulare sind außerdem rund um die Uhr erreichbar, auch am Wochenende.</p>"
+     "<p>Ich kaufe meine Kleidung am liebsten gebraucht. In Second-Hand-Läden findet man oft besondere Stücke, und sie kosten nur die Hälfte. Außerdem finde ich es besser für die Umwelt. Neue Schuhe kaufe ich allerdings immer im Geschäft, weil ich sie vorher anprobieren möchte.</p>"
     ],
     [
      "Sprecher 5",
-     "<p>Ich finde die Mitarbeiter meistens freundlich, aber die Öffnungszeiten sind ein Problem. Ich arbeite von acht bis siebzehn Uhr, und die Ämter schließen oft schon um fünfzehn Uhr. Deshalb muss ich mir jedes Mal Urlaub nehmen. Ich wünsche mir, dass es auch am Abend Termine gibt. Meine Kollegen haben dasselbe Problem, und wir reden oft darüber.</p>"
+     "<p>Ich gehe nie ohne Einkaufszettel in den Supermarkt. Sonst kaufe ich zu viel und werfe später Lebensmittel weg. Am Wochenende plane ich die Mahlzeiten für die ganze Woche. So spare ich Zeit und Geld. Mein Mann sagt, dass ich zu streng bin, aber es funktioniert wirklich gut.</p>"
     ]
    ]
   },
@@ -661,7 +661,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich koche jeden Abend frisch, auch wenn ich müde bin. Fertiggerichte schmecken mir nicht, und ich weiß gern, was in meinem Essen ist. Am Wochenende koche ich oft für die ganze Woche vor und friere Portionen ein. Das spart Zeit und Geld, und ich esse gesünder. Dadurch bleibt mir unter der Woche mehr Zeit für meine Familie.",
+   "t": "Ich kaufe fast alles im Internet, vom Buch bis zum Fernseher. Man spart Zeit, kann Preise vergleichen und alles liefern lassen. Nur bei Kleidung bin ich vorsichtig, weil ich sie anprobieren möchte. Letzte Woche habe ich zum Beispiel Schuhe bestellt und zurückgeschickt, weil sie nicht passten. Das war einfach und kostenlos. Im Laden fühle ich mich oft gestresst.",
    "p": 16,
    "r": "-8%"
   },
@@ -673,7 +673,7 @@
   },
   {
    "v": "de-DE-ConradNeural",
-   "t": "Bei uns ist das Frühstück die wichtigste Mahlzeit. Wir setzen uns alle zusammen, meine Frau, die Kinder und ich. Abends sind wir selten komplett, weil ich oft lange arbeite. Das gemeinsame Frühstück ist die einzige Zeit, in der wir ohne Handy miteinander sprechen. Samstags gibt es bei uns dazu frische Brötchen vom Bäcker an der Ecke.",
+   "t": "Ich gehe am liebsten auf den Wochenmarkt. Das Obst und Gemüse ist frisch, und ich kenne die Bauern. Im Supermarkt bin ich nur für Sachen, die man auf dem Markt nicht bekommt, zum Beispiel Putzmittel. Außerdem unterhalte ich mich gern mit den Verkäufern, das gehört für mich zum Einkaufen dazu. Meine Kinder kommen oft mit und dürfen ein Stück Obst probieren.",
    "p": 16,
    "r": "-8%"
   },
@@ -685,7 +685,7 @@
   },
   {
    "v": "de-DE-KatjaNeural",
-   "t": "Ich esse oft auswärts, meistens in der Kantine oder beim Imbiss. Kochen macht mir keinen Spaß, und für eine Person lohnt es sich kaum. Ich weiß, dass das nicht besonders gesund ist, deshalb nehme ich mir vor, öfter Salat zu essen. Aber meistens bleibt es beim Vorsatz. Am Wochenende bestelle ich auch gern etwas, das spart den Abwasch.",
+   "t": "Ich vergleiche immer die Preise und kaufe dort, wo es am billigsten ist, oft im Discounter. Marken sind mir nicht wichtig. Bei Elektrogeräten dagegen lege ich Wert auf eine gute Beratung im Fachgeschäft. Dafür schaue ich jeden Monat in die Prospekte und plane meine Einkäufe genau. So spare ich im Jahr viel Geld. Meine Freundin lacht darüber, aber es lohnt sich.",
    "p": 16,
    "r": "-8%"
   },
@@ -697,7 +697,7 @@
   },
   {
    "v": "de-DE-KillianNeural",
-   "t": "Am Anfang hatte ich Angst vor den Ämtern, weil die Formulare so kompliziert sind. Aber inzwischen finde ich vieles online einfacher, zum Beispiel die Ummeldung. Ich muss nicht mehr stundenlang warten. Wenn ich etwas nicht verstehe, rufe ich einfach die Hotline an, und die Mitarbeiter erklären es mir geduldig. Die Online-Formulare sind außerdem rund um die Uhr erreichbar, auch am Wochenende.",
+   "t": "Ich kaufe meine Kleidung am liebsten gebraucht. In Second-Hand-Läden findet man oft besondere Stücke, und sie kosten nur die Hälfte. Außerdem finde ich es besser für die Umwelt. Neue Schuhe kaufe ich allerdings immer im Geschäft, weil ich sie vorher anprobieren möchte.",
    "p": 16,
    "r": "-8%"
   },
@@ -709,7 +709,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich finde die Mitarbeiter meistens freundlich, aber die Öffnungszeiten sind ein Problem. Ich arbeite von acht bis siebzehn Uhr, und die Ämter schließen oft schon um fünfzehn Uhr. Deshalb muss ich mir jedes Mal Urlaub nehmen. Ich wünsche mir, dass es auch am Abend Termine gibt. Meine Kollegen haben dasselbe Problem, und wir reden oft darüber.",
+   "t": "Ich gehe nie ohne Einkaufszettel in den Supermarkt. Sonst kaufe ich zu viel und werfe später Lebensmittel weg. Am Wochenende plane ich die Mahlzeiten für die ganze Woche. So spare ich Zeit und Geld. Mein Mann sagt, dass ich zu streng bin, aber es funktioniert wirklich gut.",
    "p": 16,
    "r": "-8%"
   },

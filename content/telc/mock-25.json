@@ -381,40 +381,40 @@
  "hoeren": [
   {
    "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
-   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie kaufen Sie im Internet ein?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
    "left": null,
    "items": [
     {
      "id": "h1",
-     "q": "Diese Person bestellt alles per Katalog.",
+     "q": "Diese Person repariert alles selbst.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h2",
-     "q": "Diese Person schätzt frische Lebensmittel vom Markt.",
+     "q": "Diese Person kauft lieber im Laden als im Internet.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
      "id": "h3",
-     "q": "Diese Person bestellt alles per Katalog.",
+     "q": "Diese Person bestellt nie etwas im Internet.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h4",
-     "q": "Diese Person fliegt am liebsten.",
+     "q": "Diese Person geht jeden Tag im Supermarkt einkaufen.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h5",
-     "q": "Diese Person muss wegen schlechter Busverbindung das Auto nutzen.",
+     "q": "Diese Person hatte Probleme bei einer Rücksendung.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
@@ -586,27 +586,27 @@
  },
  "hoertexte": [
   {
-   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "title": "Hören Teil 1 · Wie kaufen Sie im Internet ein?",
    "texts": [
     [
      "Sprecher 1",
-     "<p>Ich kaufe fast alles im Internet, vom Buch bis zum Fernseher. Man spart Zeit, kann Preise vergleichen und alles liefern lassen. Nur bei Kleidung bin ich vorsichtig, weil ich sie anprobieren möchte. Letzte Woche habe ich zum Beispiel Schuhe bestellt und zurückgeschickt, weil sie nicht passten. Das war einfach und kostenlos. Im Laden fühle ich mich oft gestresst.</p>"
+     "<p>Ich bestelle fast alles im Internet, weil ich unter der Woche keine Zeit zum Einkaufen habe. Wenn ich nicht zu Hause bin, lasse ich die Pakete zum Paketshop schicken. Das ist praktisch, aber manchmal sind die Wartezeiten dort lang. Vor Kurzem war ich eine Stunde in der Schlange, nur um ein Paket abzuholen. Deshalb überlege ich, eine Packstation zu nutzen. Dort kann man rund um die Uhr hin.</p>"
     ],
     [
      "Sprecher 2",
-     "<p>Ich gehe am liebsten auf den Wochenmarkt. Das Obst und Gemüse ist frisch, und ich kenne die Bauern. Im Supermarkt bin ich nur für Sachen, die man auf dem Markt nicht bekommt, zum Beispiel Putzmittel. Außerdem unterhalte ich mich gern mit den Verkäufern, das gehört für mich zum Einkaufen dazu. Meine Kinder kommen oft mit und dürfen ein Stück Obst probieren.</p>"
+     "<p>Ich gehe lieber persönlich in die Geschäfte. Ich möchte die Ware sehen und anfassen, und ich unterhalte mich gern mit den Verkäufern. Ins Internet gehe ich nur, wenn es etwas nicht im Laden gibt. Außerdem finde ich es schön, wenn man die Leute kennt. Mein Friseur und mein Schuhmacher kennen mich seit Jahren. Das fehlt im Internet.</p>"
     ],
     [
      "Sprecher 3",
-     "<p>Ich vergleiche immer die Preise und kaufe dort, wo es am billigsten ist, oft im Discounter. Marken sind mir nicht wichtig. Bei Elektrogeräten dagegen lege ich Wert auf eine gute Beratung im Fachgeschäft. Dafür schaue ich jeden Monat in die Prospekte und plane meine Einkäufe genau. So spare ich im Jahr viel Geld. Meine Freundin lacht darüber, aber es lohnt sich.</p>"
+     "<p>Ich habe zwei Kinder und wenig Zeit. Deshalb lasse ich vieles machen: Eine Reinigungskraft kommt jede Woche, und die Wäsche gebe ich in die Reinigung. Das kostet zwar Geld, aber so habe ich mehr Zeit für die Familie. Am Wochenende koche ich dann gern selbst und gehe mit den Kindern in den Park. Mein Mann findet diese Lösung ebenfalls gut, denn wir streiten nicht mehr über den Haushalt.</p>"
     ],
     [
      "Sprecher 4",
-     "<p>Ich fahre fast alles mit dem Rad, auch im Winter. Es ist gesund, kostet nichts und ich komme oft schneller durch die Stadt als die Autofahrer. Nur bei starkem Regen nehme ich die U-Bahn. Außerdem habe ich so jeden Tag Bewegung, ohne ins Fitnessstudio zu müssen. Mein Rad steht im Keller, und im Winter trage ich warme Handschuhe und eine Mütze.</p>"
+     "<p>Ich bestelle sogar meine Lebensmittel online. Der Lieferdienst kommt am Samstagmorgen, und ich muss nicht schwer tragen. Das ist teurer als im Supermarkt, aber ich spare viel Zeit. Mit zwei kleinen Kindern ist das für mich ein großer Vorteil. Nur frisches Obst kaufe ich weiterhin selbst.</p>"
     ],
     [
      "Sprecher 5",
-     "<p>Ohne Auto ginge es bei mir nicht. Ich wohne auf dem Land, und der Bus fährt nur zweimal am Tag. Ich versuche aber, Fahrgemeinschaften zu bilden und das Auto nicht für kurze Strecken zu benutzen. Mein Mann arbeitet in der Stadt und nimmt jeden Morgen die Nachbarn mit. So sparen wir Benzin. Wenn der Bus öfter fahren würde, würde ich ihn sofort nehmen.</p>"
+     "<p>Ich habe schlechte Erfahrungen mit Rücksendungen gemacht. Einmal habe ich Schuhe zurückgeschickt, und das Geld kam erst nach vier Wochen. Seitdem kaufe ich nur noch bei Händlern, die ich kenne. Außerdem lese ich vor jedem Kauf die Rückgabebedingungen ganz genau durch.</p>"
     ]
    ]
   },
@@ -661,7 +661,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich kaufe fast alles im Internet, vom Buch bis zum Fernseher. Man spart Zeit, kann Preise vergleichen und alles liefern lassen. Nur bei Kleidung bin ich vorsichtig, weil ich sie anprobieren möchte. Letzte Woche habe ich zum Beispiel Schuhe bestellt und zurückgeschickt, weil sie nicht passten. Das war einfach und kostenlos. Im Laden fühle ich mich oft gestresst.",
+   "t": "Ich bestelle fast alles im Internet, weil ich unter der Woche keine Zeit zum Einkaufen habe. Wenn ich nicht zu Hause bin, lasse ich die Pakete zum Paketshop schicken. Das ist praktisch, aber manchmal sind die Wartezeiten dort lang. Vor Kurzem war ich eine Stunde in der Schlange, nur um ein Paket abzuholen. Deshalb überlege ich, eine Packstation zu nutzen. Dort kann man rund um die Uhr hin.",
    "p": 16,
    "r": "-8%"
   },
@@ -673,7 +673,7 @@
   },
   {
    "v": "de-DE-ConradNeural",
-   "t": "Ich gehe am liebsten auf den Wochenmarkt. Das Obst und Gemüse ist frisch, und ich kenne die Bauern. Im Supermarkt bin ich nur für Sachen, die man auf dem Markt nicht bekommt, zum Beispiel Putzmittel. Außerdem unterhalte ich mich gern mit den Verkäufern, das gehört für mich zum Einkaufen dazu. Meine Kinder kommen oft mit und dürfen ein Stück Obst probieren.",
+   "t": "Ich gehe lieber persönlich in die Geschäfte. Ich möchte die Ware sehen und anfassen, und ich unterhalte mich gern mit den Verkäufern. Ins Internet gehe ich nur, wenn es etwas nicht im Laden gibt. Außerdem finde ich es schön, wenn man die Leute kennt. Mein Friseur und mein Schuhmacher kennen mich seit Jahren. Das fehlt im Internet.",
    "p": 16,
    "r": "-8%"
   },
@@ -685,7 +685,7 @@
   },
   {
    "v": "de-DE-KatjaNeural",
-   "t": "Ich vergleiche immer die Preise und kaufe dort, wo es am billigsten ist, oft im Discounter. Marken sind mir nicht wichtig. Bei Elektrogeräten dagegen lege ich Wert auf eine gute Beratung im Fachgeschäft. Dafür schaue ich jeden Monat in die Prospekte und plane meine Einkäufe genau. So spare ich im Jahr viel Geld. Meine Freundin lacht darüber, aber es lohnt sich.",
+   "t": "Ich habe zwei Kinder und wenig Zeit. Deshalb lasse ich vieles machen: Eine Reinigungskraft kommt jede Woche, und die Wäsche gebe ich in die Reinigung. Das kostet zwar Geld, aber so habe ich mehr Zeit für die Familie. Am Wochenende koche ich dann gern selbst und gehe mit den Kindern in den Park. Mein Mann findet diese Lösung ebenfalls gut, denn wir streiten nicht mehr über den Haushalt.",
    "p": 16,
    "r": "-8%"
   },
@@ -697,7 +697,7 @@
   },
   {
    "v": "de-DE-KillianNeural",
-   "t": "Ich fahre fast alles mit dem Rad, auch im Winter. Es ist gesund, kostet nichts und ich komme oft schneller durch die Stadt als die Autofahrer. Nur bei starkem Regen nehme ich die U-Bahn. Außerdem habe ich so jeden Tag Bewegung, ohne ins Fitnessstudio zu müssen. Mein Rad steht im Keller, und im Winter trage ich warme Handschuhe und eine Mütze.",
+   "t": "Ich bestelle sogar meine Lebensmittel online. Der Lieferdienst kommt am Samstagmorgen, und ich muss nicht schwer tragen. Das ist teurer als im Supermarkt, aber ich spare viel Zeit. Mit zwei kleinen Kindern ist das für mich ein großer Vorteil. Nur frisches Obst kaufe ich weiterhin selbst.",
    "p": 16,
    "r": "-8%"
   },
@@ -709,7 +709,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ohne Auto ginge es bei mir nicht. Ich wohne auf dem Land, und der Bus fährt nur zweimal am Tag. Ich versuche aber, Fahrgemeinschaften zu bilden und das Auto nicht für kurze Strecken zu benutzen. Mein Mann arbeitet in der Stadt und nimmt jeden Morgen die Nachbarn mit. So sparen wir Benzin. Wenn der Bus öfter fahren würde, würde ich ihn sofort nehmen.",
+   "t": "Ich habe schlechte Erfahrungen mit Rücksendungen gemacht. Einmal habe ich Schuhe zurückgeschickt, und das Geld kam erst nach vier Wochen. Seitdem kaufe ich nur noch bei Händlern, die ich kenne. Außerdem lese ich vor jedem Kauf die Rückgabebedingungen ganz genau durch.",
    "p": 16,
    "r": "-8%"
   },

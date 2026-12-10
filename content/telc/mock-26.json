@@ -381,12 +381,12 @@
  "hoeren": [
   {
    "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
-   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie haben Sie sich in Deutschland eingelebt?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
    "left": null,
    "items": [
     {
      "id": "h1",
-     "q": "Diese Person ärgert sich über unpünktliche Züge.",
+     "q": "Diese Person sieht den Sprachkurs als wichtigste Hilfe.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
@@ -400,21 +400,21 @@
     },
     {
      "id": "h3",
-     "q": "Diese Person hat durch einen Verein schnell Anschluss gefunden.",
+     "q": "Diese Person hat Deutsch vor allem im Beruf gelernt.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
      "id": "h4",
-     "q": "Diese Person fand die Behörden besonders hilfsbereit.",
+     "q": "Diese Person hat alles allein geschafft.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h5",
-     "q": "Diese Person repariert alles selbst.",
+     "q": "Diese Person kannte niemanden im Haus.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
@@ -586,27 +586,27 @@
  },
  "hoertexte": [
   {
-   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "title": "Hören Teil 1 · Wie haben Sie sich in Deutschland eingelebt?",
    "texts": [
     [
      "Sprecher 1",
-     "<p>Ich nutze am liebsten die Bahn. Ich kann lesen oder arbeiten, und das Deutschlandticket ist ein gutes Angebot. Ärgerlich ist nur, dass die Züge oft Verspätung haben und im Berufsverkehr überfüllt sind. Mit meinem Ticket kann ich am Wochenende auch kleine Ausflüge machen. Ein Auto brauche ich nicht. Nur bei Reisen mit großem Gepäck wünsche ich mir mehr Platz.</p>"
-    ],
-    [
-     "Sprecher 2",
      "<p>Für mich war der Sprachkurs das Wichtigste. Ohne Deutsch kann man hier nichts machen: nicht arbeiten, nicht mit Behörden sprechen. Ich übe jeden Tag und versuche, mit Nachbarn zu reden, auch wenn ich Fehler mache. Zum Glück hat die Lehrerin viel Geduld mit uns. Am Wochenende sehe ich deutsche Filme mit Untertiteln, das hilft beim Hören. Mit meiner Tochter übe ich auch Vokabeln.</p>"
     ],
     [
-     "Sprecher 3",
+     "Sprecher 2",
      "<p>Bei mir war es der Sportverein. Ich habe dort sofort Freunde gefunden und gleichzeitig Deutsch gelernt. Die Leute haben mir viel geholfen, zum Beispiel bei der Wohnungssuche. Ohne den Verein wäre ich viel länger einsam gewesen. Wir trainieren zweimal in der Woche und spielen am Sonntag oft gegen andere Vereine. Danach sitzen wir zusammen, essen etwas und unterhalten uns lange.</p>"
     ],
     [
-     "Sprecher 4",
+     "Sprecher 3",
      "<p>Ich habe zuerst gearbeitet, dann Deutsch gelernt. Auf der Arbeit lernt man die Sprache schneller als im Kurs, finde ich. Meine Kollegen waren sehr geduldig. Später habe ich dann noch einen B1-Kurs besucht, um die Prüfung zu bestehen. Mein Chef hat mir sogar frei gegeben, damit ich zur Prüfung gehen konnte. Meine Kollegen laden mich oft zum Mittagessen ein. Dabei lerne ich jeden Tag neue Wörter.</p>"
     ],
     [
+     "Sprecher 4",
+     "<p>Mir hat vor allem die Beratungsstelle geholfen. Dort haben mir die Mitarbeiter alle wichtigen Formulare erklärt und mich zu den Ämtern begleitet. Ohne diese Hilfe hätte ich viele Fehler gemacht. Heute helfe ich selbst neuen Zuwanderern, weil ich weiß, wie schwer der Anfang ist.</p>"
+    ],
+    [
      "Sprecher 5",
-     "<p>Ich bestelle fast alles im Internet, weil ich unter der Woche keine Zeit zum Einkaufen habe. Wenn ich nicht zu Hause bin, lasse ich die Pakete zum Paketshop schicken. Das ist praktisch, aber manchmal sind die Wartezeiten dort lang. Vor Kurzem war ich eine Stunde in der Schlange, nur um ein Paket abzuholen. Deshalb überlege ich, eine Packstation zu nutzen. Dort kann man rund um die Uhr hin.</p>"
+     "<p>Meine Nachbarn haben mich sehr herzlich aufgenommen. Gleich am ersten Tag brachten sie Kuchen und fragten, ob ich Hilfe brauche. Zum Deutschlernen haben sie mich oft zum Kaffee eingeladen. Ich glaube, dass man eine Sprache am besten lernt, wenn man mit Menschen spricht.</p>"
     ]
    ]
   },
@@ -661,7 +661,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich nutze am liebsten die Bahn. Ich kann lesen oder arbeiten, und das Deutschlandticket ist ein gutes Angebot. Ärgerlich ist nur, dass die Züge oft Verspätung haben und im Berufsverkehr überfüllt sind. Mit meinem Ticket kann ich am Wochenende auch kleine Ausflüge machen. Ein Auto brauche ich nicht. Nur bei Reisen mit großem Gepäck wünsche ich mir mehr Platz.",
+   "t": "Für mich war der Sprachkurs das Wichtigste. Ohne Deutsch kann man hier nichts machen: nicht arbeiten, nicht mit Behörden sprechen. Ich übe jeden Tag und versuche, mit Nachbarn zu reden, auch wenn ich Fehler mache. Zum Glück hat die Lehrerin viel Geduld mit uns. Am Wochenende sehe ich deutsche Filme mit Untertiteln, das hilft beim Hören. Mit meiner Tochter übe ich auch Vokabeln.",
    "p": 16,
    "r": "-8%"
   },
@@ -673,7 +673,7 @@
   },
   {
    "v": "de-DE-ConradNeural",
-   "t": "Für mich war der Sprachkurs das Wichtigste. Ohne Deutsch kann man hier nichts machen: nicht arbeiten, nicht mit Behörden sprechen. Ich übe jeden Tag und versuche, mit Nachbarn zu reden, auch wenn ich Fehler mache. Zum Glück hat die Lehrerin viel Geduld mit uns. Am Wochenende sehe ich deutsche Filme mit Untertiteln, das hilft beim Hören. Mit meiner Tochter übe ich auch Vokabeln.",
+   "t": "Bei mir war es der Sportverein. Ich habe dort sofort Freunde gefunden und gleichzeitig Deutsch gelernt. Die Leute haben mir viel geholfen, zum Beispiel bei der Wohnungssuche. Ohne den Verein wäre ich viel länger einsam gewesen. Wir trainieren zweimal in der Woche und spielen am Sonntag oft gegen andere Vereine. Danach sitzen wir zusammen, essen etwas und unterhalten uns lange.",
    "p": 16,
    "r": "-8%"
   },
@@ -685,7 +685,7 @@
   },
   {
    "v": "de-DE-KatjaNeural",
-   "t": "Bei mir war es der Sportverein. Ich habe dort sofort Freunde gefunden und gleichzeitig Deutsch gelernt. Die Leute haben mir viel geholfen, zum Beispiel bei der Wohnungssuche. Ohne den Verein wäre ich viel länger einsam gewesen. Wir trainieren zweimal in der Woche und spielen am Sonntag oft gegen andere Vereine. Danach sitzen wir zusammen, essen etwas und unterhalten uns lange.",
+   "t": "Ich habe zuerst gearbeitet, dann Deutsch gelernt. Auf der Arbeit lernt man die Sprache schneller als im Kurs, finde ich. Meine Kollegen waren sehr geduldig. Später habe ich dann noch einen B1-Kurs besucht, um die Prüfung zu bestehen. Mein Chef hat mir sogar frei gegeben, damit ich zur Prüfung gehen konnte. Meine Kollegen laden mich oft zum Mittagessen ein. Dabei lerne ich jeden Tag neue Wörter.",
    "p": 16,
    "r": "-8%"
   },
@@ -697,7 +697,7 @@
   },
   {
    "v": "de-DE-KillianNeural",
-   "t": "Ich habe zuerst gearbeitet, dann Deutsch gelernt. Auf der Arbeit lernt man die Sprache schneller als im Kurs, finde ich. Meine Kollegen waren sehr geduldig. Später habe ich dann noch einen B1-Kurs besucht, um die Prüfung zu bestehen. Mein Chef hat mir sogar frei gegeben, damit ich zur Prüfung gehen konnte. Meine Kollegen laden mich oft zum Mittagessen ein. Dabei lerne ich jeden Tag neue Wörter.",
+   "t": "Mir hat vor allem die Beratungsstelle geholfen. Dort haben mir die Mitarbeiter alle wichtigen Formulare erklärt und mich zu den Ämtern begleitet. Ohne diese Hilfe hätte ich viele Fehler gemacht. Heute helfe ich selbst neuen Zuwanderern, weil ich weiß, wie schwer der Anfang ist.",
    "p": 16,
    "r": "-8%"
   },
@@ -709,7 +709,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich bestelle fast alles im Internet, weil ich unter der Woche keine Zeit zum Einkaufen habe. Wenn ich nicht zu Hause bin, lasse ich die Pakete zum Paketshop schicken. Das ist praktisch, aber manchmal sind die Wartezeiten dort lang. Vor Kurzem war ich eine Stunde in der Schlange, nur um ein Paket abzuholen. Deshalb überlege ich, eine Packstation zu nutzen. Dort kann man rund um die Uhr hin.",
+   "t": "Meine Nachbarn haben mich sehr herzlich aufgenommen. Gleich am ersten Tag brachten sie Kuchen und fragten, ob ich Hilfe brauche. Zum Deutschlernen haben sie mich oft zum Kaffee eingeladen. Ich glaube, dass man eine Sprache am besten lernt, wenn man mit Menschen spricht.",
    "p": 16,
    "r": "-8%"
   },

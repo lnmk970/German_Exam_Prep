@@ -381,40 +381,40 @@
  "hoeren": [
   {
    "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
-   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie kommen Sie zur Arbeit?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
    "left": null,
    "items": [
     {
      "id": "h1",
-     "q": "Diese Person macht Sport zusammen mit einer Kollegin.",
+     "q": "Diese Person ist meistens schneller als andere auf dem Weg zur Arbeit.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
      "id": "h2",
-     "q": "Diese Person trainiert immer vor der Arbeit.",
+     "q": "Diese Person fährt nie bei schlechtem Wetter.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h3",
-     "q": "Diese Person macht Ausflüge mit der Familie.",
+     "q": "Diese Person fährt nicht allein zur Arbeit.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
      "id": "h4",
-     "q": "Diese Person arbeitet nur am Wochenende.",
+     "q": "Diese Person fährt mit dem Auto zur Arbeit.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h5",
-     "q": "Diese Person arbeitet nur am Wochenende.",
+     "q": "Diese Person fährt jeden Tag mit dem Bus.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
@@ -586,27 +586,27 @@
  },
  "hoertexte": [
   {
-   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "title": "Hören Teil 1 · Wie kommen Sie zur Arbeit?",
    "texts": [
     [
      "Sprecher 1",
-     "<p>Ich arbeite viel und habe wenig Zeit. Aber dienstags gehe ich nach der Arbeit schwimmen. Das macht mich fit, und ich kann dabei gut abschalten. Allein würde ich nicht gehen, aber meine Kollegin kommt immer mit. Meine Kollegin hat mir den Kurs empfohlen, und seitdem schlafe ich viel besser. Nach dem Schwimmen gehen wir manchmal noch zusammen einen Tee trinken.</p>"
+     "<p>Ich fahre jeden Tag mit dem Rad zur Arbeit, auch im Winter. Das sind nur fünf Kilometer, und ich bin schneller als alle Autofahrer im Stau. Am Anfang war ich unsicher wegen der Autos, aber inzwischen gibt es fast überall einen Radweg. Meine Kollegen finden mich verrückt, aber ich fühle mich fit und muss kein Geld für Benzin ausgeben. Im Winter trage ich warme Handschuhe und eine gute Jacke, dann ist es kein Problem.</p>"
     ],
     [
      "Sprecher 2",
-     "<p>Ich bin Rentner und habe viel Zeit. Ich spiele jeden Tag im Park Schach mit Freunden. Früher bin ich viel Rad gefahren, aber jetzt tun mir die Knie weh. Meine Frau sagt, ich soll mehr spazieren gehen, aber das mache ich nur bei schönem Wetter. Mit den Freunden treffe ich mich auch zum Kaffee. Das ist für mich der schönste Teil des Tages.</p>"
+     "<p>Ich nehme den Bus, weil ich kein Auto habe. Die Fahrt dauert vierzig Minuten, aber ich kann lesen oder Musik hören. Ärgerlich ist nur, dass der Bus oft zu spät kommt. Dann muss ich meinem Chef erklären, warum ich schon wieder zu spät bin. Ein Fahrrad wäre mir im Winter zu kalt. Am Wochenende nehme ich manchmal das Rad, aber nur bei gutem Wetter.</p>"
     ],
     [
      "Sprecher 3",
-     "<p>Ich gehe am liebsten wandern. Am Wochenende fahre ich mit meiner Familie in die Eifel. Das ist billig, und die Kinder lieben die Natur. Im Winter gehe ich nicht, da ist es mir zu kalt. Im Sommer übernachten wir manchmal im Zelt. Die Kinder sammeln dann Blätter und Steine. Teure Ausrüstung braucht man nicht, und die Fahrt zur Eifel dauert nur eine Stunde.</p>"
+     "<p>Bei mir geht es nur mit dem Auto, denn ich wohne auf dem Land, und der nächste Bahnhof ist zwanzig Kilometer entfernt. Ich nehme aber zwei Kollegen mit, und wir teilen uns die Kosten. Das ist günstig und nett, weil wir uns schon im Auto über die Arbeit unterhalten können. Die Straße ist morgens ziemlich leer, deshalb brauche ich nur etwa dreißig Minuten.</p>"
     ],
     [
      "Sprecher 4",
-     "<p>Ich arbeite in einem Krankenhaus. Ich habe oft Nachtschicht, das ist anstrengend. Aber meine Kollegen sind nett, und ich verdiene gut. Ich möchte nicht wechseln. Zum Glück wohne ich nur zehn Minuten vom Krankenhaus entfernt. Die Patienten sind meistens sehr dankbar, und das gibt mir Kraft. Am meisten freue ich mich auf meine freien Tage.</p>"
+     "<p>Ich nehme jeden Morgen den Zug. Die Fahrt dauert fünfzig Minuten, aber ich kann in Ruhe Zeitung lesen oder noch ein bisschen schlafen. Das Ticket zahlt zum Teil mein Arbeitgeber. Nur wenn die Bahn Verspätung hat, ärgere ich mich. Dann komme ich zu spät ins Büro und muss abends länger bleiben.</p>"
     ],
     [
      "Sprecher 5",
-     "<p>Ich bin Busfahrer. Ich fange schon um fünf Uhr morgens an und habe dafür nachmittags frei. Mir gefällt, dass ich viele Menschen treffe. Nur der Verkehr in der Stadt nervt manchmal. Manchmal sind die Fahrgäste unfreundlich, aber die meisten grüßen mich. Im Sommer ist es im Bus sehr heiß. Trotzdem möchte ich den Beruf nicht wechseln.</p>"
+     "<p>Ich wohne nur zehn Minuten von meinem Büro entfernt und gehe deshalb zu Fuß. Ich brauche weder ein Ticket noch ein Auto. Besonders im Frühling genieße ich den Weg durch den Park. Bei Regen habe ich einen Schirm dabei. Ich glaube, dass ich dadurch viel Geld spare.</p>"
     ]
    ]
   },
@@ -661,7 +661,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich arbeite viel und habe wenig Zeit. Aber dienstags gehe ich nach der Arbeit schwimmen. Das macht mich fit, und ich kann dabei gut abschalten. Allein würde ich nicht gehen, aber meine Kollegin kommt immer mit. Meine Kollegin hat mir den Kurs empfohlen, und seitdem schlafe ich viel besser. Nach dem Schwimmen gehen wir manchmal noch zusammen einen Tee trinken.",
+   "t": "Ich fahre jeden Tag mit dem Rad zur Arbeit, auch im Winter. Das sind nur fünf Kilometer, und ich bin schneller als alle Autofahrer im Stau. Am Anfang war ich unsicher wegen der Autos, aber inzwischen gibt es fast überall einen Radweg. Meine Kollegen finden mich verrückt, aber ich fühle mich fit und muss kein Geld für Benzin ausgeben. Im Winter trage ich warme Handschuhe und eine gute Jacke, dann ist es kein Problem.",
    "p": 16,
    "r": "-8%"
   },
@@ -673,7 +673,7 @@
   },
   {
    "v": "de-DE-ConradNeural",
-   "t": "Ich bin Rentner und habe viel Zeit. Ich spiele jeden Tag im Park Schach mit Freunden. Früher bin ich viel Rad gefahren, aber jetzt tun mir die Knie weh. Meine Frau sagt, ich soll mehr spazieren gehen, aber das mache ich nur bei schönem Wetter. Mit den Freunden treffe ich mich auch zum Kaffee. Das ist für mich der schönste Teil des Tages.",
+   "t": "Ich nehme den Bus, weil ich kein Auto habe. Die Fahrt dauert vierzig Minuten, aber ich kann lesen oder Musik hören. Ärgerlich ist nur, dass der Bus oft zu spät kommt. Dann muss ich meinem Chef erklären, warum ich schon wieder zu spät bin. Ein Fahrrad wäre mir im Winter zu kalt. Am Wochenende nehme ich manchmal das Rad, aber nur bei gutem Wetter.",
    "p": 16,
    "r": "-8%"
   },
@@ -685,7 +685,7 @@
   },
   {
    "v": "de-DE-KatjaNeural",
-   "t": "Ich gehe am liebsten wandern. Am Wochenende fahre ich mit meiner Familie in die Eifel. Das ist billig, und die Kinder lieben die Natur. Im Winter gehe ich nicht, da ist es mir zu kalt. Im Sommer übernachten wir manchmal im Zelt. Die Kinder sammeln dann Blätter und Steine. Teure Ausrüstung braucht man nicht, und die Fahrt zur Eifel dauert nur eine Stunde.",
+   "t": "Bei mir geht es nur mit dem Auto, denn ich wohne auf dem Land, und der nächste Bahnhof ist zwanzig Kilometer entfernt. Ich nehme aber zwei Kollegen mit, und wir teilen uns die Kosten. Das ist günstig und nett, weil wir uns schon im Auto über die Arbeit unterhalten können. Die Straße ist morgens ziemlich leer, deshalb brauche ich nur etwa dreißig Minuten.",
    "p": 16,
    "r": "-8%"
   },
@@ -697,7 +697,7 @@
   },
   {
    "v": "de-DE-KillianNeural",
-   "t": "Ich arbeite in einem Krankenhaus. Ich habe oft Nachtschicht, das ist anstrengend. Aber meine Kollegen sind nett, und ich verdiene gut. Ich möchte nicht wechseln. Zum Glück wohne ich nur zehn Minuten vom Krankenhaus entfernt. Die Patienten sind meistens sehr dankbar, und das gibt mir Kraft. Am meisten freue ich mich auf meine freien Tage.",
+   "t": "Ich nehme jeden Morgen den Zug. Die Fahrt dauert fünfzig Minuten, aber ich kann in Ruhe Zeitung lesen oder noch ein bisschen schlafen. Das Ticket zahlt zum Teil mein Arbeitgeber. Nur wenn die Bahn Verspätung hat, ärgere ich mich. Dann komme ich zu spät ins Büro und muss abends länger bleiben.",
    "p": 16,
    "r": "-8%"
   },
@@ -709,7 +709,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich bin Busfahrer. Ich fange schon um fünf Uhr morgens an und habe dafür nachmittags frei. Mir gefällt, dass ich viele Menschen treffe. Nur der Verkehr in der Stadt nervt manchmal. Manchmal sind die Fahrgäste unfreundlich, aber die meisten grüßen mich. Im Sommer ist es im Bus sehr heiß. Trotzdem möchte ich den Beruf nicht wechseln.",
+   "t": "Ich wohne nur zehn Minuten von meinem Büro entfernt und gehe deshalb zu Fuß. Ich brauche weder ein Ticket noch ein Auto. Besonders im Frühling genieße ich den Weg durch den Park. Bei Regen habe ich einen Schirm dabei. Ich glaube, dass ich dadurch viel Geld spare.",
    "p": 16,
    "r": "-8%"
   },

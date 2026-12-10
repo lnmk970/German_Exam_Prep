@@ -381,40 +381,40 @@
  "hoeren": [
   {
    "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
-   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Was tun Sie für die Umwelt?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
    "left": null,
    "items": [
     {
      "id": "h1",
-     "q": "Diese Person findet die Mitarbeiter unfreundlich.",
+     "q": "Diese Person hat Solarzellen auf dem Dach.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h2",
-     "q": "Diese Person treibt Sport, weil ein Arzt es empfohlen hat.",
+     "q": "Diese Person achtet auf Plastikvermeidung und regionale Produkte.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
      "id": "h3",
-     "q": "Diese Person nimmt Medikamente gegen Rückenschmerzen.",
+     "q": "Diese Person fliegt viel.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h4",
-     "q": "Diese Person nimmt Medikamente gegen Rückenschmerzen.",
+     "q": "Diese Person heizt ihre Wohnung sehr warm.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h5",
-     "q": "Diese Person hält die Menge der Hausaufgaben für zu hoch.",
+     "q": "Diese Person pflanzt mit einem Verein Bäume.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
@@ -586,27 +586,27 @@
  },
  "hoertexte": [
   {
-   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "title": "Hören Teil 1 · Was tun Sie für die Umwelt?",
    "texts": [
     [
      "Sprecher 1",
-     "<p>Bei uns im Dorf gibt es kein Bürgeramt mehr. Ich muss zwanzig Kilometer in die Stadt fahren, und mit dem Bus dauert das eine Stunde. Für Familien ohne Auto ist das schwierig. Es wäre schön, wenn zumindest einmal pro Woche ein Mitarbeiter ins Dorf käme. Viele ältere Leute im Dorf haben außerdem kein Internet, deshalb hilft ihnen das auch nicht weiter.</p>"
+     "<p>Ich fahre kein Auto mehr. Für kurze Strecken nehme ich das Rad, für längere die Bahn. Das spart Geld und CO₂. Anfangs war es ungewohnt, aber jetzt möchte ich es nicht mehr anders. Meine Kinder sind begeistert, weil wir viel mehr gemeinsam unterwegs sind. Einen Parkplatz muss ich auch nicht mehr suchen. Nur im Winter wünsche ich mir manchmal ein Auto.</p>"
     ],
     [
      "Sprecher 2",
-     "<p>Ich gehe dreimal in der Woche ins Fitnessstudio, aber nur, weil mein Arzt es mir geraten hat. Ich sitze den ganzen Tag im Büro, und mein Rücken tat ständig weh. Seit ich trainiere, sind die Schmerzen viel besser. Spaß macht es mir nicht, aber ich merke, dass es mir guttut. Mein Chef findet das gut, er lässt mich sogar früher gehen, wenn ich zum Training will.</p>"
+     "<p>Ich kaufe nur regionale Lebensmittel und versuche, Plastik zu vermeiden. Auf dem Markt nehme ich meine eigenen Taschen mit. Reisen mit dem Flugzeug mache ich nicht mehr, auch wenn ich gern ferne Länder besuchen würde. Meine Familie findet das manchmal übertrieben, aber mir ist es wichtig. Ich glaube, jeder kann mit kleinen Schritten etwas bewirken. Plastiktüten gibt es bei mir zu Hause nicht mehr.</p>"
     ],
     [
      "Sprecher 3",
-     "<p>Ich esse seit ein paar Jahren kein Fleisch mehr und koche fast alles selbst. Meine Familie war am Anfang skeptisch, aber inzwischen schmeckt es allen. Sport mache ich eher selten. Ich gehe lieber spazieren, am liebsten mit meinem Hund, und das jeden Tag mindestens eine Stunde. Mein Mann isst dagegen sehr gern Fleisch, deshalb mache ich zweimal in der Woche etwas extra für ihn. Das ist nicht schlimm, ich koche gern.</p>"
+     "<p>Ich bin eher praktisch eingestellt. Ich trenne Müll sorgfältig und spare Energie, wo es geht. Große Verzichte, etwa auf das Auto, sind für mich nicht möglich, weil ich auf dem Land wohne. Aber ich habe jetzt einen Elektroantrieb. Mit den Nachbarn teile ich oft eine Fahrt, damit nicht jeder allein fährt. Wenn es möglich ist, kaufe ich Obst und Gemüse beim Bauern im Dorf.</p>"
     ],
     [
      "Sprecher 4",
-     "<p>Bei uns steht die Gesundheit der Kinder an erster Stelle. Wir gehen regelmäßig zu den Vorsorgeuntersuchungen, und die Kinder bekommen kein Fastfood. Für mich selbst habe ich leider keine Zeit. Ich war schon seit drei Jahren nicht mehr beim Arzt. Das sollte ich dringend ändern. Mein Mann sagt, ich soll mir mehr Zeit nehmen, aber nach der Arbeit bin ich einfach zu müde. Vielleicht fange ich nach dem Sommer mit etwas an.</p>"
+     "<p>Ich heize meine Wohnung nur auf neunzehn Grad und lüfte kurz und kräftig. Im Winter trage ich einfach einen dicken Pullover. Dadurch spare ich viel Energie und Geld. Meine Freunde finden es etwas kühl, aber sie haben sich schon daran gewöhnt, wenn sie mich besuchen.</p>"
     ],
     [
      "Sprecher 5",
-     "<p>Mein Sohn ist in der dritten Klasse und hat jeden Tag fast zwei Stunden Hausaufgaben. Das finde ich zu viel. Kinder brauchen Zeit zum Spielen und für Freunde. Ich spreche mit der Lehrerin, ob das weniger werden kann. Ich helfe ihm gern, aber abends ist er einfach zu müde. Mein Mann sieht das anders, er findet, ein bisschen Disziplin schadet nicht.</p>"
+     "<p>Ich bin im Naturschutzverein und pflanze mit anderen jedes Jahr im Herbst junge Bäume. Das macht viel Spaß, und man sieht, was man geschafft hat. Außerdem sammeln wir im Frühling Müll im Wald. Es kommen immer mehr junge Leute, das freut mich sehr.</p>"
     ]
    ]
   },
@@ -661,7 +661,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Bei uns im Dorf gibt es kein Bürgeramt mehr. Ich muss zwanzig Kilometer in die Stadt fahren, und mit dem Bus dauert das eine Stunde. Für Familien ohne Auto ist das schwierig. Es wäre schön, wenn zumindest einmal pro Woche ein Mitarbeiter ins Dorf käme. Viele ältere Leute im Dorf haben außerdem kein Internet, deshalb hilft ihnen das auch nicht weiter.",
+   "t": "Ich fahre kein Auto mehr. Für kurze Strecken nehme ich das Rad, für längere die Bahn. Das spart Geld und CO₂. Anfangs war es ungewohnt, aber jetzt möchte ich es nicht mehr anders. Meine Kinder sind begeistert, weil wir viel mehr gemeinsam unterwegs sind. Einen Parkplatz muss ich auch nicht mehr suchen. Nur im Winter wünsche ich mir manchmal ein Auto.",
    "p": 16,
    "r": "-8%"
   },
@@ -673,7 +673,7 @@
   },
   {
    "v": "de-DE-ConradNeural",
-   "t": "Ich gehe dreimal in der Woche ins Fitnessstudio, aber nur, weil mein Arzt es mir geraten hat. Ich sitze den ganzen Tag im Büro, und mein Rücken tat ständig weh. Seit ich trainiere, sind die Schmerzen viel besser. Spaß macht es mir nicht, aber ich merke, dass es mir guttut. Mein Chef findet das gut, er lässt mich sogar früher gehen, wenn ich zum Training will.",
+   "t": "Ich kaufe nur regionale Lebensmittel und versuche, Plastik zu vermeiden. Auf dem Markt nehme ich meine eigenen Taschen mit. Reisen mit dem Flugzeug mache ich nicht mehr, auch wenn ich gern ferne Länder besuchen würde. Meine Familie findet das manchmal übertrieben, aber mir ist es wichtig. Ich glaube, jeder kann mit kleinen Schritten etwas bewirken. Plastiktüten gibt es bei mir zu Hause nicht mehr.",
    "p": 16,
    "r": "-8%"
   },
@@ -685,7 +685,7 @@
   },
   {
    "v": "de-DE-KatjaNeural",
-   "t": "Ich esse seit ein paar Jahren kein Fleisch mehr und koche fast alles selbst. Meine Familie war am Anfang skeptisch, aber inzwischen schmeckt es allen. Sport mache ich eher selten. Ich gehe lieber spazieren, am liebsten mit meinem Hund, und das jeden Tag mindestens eine Stunde. Mein Mann isst dagegen sehr gern Fleisch, deshalb mache ich zweimal in der Woche etwas extra für ihn. Das ist nicht schlimm, ich koche gern.",
+   "t": "Ich bin eher praktisch eingestellt. Ich trenne Müll sorgfältig und spare Energie, wo es geht. Große Verzichte, etwa auf das Auto, sind für mich nicht möglich, weil ich auf dem Land wohne. Aber ich habe jetzt einen Elektroantrieb. Mit den Nachbarn teile ich oft eine Fahrt, damit nicht jeder allein fährt. Wenn es möglich ist, kaufe ich Obst und Gemüse beim Bauern im Dorf.",
    "p": 16,
    "r": "-8%"
   },
@@ -697,7 +697,7 @@
   },
   {
    "v": "de-DE-KillianNeural",
-   "t": "Bei uns steht die Gesundheit der Kinder an erster Stelle. Wir gehen regelmäßig zu den Vorsorgeuntersuchungen, und die Kinder bekommen kein Fastfood. Für mich selbst habe ich leider keine Zeit. Ich war schon seit drei Jahren nicht mehr beim Arzt. Das sollte ich dringend ändern. Mein Mann sagt, ich soll mir mehr Zeit nehmen, aber nach der Arbeit bin ich einfach zu müde. Vielleicht fange ich nach dem Sommer mit etwas an.",
+   "t": "Ich heize meine Wohnung nur auf neunzehn Grad und lüfte kurz und kräftig. Im Winter trage ich einfach einen dicken Pullover. Dadurch spare ich viel Energie und Geld. Meine Freunde finden es etwas kühl, aber sie haben sich schon daran gewöhnt, wenn sie mich besuchen.",
    "p": 16,
    "r": "-8%"
   },
@@ -709,7 +709,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Mein Sohn ist in der dritten Klasse und hat jeden Tag fast zwei Stunden Hausaufgaben. Das finde ich zu viel. Kinder brauchen Zeit zum Spielen und für Freunde. Ich spreche mit der Lehrerin, ob das weniger werden kann. Ich helfe ihm gern, aber abends ist er einfach zu müde. Mein Mann sieht das anders, er findet, ein bisschen Disziplin schadet nicht.",
+   "t": "Ich bin im Naturschutzverein und pflanze mit anderen jedes Jahr im Herbst junge Bäume. Das macht viel Spaß, und man sieht, was man geschafft hat. Außerdem sammeln wir im Frühling Müll im Wald. Es kommen immer mehr junge Leute, das freut mich sehr.",
    "p": 16,
    "r": "-8%"
   },

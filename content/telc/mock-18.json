@@ -381,40 +381,40 @@
  "hoeren": [
   {
    "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
-   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Treiben Sie Sport?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
    "left": null,
    "items": [
     {
      "id": "h1",
-     "q": "Diese Person lernt hauptsächlich im Zug auf dem Weg zur Arbeit.",
+     "q": "Diese Person schwimmt am liebsten im Hallenbad.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h2",
-     "q": "Diese Person lernt hauptsächlich im Zug auf dem Weg zur Arbeit.",
+     "q": "Diese Person möchte demnächst einen Marathon laufen.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h3",
-     "q": "Diese Person fährt immer an denselben Ort.",
+     "q": "Diese Person nutzt ihren Arbeitsweg als Bewegung.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
      "id": "h4",
-     "q": "Diese Person findet Strandurlaub schön, aber zu teuer.",
+     "q": "Diese Person geht abends in den Verein.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h5",
-     "q": "Diese Person mag es, aktiv in der Natur zu sein.",
+     "q": "Diese Person macht Yoga zu Hause.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
@@ -586,27 +586,27 @@
  },
  "hoertexte": [
   {
-   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "title": "Hören Teil 1 · Treiben Sie Sport?",
    "texts": [
     [
      "Sprecher 1",
-     "<p>Ich habe wenig Zeit, weil ich zwei Kinder habe. Deshalb lerne ich mit einer App, meistens abends, wenn die Kinder schlafen. Das Tolle ist, dass ich es überall machen kann, sogar im Bus. Ich glaube aber, dass ich einen Kurs brauche, wenn ich die Prüfung bestehen will. Manchmal höre ich auch Lieder auf Deutsch, aber ich verstehe nicht alle Wörter.</p>"
+     "<p>Ich gehe dreimal in der Woche ins Fitnessstudio. Allein macht mir das Training am meisten Spaß, weil ich dann in meinem eigenen Tempo arbeiten kann. Mannschaftssport habe ich früher gemacht, aber die vielen Termine waren mir zu stressig. Meine Frau sagt, ich solle mal einen Kurs ausprobieren, aber das ist nichts für mich. Ich höre beim Training Musik und bin zufrieden.</p>"
     ],
     [
      "Sprecher 2",
-     "<p>Bei mir hat alles mit der Arbeit angefangen. Ich arbeite in einer Bäckerei, und die Kunden sprechen den ganzen Tag mit mir. Am Anfang habe ich nur die Hälfte verstanden, jetzt geht es schon besser. Fernsehen hilft mir auch, besonders Nachrichten mit Untertiteln. Grammatik finde ich allerdings schwer. Jeden Tag lerne ich fünf neue Wörter, die schreibe ich auf kleine Zettel und hänge sie in der Küche auf.</p>"
+     "<p>Ich spiele seit Jahren in einer Fußballmannschaft. Wir treffen uns zweimal pro Woche und danach sitzen wir noch zusammen. Der Sport ist für mich auch eine Möglichkeit, Freunde zu haben. Für ein Fitnessstudio wäre mir das Geld zu schade. Am Wochenende haben wir meistens ein Spiel, dann kommen auch viele Familien zum Zuschauen. Nach dem Sieg gibt es immer ein Essen im Vereinsheim.</p>"
     ],
     [
      "Sprecher 3",
-     "<p>Ich brauche im Urlaub Ruhe. Wir fahren jedes Jahr an dieselbe kleine Bucht in Kroatien, mieten dort ein Haus und machen nichts. Kein Programm, keine Ausflüge. Nur lesen, schwimmen und abends gut essen. Für mich ist das die beste Erholung, auch wenn meine Freunde sagen, dass das langweilig ist. Abends sitzen wir oft am Wasser und schauen den Booten zu, das reicht mir völlig.</p>"
+     "<p>Ich fahre jeden Tag mit dem Fahrrad zur Arbeit, das sind zwölf Kilometer. Zusätzliche Kurse brauche ich nicht. Am Wochenende gehe ich gern wandern, am liebsten mit meiner Familie und dem Hund. Im Sommer mache ich oft kleine Radtouren mit den Kindern, das ist günstiger als jede Reise und macht allen Spaß. Mein Arbeitsweg dauert etwa vierzig Minuten, aber ich bin dann wach und gut gelaunt.</p>"
     ],
     [
      "Sprecher 4",
-     "<p>Ich liebe Städtereisen. Wir fahren zweimal im Jahr für ein langes Wochenende in eine europäische Stadt, zuletzt nach Lissabon. Ich besichtige Museen und probiere in kleinen Restaurants die lokale Küche. Ein Strandurlaub wäre mir nach drei Tagen zu langweilig. Am liebsten gehe ich außerdem auf Märkte, dort findet man immer etwas Besonderes.</p>"
+     "<p>Ich schwimme jeden Morgen vor der Arbeit, schon um halb sieben. Das Hallenbad ist dann fast leer, und ich kann in Ruhe meine Bahnen ziehen. Danach fühle ich mich wach und fit. Am Wochenende gehe ich manchmal mit meinem Sohn schwimmen. Er lernt gerade das Tauchen.</p>"
     ],
     [
      "Sprecher 5",
-     "<p>Mein Mann und ich sind Wanderer. Wir übernachten in Berghütten und gehen jeden Tag sechs bis sieben Stunden. Es ist anstrengend, aber abends fühlt man sich richtig gut. Das Schönste ist die Natur und dass man unterwegs nette Leute kennenlernt, die dasselbe Hobby haben. Unsere Fotos schauen wir uns danach noch monatelang gemeinsam an.</p>"
+     "<p>Ich mache zu Hause Yoga, mit Videos aus dem Internet. Das kostet nichts, und ich muss nicht in ein Studio fahren. Am Anfang war es nicht leicht, aber jetzt freue ich mich jeden Abend darauf. Ich schlafe viel besser und habe weniger Rückenschmerzen als früher.</p>"
     ]
    ]
   },
@@ -661,7 +661,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich habe wenig Zeit, weil ich zwei Kinder habe. Deshalb lerne ich mit einer App, meistens abends, wenn die Kinder schlafen. Das Tolle ist, dass ich es überall machen kann, sogar im Bus. Ich glaube aber, dass ich einen Kurs brauche, wenn ich die Prüfung bestehen will. Manchmal höre ich auch Lieder auf Deutsch, aber ich verstehe nicht alle Wörter.",
+   "t": "Ich gehe dreimal in der Woche ins Fitnessstudio. Allein macht mir das Training am meisten Spaß, weil ich dann in meinem eigenen Tempo arbeiten kann. Mannschaftssport habe ich früher gemacht, aber die vielen Termine waren mir zu stressig. Meine Frau sagt, ich solle mal einen Kurs ausprobieren, aber das ist nichts für mich. Ich höre beim Training Musik und bin zufrieden.",
    "p": 16,
    "r": "-8%"
   },
@@ -673,7 +673,7 @@
   },
   {
    "v": "de-DE-ConradNeural",
-   "t": "Bei mir hat alles mit der Arbeit angefangen. Ich arbeite in einer Bäckerei, und die Kunden sprechen den ganzen Tag mit mir. Am Anfang habe ich nur die Hälfte verstanden, jetzt geht es schon besser. Fernsehen hilft mir auch, besonders Nachrichten mit Untertiteln. Grammatik finde ich allerdings schwer. Jeden Tag lerne ich fünf neue Wörter, die schreibe ich auf kleine Zettel und hänge sie in der Küche auf.",
+   "t": "Ich spiele seit Jahren in einer Fußballmannschaft. Wir treffen uns zweimal pro Woche und danach sitzen wir noch zusammen. Der Sport ist für mich auch eine Möglichkeit, Freunde zu haben. Für ein Fitnessstudio wäre mir das Geld zu schade. Am Wochenende haben wir meistens ein Spiel, dann kommen auch viele Familien zum Zuschauen. Nach dem Sieg gibt es immer ein Essen im Vereinsheim.",
    "p": 16,
    "r": "-8%"
   },
@@ -685,7 +685,7 @@
   },
   {
    "v": "de-DE-KatjaNeural",
-   "t": "Ich brauche im Urlaub Ruhe. Wir fahren jedes Jahr an dieselbe kleine Bucht in Kroatien, mieten dort ein Haus und machen nichts. Kein Programm, keine Ausflüge. Nur lesen, schwimmen und abends gut essen. Für mich ist das die beste Erholung, auch wenn meine Freunde sagen, dass das langweilig ist. Abends sitzen wir oft am Wasser und schauen den Booten zu, das reicht mir völlig.",
+   "t": "Ich fahre jeden Tag mit dem Fahrrad zur Arbeit, das sind zwölf Kilometer. Zusätzliche Kurse brauche ich nicht. Am Wochenende gehe ich gern wandern, am liebsten mit meiner Familie und dem Hund. Im Sommer mache ich oft kleine Radtouren mit den Kindern, das ist günstiger als jede Reise und macht allen Spaß. Mein Arbeitsweg dauert etwa vierzig Minuten, aber ich bin dann wach und gut gelaunt.",
    "p": 16,
    "r": "-8%"
   },
@@ -697,7 +697,7 @@
   },
   {
    "v": "de-DE-KillianNeural",
-   "t": "Ich liebe Städtereisen. Wir fahren zweimal im Jahr für ein langes Wochenende in eine europäische Stadt, zuletzt nach Lissabon. Ich besichtige Museen und probiere in kleinen Restaurants die lokale Küche. Ein Strandurlaub wäre mir nach drei Tagen zu langweilig. Am liebsten gehe ich außerdem auf Märkte, dort findet man immer etwas Besonderes.",
+   "t": "Ich schwimme jeden Morgen vor der Arbeit, schon um halb sieben. Das Hallenbad ist dann fast leer, und ich kann in Ruhe meine Bahnen ziehen. Danach fühle ich mich wach und fit. Am Wochenende gehe ich manchmal mit meinem Sohn schwimmen. Er lernt gerade das Tauchen.",
    "p": 16,
    "r": "-8%"
   },
@@ -709,7 +709,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Mein Mann und ich sind Wanderer. Wir übernachten in Berghütten und gehen jeden Tag sechs bis sieben Stunden. Es ist anstrengend, aber abends fühlt man sich richtig gut. Das Schönste ist die Natur und dass man unterwegs nette Leute kennenlernt, die dasselbe Hobby haben. Unsere Fotos schauen wir uns danach noch monatelang gemeinsam an.",
+   "t": "Ich mache zu Hause Yoga, mit Videos aus dem Internet. Das kostet nichts, und ich muss nicht in ein Studio fahren. Am Anfang war es nicht leicht, aber jetzt freue ich mich jeden Abend darauf. Ich schlafe viel besser und habe weniger Rückenschmerzen als früher.",
    "p": 16,
    "r": "-8%"
   },

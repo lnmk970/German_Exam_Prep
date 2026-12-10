@@ -381,40 +381,40 @@
  "hoeren": [
   {
    "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
-   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie nutzen Sie das Internet?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
    "left": null,
    "items": [
     {
      "id": "h1",
-     "q": "Diese Person repariert alles selbst.",
+     "q": "Diese Person postet täglich Fotos.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h2",
-     "q": "Diese Person bezahlt für Hilfe im Haushalt, um Zeit zu sparen.",
-     "tf": true,
-     "key": "r",
-     "why": "Richtig."
-    },
-    {
-     "id": "h3",
-     "q": "Diese Person postet täglich Fotos.",
-     "tf": true,
-     "key": "f",
-     "why": "Falsch: Das sagt die Person nicht."
-    },
-    {
-     "id": "h4",
      "q": "Diese Person nutzt das Internet zur Weiterbildung.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
+     "id": "h3",
+     "q": "Diese Person hat kein Internet.",
+     "tf": true,
+     "key": "f",
+     "why": "Falsch: Das sagt die Person nicht."
+    },
+    {
+     "id": "h4",
+     "q": "Diese Person telefoniert per Video mit den Enkeln.",
+     "tf": true,
+     "key": "r",
+     "why": "Richtig."
+    },
+    {
      "id": "h5",
-     "q": "Diese Person postet täglich Fotos.",
+     "q": "Diese Person spielt den ganzen Tag.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
@@ -586,27 +586,27 @@
  },
  "hoertexte": [
   {
-   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "title": "Hören Teil 1 · Wie nutzen Sie das Internet?",
    "texts": [
     [
      "Sprecher 1",
-     "<p>Ich gehe lieber persönlich in die Geschäfte. Ich möchte die Ware sehen und anfassen, und ich unterhalte mich gern mit den Verkäufern. Ins Internet gehe ich nur, wenn es etwas nicht im Laden gibt. Außerdem finde ich es schön, wenn man die Leute kennt. Mein Friseur und mein Schuhmacher kennen mich seit Jahren. Das fehlt im Internet.</p>"
-    ],
-    [
-     "Sprecher 2",
-     "<p>Ich habe zwei Kinder und wenig Zeit. Deshalb lasse ich vieles machen: Eine Reinigungskraft kommt jede Woche, und die Wäsche gebe ich in die Reinigung. Das kostet zwar Geld, aber so habe ich mehr Zeit für die Familie. Am Wochenende koche ich dann gern selbst und gehe mit den Kindern in den Park. Mein Mann findet diese Lösung ebenfalls gut, denn wir streiten nicht mehr über den Haushalt.</p>"
-    ],
-    [
-     "Sprecher 3",
      "<p>Ich arbeite viel online und schreibe den ganzen Tag E-Mails. Privat versuche ich, das Handy am Abend auszuschalten, damit ich abschalten kann. Am Wochenende mache ich einen Tag ganz ohne Bildschirm. Mein Chef findet das nicht immer gut, aber ich brauche die Pause. Meine Familie freut sich, weil ich abends wieder Zeit für Spiele und Gespräche habe.</p>"
     ],
     [
-     "Sprecher 4",
+     "Sprecher 2",
      "<p>Ich lerne viel über das Internet. Ich sehe Videos und Online-Kurse, um mich weiterzubilden. Mein Beruf hat sich verändert, und ohne das Internet hätte ich keine neue Stelle gefunden. Soziale Netzwerke benutze ich aber nicht. Außerdem tausche ich mich in Foren mit anderen Lernenden aus. Gestern habe ich dort einen Tipp für meine Bewerbung bekommen. Meine Kinder zeigen mir manchmal neue Funktionen.</p>"
     ],
     [
-     "Sprecher 5",
+     "Sprecher 3",
      "<p>Ich finde das Internet praktisch zum Einkaufen und Bezahlen. Ich bestelle fast alles online und mache Überweisungen am Handy. Nachrichten lese ich lieber in der Zeitung, weil mir Bildschirme zu anstrengend sind. Meine Tochter hat mir die Banking-App gezeigt, und jetzt bin ich sehr zufrieden. Trotzdem rufe ich bei Problemen lieber bei der Bank an, weil ich gern mit einem Menschen spreche.</p>"
+    ],
+    [
+     "Sprecher 4",
+     "<p>Ich bin Rentner und telefoniere jede Woche per Video mit meinen Enkeln in Kanada. Das hat mir meine Tochter beigebracht. Am Anfang war ich unsicher, aber jetzt ist es ganz einfach. Ich sehe die Kleinen, und sie zeigen mir ihre Zeichnungen. Das ist für mich das Schönste am Internet.</p>"
+    ],
+    [
+     "Sprecher 5",
+     "<p>Abends spiele ich gern Online-Spiele mit Freunden aus der ganzen Welt. Wir sprechen dabei über ein Headset miteinander. Manche kenne ich nur aus dem Spiel, aber wir sind gute Freunde geworden. Meine Frau meint, dass ich zu viel Zeit damit verbringe. Aber ich spiele nie länger als zwei Stunden.</p>"
     ]
    ]
   },
@@ -661,7 +661,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich gehe lieber persönlich in die Geschäfte. Ich möchte die Ware sehen und anfassen, und ich unterhalte mich gern mit den Verkäufern. Ins Internet gehe ich nur, wenn es etwas nicht im Laden gibt. Außerdem finde ich es schön, wenn man die Leute kennt. Mein Friseur und mein Schuhmacher kennen mich seit Jahren. Das fehlt im Internet.",
+   "t": "Ich arbeite viel online und schreibe den ganzen Tag E-Mails. Privat versuche ich, das Handy am Abend auszuschalten, damit ich abschalten kann. Am Wochenende mache ich einen Tag ganz ohne Bildschirm. Mein Chef findet das nicht immer gut, aber ich brauche die Pause. Meine Familie freut sich, weil ich abends wieder Zeit für Spiele und Gespräche habe.",
    "p": 16,
    "r": "-8%"
   },
@@ -673,7 +673,7 @@
   },
   {
    "v": "de-DE-ConradNeural",
-   "t": "Ich habe zwei Kinder und wenig Zeit. Deshalb lasse ich vieles machen: Eine Reinigungskraft kommt jede Woche, und die Wäsche gebe ich in die Reinigung. Das kostet zwar Geld, aber so habe ich mehr Zeit für die Familie. Am Wochenende koche ich dann gern selbst und gehe mit den Kindern in den Park. Mein Mann findet diese Lösung ebenfalls gut, denn wir streiten nicht mehr über den Haushalt.",
+   "t": "Ich lerne viel über das Internet. Ich sehe Videos und Online-Kurse, um mich weiterzubilden. Mein Beruf hat sich verändert, und ohne das Internet hätte ich keine neue Stelle gefunden. Soziale Netzwerke benutze ich aber nicht. Außerdem tausche ich mich in Foren mit anderen Lernenden aus. Gestern habe ich dort einen Tipp für meine Bewerbung bekommen. Meine Kinder zeigen mir manchmal neue Funktionen.",
    "p": 16,
    "r": "-8%"
   },
@@ -685,7 +685,7 @@
   },
   {
    "v": "de-DE-KatjaNeural",
-   "t": "Ich arbeite viel online und schreibe den ganzen Tag E-Mails. Privat versuche ich, das Handy am Abend auszuschalten, damit ich abschalten kann. Am Wochenende mache ich einen Tag ganz ohne Bildschirm. Mein Chef findet das nicht immer gut, aber ich brauche die Pause. Meine Familie freut sich, weil ich abends wieder Zeit für Spiele und Gespräche habe.",
+   "t": "Ich finde das Internet praktisch zum Einkaufen und Bezahlen. Ich bestelle fast alles online und mache Überweisungen am Handy. Nachrichten lese ich lieber in der Zeitung, weil mir Bildschirme zu anstrengend sind. Meine Tochter hat mir die Banking-App gezeigt, und jetzt bin ich sehr zufrieden. Trotzdem rufe ich bei Problemen lieber bei der Bank an, weil ich gern mit einem Menschen spreche.",
    "p": 16,
    "r": "-8%"
   },
@@ -697,7 +697,7 @@
   },
   {
    "v": "de-DE-KillianNeural",
-   "t": "Ich lerne viel über das Internet. Ich sehe Videos und Online-Kurse, um mich weiterzubilden. Mein Beruf hat sich verändert, und ohne das Internet hätte ich keine neue Stelle gefunden. Soziale Netzwerke benutze ich aber nicht. Außerdem tausche ich mich in Foren mit anderen Lernenden aus. Gestern habe ich dort einen Tipp für meine Bewerbung bekommen. Meine Kinder zeigen mir manchmal neue Funktionen.",
+   "t": "Ich bin Rentner und telefoniere jede Woche per Video mit meinen Enkeln in Kanada. Das hat mir meine Tochter beigebracht. Am Anfang war ich unsicher, aber jetzt ist es ganz einfach. Ich sehe die Kleinen, und sie zeigen mir ihre Zeichnungen. Das ist für mich das Schönste am Internet.",
    "p": 16,
    "r": "-8%"
   },
@@ -709,7 +709,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich finde das Internet praktisch zum Einkaufen und Bezahlen. Ich bestelle fast alles online und mache Überweisungen am Handy. Nachrichten lese ich lieber in der Zeitung, weil mir Bildschirme zu anstrengend sind. Meine Tochter hat mir die Banking-App gezeigt, und jetzt bin ich sehr zufrieden. Trotzdem rufe ich bei Problemen lieber bei der Bank an, weil ich gern mit einem Menschen spreche.",
+   "t": "Abends spiele ich gern Online-Spiele mit Freunden aus der ganzen Welt. Wir sprechen dabei über ein Headset miteinander. Manche kenne ich nur aus dem Spiel, aber wir sind gute Freunde geworden. Meine Frau meint, dass ich zu viel Zeit damit verbringe. Aber ich spiele nie länger als zwei Stunden.",
    "p": 16,
    "r": "-8%"
   },

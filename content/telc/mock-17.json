@@ -381,40 +381,40 @@
  "hoeren": [
   {
    "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
-   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie gehen Sie mit Geld um?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
    "left": null,
    "items": [
     {
      "id": "h1",
-     "q": "Diese Person arbeitet nur am Wochenende.",
+     "q": "Diese Person hat hohe Schulden.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h2",
-     "q": "Diese Person ist meistens schneller als andere auf dem Weg zur Arbeit.",
+     "q": "Diese Person genießt das Leben und gibt viel aus.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
      "id": "h3",
-     "q": "Diese Person fährt nie bei schlechtem Wetter.",
+     "q": "Diese Person investiert in Aktien.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h4",
-     "q": "Diese Person fährt nicht allein zur Arbeit.",
+     "q": "Diese Person kann im Moment kein Geld sparen.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
      "id": "h5",
-     "q": "Diese Person lernt hauptsächlich im Zug auf dem Weg zur Arbeit.",
+     "q": "Diese Person gibt ihr Geld gern für Reisen aus.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
@@ -586,27 +586,27 @@
  },
  "hoertexte": [
   {
-   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "title": "Hören Teil 1 · Wie gehen Sie mit Geld um?",
    "texts": [
     [
      "Sprecher 1",
-     "<p>Ich arbeite von zu Hause am Computer. Das spart Zeit, weil ich nicht fahren muss. Manchmal vermisse ich aber meine Kollegen, deshalb gehe ich einmal pro Woche ins Büro. Ich habe ein Arbeitszimmer in der Wohnung und kann mir die Zeit selbst einteilen. Meine Kinder sind froh, dass ich zu Hause bin. Nur die Nachbarn stören manchmal mit Lärm.</p>"
+     "<p>Ich lege jeden Monat zehn Prozent meines Gehalts zurück. Das ist für mich selbstverständlich. Urlaub und Luxus kommen danach. Ich möchte später nicht auf die Hilfe anderer angewiesen sein. Meine Eltern haben mir das so beigebracht. Mein Mann lacht manchmal darüber, aber im Notfall bin ich froh über jeden Euro. Im Urlaub gebe ich trotzdem gern etwas aus.</p>"
     ],
     [
      "Sprecher 2",
-     "<p>Ich fahre jeden Tag mit dem Rad zur Arbeit, auch im Winter. Das sind nur fünf Kilometer, und ich bin schneller als alle Autofahrer im Stau. Am Anfang war ich unsicher wegen der Autos, aber inzwischen gibt es fast überall einen Radweg. Meine Kollegen finden mich verrückt, aber ich fühle mich fit und muss kein Geld für Benzin ausgeben. Im Winter trage ich warme Handschuhe und eine gute Jacke, dann ist es kein Problem.</p>"
+     "<p>Ich gebe mein Geld lieber aus, als es zu sparen. Mit dem Leben genießen, solange man jung ist. Natürlich habe ich auch einen kleinen Kredit für mein Auto, aber ich kann mir das leisten. Meine Freundin sagt, ich sollte mehr überlegen, aber ich sehe das lockerer. Ein Sparbuch habe ich nicht. Mein Gehalt ist sicher, und ich wohne noch bei meinen Eltern.</p>"
     ],
     [
      "Sprecher 3",
-     "<p>Ich nehme den Bus, weil ich kein Auto habe. Die Fahrt dauert vierzig Minuten, aber ich kann lesen oder Musik hören. Ärgerlich ist nur, dass der Bus oft zu spät kommt. Dann muss ich meinem Chef erklären, warum ich schon wieder zu spät bin. Ein Fahrrad wäre mir im Winter zu kalt. Am Wochenende nehme ich manchmal das Rad, aber nur bei gutem Wetter.</p>"
+     "<p>Ich habe ein klares Budget. Jeden Monat schreibe ich auf, was ich ausgebe. Das hilft mir, den Überblick zu behalten. Schulden hatte ich noch nie und möchte keine. Dafür benutze ich eine App auf dem Handy. Am Monatsende schaue ich, wo ich sparen kann. Mein Partner macht das nicht, aber das stört mich nicht.</p>"
     ],
     [
      "Sprecher 4",
-     "<p>Bei mir geht es nur mit dem Auto, denn ich wohne auf dem Land, und der nächste Bahnhof ist zwanzig Kilometer entfernt. Ich nehme aber zwei Kollegen mit, und wir teilen uns die Kosten. Das ist günstig und nett, weil wir uns schon im Auto über die Arbeit unterhalten können. Die Straße ist morgens ziemlich leer, deshalb brauche ich nur etwa dreißig Minuten.</p>"
+     "<p>Ich bin Student und habe nicht viel Geld. Von meinen Eltern bekomme ich jeden Monat 500 Euro, dazu kommt ein kleiner Nebenjob. Das reicht gerade für Miete und Essen. Sparen kann ich leider nicht, aber ich schreibe alles auf, damit ich am Ende des Monats nicht ohne Geld dastehe.</p>"
     ],
     [
      "Sprecher 5",
-     "<p>Ich lerne Deutsch im Integrationskurs, jeden Vormittag. Das ist gut, aber die Gruppe ist mit zwanzig Personen zu groß, und ich komme selten dran. Deshalb habe ich zusätzlich eine Lernpartnerin gefunden. Wir treffen uns zweimal in der Woche im Café und sprechen nur Deutsch. Seitdem traue ich mich viel mehr. Im Kurs sind die meisten Leute sehr nett, und wir helfen uns gegenseitig bei den Hausaufgaben.</p>"
+     "<p>Wir haben vor drei Jahren ein Haus gekauft und zahlen noch einen Kredit ab. Deshalb müssen wir jeden Euro genau planen. Urlaub machen wir nur noch alle zwei Jahre. Das ist manchmal schade, aber ich bin froh, dass wir ein eigenes Zuhause haben und keine Miete mehr zahlen.</p>"
     ]
    ]
   },
@@ -661,7 +661,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich arbeite von zu Hause am Computer. Das spart Zeit, weil ich nicht fahren muss. Manchmal vermisse ich aber meine Kollegen, deshalb gehe ich einmal pro Woche ins Büro. Ich habe ein Arbeitszimmer in der Wohnung und kann mir die Zeit selbst einteilen. Meine Kinder sind froh, dass ich zu Hause bin. Nur die Nachbarn stören manchmal mit Lärm.",
+   "t": "Ich lege jeden Monat zehn Prozent meines Gehalts zurück. Das ist für mich selbstverständlich. Urlaub und Luxus kommen danach. Ich möchte später nicht auf die Hilfe anderer angewiesen sein. Meine Eltern haben mir das so beigebracht. Mein Mann lacht manchmal darüber, aber im Notfall bin ich froh über jeden Euro. Im Urlaub gebe ich trotzdem gern etwas aus.",
    "p": 16,
    "r": "-8%"
   },
@@ -673,7 +673,7 @@
   },
   {
    "v": "de-DE-ConradNeural",
-   "t": "Ich fahre jeden Tag mit dem Rad zur Arbeit, auch im Winter. Das sind nur fünf Kilometer, und ich bin schneller als alle Autofahrer im Stau. Am Anfang war ich unsicher wegen der Autos, aber inzwischen gibt es fast überall einen Radweg. Meine Kollegen finden mich verrückt, aber ich fühle mich fit und muss kein Geld für Benzin ausgeben. Im Winter trage ich warme Handschuhe und eine gute Jacke, dann ist es kein Problem.",
+   "t": "Ich gebe mein Geld lieber aus, als es zu sparen. Mit dem Leben genießen, solange man jung ist. Natürlich habe ich auch einen kleinen Kredit für mein Auto, aber ich kann mir das leisten. Meine Freundin sagt, ich sollte mehr überlegen, aber ich sehe das lockerer. Ein Sparbuch habe ich nicht. Mein Gehalt ist sicher, und ich wohne noch bei meinen Eltern.",
    "p": 16,
    "r": "-8%"
   },
@@ -685,7 +685,7 @@
   },
   {
    "v": "de-DE-KatjaNeural",
-   "t": "Ich nehme den Bus, weil ich kein Auto habe. Die Fahrt dauert vierzig Minuten, aber ich kann lesen oder Musik hören. Ärgerlich ist nur, dass der Bus oft zu spät kommt. Dann muss ich meinem Chef erklären, warum ich schon wieder zu spät bin. Ein Fahrrad wäre mir im Winter zu kalt. Am Wochenende nehme ich manchmal das Rad, aber nur bei gutem Wetter.",
+   "t": "Ich habe ein klares Budget. Jeden Monat schreibe ich auf, was ich ausgebe. Das hilft mir, den Überblick zu behalten. Schulden hatte ich noch nie und möchte keine. Dafür benutze ich eine App auf dem Handy. Am Monatsende schaue ich, wo ich sparen kann. Mein Partner macht das nicht, aber das stört mich nicht.",
    "p": 16,
    "r": "-8%"
   },
@@ -697,7 +697,7 @@
   },
   {
    "v": "de-DE-KillianNeural",
-   "t": "Bei mir geht es nur mit dem Auto, denn ich wohne auf dem Land, und der nächste Bahnhof ist zwanzig Kilometer entfernt. Ich nehme aber zwei Kollegen mit, und wir teilen uns die Kosten. Das ist günstig und nett, weil wir uns schon im Auto über die Arbeit unterhalten können. Die Straße ist morgens ziemlich leer, deshalb brauche ich nur etwa dreißig Minuten.",
+   "t": "Ich bin Student und habe nicht viel Geld. Von meinen Eltern bekomme ich jeden Monat 500 Euro, dazu kommt ein kleiner Nebenjob. Das reicht gerade für Miete und Essen. Sparen kann ich leider nicht, aber ich schreibe alles auf, damit ich am Ende des Monats nicht ohne Geld dastehe.",
    "p": 16,
    "r": "-8%"
   },
@@ -709,7 +709,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich lerne Deutsch im Integrationskurs, jeden Vormittag. Das ist gut, aber die Gruppe ist mit zwanzig Personen zu groß, und ich komme selten dran. Deshalb habe ich zusätzlich eine Lernpartnerin gefunden. Wir treffen uns zweimal in der Woche im Café und sprechen nur Deutsch. Seitdem traue ich mich viel mehr. Im Kurs sind die meisten Leute sehr nett, und wir helfen uns gegenseitig bei den Hausaufgaben.",
+   "t": "Wir haben vor drei Jahren ein Haus gekauft und zahlen noch einen Kredit ab. Deshalb müssen wir jeden Euro genau planen. Urlaub machen wir nur noch alle zwei Jahre. Das ist manchmal schade, aber ich bin froh, dass wir ein eigenes Zuhause haben und keine Miete mehr zahlen.",
    "p": 16,
    "r": "-8%"
   },

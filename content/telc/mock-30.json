@@ -381,7 +381,7 @@
  "hoeren": [
   {
    "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
-   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie feiern Sie gern?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
    "left": null,
    "items": [
     {
@@ -393,28 +393,28 @@
     },
     {
      "id": "h2",
-     "q": "Diese Person feiert gern draußen mit Freunden.",
+     "q": "Diese Person feiert lieber in kleiner Runde.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
      "id": "h3",
-     "q": "Diese Person sitzt nach der Arbeit lieber zu Hause.",
+     "q": "Diese Person reist an Feiertagen.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h4",
-     "q": "Diese Person arbeitet nur am Tag.",
+     "q": "Diese Person feiert zu Hause mit vierzig Gästen.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h5",
-     "q": "Diese Person spielt in einer Band.",
+     "q": "Diese Person verbringt Silvester mit Freunden in einer Hütte.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
@@ -586,27 +586,27 @@
  },
  "hoertexte": [
   {
-   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "title": "Hören Teil 1 · Wie feiern Sie gern?",
    "texts": [
     [
      "Sprecher 1",
-     "<p>Ich bin eher der ruhige Typ. Ich feiere meinen Geburtstag nur mit meinem Partner und ein paar engen Freunden. Ein gutes Essen in einem Restaurant reicht mir. Große Partys sind mir zu laut. Natürlich verstehe ich, dass andere das anders sehen. Für mich ist es wichtig, dass ich mich wohlfühle. Mein Partner kocht dann etwas Besonderes, und wir sitzen den ganzen Abend bei Kerzenlicht.</p>"
+     "<p>Ich liebe große Familienfeiern. Bei uns kommen oft über vierzig Personen. Man kocht tagelang und singt zusammen. Die Vorbereitung ist anstrengend, aber das ist mir egal, weil ich die Familie so selten sehe. Letztes Jahr haben wir den achtzigsten Geburtstag meiner Oma gefeiert, da waren sogar Verwandte aus dem Ausland da. Meine Kinder lernen so alle Cousins kennen.</p>"
     ],
     [
      "Sprecher 2",
-     "<p>Ich feiere gern draußen. Im Sommer lade ich Freunde zum Grillen in den Garten ein. Jeder bringt etwas mit, und wir sitzen bis spät in die Nacht zusammen. Bei Regen gibt es leider ein Problem, weil meine Wohnung zu klein ist. Letztes Jahr haben wir deshalb ein Zelt gemietet, das war eine tolle Lösung. Mein Nachbar bringt oft seine Gitarre mit. Dann singen alle zusammen.</p>"
+     "<p>Ich bin eher der ruhige Typ. Ich feiere meinen Geburtstag nur mit meinem Partner und ein paar engen Freunden. Ein gutes Essen in einem Restaurant reicht mir. Große Partys sind mir zu laut. Natürlich verstehe ich, dass andere das anders sehen. Für mich ist es wichtig, dass ich mich wohlfühle. Mein Partner kocht dann etwas Besonderes, und wir sitzen den ganzen Abend bei Kerzenlicht.</p>"
     ],
     [
      "Sprecher 3",
-     "<p>Ich arbeite im Büro und sitze deshalb den ganzen Tag. Nach der Arbeit brauche ich Bewegung. Am liebsten fahre ich mit dem Rad durch den Park, auch wenn es regnet. Zu Hause koche ich dann etwas Einfaches und sehe eine Serie. Am Wochenende besuche ich oft meine Eltern, die ein paar Kilometer außerhalb der Stadt wohnen. Meine Mutter kocht dann immer meine Lieblingssuppe.</p>"
+     "<p>Ich feiere gern draußen. Im Sommer lade ich Freunde zum Grillen in den Garten ein. Jeder bringt etwas mit, und wir sitzen bis spät in die Nacht zusammen. Bei Regen gibt es leider ein Problem, weil meine Wohnung zu klein ist. Letztes Jahr haben wir deshalb ein Zelt gemietet, das war eine tolle Lösung. Mein Nachbar bringt oft seine Gitarre mit. Dann singen alle zusammen.</p>"
     ],
     [
      "Sprecher 4",
-     "<p>Ich bin Krankenschwester und arbeite oft nachts. Das ist anstrengend, aber ich mag meine Arbeit. Tagsüber schlafe ich lange, und danach gehe ich einkaufen. Am Abend spreche ich mit meinen Freundinnen oft über Video, weil ich sie wegen der Arbeitszeiten selten sehe. Mein freier Tag ist der Donnerstag. Dann gehe ich ins Kino oder besuche das Museum.</p>"
+     "<p>Meinen Geburtstag feiere ich am liebsten im Restaurant. Dann muss ich nicht kochen und auch nicht aufräumen. Ich lade etwa zehn Freunde ein, und wir essen gemütlich und reden viel. Hauptsache, es gibt gutes Essen und eine nette Gesellschaft. Das ist für mich der beste Geburtstag.</p>"
     ],
     [
      "Sprecher 5",
-     "<p>Ich liebe Musik und spiele seit zehn Jahren Gitarre. Jeden Mittwoch gehe ich zur Probe meiner Band. Wir spielen vor allem Rock und treten manchmal in kleinen Kneipen auf. Mein Beruf hat nichts mit Musik zu tun, ich bin Elektriker. Aber das Spielen ist für mich ein wichtiger Ausgleich. Mein Traum ist, einmal bei einem Stadtfest aufzutreten.</p>"
+     "<p>Silvester feiere ich jedes Jahr mit Freunden auf einem Berg in der Eifel. Wir mieten eine Hütte, kochen zusammen und sehen um Mitternacht das Feuerwerk im Tal. Es ist ruhig, und niemand muss Auto fahren. Meine Freunde und ich machen das schon seit zehn Jahren.</p>"
     ]
    ]
   },
@@ -661,7 +661,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich bin eher der ruhige Typ. Ich feiere meinen Geburtstag nur mit meinem Partner und ein paar engen Freunden. Ein gutes Essen in einem Restaurant reicht mir. Große Partys sind mir zu laut. Natürlich verstehe ich, dass andere das anders sehen. Für mich ist es wichtig, dass ich mich wohlfühle. Mein Partner kocht dann etwas Besonderes, und wir sitzen den ganzen Abend bei Kerzenlicht.",
+   "t": "Ich liebe große Familienfeiern. Bei uns kommen oft über vierzig Personen. Man kocht tagelang und singt zusammen. Die Vorbereitung ist anstrengend, aber das ist mir egal, weil ich die Familie so selten sehe. Letztes Jahr haben wir den achtzigsten Geburtstag meiner Oma gefeiert, da waren sogar Verwandte aus dem Ausland da. Meine Kinder lernen so alle Cousins kennen.",
    "p": 16,
    "r": "-8%"
   },
@@ -673,7 +673,7 @@
   },
   {
    "v": "de-DE-ConradNeural",
-   "t": "Ich feiere gern draußen. Im Sommer lade ich Freunde zum Grillen in den Garten ein. Jeder bringt etwas mit, und wir sitzen bis spät in die Nacht zusammen. Bei Regen gibt es leider ein Problem, weil meine Wohnung zu klein ist. Letztes Jahr haben wir deshalb ein Zelt gemietet, das war eine tolle Lösung. Mein Nachbar bringt oft seine Gitarre mit. Dann singen alle zusammen.",
+   "t": "Ich bin eher der ruhige Typ. Ich feiere meinen Geburtstag nur mit meinem Partner und ein paar engen Freunden. Ein gutes Essen in einem Restaurant reicht mir. Große Partys sind mir zu laut. Natürlich verstehe ich, dass andere das anders sehen. Für mich ist es wichtig, dass ich mich wohlfühle. Mein Partner kocht dann etwas Besonderes, und wir sitzen den ganzen Abend bei Kerzenlicht.",
    "p": 16,
    "r": "-8%"
   },
@@ -685,7 +685,7 @@
   },
   {
    "v": "de-DE-KatjaNeural",
-   "t": "Ich arbeite im Büro und sitze deshalb den ganzen Tag. Nach der Arbeit brauche ich Bewegung. Am liebsten fahre ich mit dem Rad durch den Park, auch wenn es regnet. Zu Hause koche ich dann etwas Einfaches und sehe eine Serie. Am Wochenende besuche ich oft meine Eltern, die ein paar Kilometer außerhalb der Stadt wohnen. Meine Mutter kocht dann immer meine Lieblingssuppe.",
+   "t": "Ich feiere gern draußen. Im Sommer lade ich Freunde zum Grillen in den Garten ein. Jeder bringt etwas mit, und wir sitzen bis spät in die Nacht zusammen. Bei Regen gibt es leider ein Problem, weil meine Wohnung zu klein ist. Letztes Jahr haben wir deshalb ein Zelt gemietet, das war eine tolle Lösung. Mein Nachbar bringt oft seine Gitarre mit. Dann singen alle zusammen.",
    "p": 16,
    "r": "-8%"
   },
@@ -697,7 +697,7 @@
   },
   {
    "v": "de-DE-KillianNeural",
-   "t": "Ich bin Krankenschwester und arbeite oft nachts. Das ist anstrengend, aber ich mag meine Arbeit. Tagsüber schlafe ich lange, und danach gehe ich einkaufen. Am Abend spreche ich mit meinen Freundinnen oft über Video, weil ich sie wegen der Arbeitszeiten selten sehe. Mein freier Tag ist der Donnerstag. Dann gehe ich ins Kino oder besuche das Museum.",
+   "t": "Meinen Geburtstag feiere ich am liebsten im Restaurant. Dann muss ich nicht kochen und auch nicht aufräumen. Ich lade etwa zehn Freunde ein, und wir essen gemütlich und reden viel. Hauptsache, es gibt gutes Essen und eine nette Gesellschaft. Das ist für mich der beste Geburtstag.",
    "p": 16,
    "r": "-8%"
   },
@@ -709,7 +709,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich liebe Musik und spiele seit zehn Jahren Gitarre. Jeden Mittwoch gehe ich zur Probe meiner Band. Wir spielen vor allem Rock und treten manchmal in kleinen Kneipen auf. Mein Beruf hat nichts mit Musik zu tun, ich bin Elektriker. Aber das Spielen ist für mich ein wichtiger Ausgleich. Mein Traum ist, einmal bei einem Stadtfest aufzutreten.",
+   "t": "Silvester feiere ich jedes Jahr mit Freunden auf einem Berg in der Eifel. Wir mieten eine Hütte, kochen zusammen und sehen um Mitternacht das Feuerwerk im Tal. Es ist ruhig, und niemand muss Auto fahren. Meine Freunde und ich machen das schon seit zehn Jahren.",
    "p": 16,
    "r": "-8%"
   },

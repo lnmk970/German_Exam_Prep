@@ -381,40 +381,40 @@
  "hoeren": [
   {
    "title": "Hören · Teil 1: fünf Meinungen zu einem Thema (einmal hören)",
-   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Wie sieht Ihr Alltag aus?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
+   "instr": "Sie hören nun fünf kurze Texte zu einem Thema (Was machen Sie in Ihrer Freizeit?). Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Sie haben vor dem Hören 30 Sekunden Zeit, die Aufgaben zu lesen. Zeit: ca. 6 Minuten, 5 Punkte pro Aufgabe. <span class=\"en\">English: Five short statements by different people on one topic. You hear each text only once. Decide whether the sentence 41–45 is true (richtig, +) or false (falsch, –). It tests the main idea, not every detail. You get 30 seconds to read the sentences first.</span>",
    "left": null,
    "items": [
     {
      "id": "h1",
-     "q": "Diese Person findet Hausaufgaben wichtig für die Selbstständigkeit.",
+     "q": "Diese Person macht Sport zusammen mit einer Kollegin.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
      "id": "h2",
-     "q": "Diese Person hilft dem Kind jeden Tag bis zum Abend.",
+     "q": "Diese Person trainiert immer vor der Arbeit.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h3",
-     "q": "Diese Person schätzt die kurzen Wege in der Stadt.",
+     "q": "Diese Person macht Ausflüge mit der Familie.",
      "tf": true,
      "key": "r",
      "why": "Richtig."
     },
     {
      "id": "h4",
-     "q": "Diese Person zahlt sehr hohe Miete.",
+     "q": "Diese Person sieht gern fern.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
     },
     {
      "id": "h5",
-     "q": "Diese Person zahlt sehr hohe Miete.",
+     "q": "Diese Person spielt in einem Orchester.",
      "tf": true,
      "key": "f",
      "why": "Falsch: Das sagt die Person nicht."
@@ -586,27 +586,27 @@
  },
  "hoertexte": [
   {
-   "title": "Hören Teil 1 · Wie sieht Ihr Alltag aus?",
+   "title": "Hören Teil 1 · Was machen Sie in Ihrer Freizeit?",
    "texts": [
     [
      "Sprecher 1",
-     "<p>Ich finde Hausaufgaben wichtig, weil die Kinder so lernen, selbstständig zu arbeiten. Meine Tochter macht sie immer gleich nach dem Essen, dann hat sie den restlichen Tag frei. Sie darf danach ihr Hobby machen, sie spielt Geige. Ohne Hausaufgaben würde sie meiner Meinung nach weniger lernen. Ihre Freundinnen haben oft viel weniger Hausaufgaben, aber das ist mir egal. Hauptsache, meine Tochter lernt, wie man seine Zeit einteilt.</p>"
+     "<p>Ich arbeite viel und habe wenig Zeit. Aber dienstags gehe ich nach der Arbeit schwimmen. Das macht mich fit, und ich kann dabei gut abschalten. Allein würde ich nicht gehen, aber meine Kollegin kommt immer mit. Meine Kollegin hat mir den Kurs empfohlen, und seitdem schlafe ich viel besser. Nach dem Schwimmen gehen wir manchmal noch zusammen einen Tee trinken.</p>"
     ],
     [
      "Sprecher 2",
-     "<p>Bei uns gibt es eine Regel: Nach der Schule erst spielen, dann lernen. Die Kinder brauchen Bewegung, damit sie sich später besser konzentrieren können. Mein Mann und ich kontrollieren die Hausaufgaben nicht, wir sehen nur nach, ob alles fertig ist. Das funktioniert eigentlich gut. Natürlich gibt es Tage, an denen es Streit gibt, zum Beispiel wenn eine Klassenarbeit ansteht. Aber im Großen und Ganzen sind wir zufrieden.</p>"
+     "<p>Ich bin Rentner und habe viel Zeit. Ich spiele jeden Tag im Park Schach mit Freunden. Früher bin ich viel Rad gefahren, aber jetzt tun mir die Knie weh. Meine Frau sagt, ich soll mehr spazieren gehen, aber das mache ich nur bei schönem Wetter. Mit den Freunden treffe ich mich auch zum Kaffee. Das ist für mich der schönste Teil des Tages.</p>"
     ],
     [
      "Sprecher 3",
-     "<p>Ich wohne in einer kleinen Wohnung mitten in der Stadt und möchte nicht tauschen. Ich brauche keinen Garten, denn ich bin sowieso den ganzen Tag unterwegs. Cafés, Geschäfte und der Bahnhof sind alle zu Fuß erreichbar. Nur der Lärm ist manchmal ein Problem, besonders am Wochenende. Mein Weg zur Arbeit dauert zu Fuß nur zehn Minuten, das spart mir jeden Tag viel Zeit.</p>"
+     "<p>Ich gehe am liebsten wandern. Am Wochenende fahre ich mit meiner Familie in die Eifel. Das ist billig, und die Kinder lieben die Natur. Im Winter gehe ich nicht, da ist es mir zu kalt. Im Sommer übernachten wir manchmal im Zelt. Die Kinder sammeln dann Blätter und Steine. Teure Ausrüstung braucht man nicht, und die Fahrt zur Eifel dauert nur eine Stunde.</p>"
     ],
     [
      "Sprecher 4",
-     "<p>Wir haben vor zwei Jahren ein Haus auf dem Land gekauft. Die Kinder haben viel Platz zum Spielen, und wir haben einen Garten, in dem wir Gemüse anbauen. Der Nachteil ist, dass wir für alles ein Auto brauchen. Ohne Auto geht hier nichts, auch nicht der Einkauf. Die Schule der Kinder liegt im Nachbarort, deshalb bringe ich sie jeden Morgen mit dem Auto hin. Trotzdem möchte ich hier nie wieder weg.</p>"
+     "<p>Ich lese sehr gern und gehe einmal pro Woche in die Bibliothek. Dort leihe ich mir drei oder vier Bücher aus. Am liebsten lese ich Krimis, abends auf dem Sofa mit einer Tasse Tee. Fernsehen finde ich langweilig. Manchmal gehe ich auch zu einer Lesung in der Stadt.</p>"
     ],
     [
      "Sprecher 5",
-     "<p>Ich lebe in einer Wohngemeinschaft mit drei anderen Studenten. Das ist günstig und nett, weil immer jemand zu Hause ist. Manchmal gibt es Streit wegen des Putzens. Wenn ich mit dem Studium fertig bin, möchte ich aber eine eigene Wohnung haben. Die Küche und das Bad teilen wir uns, jeder hat sein eigenes Zimmer. Am Wochenende kochen wir manchmal zusammen, das macht richtig Spaß.</p>"
+     "<p>Ich singe seit zwanzig Jahren in einem Chor. Wir proben jeden Donnerstag, und im Dezember geben wir ein Konzert. Das ist immer ein Höhepunkt des Jahres. Für mich ist der Chor wie eine zweite Familie. Wenn ich einmal krank bin, rufen mich die anderen an und fragen, wie es mir geht.</p>"
     ]
    ]
   },
@@ -661,7 +661,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich finde Hausaufgaben wichtig, weil die Kinder so lernen, selbstständig zu arbeiten. Meine Tochter macht sie immer gleich nach dem Essen, dann hat sie den restlichen Tag frei. Sie darf danach ihr Hobby machen, sie spielt Geige. Ohne Hausaufgaben würde sie meiner Meinung nach weniger lernen. Ihre Freundinnen haben oft viel weniger Hausaufgaben, aber das ist mir egal. Hauptsache, meine Tochter lernt, wie man seine Zeit einteilt.",
+   "t": "Ich arbeite viel und habe wenig Zeit. Aber dienstags gehe ich nach der Arbeit schwimmen. Das macht mich fit, und ich kann dabei gut abschalten. Allein würde ich nicht gehen, aber meine Kollegin kommt immer mit. Meine Kollegin hat mir den Kurs empfohlen, und seitdem schlafe ich viel besser. Nach dem Schwimmen gehen wir manchmal noch zusammen einen Tee trinken.",
    "p": 16,
    "r": "-8%"
   },
@@ -673,7 +673,7 @@
   },
   {
    "v": "de-DE-ConradNeural",
-   "t": "Bei uns gibt es eine Regel: Nach der Schule erst spielen, dann lernen. Die Kinder brauchen Bewegung, damit sie sich später besser konzentrieren können. Mein Mann und ich kontrollieren die Hausaufgaben nicht, wir sehen nur nach, ob alles fertig ist. Das funktioniert eigentlich gut. Natürlich gibt es Tage, an denen es Streit gibt, zum Beispiel wenn eine Klassenarbeit ansteht. Aber im Großen und Ganzen sind wir zufrieden.",
+   "t": "Ich bin Rentner und habe viel Zeit. Ich spiele jeden Tag im Park Schach mit Freunden. Früher bin ich viel Rad gefahren, aber jetzt tun mir die Knie weh. Meine Frau sagt, ich soll mehr spazieren gehen, aber das mache ich nur bei schönem Wetter. Mit den Freunden treffe ich mich auch zum Kaffee. Das ist für mich der schönste Teil des Tages.",
    "p": 16,
    "r": "-8%"
   },
@@ -685,7 +685,7 @@
   },
   {
    "v": "de-DE-KatjaNeural",
-   "t": "Ich wohne in einer kleinen Wohnung mitten in der Stadt und möchte nicht tauschen. Ich brauche keinen Garten, denn ich bin sowieso den ganzen Tag unterwegs. Cafés, Geschäfte und der Bahnhof sind alle zu Fuß erreichbar. Nur der Lärm ist manchmal ein Problem, besonders am Wochenende. Mein Weg zur Arbeit dauert zu Fuß nur zehn Minuten, das spart mir jeden Tag viel Zeit.",
+   "t": "Ich gehe am liebsten wandern. Am Wochenende fahre ich mit meiner Familie in die Eifel. Das ist billig, und die Kinder lieben die Natur. Im Winter gehe ich nicht, da ist es mir zu kalt. Im Sommer übernachten wir manchmal im Zelt. Die Kinder sammeln dann Blätter und Steine. Teure Ausrüstung braucht man nicht, und die Fahrt zur Eifel dauert nur eine Stunde.",
    "p": 16,
    "r": "-8%"
   },
@@ -697,7 +697,7 @@
   },
   {
    "v": "de-DE-KillianNeural",
-   "t": "Wir haben vor zwei Jahren ein Haus auf dem Land gekauft. Die Kinder haben viel Platz zum Spielen, und wir haben einen Garten, in dem wir Gemüse anbauen. Der Nachteil ist, dass wir für alles ein Auto brauchen. Ohne Auto geht hier nichts, auch nicht der Einkauf. Die Schule der Kinder liegt im Nachbarort, deshalb bringe ich sie jeden Morgen mit dem Auto hin. Trotzdem möchte ich hier nie wieder weg.",
+   "t": "Ich lese sehr gern und gehe einmal pro Woche in die Bibliothek. Dort leihe ich mir drei oder vier Bücher aus. Am liebsten lese ich Krimis, abends auf dem Sofa mit einer Tasse Tee. Fernsehen finde ich langweilig. Manchmal gehe ich auch zu einer Lesung in der Stadt.",
    "p": 16,
    "r": "-8%"
   },
@@ -709,7 +709,7 @@
   },
   {
    "v": "de-DE-AmalaNeural",
-   "t": "Ich lebe in einer Wohngemeinschaft mit drei anderen Studenten. Das ist günstig und nett, weil immer jemand zu Hause ist. Manchmal gibt es Streit wegen des Putzens. Wenn ich mit dem Studium fertig bin, möchte ich aber eine eigene Wohnung haben. Die Küche und das Bad teilen wir uns, jeder hat sein eigenes Zimmer. Am Wochenende kochen wir manchmal zusammen, das macht richtig Spaß.",
+   "t": "Ich singe seit zwanzig Jahren in einem Chor. Wir proben jeden Donnerstag, und im Dezember geben wir ein Konzert. Das ist immer ein Höhepunkt des Jahres. Für mich ist der Chor wie eine zweite Familie. Wenn ich einmal krank bin, rufen mich die anderen an und fragen, wie es mir geht.",
    "p": 16,
    "r": "-8%"
   },
